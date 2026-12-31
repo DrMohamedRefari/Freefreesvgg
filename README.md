@@ -3198,24 +3198,124 @@
 | Colored stone-breaker flower. | freesvg_1432.svg |
 | Vector image of flag of Socialist Federal Republic of Yugoslavia. Color drawing of flag with star in the center. | freesvg_14322.svg |
 | Vector illustration of flag of Basque, an autonomous community of northern Spain. | freesvg_14324.svg |
+| Vector illustration of the outline of map of Sweden. Black and white image country of Sweden. | freesvg_14325.svg |
 | Vector illustration of location pins selection. Color drawing of map pinpoint icons. | freesvg_14326.svg |
 | Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
+| Vector image of map of Caochangdi, an urban village and renowned arts district located in the Chaoyang District of northeast Beijing. | freesvg_14328.svg |
 | Map icon vector image. Color drawing of folded map. | freesvg_14329.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1433.svg |
+| Vector drawing of map icon. Color image of map and compass. | freesvg_14330.svg |
 | Vector illustration of travel map. color image of paper map. | freesvg_14331.svg |
+| Vector image of tango map application sign. Mapping application symbol. | freesvg_14332.svg |
+| Vector illustration of computer icon of a map location pinpoint. Color drawing of a icon mapping point on a map. | freesvg_14333.svg |
+| Vector illustration of the map of The United States and its states labelled and colored according to region, without legend. Color drawing of a map of USA. | freesvg_14335.svg |
+| Vector image of hills map element . Color drawing of hills map icon. | freesvg_14336.svg |
+| Vector illustration of hills map element . Color drawing of mountain map icon. | freesvg_14337.svg |
+| Vector image of green mountain element . Color graphics of hills map icon. | freesvg_14338.svg |
+| Vector clip art of hill map element. Color drawing of hill map icon. | freesvg_14339.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1434.svg |
+| Vector clip art of mountain map element . Color drawing of hill map icon. | freesvg_14340.svg |
+| Vector image of green hill map element . Color drawing of mountain map icon. | freesvg_14341.svg |
+| Vector clip art of blue map of the world showing all the continents. | freesvg_14342.svg |
+| Vector image of the map of Taiwan. Map of Taiwan with legend. | freesvg_14343.svg |
+| Vector illustration of Two Harbors map. Black and white drawing of geographical map of a city in and the county seat of Lake County, Minnesota, United States. | freesvg_14344.svg |
+| Silhouette vector drawing of map of Europe. Black and white map of each country in Europe. | freesvg_14345.svg |
+| Vector illustration of map of the Republic of Finland. Black and white image country of Finland. | freesvg_14346.svg |
+| Vector illustration of map of Kingdom of Denmark. Black and white image country of Denmark. | freesvg_14347.svg |
+| Vector illustration of map of Iceland. Black and white image country of Iceland. | freesvg_14348.svg |
+| Vector illustration of map of Kingdom of Norway. Black and white image country of Norway. | freesvg_14349.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1435.svg |
+| Vector illustration of map of Scandinavia. Green image of territory of Scandinavia. | freesvg_14350.svg |
+| Vector illustration of map of Sweden. Black and white image country of Sweden. | freesvg_14351.svg |
+| Vector illustration of map pictographs for U.S. national park maps. Graphics of map icons. | freesvg_14352.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1436.svg |
+| Vector illustration of a brick frame. Color drawing of a role playing game map border tile. | freesvg_14378.svg |
+| Vector illustration of a brick border detail. Color drawing of a Role Playing Game map brick border. | freesvg_14379.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1438.svg |
+| Vector illustration of a pillar with ivy branch border detail. Color drawing of a Role Playing Game decorated map border. | freesvg_14380.svg |
+| Vector image of Halloween candy. Color drawing of celebration bonbon. | freesvg_14382.svg |
+| Vector image of Halloween horror small house. Color drawing of creepy Halloween house. | freesvg_14383.svg |
+| Silhouette graphics of Halloween small dead tree. Black and white image of Halloween tree. | freesvg_14384.svg |
+| Vector illustration of Halloween bright full Moon. Color drawing of Halloween scene. | freesvg_14386.svg |
+| Vector image of Halloween full Moon. Color drawing of Halloween scene. | freesvg_14387.svg |
+| Vector illustration of lit-up Halloween pumpkin. Color drawing of shining pumpkin for Halloween. | freesvg_14388.svg |
+| Vector drawing of laughing Halloween pumpkin. Yellow and orange graphics of carved pumpkin for Halloween. | freesvg_14389.svg |
 | Colored vector graphics of dogwood flower. | freesvg_1439.svg |
+| Vector image of range Halloween pumpkin. Color illustration of carved pumpkin for Halloween celebration. | freesvg_14390.svg |
+| Vector clip art of Halloween black and red signs. Image of Halloween typography in red and black. | freesvg_14391.svg |
+| Vector graphics of clean Halloween typography. Black and red image of pair of Halloween signs. | freesvg_14392.svg |
+| Vector drawing of scary Halloween typography. Color graphics of pair of Halloween signs. | freesvg_14393.svg |
+| Vector illustration of Halloween typography selection. Black and red drawing of set of Halloween signs. | freesvg_14394.svg |
+| Vector clip art of happy Halloween pumpkin. Color image of Halloween pumpkin. | freesvg_14395.svg |
+| Vector drawing of angry Halloween pumpkin. Color clip art of Halloween pumpkin. | freesvg_14396.svg |
+| Vector graphics of Halloween shield. Color clip art of glossy shield with a Halloween pumpkin. | freesvg_14397.svg |
+| Vector image of spider web. Black and white drawing of Halloween spider net. | freesvg_14398.svg |
+| Vector illustration of Halloween teeth. Color drawing of red lips with Dracula teeth. | freesvg_14399.svg |
 | Colored dogtooth lily flower. | freesvg_1440.svg |
+| Vector image of two celebration pumpkins. Drawing of Halloween pumpkins. Color illustration of two Halloween mascots. | freesvg_14400.svg |
+| Vector clip art of devilish Halloween smiley. Color image of little red devil emoticon. | freesvg_14401.svg |
+| Color Halloween emoticon vector image. Color illustration of pumpkin smiley. | freesvg_14405.svg |
+| Vector drawing of Halloween smiley.Color graphics of scared face emoticon. | freesvg_14407.svg |
+| Vector illustration of Halloween smiley. Color drawing of sad red emoticon. | freesvg_14408.svg |
 | Colored blanket flower. | freesvg_1441.svg |
+| Vector illustration of a roadsign "Stop in 150 meters". Color drawing of a traffic sign. | freesvg_14410.svg |
+| Vector image of a STOP roadsign. Color drawing of a traffic sign. | freesvg_14411.svg |
+| Vector illustration of a roadsign "Give way". Color drawing of a traffic sign. | freesvg_14412.svg |
+| Vector illustration of a French roadsign "Give way". Color drawing of a traffic sign. | freesvg_14413.svg |
+| Vector illustration of a road sign showing traffic allowed for bus only. Blue color graphics of a traffic sign. | freesvg_14414.svg |
+| End of controlled parking zone with pay meter vector road sign. Black and white graphics of an international traffic sign in transport. | freesvg_14415.svg |
+| End of controlled parking zone vector road sign. Black and white graphics of an international traffic sign in transport. | freesvg_14416.svg |
+| Vector illustration of a roadsign to announce end of "No overtaking" ban. Black and white drawing of a traffic sign. | freesvg_14417.svg |
+| Vector illustration of a road sign showing traffic allowed for buses only. Blue color graphics of a traffic sign. | freesvg_14418.svg |
+| Vector illustration of a road sign allowing manned horses int he area. Blue color drawing of a roadsign. | freesvg_14419.svg |
 | Done by Karl Urban at Umatilla National Forest in Oregon. They are meant to be used as coloring book pages for Celebrating Wildflowers and other educational activities. Karl put the drawings into the public domain... | freesvg_1442.svg |
+| Vector illustration of a road sign showing traffic allowed for bicycles only. Blue color graphics of a traffic sign. | freesvg_14420.svg |
+| Vector illustration of a road sign showing right or left direction only. Blue color graphics of a traffic sign. | freesvg_14421.svg |
+| Vector illustration of a road sign showing straight and left direction. Blue color graphics of a traffic sign. | freesvg_14422.svg |
+| Vector illustration of a road sign showing straight and right direction. Blue color graphics of a traffic sign. | freesvg_14423.svg |
+| Vector illustration of a road sign showing to the direction left only. Blue color graphics of a traffic sign. | freesvg_14424.svg |
+| Vector illustration of a road sign showing direction right only. Blue color graphics of a traffic sign. | freesvg_14425.svg |
+| Vector illustration of a road sign showing to the left direction only. Blue color graphics of a traffic sign. | freesvg_14427.svg |
+| Vector illustration of a road sign showing to the right direction only. Blue color graphics of a traffic sign. | freesvg_14428.svg |
 | Colored cinquefoil flower vector graphics. | freesvg_1443.svg |
+| Vector illustration of a "No mopeds" road sign. Red and white graphics of a traffic sign. | freesvg_14430.svg |
+| Vector illustration of a "No buses" road sign. Red and white graphics of a traffic sign. | freesvg_14431.svg |
+| Vector illustration of a "No tractors" road sign. Red and white graphics of a traffic sign. | freesvg_14432.svg |
+| Vector illustration of a "No bicycles" road sign. Red and white graphics of a traffic sign. | freesvg_14433.svg |
+| Vector illustration of a "No motorcycles, mopeds and cars" road sign. Red and white graphics of a traffic sign. | freesvg_14435.svg |
+| Vector illustration of a "No motorcycles, and cars" road sign. Red and white graphics of a traffic sign. | freesvg_14436.svg |
+| Vector illustration of a "No stopping" road sign. Red and white graphics of a traffic sign. | freesvg_14437.svg |
+| Vector illustration of a "Restricted parking zone" road sign. Red and white graphics of a traffic sign. | freesvg_14438.svg |
 | As observed in the woods. | freesvg_1444.svg |
+| Vector image of hanging monkey. Color illustration of monkey swinging on branch. | freesvg_14440.svg |
+| Vector illustration of portrait of an American cowboy, vaudeville performer, humorist, social commentator and motion picture actor. | freesvg_14441.svg |
+| Decorated shield vector image. Grayscale drawing of shield with shadow. | freesvg_14442.svg |
+| Vector illustration of bladed weapon. Graphics of simple curved sword, used primarily for cutting or thrusting. | freesvg_14443.svg |
+| Vector illustration of the German submarine parts diagram. Color drawing of an underwater vessel. | freesvg_14444.svg |
+| Vector illustration of a color mushroom cloud. Black and blue color drawing of explosion smoke cloud. | freesvg_14445.svg |
+| Vector image of Indian cartoon character. Color drawing of Indian guy. | freesvg_14446.svg |
+| Color illustration of female professional wrestler. Color drawing of lady holding sword. | freesvg_14447.svg |
+| Vector illustration of a simple cannon. Color drawing of a piece of war artillery. | freesvg_14448.svg |
+| Vector clip art of simple bullet. Color drawing of weapon load. | freesvg_14449.svg |
+| vector image of sharp knife, Color illustration of pointy bayonet. | freesvg_14450.svg |
+| Vector illustration of camouflage pattern. Colorful drawing of camodesign. | freesvg_14451.svg |
+| Vector drawing of military aircraft. Color graphics of war plane. | freesvg_14452.svg |
+| Vector clip art of map of Middle East. Color map of each country in Middle East. | freesvg_14453.svg |
+| Vector illustration of green t-shirt. Color drawing of shirt with justice label. | freesvg_14454.svg |
+| Old shield vector drawing. Color drawing of a red color defense armor. | freesvg_14458.svg |
 | A vector border formed in leaves. | freesvg_1446.svg |
+| Vector illustration Vladimir Lenin portrait. Color drawing of famous socialist movement leader. | freesvg_14462.svg |
+| Vector drawing of soldier with knife gun. Color graphics of comic character. | freesvg_14463.svg |
+| Military car vector image. Grayscale and black illustration of army jeep. | freesvg_14464.svg |
+| Vector graphics of a modern solider. Black and white image of military personnel. | freesvg_14466.svg |
+| Vector clip art of a B-24 bomber plane. Color drawing of an war aircraft. | freesvg_14467.svg |
+| Vector graphics of soldier firing a cannon. Black and white image of soldier and cannon. | freesvg_14470.svg |
+| Vector image of man cheering over city. Black and white illustration of guy standing above town. | freesvg_14472.svg |
+| Vector illustration of an aviation bomb. Black color drawing of an air force detonation device. | freesvg_14476.svg |
 | A clipart of a Arundina graminifolia. | freesvg_144766.svg |
 | A clipart of a Arundina graminifolia. | freesvg_144769.svg |
+| Vector silhouette illustration of an generic rifle. Black and white drawing of a gun. | freesvg_14477.svg |
+| Vector image of lady sitting with fan. Color drawing of female fashion dress. | freesvg_14479.svg |
 | Pink open rose flower clip art. | freesvg_1448.svg |
 | A very simple vector drawing of a frog, with a couple of highlights and shadow. | freesvg_1449.svg |
 | A drawing of a rose from a U.S. Government Printing Office coloring page. | freesvg_1450.svg |
