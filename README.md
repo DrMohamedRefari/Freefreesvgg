@@ -2709,13 +2709,113 @@
 | US quarter Dollar coin vector graphics. Color clip art of United States monetary coin. | freesvg_19036.svg |
 | British Pound sign vector illustration. Black and white drawing of GBP currency symbol. | freesvg_19037.svg |
 | Vector drawing of four playing cards, glass and bottle of wine. Alcohol and gambling illustration. | freesvg_19038.svg |
+| Vector image of gents playing cards. Black and white illustration of men playing poker at table. | freesvg_19039.svg |
+| Vector illustration of hearts, spades, diamonds and clubs signs. Color drawing of symbols for playing cards. | freesvg_19043.svg |
+| Joker gaming card vector illustration. Color drawing of card from a playing card set. | freesvg_19045.svg |
 | King of Diamonds gaming card vector image. Color drawing of card from a playing card set. | freesvg_19046.svg |
 | King of Spades gaming card vector illustration. Color drawing of card from a playing card set. | freesvg_19047.svg |
+| King of spades cartoon vector drawing. Color graphics of king for playing card sets. | freesvg_19048.svg |
 | Jack of spades cartoon vector clip art. Color illustration of jack for playing card sets. | freesvg_19049.svg |
+| Queen of hearts cartoon vector drawing. Image of queen for playing card sets. | freesvg_19050.svg |
 | King of hearts cartoon vector drawing. Color graphics of king for playing card sets. | freesvg_19051.svg |
 | Jack of Hearts cartoon vector drawing. Color image of jack for playing card sets. | freesvg_19052.svg |
 | Queen of diamonds cartoon vector drawing. Color illustration of Queen for playing card sets. | freesvg_19053.svg |
+| King of diamonds cartoon vector image. Color graphics of king for playing card sets. | freesvg_19054.svg |
+| Jack of diamonds cartoon vector clip art. Color image of jack for playing card sets. | freesvg_19055.svg |
+| Queen of Clubs cartoon vector image. Color clip art of queen for playing card sets. | freesvg_19056.svg |
 | King of Clubs cartoon vector drawing. Illustration of king for playing card sets. | freesvg_19057.svg |
+| Jack of Clubs cartoon vector image. Color clip art of jack for playing card sets. | freesvg_19058.svg |
+| With the advancement of technology, the accessibility of poker games has also evolved, especially with the rise of mobile gaming platforms. Players can now enjoy their favorite poker variants anytime, anywhere, thanks to mobile poker games, which have revolutionized the way people play by offering unprecedented conveni... | freesvg_19059.svg |
+| Vector drawing of poker cards in a line. Color graphics of set of 8 poker playing cards. | freesvg_19060.svg |
+| Popular mobile poker games have revolutionized how players enjoy the game, offering immersive gameplay and social interactions on smartphones and tablets. | freesvg_19061.svg |
+| Vector image of heart button. Color illustration of love button. | freesvg_19062.svg |
+| Aces of heart and and clubs playing cards vector clip art. Color image of two cards out of a playing card deck. | freesvg_19063.svg |
+| Ace of hearts playing card vector image. Color illustration of card out of a playing card deck. | freesvg_19064.svg |
+| Vector drawing of bent furnace poker. Black and white graphics of fireplace tool. | freesvg_19065.svg |
+| Vector illustration of furnace poker. Black and white drawing of fireplace tool. | freesvg_19066.svg |
+| Vector image of poker card deck. Color drawing of deck of playing cards. | freesvg_19067.svg |
+| Vector graphics of long tow truck. Color clip art of extended towing vehicle. | freesvg_19080.svg |
+| Vector drawing of grey pickup truck from above. Color drawing of simple icon for a pick-up vehicle. | freesvg_19081.svg |
+| Classic retro style truck vector image. Color illustration of brown label for a retro car. | freesvg_19083.svg |
+| Tonka toys delivery truck vector image. Color illustration of set of two drawings of transportation truck fronts. | freesvg_19084.svg |
+| Long truck symbol vector image. Black and white illustration of sign for a long tow truck. | freesvg_19085.svg |
+| Vector illustration of sign for a long tow truck. Black and white drawing of long truck symbol. | freesvg_19086.svg |
+| Vector drawing of towing vehicle symbol. Black and white graphics of long vehicle sign. | freesvg_19087.svg |
+| Vector graphics of extended towing vehicle symbol. Black and white clip art of long vehicle sign. | freesvg_19088.svg |
+| Long towing truck symbol vector clip art. Black and white image of long transportation vehicle sign. | freesvg_19089.svg |
+| Truck wit trailer vector image. Illustration of sign for a long trailer vehicle. | freesvg_19090.svg |
+| Simple towing truck clip art. Tow vehicle line art drawing. | freesvg_19091.svg |
+| Vector drawing of hauling truck. Black and white graphics of transportation vehicle for large loads. | freesvg_19092.svg |
+| Vector graphics of cargo transportation vehicle. Black and white clip art of long cargo truck. | freesvg_19093.svg |
+| Vector clip art of single unit truck pulling a trailer. black and white image of vehicle for towing heavy loads. | freesvg_19094.svg |
+| Two-trailer truck vector image. Black and white illustration of long goods transportation vehicle. | freesvg_19095.svg |
+| Vector illustration of two-trailer cargo truck. Black and white drawing of long cargo transportation vehicle. | freesvg_19096.svg |
+| Tractor pulling a trailer vector drawing. Black and white graphics of two-piece cargo vehicle. | freesvg_19097.svg |
+| Vector image of railway car mechanism. Black and white illustration of rail truck. | freesvg_19098.svg |
+| Vector clip art of 4 wheel drive vehicle. Image of camouflage color 4WD car. | freesvg_19100.svg |
+| Vector illustration of love delivery truck. Color drawing of cartoon vehicle carrying a load of love. | freesvg_19101.svg |
+| Simple truck side vector drawing. Black and white illustration of a camion. | freesvg_19102.svg |
+| Camionnette vehicle vector graphics. Color clip art of blue old style delivery van. | freesvg_19103.svg |
+| Vector drawing of purple delivery van. Color graphics of delivery vehicle. | freesvg_19104.svg |
+| Web site relocation banner vector clip art. Color image of website redirection sign showing a moving truck on the road at dusk. | freesvg_19106.svg |
+| Vector graphics of garbage truck. Clip art of rubbish collection vehicle. | freesvg_19108.svg |
+| Vector graphics of street repair trucks. Black and white clip art of set of two trucks used in roadworks. | freesvg_19109.svg |
+| Ambulance and fire truck line art vector illustration. Basic drawing of emergency assistance vehicles. | freesvg_19110.svg |
+| Vector clip art of large and small truck. Black and white image of set of two trucks. | freesvg_19111.svg |
+| Vector clip art of two different tow trucks. Black and white drawing of large and small tow truck. | freesvg_19112.svg |
+| Vector illustration of two different tow trucks. Orange drawing of large and small tow truck. | freesvg_19113.svg |
+| Vector illustration of an emergency service vehicle. Orange line drawing of an ambulance car. | freesvg_19114.svg |
+| Vector illustration of a small forklift truck sign. Black and white silhouette drawing of a caterpillar truck. | freesvg_19115.svg |
+| Vector image of a large lorry. Grayscale drawing of a large capacity truck. | freesvg_19117.svg |
+| Vector image of a grey cistern. Color drawing of a liquid transportation vehicle. | freesvg_19118.svg |
+| Vector illustration of fire emergency truck. Color drawing of fire brigade vehicle pictured from above. | freesvg_19119.svg |
+| Vector clip art of black and white delivery van sketch. Illustration of transportation vehicle. | freesvg_19120.svg |
+| Native American street art vector graphics. Color illustration of downtown Los Angeles art painting. | freesvg_19126.svg |
+| Vintage street light silhouette vector image. Black and white drawing of street lamp next to a tree branch. | freesvg_19127.svg |
+| Street art scene outline vector clip art. Silhouette graphics of two women in a street performance. | freesvg_19129.svg |
+| Street art scene silhouette vector image. Outline drawing of of two women in a street performance. | freesvg_19130.svg |
+| Red green blue refractor street sign vector graphics. Color clip art of metal street name board. | freesvg_19132.svg |
+| N Rosa Parks Way street sign vector image. Color drawing of street name board in Portland, Oregon. | freesvg_19133.svg |
+| Vector image of street sign in state of Oregon. Color graphics of street name board in Portland. | freesvg_19134.svg |
+| Vector illustration of street name board in Portland. Color graphics of street sign in state of Oregon. | freesvg_19135.svg |
+| Vector drawing of street sign in Portland. Color graphics of Oregon, street name board. | freesvg_19136.svg |
+| Vector image of cartoon street with houses. Color drawing of colorful line in houses. | freesvg_19137.svg |
+| Vector image of old style street light. Drawing of classic style street beacon light. | freesvg_19139.svg |
+| Vector illustration of street sketch. Color graphics of simple draft drawing of buildings on a street. | freesvg_19144.svg |
+| Vector image of street lamp. Color drawing of two-sided street lighting. | freesvg_19145.svg |
+| Vector illustration of jingle bells decorations. Color drawing of yellow Christmas tree hanging decorations. | freesvg_19147.svg |
+| Three holly leaves with three crones vector drawing. Color graphics of photorealistic mistletoe. | freesvg_19148.svg |
+| Vector illustration of star of Betlehem decoration. Color drawing of blue falling star deco. | freesvg_19149.svg |
+| Vector image of happy colorful snowman with scarf. Color illustration of cartoon snow man figure. | freesvg_19152.svg |
+| Vector graphics of dancing raindeer. Color clip art of blue deer in a dance move. | freesvg_19154.svg |
+| Vector drawing of dancing raindeer with drums. Color graphics of blue deer playing a drum. | freesvg_19155.svg |
+| Vector image of golden snowflake. Color drawing of gold colored crystal. | freesvg_19156.svg |
+| Vector illustration of dancing raindeer with guitar. Color drawing of blue deer playing a guitar. | freesvg_19157.svg |
+| Snow globe with Christmas tree vector image. Color illustration of decorative Christmas ornament. | freesvg_19160.svg |
+| Vector image of fantastic Santa. Black and white drawing of very happy Santa Claus. | freesvg_19162.svg |
+| Vector image of classic black and white nativity scene. Drawing of Jesus birth scenery. | freesvg_19164.svg |
+| Merry Xmas banner with bell vector image. Black and white drawing of Merry Christmas banner. | freesvg_19165.svg |
+| Gift box with a bow on top vector image. Color graphics of present box with red ribbon. | freesvg_19166.svg |
+| New Year 2015 cubes vector clip art. Color image of Happy New Year color squares. | freesvg_19168.svg |
+| Christmas present box with blue ribbon vector image. Image of gift box in silver color. | freesvg_19172.svg |
+| Simple geometric snowflake vector image. Color drawing of a snow crystal. | freesvg_19174.svg |
+| Vector graphics of scribble pattern. Color clip art of red and green lines background. | freesvg_19176.svg |
+| Vector drawing of cartoon snowman with shadow. Graphics of blue snow man. | freesvg_19177.svg |
+| Vector illustration of interpretation of the nativity scene with a star. Color graphics of Joseph and Mary with Jesus. | freesvg_19178.svg |
+| Christmas Santa Merry Christmas gift card vector drawing. Color graphics of season's greetings postcard. | freesvg_19182.svg |
+| Black and white vector illustration of Santa with eight reindeer. Santa Claus driven on sleigh clip art. | freesvg_19186.svg |
+| Vector drawing of cute box monster character. Color graphics of blue box with human face. | freesvg_19187.svg |
+| Gift box vector illustration. Pink drawing of present box with white ribbon. | freesvg_19188.svg |
+| Vector illustration of a grey cloud icon. Grayscale drawing of a sky or computer cloud. | freesvg_19199.svg |
+| View with weather vanes vector illustration. Black and white drawing of different weathervanes. | freesvg_19200.svg |
+| Smiling clouds with rainbow vector illustration. Color drawing of colorful rainbow weather icon. | freesvg_19201.svg |
+| Color symbol for partly cloudy sky vector clip art. Simple image of symbol of clouds partially covering the sun. | freesvg_19203.svg |
+| Vector image of white colored cloud sign. Color drawing of simple weather cloud symbol. | freesvg_19204.svg |
+| Vector graphics of bright sun. Color clip art of a cartoon sun. | freesvg_19205.svg |
+| Oval-shaped sun vector image. Black and white outline drawing of sun. | freesvg_19219.svg |
+| Vector illustration of old woodcut sun. Color drawing of a smiling cartoon sun | freesvg_19222.svg |
+| Vector illustration of two Christmas stockings on a greeting card. Color drawing of season's greetings card. | freesvg_19228.svg |
+| Snowflake Merry Christmas greeting card vector drawing. Color illustration of season's greetings postcard. | freesvg_19231.svg |
 | Cute turkey face layered SVG | freesvg_195209.svg |
 | Game Controller SVG file for cutting mashines like Cricut and Silhouette. Classic game console gamepad clipart. | freesvg_196027.svg |
 | Heart SVG file for Diy projects. Use this heart SVG cut file for valentine's day crafts. Pixel heart SVG for Cricut and silhouette. Decorate your room with heart signs for Valentine's day.&nbsp; Free SVG for both commercial and personal uses. Print this heart SVG on shirts and sell. &nbsp; | freesvg_196074.svg |
