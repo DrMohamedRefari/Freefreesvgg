@@ -3116,17 +3116,117 @@
 | Vector image of naked man running in barrel. Black and white drawing of man without clothes running with a wooden cask around him. | freesvg_19673.svg |
 | Bitcoin Cloud Card In 2D black and white | freesvg_196748.svg |
 | Vector drawing of girl reading a book with fairies around her. Black and white graphics of baby girl surrounded by fairies. | freesvg_19675.svg |
+| Vector illustration of young girl in a dress. Black and white drawing of dressed-up girl with a small bag. | freesvg_19676.svg |
+| Penguin from the Alps vector image. Color illustration of tux with traditional Alpine decorations. | freesvg_19677.svg |
 | Vector image of top of male body with a vest on. Color illustration of man in a sleeveless shirt. | freesvg_19678.svg |
+| Russia vs Ukraine confrontation vector illustration. Color drawing of confrontation between two traditional guys. | freesvg_19679.svg |
 | Chinese lady frame vector drawing. Black and white graphics of traditional girl from China with a decorative fence behind her. | freesvg_19680.svg |
 | In the name of of Allah the Merciful Allah Arabic Calligraphy islamic illustration vector svg free https://www.fontsvector.com/ | freesvg_196809.svg |
 | Vector graphics of birthday candles in suit. Color clip art of male candles singing. | freesvg_19681.svg |
+| Vector clip art of penguin in winter clothes. Color image of tux with a scarf and ear heaters. | freesvg_19683.svg |
 | Eskimo penguin in winter clothes vector image. Color illustration of shivering tux with a scarf and ear heaters. | freesvg_19684.svg |
 | Vector drawing of winter bobcap. Black and white graphics of male winter hat. | freesvg_19691.svg |
 | Vector graphics of red winter bobcap. Color clip art of male winter hat. | freesvg_19692.svg |
+| Vector image of simple jeans on torquoise background. Color drawing of dark blue jeans. | freesvg_19694.svg |
 | Mechanical peace and love vector clip art. Black and white image of Swiss clock symbolizing love. | freesvg_19695.svg |
+| Vector illustration of mechanical carpenters pencil. Black and white drawing of tool used by carpenters. | freesvg_19696.svg |
+| Vector image of electric wood saw. Color drawing of wood cutting tool. | freesvg_19701.svg |
+| Vector graphics of cogwheel gear. Black and grey image of gear. | freesvg_19702.svg |
+| Grayscale vector image of gear mechanics. Grey color power transmission via cogwheel. | freesvg_19704.svg |
+| Set of mechanical alarm clock number tiles vector image. Black and white illustration of flip-over number display tiles. | freesvg_19705.svg |
+| Mechanical alarm clock zero number tile vector illustration. Black and white drawing of flip-over number display tile. | freesvg_19706.svg |
+| Mechanical alarm clock number one tile vector drawing. Black and white graphics of flip-over number display tile. | freesvg_19707.svg |
+| Mechanical alarm clock number two tile vector drawing. Black and white illustration of flip-over number display tile. | freesvg_19708.svg |
+| Mechanical alarm clock number three tile vector graphics. Black and white clip art of flip-over number display tile. | freesvg_19709.svg |
+| Mechanical alarm clock number four tile vector clip art. Black and white image of flip-over number display tile. | freesvg_19710.svg |
+| Mechanical alarm clock number five tile vector image. Black and white illustration of flip-over number display tile. | freesvg_19711.svg |
+| Mechanical alarm clock number six tile vector illustration. Black and white drawing of flip-over number display tile. | freesvg_19712.svg |
+| Mechanical alarm clock number seven tile vector drawing. Black and white graphics of flip-over number display tile. | freesvg_19713.svg |
+| Mechanical alarm clock number eight tile vector graphics. Black and white clip art of flip-over number display tile. | freesvg_19714.svg |
+| Mechanical alarm clock number one tile vector clip art. Black and white image of flip-over number display tile. | freesvg_19715.svg |
+| 3D mechanical gear vector image. Color illustration of grayscale turning gears. | freesvg_19716.svg |
+| Vector illustration of mechanical hand side view. Color drawing of grayscale drawing of a DIY tool. | freesvg_19717.svg |
+| Vector drawing of mechanical hand 3D view. Color graphics of grayscale drawing of a DIY tool. | freesvg_19718.svg |
+| Vector graphics of simple plastic pen. Color clip art of blue writing pen with a red rubber handle. | freesvg_19719.svg |
+| Gears vector image Red and grey drawing of a gear. | freesvg_19721.svg |
+| Chopper icon vector image with writing. Color illustration of old school motorbike. | freesvg_19722.svg |
+| Vector drawing of mechanical pedometer with keyring hook. Graphics of pocket sized pedometer. | freesvg_19723.svg |
+| Vector graphics of mustache-bot. Color clip art of robot with a mustache. | freesvg_19724.svg |
+| Humanoid robot vector clip art. Color image of green sign for a man-like robot. | freesvg_19726.svg |
+| CCTV camera lens vector image. Grayscale drawing of a recording lens. | freesvg_19727.svg |
+| Vector illustration of tilted screwdriver with shade. Color drawing of small red handled screwdriver. | freesvg_19728.svg |
+| Vector drawing of set of ratchet spanners. Color graphics of set of three differently sized spanners. | freesvg_19729.svg |
+| I voted US election banner vector graphics. Color clip art of red and blue "I voted" sign for American election. | freesvg_19733.svg |
+| Voting helps preserve our freedoms banner vector clip art. Image of color "Voting helps preserve our freedom" sign for American elect. | freesvg_19734.svg |
+| Vector illustration of a ballot box viewed from top. Color drawing of a brown voting box. | freesvg_19735.svg |
+| Vector illustration of a keep calm and vote communist sign. Color drawing of a red sign from a keep calm series. | freesvg_19736.svg |
+| Vector illustration of a keep calm and vote communists sign. Color drawing of a red sign from a keep calm series. | freesvg_19737.svg |
+| Vector illustration of an election symbol of Congress party in India. Black and white freehand drawing of a raised palm. | freesvg_19739.svg |
+| Vector illustration of a Lotus flower. Color drawing of an election symbol of Bharatiya Janata political party in India. | freesvg_19740.svg |
+| Vector illustration of a Go green party at political elections. Green color drawing of a hand holding a flower, symbol for 2012 elections. | freesvg_19742.svg |
+| Vector drawing of a transparent election voting box. Color drawing of a ballot box with a voting ballot. | freesvg_19743.svg |
+| Vector illustration of a "Vote" label. Color drawing of a round sign calling for the voting body to vote | freesvg_19744.svg |
+| Vector drawing of an election panda with a ballot box. Color image of a panda pointing Uncle-Sam style at the viewer, his hand resting on a ballot box, encouraging you to vote. | freesvg_19746.svg |
+| Vector image of a sleeping man surrounded by newspapers. Black and white drawing of a man sleeping on the sofa with newspapers around him. | freesvg_19747.svg |
+| Vector illustration of a raised arm and fist. Black and white freehand drawing of a fist raised up. | freesvg_19748.svg |
+| Vector image of a decorative frame with stroked borderline. Blue color illustration of a an Indian style border frame. | freesvg_19749.svg |
+| Vector illustration of an ornamental oval frame. Black and white ornament oval shaped flowery frame. | freesvg_19750.svg |
+| Vector illustration of a goddess decorative frame. Black and white drawing of a border with a goddess looking woman peeking out from the left hand side. | freesvg_19752.svg |
+| Vector illustration of a thick ornate curly column frame. Black and white drawing of a decorative border. | freesvg_19753.svg |
+| Vector illustration of a Roman style decorative frame with lion heads on sides. Black and white Greek style frame. | freesvg_19754.svg |
 | Testing soon &nbsp; | freesvg_197546.svg |
 | coming soon CPP | freesvg_197547.svg |
+| Vector drawing of a decorative frame with daisies. Black and white thin border decorated with flowers. | freesvg_19755.svg |
+| Vector illustration of a Rustic decorative frame. Black and white drawing of a border frame for a mirror or a photo. | freesvg_19756.svg |
+| Vector illustration of a six flower purple frame. Black and purple drawing of a decorative border. | freesvg_19757.svg |
+| Vector illustration of a flowers and corn decorative frame. Black and white drawing of a gardening decoration border. | freesvg_19760.svg |
+| Vector illustration of a Japanese purple decorative frame. Color drawing of a decorated border with traditional Japanese geisha under a bridge. | freesvg_19761.svg |
+| Vector illustration of a Decorative round border. Antique ornament frame drawing. | freesvg_19762.svg |
+| Thick decorated round frame vector image. Black and white illustration of ornament rounded border. | freesvg_19763.svg |
+| Flower themed rectangular frame vector drawing. Black and white graphics of decoration mirror or painting frame. | freesvg_19765.svg |
+| Odd circle mirror frame vector graphics. Black and white clip art of rounded decorative border. | freesvg_19766.svg |
+| Organic decorative frame vector clip art. Black and white image of T-shaped decorated border. | freesvg_19767.svg |
+| Decorative frame with bows vector image. Black and white illustration of rectangular border with bows on two sides. | freesvg_19768.svg |
+| Fox decoration frame vector image. Black and white drawing of border with animal theme. | freesvg_19770.svg |
+| Rounded mirror frame with flower decorations vector graphics. Black and white clip art of decorated circular photo frame. | freesvg_19771.svg |
+| Wooden rectangular mirror frame vector image. Color illustration of brown wood border. | freesvg_19772.svg |
+| Vector image of mesmerazing star frame. Black and white illustration of decorative rectangular mirror frame. | freesvg_19773.svg |
+| Vector illustration of calestial decoration frame. Black and white drawing of decorative border template. | freesvg_19774.svg |
+| Vector image of thin line decoration frame. Black and white drawing of decorative border. | freesvg_19775.svg |
+| Vector image of western border. Black and white clip art of decorated white noticeboard. | freesvg_19776.svg |
+| Vector image of soft baby footwear. Color illustration of cotton baby shoes. | freesvg_19778.svg |
+| Vector image of kid's boots. Vector illustration of kids footwear. | freesvg_19781.svg |
+| Vector illustration of golden high heel shoe. Color drawing of yellow footwear for women. | freesvg_19782.svg |
+| Fez and Turkish shoe vector drawing. Color graphics of traditional Turkish footwear and cap. | freesvg_19783.svg |
+| Vector clip art of black high heel ladies shoe. Image of women's footwear. | freesvg_19785.svg |
+| Vector illustration of monster shoes. Color drawing of brown cartoon male shoes. | freesvg_19786.svg |
+| Vector illustration of black and brown male shoes. Color drawing of business footwear. | freesvg_19787.svg |
+| Vector drawing of black and brown men's shoes. Color graphics of male footwear. | freesvg_19788.svg |
+| Vector graphics of ladies shoes warning traffic sign. Color clip art of ladies footwear roadsign. | freesvg_19789.svg |
+| Male shoe footprints vector clip art. Black and white image of shoe prints. | freesvg_19790.svg |
+| Vector illustration of a male and female wedding shoe. Color drawing of a black male and white female shoe suitable for a wedding. | freesvg_19791.svg |
+| Vector illustration of blue tennis shoes. Color drawing of a pair of training shoes. | freesvg_19794.svg |
+| Vector illustration of a blue tennis shoe. Color drawing of a pair of a trainer shoe. | freesvg_19795.svg |
+| Vector image of an outdoor boot. Black and white drawing of a hiking boot | freesvg_19797.svg |
+| Vector illustration of a sketch of an Adidas shoe. Black and white drawing of a training shoe. | freesvg_19798.svg |
 | This is bag icon | freesvg_197985.svg |
+| Vector drawing of a ladies cartoon closet. Color illustration of clothes, shoes and a bag in a wardrobe. | freesvg_19799.svg |
+| Vector illustration of an airplane brake pad. Grayscale drawing of one type of brake pad used for light general aviation airplanes. | freesvg_19801.svg |
+| Vector illustration of boot silhouette. Color drawing of a blue boot type of shoe. | freesvg_19803.svg |
+| Vector illustration of female high heel shoes. Color drawing of three different colored shoes with high heels. | freesvg_19804.svg |
+| Vector illustration of two Keds shoes and two boots. Black and white drawing of branded canvas sneakers. | freesvg_19805.svg |
+| Vector image of a soccer ball and shoes from Colombia. Color drawing of a Colombian football equipment. | freesvg_19806.svg |
+| Vector illustration of a sneaker shoe close-up. Color drawing of an orange running shoe. | freesvg_19807.svg |
+| Vector illustration of a red sandal. Color drawing of a sandal on a white background. | freesvg_19808.svg |
+| Vector illustration of dancing couple in a dance move. Color blurred drawing of a couple dancing salsa. | freesvg_19810.svg |
+| Vector illustration of a black and white sneaker. Simple drawing of a sneaker icon. | freesvg_19811.svg |
+| Vector illustration of feet in sandals. Color drawing of male legs in brown sandals. | freesvg_19812.svg |
+| Vector illustration of a boots protection sign. Color drawing of a round blue sign telling people to wear special shoes. | freesvg_19816.svg |
+| Vector illustration of a golf shoe. Black and white outline image of a shoe for playing golf. | freesvg_19817.svg |
+| Vector illustration of jackboot. Color drawing of a blue boot type of shoe. | freesvg_19820.svg |
+| Vector clip art of simple boots for women. Black and white image of women's boots. | freesvg_19824.svg |
+| Boy and his dog walking into house vector illustration. Black and white drawing of lady being surprised by a muddy dog entering her house. | freesvg_19825.svg |
+| Vector illustration of high-heel shoe. | freesvg_19828.svg |
 | Completely redrawn, but as close to the original as possible. | freesvg_198387.svg |
 | Envelope and check icon. Background colors easily adjustable (see comments in svg). | freesvg_201907.svg |
 | Envelope and check icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201908.svg |
