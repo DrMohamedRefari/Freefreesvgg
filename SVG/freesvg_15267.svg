@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2"
+    sodipodi:docname="zombie.svg"
+    viewBox="0 0 178.13 207.43"
+    sodipodi:version="0.32"
+    version="1.0"
+    inkscape:output_extension="org.inkscape.output.svg.inkscape"
+    inkscape:version="0.46"
+  >
+  <defs
+      id="defs4"
+    >
+    <filter
+        id="filter3564"
+        inkscape:collect="always"
+      >
+      <feGaussianBlur
+          id="feGaussianBlur3566"
+          stdDeviation="2.2895959"
+          inkscape:collect="always"
+      />
+    </filter
+    >
+    <filter
+        id="filter3596"
+        height="1.2076"
+        width="1.0511"
+        y="-.10380"
+        x="-.025526"
+        inkscape:collect="always"
+      >
+      <feGaussianBlur
+          id="feGaussianBlur3598"
+          stdDeviation="1.9759908"
+          inkscape:collect="always"
+      />
+    </filter
+    >
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      guidetolerance="10"
+      pagecolor="#ffffff"
+      gridtolerance="10000"
+      inkscape:window-height="816"
+      inkscape:zoom="0.7"
+      objecttolerance="10"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="370.03008"
+      inkscape:cy="283.17413"
+      inkscape:window-y="22"
+      inkscape:window-x="0"
+      inkscape:window-width="916"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="px"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(-317.27 -345.36)"
+    >
+    <path
+        id="path2392"
+        sodipodi:rx="30"
+        sodipodi:ry="32.857143"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:2.2459;fill:#000000"
+        sodipodi:type="arc"
+        d="m37.143 366.65a30 32.857 0 1 1 -60 0 30 32.857 0 1 1 60 0z"
+        transform="matrix(.97856 -.20597 .25522 1.2126 263.72 -34.321)"
+        sodipodi:cy="366.64789"
+        sodipodi:cx="7.1428571"
+    />
+    <path
+        id="path2394"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:2.5;fill:#ffffff"
+        d="m355.35 421.59c-3.19 7.64 1.02 16.68 9.39 20.17 8.37 3.5 17.76 0.14 20.95-7.5 0.44-1.06 0.71-2.13 0.87-3.23-2.26 0.81-4.81 0.8-7.2-0.2-5.09-2.12-7.5-7.98-5.37-13.08 0.59-1.42 1.47-2.61 2.54-3.57-0.07-0.04-0.15-0.07-0.23-0.1-8.37-3.5-17.76-0.13-20.95 7.51z"
+    />
+    <path
+        id="path2400"
+        sodipodi:rx="30"
+        sodipodi:ry="32.857143"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:2.2459;fill:#000000"
+        sodipodi:type="arc"
+        d="m37.143 366.65a30 32.857 0 1 1 -60 0 30 32.857 0 1 1 60 0z"
+        transform="matrix(-.98873 -.14972 -.18552 1.2252 523.65 -41.486)"
+        sodipodi:cy="366.64789"
+        sodipodi:cx="7.1428571"
+    />
+    <path
+        id="path2402"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:2.5;fill:#ffffff"
+        d="m458.45 412.3c-0.24 8.28-7.81 14.78-16.87 14.51-9.07-0.27-16.23-7.21-15.99-15.48 0.03-1.15 0.24-2.23 0.54-3.3 1.72 1.67 4.05 2.71 6.63 2.79 5.52 0.16 10.13-4.18 10.3-9.7 0.04-1.54-0.26-2.99-0.85-4.31 0.09 0 0.17 0.01 0.25 0.01 9.07 0.27 16.24 7.2 15.99 15.48z"
+    />
+    <g
+        id="g3255"
+        style="fill:#000000"
+        transform="translate(285.71 -82.857)"
+      >
+      <path
+          id="path3251"
+          style="fill-rule:evenodd;stroke:#000000;stroke-width:1px;fill:#000000"
+          d="m105.71 544.47c4.83-7.75 1.61-6.34 4.83-7.75s4.83-0.71 4.83 2.82c0 3.52 4.29 4.23 0 7.05s-8.58 6.34-9.12 2.82c-0.54-3.53 0.54-4.94-0.54-4.94z"
+      />
+      <path
+          id="path3253"
+          style="fill-rule:evenodd;stroke:#000000;stroke-width:1px;fill:#000000"
+          d="m135.4 543.61c-4.83-7.75-1.61-6.35-4.83-7.75-3.22-1.41-4.83-0.71-4.83 2.81 0 3.53-4.29 4.23 0 7.05s8.58 6.35 9.12 2.82c0.54-3.52-0.54-4.93 0.54-4.93z"
+      />
+    </g
+    >
+    <path
+        id="rect3259"
+        sodipodi:nodetypes="csccccsc"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:6.7;fill:#4d4d4d"
+        d="m408.04 548.15c-24.78 0-37.31 5.82-37.31-14.86 0-9.06-18.58-20.53-12.16-27.02l14.97-17.54h68.27l14.02 18.23c6.98 6.6-11.21 18.42-11.21 27.91 0 20.68-11.8 13.28-36.58 13.28z"
+    />
+    <path
+        id="path3388"
+        style="stroke-linejoin:round;fill-rule:evenodd;filter:url(#filter3564);stroke:#000000;stroke-linecap:round;stroke-width:11.374;fill:#ffffff"
+        transform="matrix(.36316 0 0 .34056 287.42 280.7)"
+        d="m238.7 610.08c-0.07 1.6-0.12 3.23-0.12 4.88 0 22.96 6.78 41.59 15.14 41.59 4.46 0 8.46-5.31 11.23-13.75 2.67 11.84 7.44 19.74 12.89 19.74 5.19 0 9.78-7.18 12.51-18.15 2.66 6.34 6.12 10.17 9.91 10.17 3.24 0 6.23-2.8 8.69-7.55 2.33 14.11 7.37 23.91 13.2 23.91 5.1 0 9.56-7.5 12.17-18.82 2.63 12.32 7.48 20.61 13.05 20.61 4.67 0 8.86-5.8 11.63-14.93 2.77 8.17 6.71 13.3 11.09 13.3 4.46 0 8.47-5.31 11.24-13.74 2.67 11.83 7.45 19.74 12.88 19.74 5.2 0 9.77-7.22 12.49-18.19 2.66 6.36 6.14 10.21 9.94 10.21 8.36 0 15.14-18.63 15.14-41.59 0-6.24-0.52-12.12-1.42-17.43h-191.66z"
+    />
+    <path
+        id="rect3490"
+        style="stroke-linejoin:round;fill-rule:evenodd;filter:url(#filter3596);stroke:#000000;stroke-linecap:round;stroke-width:11.374;fill:#ffffff"
+        transform="matrix(.36316 0 0 .34056 287.42 276.7)"
+        d="m294.54 759.26l-14 21.72-10.62-19.85-25.66 39.82h181.78l-20.81-38.88-14.97 23.25-13.44-25.12-13.99 21.72-10.62-19.85-15.72 24.38-13.54-25.32-14.97 23.25-13.44-25.12z"
+    />
+    <path
+        id="path3620"
+        inkscape:transform-center-x="40"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:4;fill:#000000"
+        inkscape:transform-center-y="14.285714"
+        d="m336.26 354.3c-15.19 10.13-21.31 27.7-13.75 39.33-0.55-11.99 6.52-25.25 19.26-33.74 10.63-7.1 22.81-9.27 32.87-6.82-8.98-7.91-25-7.7-38.38 1.23z"
+    />
+    <path
+        id="path3625"
+        inkscape:transform-center-x="-40"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:4;fill:#000000"
+        inkscape:transform-center-y="14.285714"
+        d="m476.41 357.59c15.19 10.14 21.31 27.7 13.75 39.34 0.55-12-6.53-25.25-19.27-33.75-10.63-7.09-22.81-9.26-32.86-6.81 8.98-7.92 24.99-7.7 38.38 1.22z"
+    />
+    <path
+        id="path3629"
+        style="stroke:#000000;stroke-width:2.2;fill:none"
+        d="m480.86 458.93c0.62 2.49-19.86 16.57-21.43 22.86-0.9 3.58 1.09 7.21 1.43 8.57"
+    />
+    <path
+        id="path3631"
+        style="stroke:#000000;stroke-width:2.2;fill:none"
+        d="m333.46 454.65c-0.62 2.48 19.86 16.57 21.43 22.86 0.9 3.58-1.09 7.21-1.43 8.57"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Cartoon Zombie Face</dc:title
+        >
+        <dc:date
+          >2009-01-29T10:03:09</dc:date
+        >
+        <dc:description
+          >Created entirely in Inkscape.</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/21293/cartoon-zombie-face-by-fundraw_dot_com</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >FunDraw_dot_com</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >cartoon</rdf:li
+            >
+            <rdf:li
+              >face</rdf:li
+            >
+            <rdf:li
+              >gif</rdf:li
+            >
+            <rdf:li
+              >halloween</rdf:li
+            >
+            <rdf:li
+              >horror</rdf:li
+            >
+            <rdf:li
+              >zombie</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 1450 1080" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<g id="Eyes" stroke-miterlimit="1.5" stroke="#000" stroke-width="10">
+		<title>Eyes, by Adam Stanislav</title>
+
+		<g id="Eye">
+			<ellipse cx="340" cy="540" rx="314.128" ry="507.966" fill="#0045eb"/>
+			<circle cx="391.973" cy="757.046" r="55.406" stroke="none"/>
+			<path d="M221.993 1010.85c-114.97-75.51-196.121-257.975-196.121-470.848 0-280.354 140.756-507.966 314.128-507.966 173.372 0 314.128 227.612 314.128 507.966 0 19.26-0.664 38.272-1.959 56.996-53.822-87.246-150.267-145.436-260.196-145.436-168.602 0-305.485 136.884-305.485 305.486 0 105.714 53.813 198.958 135.505 253.802z" fill="#ebebeb"/>
+		</g>
+		<use xlink:href="#Eye" transform="translate(770)"/>
+	</g>
+</svg>
