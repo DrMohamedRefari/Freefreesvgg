@@ -15840,12 +15840,112 @@
 | Lady outfit on a stand vector clip art. Woman's clothes on a display. | freesvg_6885.svg |
 | Vector image of red train. | freesvg_68873.svg |
 | Vector illustration of an icon for sms. Blue sms key illustration. | freesvg_6889.svg |
+| Information vector icon illustration. Blue arrow key graphics. | freesvg_6891.svg |
 | Information vector icon illustration. Blue button for communicator. | freesvg_6892.svg |
+| Email vector icon illustration. Blue email key graphics. | freesvg_6893.svg |
+| Globe vector icon illustration. Blue button for globe symbol. | freesvg_6894.svg |
 | House vector icon illustration. Blue button for house icon. | freesvg_6895.svg |
 | Information vector icon illustration. | freesvg_6896.svg |
 | Locked vector icon illustration. Blue button for locking. | freesvg_6897.svg |
 | Network vector icon illustration. Blue button for a network. | freesvg_6898.svg |
+| PC vector icon illustration. Blue button for start of a PC. | freesvg_6899.svg |
+| Shopping cart vector icon illustration. Blue button for a shopping cart. | freesvg_6900.svg |
+| Vector image of fashionable lady. Drawing of glamour woman | freesvg_6901.svg |
+| Vector image of man holding a shoulder bag. Graphics of man with shopping bag. | freesvg_6902.svg |
+| Vector image of student leaning on a wall and holding a book. | freesvg_6903.svg |
+| Vector image of boy holding books. Illustration of student. | freesvg_6904.svg |
+| Vector illustration of man playing guitar. Color drawing of a rock star. | freesvg_6905.svg |
+| Vector illustration of man playing guitar at the concert. Image of musician. | freesvg_6906.svg |
+| Color vector image of man dancing. Graphics of cool dancer. | freesvg_6907.svg |
+| Vector image of fashionable man. Illustration of modern dude. | freesvg_6908.svg |
+| Color vector clip art of lady standing. Drawing of fashionable woman posing. | freesvg_6909.svg |
+| Vector image of man playing guitar. Clip art of famous rock star. | freesvg_6910.svg |
+| Vector image of man playing guitar. Color graphics of a guitarist. | freesvg_6911.svg |
+| Vector illustration of man holding a laptop. Drawing of man using a laptop. | freesvg_6912.svg |
+| Vector illustration of famous person greetings the audience. Drawing of a man cheering the crowd. | freesvg_6913.svg |
+| Vector image of an icon for secure lock. Red secure lock key illustration. | freesvg_6914.svg |
+| Vector illustration of an icon for shopping cart. Red shopping cart key illustration. | freesvg_6915.svg |
+| Vector illustration of an icon for sms. Red sms key illustration. | freesvg_6916.svg |
+| Vector illustration of an icon for unsecure lock. Red unsecure key illustration. | freesvg_6917.svg |
+| Vector illustration of an icon for messenger. Red messenger key illustration. | freesvg_6918.svg |
+| Vector illustration of a glamour girl in shopping. Color drawing of a female on a shopping spree with carrier bags. | freesvg_6919.svg |
+| Vector image of a shopping bag icon. Blue carrier bag drawing. | freesvg_6920.svg |
+| Vector image of a shopping bag icon. Brown carrier bag drawing. | freesvg_6921.svg |
+| Vector image of a shopping bag. Green carrier bag drawing. | freesvg_6922.svg |
+| Vector image of a shopping bag icon. Red carrier bag drawing. | freesvg_6923.svg |
+| Vector illustration of a shopping bag. White carrier bag drawing. | freesvg_6924.svg |
+| Vector illustration of a shopping bag. Black carrier bag drawing. | freesvg_6925.svg |
+| Vector illustration of an icon for edit button. Blue "Edit" key illustration. | freesvg_6926.svg |
+| Machine control vector icon illustration. Blue button for start of a mechanic machine. | freesvg_6927.svg |
+| Vector illustration of a glamour woman in shopping. Color drawing of a female on a shopping spree with carrier bags. | freesvg_6928.svg |
+| Vector illustration of three fashionable glamour girls. Color drawings of ladies with shopping bags. | freesvg_6929.svg |
+| Vector illustration of a shopping basket with a handle. Green icon for a supermarket cart. | freesvg_6930.svg |
+| Vector drawing of a stick figure receiving from a shopkeeper a triangle he selected from a choice of a circle, triangle and square, with words "Here you are" in a speech bubble. Black and white drawing of shopper choice symbol. | freesvg_6931.svg |
+| Vector drawing of a stick figure receiving from a shopkeeper a triangle he selected from a choice of a circle, triangle and square, with word Thank you in a speech bubble. Black and white drawing of shopper choice. | freesvg_6933.svg |
+| Vector image representing shopping deals. Color of discount and special offer tag illustrations for shops. | freesvg_6935.svg |
+| Roboshopper vector illustration. Grayscale drawing of an icon representing a shopper in a supermarket with a trolley. | freesvg_6936.svg |
+| Vector illustration of a can of baked beans. British breakfast baked beans in a tin photorealistic color drawing. | freesvg_6938.svg |
+| Vector illustration of a supermarket shopping cart icon. Orange supermarket trolley symbol. | freesvg_6939.svg |
+| Vector illustration of a supermarket shopping cart sign. Orange supermarket trolley icon. | freesvg_6940.svg |
+| Green shopping bag vector image. Color illustration of an ecological supermarket carrier bag. | freesvg_6941.svg |
+| Christmas season side bars vector drawing. Black adn white illustration easonal side banners with bells and shopping. | freesvg_6943.svg |
+| Vector image of food basket. Black and white drawing of a handmade basket with groceries. | freesvg_6944.svg |
+| Vector illustration of food basket. Black and white drawing of a handmade basket with groceries. | freesvg_6945.svg |
+| Vector illustration of a woman in shopping. Color drawing of a female on a shopping spree with carrier bags. | freesvg_6946.svg |
+| Vector illustration promoting payment by credit card. Color drawing of a hand holding a bank payment card. | freesvg_6952.svg |
+| Vector illustration of a woman shopping with a wreath. Black and white drawing of a female on a shopping spree. | freesvg_6953.svg |
+| Vector illustration of a shopping cart sign. Black and white graphics of a supermarket trolley icon. | freesvg_6954.svg |
+| Vector illustration of a simple paper bag in 3d rendering. Brown eco bag drawing. | freesvg_6955.svg |
+| Vector image of a shopping cart. Color graphics of a supermarket shopping trolley. | freesvg_6956.svg |
+| Vector image of a shopping basket with vegetables. Color graphics of a brown shopping crate full of veggies. | freesvg_6957.svg |
+| Vector illustration of an empty shopping basket. Color graphics of a brown shopping crate. | freesvg_6958.svg |
+| Vector illustration of a happy girl. Colro drawing of a young female in orange and yellow dress with a purse. | freesvg_6959.svg |
+| Vector image of a simple shopping bag icon with a logo printed on it. Brown carryall illustration. | freesvg_6960.svg |
+| Vector illustration of a simple shopping bag logo. Brown carryall illustration. | freesvg_6961.svg |
+| Vector illustration of a shopping woman. Color drawing of a female on a shopping spree. | freesvg_6962.svg |
+| Vector illustration of an empty shopping basket. Color graphics of a brown shopping crate. | freesvg_6963.svg |
+| Vector image of men shopping for suits. Black and white drawing of males in a man's clothes store. | freesvg_6964.svg |
+| Vector illustration of a shopping cart. Black and white graphics of a supermarket trolley. | freesvg_6965.svg |
+| Country flag button for Kenya with ISO-3166-1 naming convention. | freesvg_6983.svg |
+| Country flag button of Jamaica with ISO-3166-1 naming convention. | freesvg_6985.svg |
+| Country flag button for Iraq with ISO-3166-1 naming convention. | freesvg_6992.svg |
+| Country flag button of Israel with ISO-3166-1 naming convention. | freesvg_6993.svg |
+| Country flag button for Isle of Man with ISO-3166-1 naming convention. | freesvg_6994.svg |
+| Country vector flag button of India with ISO-3166-1 naming convention. | freesvg_6995.svg |
+| Country flag button for British Indian Ocean Territory with ISO-3166-1 naming convention. | freesvg_6996.svg |
+| Country flag button for thew Republic of Honduras according to ISO-3166-1 naming convention. | freesvg_6997.svg |
+| Country flag button for Haiti with ISO-3166-1 naming convention. | freesvg_6999.svg |
+| Country vector flag button of Hungary with ISO-3166-1 naming convention. | freesvg_7000.svg |
+| Country flag button for Indonesia with ISO-3166-1 naming convention. | freesvg_7001.svg |
+| Glossy vector button with the flag of the Republic of Ireland. | freesvg_7002.svg |
+| Country vector flag button for Guinea-Bissau with ISO-3166-1 naming convention. | freesvg_7003.svg |
+| Vector button with flag of the Republic of Guyana, a country in South America. | freesvg_7004.svg |
+| Country flag button for the city of Hong Kong. | freesvg_7005.svg |
+| Country flag button for Heard Island and McDonald Islands with ISO-3166-1 naming convention. | freesvg_7006.svg |
+| Country flag button for Guatemala with ISO-3166-1 naming convention. | freesvg_7007.svg |
+| Country flag button for Guam with ISO-3166-1 naming convention. | freesvg_7008.svg |
+| Black and white image of a tablet computer with a pen. | freesvg_7009.svg |
+| Vector graphics of a desktop computer with monitor and chassis. | freesvg_7010.svg |
+| Vector clip art of computer mouse. | freesvg_7011.svg |
+| Vector illustration of computer display. Image of PC screen with LCD technology. | freesvg_7013.svg |
+| Illustration of computer display. Image of LCD screen for PC. | freesvg_7014.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
+| Vector graphics of an old CRT computer monitor. | freesvg_7015.svg |
+| Simple graphics of hard disk drive. Image of data storage device. | freesvg_7016.svg |
+| Simple vector drawing of USB memory stick. | freesvg_7017.svg |
+| Vector graphics of USB storage device. | freesvg_7018.svg |
+| Vector graphics of DVD recording disc. Image of storage device, compact disc. | freesvg_7019.svg |
+| Vector graphics of an vintage storage device. | freesvg_7020.svg |
+| Image of floppy diskette, vintage disk storage medium. | freesvg_7021.svg |
+| Vector image of an integrated circuit. Illustration of memory microchip. | freesvg_7022.svg |
+| Image of grey computer chassis. Illustration of computer base unit in vector svg format. | freesvg_7024.svg |
+| Vector illustration of PC chassis. Image of base unit of personal computer. | freesvg_7025.svg |
+| Photo-realistic vector graphics of a pencil created in Inkscape. | freesvg_7027.svg |
+| Vector image of open scissors with red handles. | freesvg_7030.svg |
+| Vector illustration of scissors with red handles, slightly open. | freesvg_7031.svg |
+| Ecological green power vector sign. Strong ecology symbol. | freesvg_7051.svg |
+| Eco green flower sign. Save the flora vector symbol. | freesvg_7052.svg |
+| Ecological green vector sign. Home energy saving symbol. Ecological home energy icon. | freesvg_7053.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |
 | Road symbol for lady at work. | freesvg_80030.svg |
 | Tree top view. | freesvg_97684.svg |
