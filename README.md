@@ -2223,11 +2223,111 @@
 | Vector drawing of the coat of arms of Zumikon municipality in Zurich, Switzerland. Color image of two door keys on a blue shield shaped background. | freesvg_13133.svg |
 | Vector drawing of the coat of arms of Wallisellen municipality in Zurich, Switzerland. Color image of a hand holding door key on blue and yellow shield shaped background. | freesvg_13135.svg |
 | Vector image of the coat of arms of Embrach, Zurich, Switzerland, without frame. Red and white illustration of two keys. | freesvg_13136.svg |
+| Vector illustration of the coat of arms of Embrach, Zurich, Switzerland, with frame. Red and white drawing of two keys. | freesvg_13137.svg |
 | Vector graphics of the coat of arms of Schwerzenbach, Zurich, Switzerland, without frame. Black and yellow clip art of white fish. | freesvg_13138.svg |
 | Vector clip art of the coat of arms of Schwerzenbach, Zurich, Switzerland, with frame. Black and yellow image of white fish. | freesvg_13139.svg |
 | Vector image of the coat of arms of Industriequartier, Zurich, Switzerland, without frame. Black and white illustration of a wheel. | freesvg_13140.svg |
+| Vector illustration of the coat of arms of Industriequartier, Zurich, Switzerland, with frame. Black and white drawing of a wheel. | freesvg_13141.svg |
+| Vector drawing of the coat of arms of Aussersihl, Zurich, Switzerland, without frame. Black and white graphics of a anchor. | freesvg_13142.svg |
 | Vector graphics of the coat of arms of Aussersihl, Zurich, Switzerland, with frame. Black and white clip art of a anchor. | freesvg_13143.svg |
 | Vector image of the coat of arms of Hirzel, Zurich, Switzerland, without frame. Black and yellow illustration of a ram. | freesvg_13144.svg |
+| Vector illustration of the coat of arms of Wildberg, Zurich, Switzerland, with frame. Black and yellow drawing of a ram. | freesvg_13145.svg |
+| Vector drawing of the coat of arms of Rheinau, Zurich, Switzerland, without frame. Blue and white illustration of fish. | freesvg_13146.svg |
+| Vector drawing of the coat of arms of Rheinau, Zurich, Switzerland, with frame. Blue and white graphics of fish. | freesvg_13147.svg |
+| Vector graphics of the coat of arms of Dorf, Zurich, Switzerland, without frame. Black and white clip art of two crossed keys. | freesvg_13148.svg |
+| Vector clip art of the coat of arms of Dorf, Zurich, Switzerland, with frame. Black and white image of two crossed keys. | freesvg_13149.svg |
+| Vector image of the coat of arms of Wila, Zurich, Switzerland, without frame. Red and white illustration of three circles. | freesvg_13150.svg |
+| Vector illustration of the coat of arms of Wila, Zurich, Switzerland, with frame. Red and white drawing of three circles. | freesvg_13151.svg |
+| Vector image of the coat of arms of Weisslingen, Zurich, Switzerland, without frame. Black and white graphics of three stars. | freesvg_13152.svg |
+| Vector drawing of the coat of arms of Weisslingen, Zurich, Switzerland, with frame. Black and white drawing of three stars. | freesvg_13153.svg |
+| Vector illustration of the SunFire 2900 Server. Color drawing of a computer hardware. | freesvg_13154.svg |
+| Vector illustration of the SunFire v490 server. Color drawing of a computer hardware. | freesvg_13155.svg |
+| Vector illustration of an LCD widescreen monitor. Color drawing of a glossy flat screen display. | freesvg_13156.svg |
+| Color vector image of a cartoon duck character holding a red fish. Illustration of a bird with a fish under its wing. | freesvg_13157.svg |
+| Vector illustration of a microchip. Grayscale drawing of a computer chip. | freesvg_13158.svg |
+| Vector illustration of a gaming pad. Color drawing of a joypad. | freesvg_13160.svg |
+| Vector illustration of a dual flat screen computer monitor. Grayscale drawing of a double computer screen. | freesvg_13161.svg |
+| Vector illustration of an external hard drive with led lamps and USB connector. Color photorealistic drawing of a mass storage device. | freesvg_13162.svg |
+| Vector illustration of a simple external hard disk- Color drawing of a computer mass storage peripheral. | freesvg_13163.svg |
+| Grayscale vector drawing of an open laptop PC. Color drawing of a portable personal computer. | freesvg_13164.svg |
+| Vector image of a USB memory flash drive with shadow. Color drawing of a gray computer memory storage stick. | freesvg_13165.svg |
+| Cartoon style vector image of LCD screen. Color illustration of a PC screen. | freesvg_13166.svg |
+| Vector image of hacker logo. Black and white illustration of symbol of computer cracker. | freesvg_13167.svg |
+| Vector image of a computer floppy disk with label. Blue illustration of an icon for an external storage media. | freesvg_13168.svg |
+| Vector illustration of compact disc. Silver clip art of DVD disc. | freesvg_13169.svg |
+| Vector illustration of By Mouse postage stamp. Color drawing of a posting stamp with mouse drawn on it. | freesvg_13170.svg |
+| Webcam vector illustration. Black and gray image of an internet camera. | freesvg_13171.svg |
+| Vector image of internet servers. Color drawing of a network hub. Color clip art of CPU boxes. | freesvg_13172.svg |
+| Vector illustration of a USB pendrive with shadow. Portable data storage device color drawing. | freesvg_13173.svg |
+| Vector illustration of a thin desktop computer. Color drawing of a PC CPU, display and keyboard. | freesvg_13174.svg |
+| Vector illustration of a smartcard with a chip. Color drawing of a blue smart card. | freesvg_13175.svg |
+| Vector illustration of a standard GSM SIM card. Color drawing of a Subscriber Identity Module. | freesvg_13176.svg |
+| Vector illustration of a server icon. Color drawing of a cartoon style computer server. | freesvg_13177.svg |
+| Vector illustration of an icon depicting a router used for networking diagrams. Color image of a router webicon. | freesvg_13178.svg |
+| Color vector illustration of cute plush tux toy. Cartoon color drawing of a sea bird. | freesvg_13179.svg |
+| Vector illustration of a pair of Citrix Netscaler 9000 devices. Color drawing of a web and application delivery controller. | freesvg_13180.svg |
+| Vector illustration of a Citrix Netscaler 9000. Color drawing of request switch. | freesvg_13181.svg |
+| Outline vector illustration of a laptop. Black and white drawing of a lap top PC. | freesvg_13182.svg |
+| Color vector clip art for computer and network diagrams. Purple illustration of a PC hardware. | freesvg_13183.svg |
+| Net server vector illustration. Black and white icon for network PC equipment. | freesvg_13184.svg |
+| Vector illustration of basic structure of database model. Color drawing of simple icon for database. | freesvg_13185.svg |
+| Vector illustration of a simple page. Colorful image of a piece of paper with some text. | freesvg_13187.svg |
+| Vector clip art of a tablet PC in a protected case. Color drawing of a tablet computer. | freesvg_13188.svg |
+| Internet transmission device vector clip art. Color illustration of wireless router with an antenna. | freesvg_13196.svg |
+| Vector graphics of a grayscale computer mouse. Color photorealistic drawing of a computer input device. | freesvg_13198.svg |
+| Vector illustration of a USB pendrive. Blue drawing of portable data storage device. | freesvg_13199.svg |
+| Vector illustration of an icon depicting a router used for networking diagrams. green image of a router webicon. | freesvg_13200.svg |
+| Vector illustration of a graphics tablet device. Color image of a digitizer. | freesvg_13201.svg |
+| Vector illustration of an icon for a PC mouse. Black and white drawing of a computer wired mouse. | freesvg_13202.svg |
+| Vector illustration of a D-Link DL-624 wi-fi router. Color drawing of a wireless internet routing device. | freesvg_13203.svg |
+| Net server vector illustration. Black image of data storage PC hardware. | freesvg_13204.svg |
+| Data storage PC hardware vector illustration. Blue clip art of icon for network PC equipment. | freesvg_13205.svg |
+| Hard disk icon with red and green buttons vector image. Color drawing of a HD peripheral component. | freesvg_13206.svg |
+| External hard disk vector image. Color drawing of a HD peripheral component. | freesvg_13207.svg |
+| Vector drawing of a HP C7000 Blade data center. Color illustration of a data storage processing unit. | freesvg_13208.svg |
+| Vector illustration of a Dell 1U server. Grayscale drawing of a computer server. | freesvg_13209.svg |
+| Vector illustration of a ghost character from a cartoon. Color drawing of a red toon figure. | freesvg_13210.svg |
+| Vector illustration of a Pacman. Color image of a computer game character icon. | freesvg_13211.svg |
+| Vector illustration of simple computer rack. Color drawing of simple set of racks . | freesvg_13212.svg |
+| Vector clip art of a smartphone with black screen. Photo-realistic color image of a mobile device. | freesvg_13213.svg |
+| Vector illustration of a gray LCD screen. Color drawing of a PC monitor. | freesvg_13214.svg |
+| Vector illustration of an LCD screen on a grey background. Color drawing of a PC monitor. | freesvg_13217.svg |
+| Vector illustration of a warning sign that says: "Caution: Programming is addictive (and too much fun)". Color drawing of a black and yellow caution sign in IT industry. | freesvg_13218.svg |
+| Vector illustration of scanner used for scanning documents. Color drawing of half-open imaging device. | freesvg_13221.svg |
+| Color vector symbol for recycling. Photorealistic image of recycling bin icon. Clean environment sign. | freesvg_13222.svg |
+| Vector illustration of a blue computer floppy disk with label. Photorealistic drawing of external data storage media. | freesvg_13223.svg |
+| Tape player control symbols outline vector image. Color outline drawing of buttons on a tapedeck: record, play, pause and stop. | freesvg_13225.svg |
+| Tape player control symbols vector image. Color drawing of buttons on a tapedeck: record, play, pause and stop. | freesvg_13226.svg |
+| Vector illustration of a PC RAM memory module. Grayscale drawing of a computer component for Random Access Memory. | freesvg_13227.svg |
+| Vector illustration of a businessman avatar. Color drawing of an icon for a male business person. | freesvg_13229.svg |
+| Vector illustration of text computer folder. Color drawing of an icon used for PC folder containing text documents. | freesvg_13231.svg |
+| Vector illustration of a small icon for a computer mouse pointer, with shadow. Grayscale drawing of an arrow used as a computer mouse pointer. | freesvg_13234.svg |
+| Vector illustration of an art computer folder. Color drawing of an icon used for PC folder containing art. | freesvg_13235.svg |
+| Vector illustration of a computer key combination Shift + A. Color drawing of a keyboard shortcut. | freesvg_13236.svg |
+| Vector illustration of a blue pane with four screws holding it to a wall. Color drawing of a wall board. | freesvg_13237.svg |
+| Vector illustration o f a HP Blade data center unit. Color drawing of a data storage processing component. | freesvg_13238.svg |
+| Vector image of a large computer data center. Color drawing of a central processing unit for a computer network. | freesvg_13239.svg |
+| Vector illustration of a client icon for computer networking diagrams. Black and white drawing of a PC user webicon. | freesvg_13240.svg |
+| Vector illustration of a mainframe computer. Color drawing of a large government computer. | freesvg_13241.svg |
+| Vector image of a computer monitoring icon. Color drawing of a sign for a PC process of measuring heartbeats. | freesvg_13242.svg |
+| Vector image of a 16x16 pixels computer icon. Color drawing of a sign for a PC. | freesvg_13243.svg |
+| Vector drawing of simple reel film used in old movie projectors. Color Drawing of a moving picture tapes. | freesvg_13244.svg |
+| Color vector drawing of a PC monitor. Image of the back of the PC. | freesvg_13245.svg |
+| Vector clip art of the front of the PC. Color image of a thin desktop computer with keyboard. | freesvg_13246.svg |
+| Vector image of a cartoon-like WLAN router. Color drawing of a wireless router. | freesvg_13248.svg |
+| Vector illustration of a keyring USB memory stick. Photorealistic color drawing of a portable data storage device. | freesvg_13249.svg |
+| Vector illustration of a PCI WIFI card module. Color drawing of a PC computer internal WIFI antenna. | freesvg_13250.svg |
+| Vector illustration of a WLAN access point icon. Black and white drawing of a small sign for a wireless internet access area. | freesvg_13251.svg |
+| Vector image of Sandisk Cruzer Micro flash drive. Gray illustration of USB memory stick. | freesvg_13253.svg |
+| Vector image of Sandisk Cruzer Micro flash drive. Grayscale illustration of USB memory stick. | freesvg_13254.svg |
+| Vector clip art of information architecture icons. Color image of icon used to represent and website information architecture. | freesvg_13256.svg |
+| Photorealistic network firewall vector illustration. Web fire wall color drawing. | freesvg_13258.svg |
+| Vector image of icon for computer monitor. Color drawing of a flat PC screen. | freesvg_13259.svg |
+| Vector illustration of colorful spider. Drawing of a malware warning symbol. Clip art of spider with color legs. | freesvg_13260.svg |
+| Vector image of red computer button. Color square button vector illustration. Photorealistic color square button. | freesvg_13262.svg |
+| Vector image of a computer diskette. Color illustration of a floppy disk. Grayscale illustration of an icon for an external storage media. | freesvg_13264.svg |
+| Net server with blue button vector illustration. Black and white icon for network PC equipment. | freesvg_13265.svg |
+| Color vector clip art of computer monitor. Gray and blue drawing of computer screen. | freesvg_13267.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1344.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1345.svg |
