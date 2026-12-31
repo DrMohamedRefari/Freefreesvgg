@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 150.19 160.05" version="1.0">
+  <defs id="defs5">
+    <filter id="filter4238" y="-.27112" width="1.2154" x="-.10771" height="1.5422">
+      <feGaussianBlur id="feGaussianBlur4240" stdDeviation="4.9358805"/>
+    </filter>
+    <filter id="filter4312" y="-.6279" width="1.596" x="-.29799" height="2.2558">
+      <feGaussianBlur id="feGaussianBlur4314" stdDeviation="12.494219"/>
+    </filter>
+    <linearGradient id="linearGradient4323" y2="74.712" gradientUnits="userSpaceOnUse" y1="31.854" x2="194.69" x1="194.69">
+      <stop id="stop2167" stop-color="#1f2259" offset="0"/>
+      <stop id="stop2169" stop-color="#2fb5ea" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4325" gradientUnits="userSpaceOnUse" cy="38.594" cx="180.72" gradientTransform="matrix(.16244 2.1067 -1.6909 .26266 228.26 -371.43)" r="28.884">
+      <stop id="stop2175" stop-color="#fff" stop-opacity=".87451" offset="0"/>
+      <stop id="stop2177" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4327" gradientUnits="userSpaceOnUse" cy="26.293" cx="194.08" gradientTransform="matrix(-1.0179 0 6.233e-7 -1.1824 391.62 74.389)" r="28.884">
+      <stop id="stop3600" stop-color="#fff" offset="0"/>
+      <stop id="stop3602" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <filter id="filter4404">
+      <feGaussianBlur id="feGaussianBlur4406" stdDeviation="1.4664203"/>
+    </filter>
+    <filter id="filter4444" y="-.13814" width="1.2019" x="-.10097" height="1.2763">
+      <feGaussianBlur id="feGaussianBlur4446" stdDeviation="3.4113281"/>
+    </filter>
+    <linearGradient id="linearGradient4456" y2="53.875" gradientUnits="userSpaceOnUse" y1="36.387" x2="183.28" x1="182">
+      <stop id="stop4450" stop-color="#fff" offset="0"/>
+      <stop id="stop4452" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4694">
+      <feGaussianBlur id="feGaussianBlur4696" stdDeviation="0.84246365"/>
+    </filter>
+  </defs>
+  <g id="g4708" transform="matrix(2.1765 0 0 2.1765 -51.211 -31.703)">
+    <path id="path4106" filter="url(#filter4238)" transform="matrix(.62952 0 0 -.18380 -63.82 87.662)" fill="#bfcfe2" d="m222.45 56.486a28.884 28.884 0 1 1 -57.77 0 28.884 28.884 0 1 1 57.77 0z"/>
+    <path id="path4242" filter="url(#filter4312)" transform="matrix(.21941 0 0 -.080413 23.525 82.22)" fill="#fff" d="m222.45 56.486a28.884 28.884 0 1 1 -57.77 0 28.884 28.884 0 1 1 57.77 0z"/>
+    <path id="path4478" filter="url(#filter4694)" transform="matrix(1.0155 0 0 1.0155 -138.53 -7.9533)" fill="url(#linearGradient4323)" d="m222.45 56.486a28.884 28.884 0 1 1 -57.77 0 28.884 28.884 0 1 1 57.77 0z"/>
+    <path id="path2163" d="m222.45 56.486a28.884 28.884 0 1 1 -57.77 0 28.884 28.884 0 1 1 57.77 0z" transform="matrix(.57122 -.10214 .071966 .40245 -59.787 30.863)" filter="url(#filter4404)" stroke="url(#linearGradient4456)" stroke-width=".81503" fill="url(#radialGradient4325)"/>
+    <path id="path3476" filter="url(#filter4444)" transform="matrix(-.69364 .30405 -.22223 -.50699 210.42 30.759)" fill="url(#radialGradient4327)" d="m222.45 56.486a28.884 28.884 0 1 1 -57.77 0 28.884 28.884 0 1 1 57.77 0z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>blue cristal ball</dc:title>
+        <dc:date>2006-11-14T19:42:05</dc:date>
+        <dc:description>a blue cristal ball</dc:description>
+        <dc:source>http://openclipart.org/detail/1413/blue-cristal-ball-by-molumen</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>molumen</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ball</rdf:li>
+            <rdf:li>blue</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cristal</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>sphere</rdf:li>
+            <rdf:li>spheric</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

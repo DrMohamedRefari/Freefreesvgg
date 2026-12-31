@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 612 792">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 0h612v792h-612v-792z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g stroke="#100e0c" fill="none" clip-path="url(#clip1)">
+      <path d="m612 0h-612v792h612v-792z" transform="matrix(1,0,0,-1,0,792)"/>
+      <path d="m0.001925 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.5019-2.02 4.5019-4.5l0.000025-171z" transform="matrix(1 0 0 -1 162.45 204.75)"/>
+      <path d="m-0.0015 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4829 0 4.4985-2.02 4.4985-4.5v-171z" transform="matrix(1 0 0 -1 303.75 204.75)"/>
+      <path d="m-0.00001875 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4844 0 4.5-2.02 4.5-4.5l-0.00001875-171z" transform="matrix(1 0 0 -1 445.05 204.75)"/>
+      <path d="m-0.0019438 0c0-2.4844-2.0118-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.4981-2.02 4.4981-4.5l-0.0000438-171z" transform="matrix(1 0 0 -1 586.35 204.75)"/>
+      <path d="m0.001925 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.5019-2.02 4.5019-4.5l0.000025-171z" transform="matrix(1 0 0 -1 162.45 389.25)"/>
+      <path d="m-0.0015 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4829 0 4.4985-2.02 4.4985-4.5v-171z" transform="matrix(1 0 0 -1 303.75 389.25)"/>
+      <path d="m-0.00001875 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4844 0 4.5-2.02 4.5-4.5l-0.00001875-171z" transform="matrix(1 0 0 -1 445.05 389.25)"/>
+      <path d="m-0.0019438 0c0-2.4844-2.0118-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.4981-2.02 4.4981-4.5l-0.0000438-171z" transform="matrix(1 0 0 -1 586.35 389.25)"/>
+      <path d="m0.001925 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.5019-2.02 4.5019-4.5l0.000025-171z" transform="matrix(1 0 0 -1 162.45 573.75)"/>
+      <path d="m-0.0015 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4829 0 4.4985-2.02 4.4985-4.5v-171z" transform="matrix(1 0 0 -1 303.75 573.75)"/>
+      <path d="m-0.00001875 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4844 0 4.5-2.02 4.5-4.5l-0.00001875-171z" transform="matrix(1 0 0 -1 445.05 573.75)"/>
+      <path d="m-0.0019438 0c0-2.4844-2.0118-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.4981-2.02 4.4981-4.5l-0.0000438-171z" transform="matrix(1 0 0 -1 586.35 573.75)"/>
+      <path d="m0.001925 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.5019-2.02 4.5019-4.5l0.000025-171z" transform="matrix(1 0 0 -1 162.45 758.25)"/>
+      <path d="m-0.0015 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4829 0 4.4985-2.02 4.4985-4.5v-171z" transform="matrix(1 0 0 -1 303.75 758.25)"/>
+      <path d="m-0.00001875 0c0-2.4844-2.0156-4.5-4.5-4.5h-127.8c-2.49 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.01 4.5 4.5 4.5h127.8c2.4844 0 4.5-2.02 4.5-4.5l-0.00001875-171z" transform="matrix(1 0 0 -1 445.05 758.25)"/>
+      <path d="m-0.0019438 0c0-2.4844-2.0118-4.5-4.5-4.5h-127.8c-2.48 0-4.5 2.0156-4.5 4.5v171c0 2.48 2.02 4.5 4.5 4.5h127.8c2.4863 0 4.4981-2.02 4.4981-4.5l-0.0000438-171z" transform="matrix(1 0 0 -1 586.35 758.25)"/>
+      <path d="m0.0014562-0.0004625h12.555" transform="matrix(1 0 0 -1 299.72 .0386)"/>
+      <path d="m-0.0005 0.00095625v5.6757" transform="matrix(1 0 0 -1 306 5.7158)"/>
+      <path d="m0.00045625-0.0004625h12.555" transform="matrix(1 0 0 -1 299.72 .0386)"/>
+      <path d="m-0.0005 0.00095625v5.6757" transform="matrix(1 0 0 -1 306 5.7158)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-5051 Balm Label Templates</dc:title>
+        <dc:date>2013-10-23T23:19:21</dc:date>
+        <dc:description>The complete WL-5051 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol5051.htm</dc:description>
+        <dc:source>http://openclipart.org/detail/185410/wl-5051-balm-label-templates-by-worldlabel-185410</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-5051</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

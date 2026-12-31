@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 614 794">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 794h614v-794h-614v794z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="m0 0h614v794h-614v-794z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g clip-path="url(#clip1)">
+      <path stroke="#100e0c" fill="none" d="m0.75 1h612.33v792.12h-612.33v-792.12zm297.05 585.13c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.507 0-4.538-2.03-4.538-4.54v-166.47c0-2.5 2.031-4.53 4.535-4.53h260.93zm279 0c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.51 0-4.54-2.03-4.54-4.54v-166.47c0-2.5 2.03-4.53 4.54-4.53h260.93zm-279-184c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.507 0-4.538-2.03-4.538-4.54v-166.47c0-2.5 2.031-4.53 4.535-4.53h260.93zm279 0c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.51 0-4.54-2.03-4.54-4.54v-166.47c0-2.5 2.03-4.53 4.54-4.53h260.93zm-279-184c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.507 0-4.538-2.03-4.538-4.54v-166.47c0-2.5 2.031-4.53 4.535-4.53h260.93zm279 0c2.5 0 4.53 2.03 4.53 4.53v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.51 0-4.54-2.03-4.54-4.54v-166.47c0-2.5 2.03-4.53 4.54-4.53h260.93zm-279-184c2.5 0 4.53 2.027 4.53 4.531v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.507 0-4.538-2.03-4.538-4.54v-166.47c0-2.5 2.031-4.527 4.535-4.527h260.93zm279 0c2.5 0 4.53 2.027 4.53 4.531v166.47c0 2.51-2.03 4.54-4.53 4.54h-260.93c-2.51 0-4.54-2.03-4.54-4.54v-166.47c0-2.5 2.03-4.527 4.54-4.527h260.93z" transform="matrix(1,0,0,-1,0,794)"/>
+    </g>
+    <g clip-path="url(#clip2)">
+      <path stroke="#100e0c" fill="none" d="m0 794h614v-794h-614v794z" transform="matrix(1,0,0,-1,0,794)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-575 Shipping Mailing Template</dc:title>
+        <dc:date>2013-10-24T01:38:07</dc:date>
+        <dc:description>The complete WL-575 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol575.htm </dc:description>
+        <dc:source>http://openclipart.org/detail/185434/wl-575-shipping-mailing-template-by-worldlabel-185434</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-575</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 615 795">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 795h615v-795h-615v795z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="m0 0h615v795h-615v-795z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g stroke="#100e0c" fill="none" clip-path="url(#clip1)">
+      <path d="m0.5 1h613.5v793.5h-613.5v-793.5z" transform="matrix(1,0,0,-1,0,795)"/>
+      <path d="m0.0005 0.0010125c0-2.4844-2.0156-4.5-4.5-4.5h-243c-2.48 0-4.5 2.0156-4.5 4.5v351c0 2.49 2.02 4.5 4.5 4.5h243c2.4849 0 4.5005-2.01 4.5005-4.5v-351z" transform="matrix(1 0 0 -1 288 391.24)"/>
+      <path d="m0.0005 0c0-2.4844-2.0156-4.5-4.5-4.5h-243c-2.48 0-4.5 2.0156-4.5 4.5v351c0 2.48 2.02 4.5 4.5 4.5h243c2.4849 0 4.5005-2.02 4.5005-4.5v-351z" transform="matrix(1 0 0 -1 288 751.5)"/>
+      <path d="m0.001 0.0010125c0-2.4844-2.0156-4.5-4.5-4.5h-243c-2.48 0-4.5 2.0156-4.5 4.5v351c0 2.49 2.02 4.5 4.5 4.5h243c2.4854 0 4.501-2.01 4.501-4.5v-351z" transform="matrix(1 0 0 -1 577.5 391.24)"/>
+      <path d="m0.001 0c0-2.4844-2.0156-4.5-4.5-4.5h-243c-2.48 0-4.5 2.0156-4.5 4.5v351c0 2.48 2.02 4.5 4.5 4.5h243c2.4854 0 4.501-2.02 4.501-4.5v-351z" transform="matrix(1 0 0 -1 577.5 751.5)"/>
+    </g>
+    <g clip-path="url(#clip2)">
+      <path stroke="#100e0c" fill="none" d="m0 795h615v-795h-615v795z" transform="matrix(1,0,0,-1,0,795)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-5100 Shipping Label Template</dc:title>
+        <dc:date>2013-10-24T01:33:17</dc:date>
+        <dc:description>The complete WL-5100 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol5100.htm </dc:description>
+        <dc:source>http://openclipart.org/detail/185431/wl-5100-shipping-label-template-by-worldlabel-185431</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-5100</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

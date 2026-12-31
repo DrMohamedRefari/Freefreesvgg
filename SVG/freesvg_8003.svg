@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 614 794">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 794h614v-794h-614v794z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="m0 0h614v794h-614v-794z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g stroke="#100e0c" fill="none" clip-path="url(#clip1)">
+      <path d="m0.75 1h612.33v792.12h-612.33v-792.12zm293.95 654.57c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.84c0-4.33 3.516-7.84 7.848-7.84h270.07zm0-104c4.34 0 7.85 3.512 7.85 7.848v87.836c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.333 0-7.849-3.51-7.849-7.85v-87.836c0-4.336 3.516-7.848 7.848-7.848h270.07zm295 624c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07zm0-104c4.34 0 7.85 3.51 7.85 7.84v87.84c0 4.34-3.51 7.85-7.85 7.85h-270.07c-4.33 0-7.85-3.51-7.85-7.85v-87.84c0-4.33 3.52-7.84 7.85-7.84h270.07z" transform="matrix(1,0,0,-1,0,794)"/>
+      <path d="m-0.000975 0.00000625c4.336 0 7.8477 3.5117 7.8477 7.8477v87.84c0 4.332-3.5117 7.852-7.8477 7.852h-270.08c-4.33 0-7.84-3.52-7.84-7.852v-87.84c0-4.3363 3.51-7.848 7.84-7.848l270.08 0.00000625z" transform="matrix(1 0 0 -1 589.7 762.43)"/>
+    </g>
+    <g clip-path="url(#clip2)">
+      <path stroke="#100e0c" fill="none" d="m0 794h614v-794h-614v794z" transform="matrix(1,0,0,-1,0,794)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-725 Multipurpose Label Template</dc:title>
+        <dc:date>2013-10-24T01:48:39</dc:date>
+        <dc:description>The complete WL-725 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol725.htm </dc:description>
+        <dc:source>http://openclipart.org/detail/185440/wl-725-multipurpose-label-template-by-worldlabel-185440</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-725</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

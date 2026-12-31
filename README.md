@@ -16539,15 +16539,115 @@
 | Vector illustration of a "suitable for vegetarians" food stamp. Black and white round symbol for vegetarian safe foods. | freesvg_7978.svg |
 | Vector illustration of a mens neckwear frame. Black and white image of a whiteboard held by men in neck ties. | freesvg_7980.svg |
 | Vector vintage drawing of a dog holding a basket, with a blank space for a sign. Black and white illustration of a board sign held by a dog. | freesvg_7981.svg |
+| Vector illustration of a cigar selling man holding up a blank sign. Black and white illustration of a cigar seller. | freesvg_7983.svg |
 | Vector illustration of a blank Victorian label. Black and white drawing of a sticker. | freesvg_7984.svg |
 | Vector illustration of a postbox label "No advertisements, no canvassing" in German. | freesvg_7985.svg |
 | Vector image of a postbox label "No advertisements" in German. Color sticker to stop direct mail. | freesvg_7986.svg |
+| Vector clip art of a banner with word "OUTDOOR GAMES" written on it. | freesvg_7987.svg |
 | Vector graphics of a banner with word "GOVERNMENT BONDS'' written on it. | freesvg_7988.svg |
 | Vector image of a banner with word "Forms of Legal Documents" written on it. Black and white clip art of a label with vintage pattern. | freesvg_7989.svg |
 | Vector illustration of a banner with word "FOOD" written on it. Black and white drawing of a label with flower pattern. | freesvg_7990.svg |
+| Vector clip art of a banner with word "DICTIONARY OF LAW TERMS" written on it. Vintage black and white label with vintage pattern. | freesvg_7991.svg |
 | Vector drawing of a banner with word "DEFINITIONS" written on it. Black and white vintage label with text. | freesvg_7992.svg |
+| Vector illustration of a banner with word "CRICKET" written on it. Vintage label with decorative pattern. | freesvg_7993.svg |
+| Vector image of a banner with word "CRAMBO" written on it. Black and white drawing of a label with vintage pattern. | freesvg_7994.svg |
 | Vector image of a banner with word "BASEBALL" written on it. Black and white drawing of a label with vintage pattern. | freesvg_7995.svg |
+| Vector illustration of a banner with word "Addition" written on it. Vintage label with decorative frame. | freesvg_7996.svg |
+| Vector drawing of empty green bottle broken to pieces. | freesvg_7997.svg |
+| Vector illustration of empty, broken green bottle with reflections. | freesvg_7998.svg |
+| Vector image of empty green bottle with torn label. | freesvg_7999.svg |
+| Vector image of empty green bottle with reflections. Simple drawing of liquid container. | freesvg_8000.svg |
+| WL-725 address label template vector illustration. Blank labels ready for printing. | freesvg_8003.svg |
 | Road symbol for lady at work. | freesvg_80030.svg |
+| WL-100 address label template vector illustration. Blank labels ready for printing. | freesvg_8004.svg |
+| WL-75 address label template vector illustration. White labels used for printing. | freesvg_8005.svg |
+| WL-162 address label template vector illustration. White labels used for printing. | freesvg_8006.svg |
+| WL-172 address label template vector illustration. White labels used for printing. | freesvg_8007.svg |
+| WL-575 address label template vector illustration. White labels used for printing. | freesvg_8008.svg |
+| WL-171 address label template vector illustration. White labels used for printing. | freesvg_8009.svg |
+| WL-161 address label template vector illustration. White labels used for printing. | freesvg_8010.svg |
+| WL-5100 address label template vector illustration. White labels used for printing. | freesvg_8011.svg |
+| WL-157 address label template vector illustration. White labels used for printing. | freesvg_8012.svg |
+| WL-200 address label template vector illustration. White labels used for printing. | freesvg_8013.svg |
+| WL-5030 address label template vector illustration. White labels used for printing. | freesvg_8014.svg |
+| WL-173 address label template vector illustration. White labels used for printing. | freesvg_8015.svg |
+| WL-136 address label template vector illustration. White labels used for printing. | freesvg_8016.svg |
+| WL-950 address label template vector illustration. White labels used for printing. | freesvg_8017.svg |
+| WL-160 address label template vector illustration. White labels used for printing. | freesvg_8018.svg |
+| WL-6950 address label template vector illustration. White labels used for printing. | freesvg_8019.svg |
+| WL-8250 address label template vector illustration. White labels used for printing. | freesvg_8020.svg |
+| WL-5051 address label template vector illustration. White labels used for printing. | freesvg_8021.svg |
+| WL-1050 address label template vector illustration. White labels used for printing. | freesvg_8022.svg |
+| WL-5175 address label template vector illustration. White labels used for printing. | freesvg_8023.svg |
+| WL-1905 address label template vector illustration. White labels used for printing. | freesvg_8024.svg |
+| WL-385 address label template vector illustration. White labels used for printing. | freesvg_8025.svg |
+| WL-25 address label template vector in vector format. White labels ready for printing. | freesvg_8026.svg |
+| WL-1000 address label template in vector format. White labels ready for printing. | freesvg_8027.svg |
+| WL-2530 label template ready for printing. | freesvg_8028.svg |
+| WL-875 address label template illustration. White labels used for printing. | freesvg_8029.svg |
+| Vector illustration of audio tape. Drawing of old audio cassette. | freesvg_8031.svg |
+| Children's rattle toy vector image. Drawing of noise making instrument used by kids. | freesvg_8033.svg |
+| Vector illustration of the Giovanni Martinelli portrait caricature. Black and white comic drawing of an Italian opera tenor. | freesvg_8035.svg |
+| Caricature illustration of Ignacy Jan Paderewski. Black and white comic drawing of a Polish musician and politician. | freesvg_8036.svg |
+| Clip art of man lying down on his back with his legs crossed and playing guitar and singing. | freesvg_8037.svg |
+| Vector iclip art of green audio tape. Drawing of old audio cassette. | freesvg_8038.svg |
+| Microphone symbol vector illustration. Simple drawing of microphone in black color. | freesvg_8041.svg |
+| Vector clip art of loudspeaker. Graphics of an audio device. | freesvg_8042.svg |
+| Vector graphics of old gramophone. Black and gold image of gramophone player. | freesvg_8043.svg |
+| Vector illustration of an Audio file icon representing OGG format. Grayscale drawing of a symbol for computer audio files. | freesvg_8044.svg |
+| Vector illustration of an audio file icon. Grayscale drawing of a symbol for audio files. | freesvg_8045.svg |
+| Vector illustration of musical cherubs. Black and white drawing of seraphs playing musical instruments. | freesvg_8048.svg |
+| Vector graphics of lyre instrument. Black and white illustration of lyre in wreath. | freesvg_8049.svg |
+| Vector graphics of an old microphone. Simple illustration in grey. | freesvg_8050.svg |
+| Vector illustration of CD cover template. Graphics of DVD blank cover label. | freesvg_8051.svg |
+| Vector illustration of compact disc. Color graphics of DVD disc. | freesvg_8052.svg |
+| Vector clip art of an electric guitar. Color drawing of a music string instrument. | freesvg_8054.svg |
+| Vector drawing of funny music notes. Black image of a music notes on black background. | freesvg_8055.svg |
+| Lady outfit on a stand vector clip art. Woman's clothes on a display. | freesvg_8058.svg |
+| Vector image of taffy apple. Color illustration of an apple on a stick in hot caramel. | freesvg_8059.svg |
+| Vector illustration of a logo used for orienteering club. Orienteering sport color sticker drawing with a fox. | freesvg_8060.svg |
+| Rollercoaster vector image. Color drawing of an amusement park. | freesvg_8061.svg |
+| Vector drawing of musical notes wearing dresses. Dressed up and dancing music notes illustration. | freesvg_8062.svg |
+| Vector image of cool bunny who loves carrot. Illustration of rabbit in a t-shirt. | freesvg_8064.svg |
+| Vector illustration of colored traditional dice. Drawing of gambling equipment. | freesvg_8065.svg |
+| Vector drawing of child blowing bubbles with soap water. Clip art of a boy blowing bubbles. | freesvg_8067.svg |
+| Color vector image of figure skating boots, used in the sport of figure skating. | freesvg_8072.svg |
+| Question vector icon illustration. Blue question key graphics. | freesvg_8085.svg |
+| Information vector icon illustration. Red button for information symbol. | freesvg_8086.svg |
+| Information vector icon illustration. Green button for information symbol. | freesvg_8087.svg |
+| Information vector icon illustration. Blue button for information symbol. | freesvg_8088.svg |
+| Black and white vector illustration of communications station. Image of ground satellite tracking station. | freesvg_8090.svg |
+| Folder with papers inside vector image. Office stationery color graphics. Illustration of an office equipment. | freesvg_8095.svg |
+| Vector illustration of a blue cross in a blue circle. Color graphics of an icon for a blue plus sign. | freesvg_8097.svg |
+| Vector illustration of a CD label template. Grayscale drawing of a sticker for DVD. | freesvg_8098.svg |
+| Vector illustration of a green round decline icon. Color button for declining a download on web. | freesvg_8100.svg |
+| Vector illustration of a green squaredecline icon. Color button for declining a download on web. | freesvg_8101.svg |
+| Vector illustration of a download button to use in webdesign. Green color icon for a download link on a website. | freesvg_8104.svg |
+| Vector illustration of a screwdriver. Color drawing of a red tool. | freesvg_8105.svg |
+| Vector illustration of a hammer. Color drawing of a blue tool. | freesvg_8106.svg |
+| Vector illustration of a trash can. Grayscale image of a rubbish bin with a lid. | freesvg_8107.svg |
+| Vector clip art of a red square error or warning icon. Color button to stop, cancel or delete a download on web. | freesvg_8111.svg |
+| Vector image of accept sign. Green correct vector symbol. | freesvg_8112.svg |
+| USB flash drive vector icon. Color drawing of a portable data storage device. | freesvg_8113.svg |
+| Folder with papers inside vector illustration. Office stationery color graphics. Clip art of an office equipment. | freesvg_8114.svg |
+| Post-it notepad and pen vector illustration. Color drawing of a jotter and pencil. | freesvg_8116.svg |
+| Desk and book next to it vector drawing. Black and white drawing of office furniture. Clip art of a book and study desk. | freesvg_8117.svg |
+| Vector illustration of circle or sphere with shadow and light reflections. | freesvg_8120.svg |
+| Vector image of shh icon. Drawing of face icon commanding to be quiet or silent. | freesvg_8121.svg |
+| Vector illustration of firecracker. Black and white image of celebration cracker. | freesvg_8122.svg |
+| Dispose of rubbish properly sign vector illustration. Use the garbage bin symbol. | freesvg_8123.svg |
+| Vector illustration of an owl sitting on a book. Black and white drawing of a classic symbol of learning. | freesvg_8124.svg |
+| Vector illustration of a questionmark. Red circle with a question mark inside. Can be used as help or FAQ icon on website. | freesvg_8126.svg |
+| Vector illustration of a questionmark. Green circle with a question mark inside. Can be used as help or FAQ icon on website. | freesvg_8127.svg |
+| Vector illustration of two envelope icon, one with green arrow. Color graphics of an open kuba format envelope. | freesvg_8128.svg |
+| Vector illustration of a selection of website icons: question, exclamation, information and error icons. Graphics of color buttons for web design. | freesvg_8129.svg |
+| Vector illustration of a fire extinguisher. Color sign for fire extinguishing equipment. | freesvg_8130.svg |
+| Vector illustration of a right arrow icon. Color drawing of a blue button used for website design. | freesvg_8134.svg |
+| Vector illustration of a up arrow icon. Color drawing of a blue button used for website design. | freesvg_8135.svg |
+| Vector illustration of sets of arrow buttons in green and red color.Left, right, up and down color button icons. | freesvg_8137.svg |
+| On and off buttons vector illustration. Color power button set clip art. Can be used for web site design. | freesvg_8139.svg |
+| On and off buttons vector illustration. Color power button set vector clip art. Can be used for web site design. | freesvg_8140.svg |
+| On and off buttons vector illustration. Color power button set vector clip art. Can be used for web site design. | freesvg_8141.svg |
 | Tree top view. | freesvg_97684.svg |
 | Barrel Fishs child Animation is made with "9va-pi / 9va-mac". | freesvg_98290.svg |
 | Simple drawing of man | freesvg_98800.svg |

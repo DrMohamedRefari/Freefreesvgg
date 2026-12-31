@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" height="210mm" width="297mm">
+  <g id="layer1">
+    <g id="g1311" fill="none" transform="translate(2.0356 -14.21)">
+      <rect id="rect1307" height="425.2" width="850.39" stroke="#d5d5d5" y="173.42" x="99.838" stroke-width=".625"/>
+      <path id="rect2771" stroke="#000" stroke-width=".625" d="m99.563 129.75v36.74m-5.878 6.61h-37.469"/>
+      <path id="path2774" stroke="#000" stroke-width=".625" d="m994.19 173.2h-36.73m-6.62-5.87v-37.47"/>
+      <path id="path2776" stroke="#000" stroke-width=".625" d="m950.59 641.75v-36.73m5.88-6.61h37.47"/>
+      <path id="path2778" stroke="#000" stroke-width=".625" d="m54.101 594.8h36.735m6.612 5.87v37.47"/>
+      <path id="path2780" stroke="#000" stroke-width="1px" d="m524.91 128.95v36.67"/>
+      <path id="path2782" stroke="#000" stroke-width="1px" d="m524.91 606.9v36.66"/>
+    </g>
+  </g>
+  <g id="layer2" font-family="Times New Roman">
+    <text id="text1320" font-size="95.234px" space="preserve" transform="scale(1.0071 .99292)" line-height="125.00000%" y="280.35272" x="130.17107">
+      <tspan id="tspan1322" y="280.35272" x="130.17107">CD Title</tspan>
+    </text>
+    <text id="text1324" font-size="12px" space="preserve" y="223.5822" x="579.22223" line-height="125.00000%">
+      <tspan id="tspan1326" y="223.58220" x="579.22223">Song  list</tspan>
+      <tspan id="tspan1328" y="238.58220" x="579.22223">01</tspan>
+      <tspan id="tspan1330" y="253.58220" x="579.22223">02</tspan>
+      <tspan id="tspan1332" y="268.58220" x="579.22223">03</tspan>
+      <tspan id="tspan1334" y="283.58220" x="579.22223">04</tspan>
+    </text>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>CD cover template</dc:title>
+        <dc:date>2009-04-09T08:01:52</dc:date>
+        <dc:description>CD cover template by James Kilfiger, from old OCAL site. Live text left to modify easily. Image fits on an A4 sheet of paper.</dc:description>
+        <dc:source>http://openclipart.org/detail/24324/cd-cover-template-by-anonymous</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>album</rdf:li>
+            <rdf:li>cd rom</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>compact disc</rdf:li>
+            <rdf:li>cover</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>live text</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>music</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>sound</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>template</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

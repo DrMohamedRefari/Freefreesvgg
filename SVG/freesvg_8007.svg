@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 612 792">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 0h612v792h-612v-792z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g fill="none" clip-path="url(#clip1)">
+      <path stroke="#100e0c" d="m0 0h256.5c3.73 0 6.75-3.0195 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.7305 0-6.75 3.02-6.75 6.75v202.5c0 3.7305 3.0195 6.75 6.75 6.75m288 0h256.5c3.73 0 6.75-3.0195 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.73 0-6.75 3.02-6.75 6.75v202.5c0 3.7305 3.02 6.75 6.75 6.75m-288-243h256.5c3.73 0 6.75-3.02 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.7305 0-6.75 3.02-6.75 6.75v202.5c0 3.73 3.0195 6.75 6.75 6.75m288 0h256.5c3.73 0 6.75-3.02 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.73 0-6.75 3.02-6.75 6.75v202.5c0 3.73 3.02 6.75 6.75 6.75m-288-243h256.5c3.73 0 6.75-3.02 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.7305 0-6.75 3.02-6.75 6.75v202.5c0 3.73 3.0195 6.75 6.75 6.75m288 0h256.5c3.73 0 6.75-3.02 6.75-6.75v-202.5c0-3.73-3.02-6.75-6.75-6.75h-256.5c-3.73 0-6.75 3.02-6.75 6.75v202.5c0 3.73 3.02 6.75 6.75 6.75" transform="matrix(1,0,0,-1,33.75,45)"/>
+      <path stroke="#100f0d" d="m612 0h-612v792h612v-792z" transform="matrix(1,0,0,-1,0,792)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-172 Color Laser Label Template</dc:title>
+        <dc:date>2013-10-24T01:39:55</dc:date>
+        <dc:description>The complete WL-172 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol172.htm </dc:description>
+        <dc:source>http://openclipart.org/detail/185435/wl-172-color-laser-label-template-by-worldlabel-185435</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-172</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

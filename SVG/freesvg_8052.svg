@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" space="preserve" viewBox="0 0 960 720" enable-background="new 0 0 960 720" overflow="visible">
+  <g id="Layer_1">
+    <rect width="960" height="720" fill="#fff"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 430l407.03 235c41.25-71.45 62.97-152.5 62.97-235h-470z" fill="#931300"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m460 430l407.03 235c41.25-71.45 62.97-152.5 62.97-235h-470z" fill="#fff"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 360l304.06 304.06c80.64-80.64 125.94-190.02 125.94-304.06h-430z" fill="#931300"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m460 350l304.06 304.06c80.64-80.64 125.94-190.02 125.94-304.06h-430z" fill="#fff"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 315l-407.03-235c-41.253 71.45-62.97 152.5-62.97 235h470z" fill="#931300"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m500 315l-407.03-235c-41.253 71.45-62.97 152.5-62.97 235h470z" fill="#fff"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 354.06l-304.06-304.06c-80.636 80.64-125.94 190.01-125.94 304.06h430z" fill="#931300"/>
+    <defs>
+      <rect id="XMLID_1_" width="960" height="720"/>
+    </defs>
+    <clipPath id="XMLID_5_">
+      <use xlink:href="#XMLID_1_"/>
+    </clipPath>
+    <path fill-rule="evenodd" clip-path="url(#XMLID_5_)" clip-rule="evenodd" d="m500 364.06l-304.06-304.06c-80.64 80.64-125.94 190.01-125.94 304.06h430z" fill="#fff"/>
+    <path fill-rule="evenodd" clip-path="url(#XMLID_5_)" clip-rule="evenodd" d="m727.49 112.51c136.68 136.68 136.68 358.29 0 494.98s-358.29 136.68-494.98 0-136.68-358.29 0-494.98 358.29-136.68 494.98 0z" fill="#808080"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 360l119.71 328.89c138.26-50.32 230.29-181.75 230.29-328.89h-350z" fill="#BEBEBE"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m480 358.89l-119.71-328.89c-138.26 50.325-230.29 181.75-230.29 328.89h350z" fill="#BEBEBE"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m551.21 289.79c39.053 39.052 39.053 102.37 0 141.42-39.053 39.052-102.37 39.052-141.42 0-39.053-39.053-39.053-102.37 0-141.42 39.05-39.05 102.37-39.05 141.42 0z" fill="#fff"/>
+    <path stroke-linejoin="round" d="m551.21 289.79c39.053 39.052 39.053 102.37 0 141.42-39.053 39.052-102.37 39.052-141.42 0-39.053-39.053-39.053-102.37 0-141.42 39.05-39.05 102.37-39.05 141.42 0v0zm0 0" stroke="#931300" stroke-linecap="round" stroke-miterlimit="1" stroke-width="10" fill="none"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m508.78 332.22c15.621 15.621 15.621 40.947 0 56.568s-40.947 15.621-56.568 0-15.621-40.947 0-56.568 40.95-15.62 56.57 0z" fill="#fff"/>
+    <defs>
+      <rect id="XMLID_3_" width="960" height="720"/>
+    </defs>
+    <clipPath id="XMLID_6_">
+      <use xlink:href="#XMLID_3_"/>
+    </clipPath>
+    <path stroke-linejoin="round" d="m508.78 332.22c15.621 15.621 15.621 40.947 0 56.568s-40.947 15.621-56.568 0-15.621-40.947 0-56.568 40.95-15.62 56.57 0v0zm0 0m219.21-219.21c136.68 136.68 136.68 358.29 0 494.98s-358.29 136.68-494.98 0-136.68-358.29 0-494.98 358.29-136.68 494.98 0v0zm0 0" clip-path="url(#XMLID_6_)" stroke="#931300" stroke-linecap="round" stroke-miterlimit="1" stroke-width="10" fill="none"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Stylized CD</dc:title>
+        <dc:date>2009-04-08T07:33:17</dc:date>
+        <dc:description>Stylized CD icon by Jakob. From old OCAL site.</dc:description>
+        <dc:source>http://openclipart.org/detail/24270/stylized-cd-by-anonymous</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>album</rdf:li>
+            <rdf:li>cd rom</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>compact disc</rdf:li>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>data</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>music</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>sound</rdf:li>
+            <rdf:li>storage</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

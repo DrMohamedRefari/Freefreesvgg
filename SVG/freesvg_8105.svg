@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg4895" viewBox="0 0 128 128" version="1.0">
+  <defs id="defs3">
+    <linearGradient id="linearGradient10942">
+      <stop id="stop10944" offset="0"/>
+      <stop id="stop10946" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient12739" x1="98.596" xlink:href="#linearGradient10942" gradientUnits="userSpaceOnUse" y1="13.903" gradientTransform="translate(.094287 .084305)" x2="106.07" y2="21.585"/>
+    <linearGradient id="linearGradient12741" x1="98.596" xlink:href="#linearGradient10942" gradientUnits="userSpaceOnUse" x2="106.07" y1="13.903" y2="21.585"/>
+    <linearGradient id="linearGradient12743" x1="2483" xlink:href="#linearGradient10942" gradientUnits="userSpaceOnUse" y1="6145.3" gradientTransform="translate(-2.0371 -2.0371)" x2="2375.5" y2="6037.5"/>
+    <linearGradient id="linearGradient12745" x1="543.1" xlink:href="#linearGradient10942" gradientUnits="userSpaceOnUse" y1="286.56" gradientTransform="matrix(.0998 .0998 -.28 .28 76.803 -46.837)" x2="419.88" y2="286.56"/>
+    <linearGradient id="linearGradient12747" x1="512.7" gradientUnits="userSpaceOnUse" y1="254.36" gradientTransform="matrix(.0807 .0775 -.35 .36 75.103 -47.927)" x2="615.59" y2="254.83">
+      <stop id="stop6" stop-color="#fff" offset="0"/>
+      <stop id="stop8" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient12749" x1="23.602" gradientUnits="userSpaceOnUse" y1="77.803" gradientTransform="translate(-1.236 .27194)" x2="23.418" y2="88.182">
+      <stop id="stop6499" stop-color="#fff" offset="0"/>
+      <stop id="stop6501" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style id="style31" type="text/css">/* Specular Highlighting */
+		.low-specularity	{opacity:0.25;}
+		.specularity		{opacity:0.5;}
+		.high-specularity	{opacity:0.75;}
+		.full-specularity	{opacity:1;}
+	/* Shading */
+		.low-shade	{opacity:0.25;}
+		.shade		{opacity:0.5;}
+		.high-shade	{opacity:0.75;}
+		.full-shade	{opacity:1;}
+	/* Tango palette fill/stroke */
+		.black		{fill:#000;}
+		.aluminium1	{fill:#eeeeec;}
+		.aluminium2	{fill:#d3d7cf;}
+		.aluminium6	{fill:#2e3436;}
+		.chocolate3	{fill:#8f5902;}
+		.chocolate2	{fill:#c17d11;}
+		.aluminium4	{fill:#888a85;}
+	/* Shadows: Back-Shadows &amp; Base Shadows */
+		.base-shadow	{opacity:0.4;}
+		.outline-big	{stroke:black;stroke-width:8;opacity:0.25;stroke-linejoin:round;}
+		.outline-small	{stroke:black;stroke-width:4;opacity:0.5;stroke-linejoin:round;}
+		.stroke-highlight	{fill:none;stroke:white;stroke-opacity:0.2;stroke-width:4;stroke-linejoin:round;}</style>
+  <g id="g12725" transform="translate(7.6825 -5.0417)">
+    <path id="path11835" opacity=".25" stroke-linejoin="round" d="m101.23 29.195l-7.476-7.595c-0.662-0.616-0.698-1.645-0.081-2.306l12.347-5.555 3.61 3.533-6.1 11.842c-0.61 0.661-1.64 0.698-2.3 0.081z" stroke="#000" stroke-linecap="round" fill="url(#linearGradient12739)"/>
+    <path id="path10055" opacity=".25" stroke-width="0" fill="url(#linearGradient12741)" d="m101.39 29.45l-8.155-8.189c-0.661-0.616-0.697-1.645-0.081-2.306l12.516-5.555 4.12 3.787-6.1 12.182c-0.61 0.662-1.64 0.698-2.3 0.081z"/>
+    <path id="rect6505" opacity=".25" stroke-linejoin="round" d="m100.95 30.026l-8.035-8.129c-0.662-0.616-0.698-1.645-0.081-2.306l13.236-5.855 3.64 3.487-6.46 12.722c-0.61 0.661-1.64 0.698-2.3 0.081z" stroke="#000" stroke-linecap="round" stroke-width="2.1"/>
+    <path id="path9163" stroke-linejoin="round" d="m94.328 25.31l-38.975 38.264c-1.39-1.39-5.44-4.721-6.86-3.361l-41.03 39.38c-3.7401 3.587-0.8001 6.637 0.7799 8.247l7.3601 7.36c1.61 1.6 5.86 3.76 8.88 0.56l38.72-40.807c1.35-1.42 1.36-4.47 0-5.87 0 0-2.991-1.281-3.001-1.281l37.754-39.244c2.524-2.071-1.941-4.957-3.628-3.248z" stroke="#fff" stroke-width="8" fill="#fff"/>
+    <path id="use50" opacity=".25" stroke-linejoin="round" d="m94.328 25.31l-38.975 38.264c-1.39-1.39-5.44-4.721-6.86-3.361l-41.03 39.38c-3.7401 3.587-0.8001 6.637 0.7799 8.247l7.3601 7.36c1.61 1.6 5.86 3.76 8.88 0.56l38.72-40.807c1.35-1.42 1.36-4.47 0-5.87 0 0-2.991-1.281-3.001-1.281l37.754-39.244c2.524-2.071-1.941-4.957-3.628-3.248z" stroke="#000" stroke-width="8"/>
+    <path id="use52" opacity=".5" stroke-linejoin="round" d="m93.359 25.304l-37.766 37.31c-1.39-1.39-5.68-3.761-7.1-2.401l-41.03 39.38c-3.7401 3.587-0.8001 6.637 0.7799 8.247l7.3601 7.36c1.61 1.6 5.86 3.76 8.88 0.56l38.72-40.807c1.35-1.42 1.36-4.47 0-5.87 0 0-1.551-2.661-1.561-2.661l35.855-36.734c1.442-2.473 0.051-6.799-4.138-4.384z" stroke="#000" stroke-width="4"/>
+    <path id="path56" opacity=".5" class="specularity" fill="url(#linearGradient12743)" d="m86.893 39.723l-29.45 29.44 2.82 2.83 29.45-29.44-2.82-2.83z"/>
+    <path id="path66" d="m54.393 60.213c-1.39-1.39-4.48-1.36-5.9 0l-41.03 39.38c-3.7401 3.587-0.8201 6.637 0.7799 8.247l7.3601 7.36c1.61 1.6 5.86 3.76 8.88 0.56l38.72-40.807c1.35-1.42 1.36-4.47 0-5.87 0 0 0.01-0.02 0-0.02l-8.81-8.85z" fill="#a43434"/>
+    <path id="path68" opacity=".5" class="low-shade" fill="url(#linearGradient12745)" d="m8.2329 107.83l7.3601 7.37c1.61 1.6 5.73 3.89 8.75 0.71l38.87-40.967c1.35-1.43 1.39-4.5 0-5.88l-8.83-8.84-46.15 47.607z"/>
+    <path id="path70" opacity=".5" class="specularity" fill="url(#linearGradient12747)" d="m49.163 63.663l-38.88 38.037c-1.6201 1.56-1.0701 3.75 0.1 4.89l4.13 3.97 42.37-43.597-3.92-3.68c-0.84-0.8-2.8-0.57-3.8 0.38z"/>
+    <path id="use72" stroke-linejoin="round" d="m93.007 24.949l-38.014 36.584c-1.39-1.39-5.08-3.04-6.5-1.68l-41.03 39.74c-3.7401 3.587-0.8001 6.637 0.7799 8.247l7.3601 7.36c1.61 1.6 5.86 3.76 8.88 0.56l38.72-40.807c1.35-1.42 1.36-4.47 0-5.87 0 0-1.431-1.821-1.441-1.821l36.914-37.504c2.494-4.905-3.09-8.731-5.669-4.809z" stroke-opacity=".2" stroke="#fff" stroke-width="1.9" fill="none"/>
+    <rect id="rect3832" transform="rotate(-44.485)" ry="1.6319" height="4.2588" width="54.153" y="82.281" x="-2.7803" stroke-width="0" fill="url(#linearGradient12749)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>screwdriver</dc:title>
+        <dc:date>2006-09-04T17:19:01</dc:date>
+        <dc:description>Using the handle of the hammer by Andy, i made a screwdriver</dc:description>
+        <dc:source>http://openclipart.org/detail/90/screwdriver-by-ryanlerch</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>ryanlerch</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>contour</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>screwdriver</rdf:li>
+            <rdf:li>tool</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

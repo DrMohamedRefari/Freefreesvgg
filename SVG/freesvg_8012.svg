@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 612 792">
+  <defs>
+    <clipPath id="clip1">
+      <path d="m0 0h612v792h-612v-792z"/>
+    </clipPath>
+  </defs>
+  <g id="surface0">
+    <g stroke="#000" clip-path="url(#clip1)">
+      <path fill="none" d="m612 0h-612v792h612v-792z" transform="matrix(1,0,0,-1,0,792)"/>
+      <path fill="#fff" d="m0.00001875 0.0010062c0-3.7305-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0195-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.023 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 97.56)"/>
+      <path fill="#fff" d="m-0.0010188 0.0010062c0-3.7305-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0195-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.023 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 97.56)"/>
+      <path fill="#fff" d="m0.00001875 0.0014312c0-3.7304-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0196-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.023 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 178.92)"/>
+      <path fill="#fff" d="m-0.0010188 0.0014312c0-3.7304-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0196-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.023 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 178.92)"/>
+      <path fill="#fff" d="m0.00001875-0.00195c0-3.7266-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0235-6.75 6.75v54c0 3.731 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.019 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 260.28)"/>
+      <path fill="#fff" d="m-0.0010188-0.00195c0-3.7266-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0235-6.75 6.75v54c0 3.731 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.019 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 260.28)"/>
+      <path fill="#fff" d="m0.00001875-0.001425c0-3.7266-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.02 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 341.64)"/>
+      <path fill="#fff" d="m-0.0010188-0.001425c0-3.7266-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.02 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 341.64)"/>
+      <path fill="#fff" d="m0.00001875-0.001c0-3.7266-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.02 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 423)"/>
+      <path fill="#fff" d="m-0.0010188-0.001c0-3.7266-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.02 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 423)"/>
+      <path fill="#fff" d="m0.00001875 0.000025c0-3.7304-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0196-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.02 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 504.36)"/>
+      <path fill="#fff" d="m-0.0010188 0.000025c0-3.7304-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0196-6.75 6.75v54c0 3.73 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.02 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 504.36)"/>
+      <path fill="#fff" d="m0.00001875 0.00195c0-3.7304-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0195-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.023 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 585.72)"/>
+      <path fill="#fff" d="m-0.0010188 0.00195c0-3.7304-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0195-6.75 6.75v54c0 3.727 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.023 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 585.72)"/>
+      <path fill="#fff" d="m0.00001875-0.0019312c0-3.7266-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.731 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.019 6.75-6.75l0.00001875-54z" transform="matrix(1 0 0 -1 283.32 667.08)"/>
+      <path fill="#fff" d="m-0.0010188-0.0019312c0-3.7266-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54c0 3.731 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.019 6.749-6.75l-0.0000188-54z" transform="matrix(1 0 0 -1 576.18 667.08)"/>
+      <path fill="#fff" d="m0.00001875-0.00000625c0-3.7266-3.0234-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54.004c0 3.726 3.02 6.75 6.75 6.75h234c3.7266 0 6.75-3.024 6.75-6.75l0.00001875-54.004z" transform="matrix(1 0 0 -1 283.32 748.44)"/>
+      <path fill="#fff" d="m-0.0010188-0.00000625c0-3.7266-3.0196-6.75-6.75-6.75h-234c-3.73 0-6.75 3.0234-6.75 6.75v54.004c0 3.726 3.02 6.75 6.75 6.75h234c3.7294 0 6.749-3.024 6.749-6.75l-0.0000188-54.004z" transform="matrix(1 0 0 -1 576.18 748.44)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>WL-157 Filing Label Template</dc:title>
+        <dc:date>2013-10-24T00:36:14</dc:date>
+        <dc:description>The complete WL-157 Label Template, ready for download, use and printing. http://www.worldlabel.com/Pages/wl-ol157.htm </dc:description>
+        <dc:source>http://openclipart.org/detail/185424/wl-157-filing-label-template-by-worldlabel-185424</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>worldlabel</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>label</rdf:li>
+            <rdf:li>template</rdf:li>
+            <rdf:li>upload2openclipart</rdf:li>
+            <rdf:li>wl-157</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
