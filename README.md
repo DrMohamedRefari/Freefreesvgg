@@ -3794,6 +3794,106 @@
 | Vector chart with 3d rectangles in different colors. | freesvg_2298.svg |
 | This is a common graph depiction of profit for a company on its way up. | freesvg_2302.svg |
 | This is a common graph depiction of a profit chart and curve for a company on its way up. This shows a somewhat historical depiction of what ideal growth for a company would be. profit, chart, curve, income, bar chart, business income, growth, graph, grid, profit, business | freesvg_2303.svg |
+| Business form "While You Were Out" in vector format. | freesvg_2308.svg |
+| Vector graphics of a little cartoon guy carrying big bag of money with dollar sign - could easily be changed to have euro or other currency. | freesvg_2312.svg |
+| Vector cartoon illustration of man worried about a high bill. Black and white clip art of a man holding huge bill. | freesvg_2313.svg |
+| Euro money vector sign. Symbol for currency of European Monetary Union, euro. | freesvg_2318.svg |
+| Vector graphics of gold yellow coins in 10 and 50 value. | freesvg_2319.svg |
+| The Vector Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_2322.svg |
+| Vector image with a house icon on one side of scale and percentage symbol on the other side. | freesvg_2323.svg |
+| Vector icon of a percentage symbol with an arrow resembling a real estate. | freesvg_2324.svg |
+| Vector icon of a house and a dollar sign, symbol for mortgage transaction or real estate sale. | freesvg_2325.svg |
+| Home prices play a pivotal role in the real estate market, especially for first-time home buyers embarking on their property ownership journey. The dynamics of home pricing are influenced by various factors that prospective buyers should consider before making a purchase decision. &nbsp; &nbsp; | freesvg_2326.svg |
+| Vector icon of bull's head, symbolizing bullish sentiment on stock markets. | freesvg_2327.svg |
+| Vector icon for institution in blue gradient color. Symbol of Wall Street building. | freesvg_2328.svg |
+| White vector leather wallet with an Inkscape logo on grey background. | freesvg_2329.svg |
+| Vector graphics of a green piggy bank having a coin deposited. | freesvg_2330.svg |
+| Vector image of Christmas holly branch decoration with green leaves and berries. | freesvg_2333.svg |
+| Vector graphics of decorated Christmas tree. | freesvg_2334.svg |
+| Christmas is coming so I thought Id draw some vector clip art for Christmas cards. | freesvg_2335.svg |
+| Vector graphics of a Christmas gift in pink box, wrapped with a bow. | freesvg_2336.svg |
+| Vector graphics of Christmas pudding line art. | freesvg_2338.svg |
+| Vector illustration of a Santa Claus hat for Christmas perfect for putting on other drawings. | freesvg_2339.svg |
+| Vector graphics of a medieval scholar writing a manuscript at his desk with his quill pen in his hand. | freesvg_2341.svg |
+| Outline vector image of Christmas flower. Based on http://www.dafont.com/pf-xmas-flower1.font | freesvg_2342.svg |
+| Black and white graphics of a Christmas tree with presents underneath. | freesvg_2345.svg |
+| Vector graphics of a Christmas candle with holly sprig scanned from the book Scan this Book. | freesvg_2346.svg |
+| Vector graphics of a stylized drawing of Christmas ornaments from Scan This Book. | freesvg_2348.svg |
+| Vector graphics of Santa Claus cap. | freesvg_2349.svg |
+| Black and white vector graphics of Santa Claus with an empty sheet of paper to write down your wishes for Christmas. | freesvg_2350.svg |
+| Set of free vector snowflakes for your Christmas designs. Decorate posters and backgrounds with this pack of snowflakes. | freesvg_2351.svg |
+| Simple colored vector drawing of Santa's face from http://www.christmas-graphics.com/. | freesvg_2352.svg |
+| Vector graphics of a Santa Claus. Sourced from http://www.christmas-graphics.com/. | freesvg_2353.svg |
+| Christmas vector illustration of Santa Claus and reindeer hugging each other. | freesvg_2354.svg |
+| Vector graphics of a Christmas themed snowman from a U.S. patent drawing. | freesvg_2362.svg |
+| Vector illustration of two reindeer with bell covered harness from a U.S. patent drawing. | freesvg_2364.svg |
+| Vector illustration of a simple Christmas tree for your decorating designs. | freesvg_2369.svg |
+| Vector illustration of a simple Christmas tree from a U.S. patent drawing. | freesvg_2371.svg |
+| Green background with Christmas tree pattern created with tree icons. Seamless decoration pattern for your holiday designs. | freesvg_2378.svg |
+| A tango-styled vector Christmas Tree with a star, a shadow and on a transparent background. | freesvg_2380.svg |
+| Simple blue vector candle decorated with yellow stars. | freesvg_2381.svg |
+| Brightly colored cartoon-style Christmas vector tree with some gifts underneath. Decorated with glass baubles and candles. | freesvg_2382.svg |
+| Vector illustration of a snowman from a U.S. patent drawing. | freesvg_2383.svg |
+| A snow covered Christmas vector tree with red ornaments from a U.S. patent drawing. | freesvg_2385.svg |
+| Vector illustration of a dancing Santa from a U.S. patent drawing. | freesvg_2386.svg |
+| Vector graphics of Santa going down the chimney from a U.S .patent drawing. | freesvg_2387.svg |
+| Glossy red decorative ball for Christmas tree. Shiny decorative object for holiday decorations. | freesvg_2389.svg |
+| Simple vector Christmas ball. Decorative Xmas ball for decoration of trees for holiday season. | freesvg_2395.svg |
+| Decorated Christmas tree vector image. Green Xmas tree with ribbons and decorative balls. | freesvg_2396.svg |
+| Vector anime style Christmas Elf wearing a Santa hat. A girl wearing Santa hat. | freesvg_2397.svg |
+| Silhouette of a conifer. Vector graphic silhouette of a tree. | freesvg_2399.svg |
+| Vector graphics of a sweet red fruit with green leaves that resembles cherry. | freesvg_2400.svg |
+| Vector illustration of Christmas cake. Handbook of Practical Cooking by Matilda Lees Dods, 1886. | freesvg_2401.svg |
+| Flying Santa Claus and his reindeer over winter landscape in the night. A gift from Chrisdesign to the Library! | freesvg_2402.svg |
+| Black and white vector image of Santa Claus. Christmas Tales and Christmas Verse by Eugene Field, 1912. | freesvg_2403.svg |
+| Outline vector illustration of Christmas toys. A Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington. | freesvg_2404.svg |
+| Vector graphics of a Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington. | freesvg_2405.svg |
+| Vintage vector illustration of a Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington. | freesvg_2406.svg |
+| Vector illustration of boys looking at the Xmas tree. A Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington. | freesvg_2407.svg |
+| Christmas vector caricature, the Wit & Humor of a Nation in Picture, Song & Story, 1911. | freesvg_2410.svg |
+| Simple vector graphics of a Christmas tree with a star at the top in a small vase. | freesvg_2412.svg |
+| Simple vector illustration for a Christmas card with Xmas tree and decorations. | freesvg_2413.svg |
+| Christmas season is coming. Download this free Holly tree vector graphics for your holiday designs. | freesvg_2414.svg |
+| Black and white vector graphics of Christmas celebration. A Childs Book of Holiday Plays by Frances Gillespy Wickes, 1916 | freesvg_2415.svg |
+| Vector illustration of Santa Claus with bag full of presents. A Childs Book of Holiday Plays by Frances Gillespy Wickes, 1916. | freesvg_2417.svg |
+| Vector clip art of branch of Holly tree with green leafs and red berries. | freesvg_2419.svg |
+| Vector graphics of a bad guy for arcade games, inspired from the classic Pac-Man: Santa Claus. | freesvg_2420.svg |
+| Big green road vector sign with distances to nearby cities. | freesvg_2439.svg |
+| Glossy green vector button with cross inside. | freesvg_2440.svg |
+| Vector graphics of a blue ribbon. | freesvg_2442.svg |
+| A phone icon inside black circle. Pictogram of a phone box or place where you can use telephone. | freesvg_2443.svg |
+| Vector illustration of a model of an atom. Simple graphics of a chemical atom element. | freesvg_2446.svg |
+| This is image is traced from a public domain image found at http://www.wpclipart.com/signs_symbol/skull/index.html | freesvg_2449.svg |
+| Vector road sign for dangerous bend, bend to right. | freesvg_2452.svg |
+| Vector road sign for dangerous bend, bend to left. | freesvg_2453.svg |
+| Vector road sign double bend, first to the right. Traffic symbol for double bending road. | freesvg_2454.svg |
+| Vector traffic symbol for double bend, first to the left. | freesvg_2455.svg |
+| Vector road sign depicting a speed bump hazard. | freesvg_2456.svg |
+| Vector sign for road work ahead. Traffic symbol for road work. | freesvg_2457.svg |
+| Vector traffic symbol for slippery road. | freesvg_2458.svg |
+| Vector traffic symbol of falling rocks from the right hand side. Road warning sign for falling rocks. | freesvg_2459.svg |
+| Vector road sign for falling rocks from the left hand side of the road. | freesvg_2460.svg |
+| Vector warning sign that loose stones on the road may flick up and damage cars. | freesvg_2461.svg |
+| Vector illustration of a showroom of a scooter shop. Scooter palace shop selling motorcycles. | freesvg_2494.svg |
+| Very simple outline vector drawing of a Vespa style scooter. | freesvg_2496.svg |
+| Vector illustration of a large truck with storage for some type of liquid. | freesvg_2497.svg |
+| Vector graphics of an American Hot Rod vehicle. | freesvg_2499.svg |
+| Vector drawing of a bus. Graphic design of public transportation vehicle. | freesvg_2500.svg |
+| Vector image of German passenger airship LZ 129 Hindenburg which was destroyed in air crash in New Jersey in 1937. | freesvg_2502.svg |
+| Technical vector illustration of Boeing 777 airplane. | freesvg_2503.svg |
+| Penguin with a blue shirt vector illustration. | freesvg_2519.svg |
+| Vector graphics of an old English engraving of a bird. Black and white illustration of a bird. | freesvg_2520.svg |
+| A black and white vector drawing of a chicken. | freesvg_2521.svg |
+| Black and white vector drawing of a turkey. | freesvg_2522.svg |
+| Vector graphics of penguins on the ice, from a Nasa drawing. | freesvg_2523.svg |
+| An image by Tom Kelley from the US Fish and Wildlife service. http://www.fws.gov/pictures/lineart/tomkelley/blackcappedchickedee.html | freesvg_2524.svg |
+| Black and white line art drawing of a western grebe by Bob Hines for the US Fish and Wildlife Service. | freesvg_2527.svg |
+| A line art drawing of a Ruddy Turnstone by Bob Hines for the US Fish and Wildlife Service. | freesvg_2529.svg |
+| A line art drawing of a Greater Yellowleg by Bob Hines for the US Fish and Wildlife Service. | freesvg_2530.svg |
+| Vector line art graphics of an Anhinga by Bob Hines for the US Fish and Wildlife Service. Also called American darter or water turkey. | freesvg_2532.svg |
+| A line art drawing of an Arctic Tern by Bob Hines for the US Fish and Wildlife Service. | freesvg_2533.svg |
+| Vector graphic drawing of an Avocet by Bob Hines for the US Fish and Wildlife Service. | freesvg_2535.svg |
+| Vector line art drawing of an Avocet by Bob Hines for the US Fish and Wildlife Service. | freesvg_2536.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
