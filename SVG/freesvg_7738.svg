@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3255" viewBox="0 0 640 480" version="1.1">
+  <title id="title5040">Bay-and-gable</title>
+  <defs id="defs3257">
+    <filter id="filter4705">
+      <feGaussianBlur id="feGaussianBlur4707" stdDeviation="0.88978554"/>
+    </filter>
+    <filter id="filter4709">
+      <feGaussianBlur id="feGaussianBlur4711" stdDeviation="0.44612755"/>
+    </filter>
+    <linearGradient id="linearGradient4951" x1="63.332" gradientUnits="userSpaceOnUse" y1="9.8089" gradientTransform="translate(-1.9191 3.8383)" x2="59.494" y2="361.01">
+      <stop id="stop4771" stop-color="#87cdde" offset="0"/>
+      <stop id="stop4773" stop-color="#87cdde" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1">
+    <g id="g4953">
+      <rect id="rect4865" height="456.76" width="627.56" y="9.8089" x="1.9191" stroke-width="0" fill="#fff"/>
+      <rect id="rect4767" height="472.11" width="633.32" y="5.9707" x="1.9191" stroke-width="0" fill="url(#linearGradient4951)"/>
+      <path id="rect4546" stroke-width="0" fill="#c17d11" d="m200.01 68.01-57.184 98.027h-2.1572v273.96h110.85v-272.97h1.0546l-52.559-99.023z"/>
+      <path id="rect4583" d="m199.39 186.84c-36.621 0.0633-39.274 16.349-39.466 18.52h-0.39504v4.4794h-1.4971v78.701h1.4971v2.2497h74.399v-1.0446h1.1645v-78.681h-1.1645v-5.7047h-0.91491c-1.1104-3.7431-7.1921-18.566-33.623-18.52z" stroke="#81785a" stroke-linecap="round" stroke-width="2.9048" fill="#2e3436"/>
+      <path id="path4544" stroke="#000" stroke-width=".75379px" fill="#8f5902" d="m157.85 424.42 1.5612-103.56s24.601-2.5766 36.947-2.5136c12.878 0.0655 38.508 3.0162 38.508 3.0162l-1.0409 103.56-75.976-0.50269z"/>
+      <path id="path3746" stroke="#605656" stroke-width="3.6182" fill="#888a85" d="m134.46 181.66 64.527-112.85 61.925 116.14 5.7243-13.148-67.129-124.91-67.129 118.88 2.0814 15.887z"/>
+      <path id="path4520" d="m190.66 66.781-50.211-1.357 25.105-107.21 44.104-0.67852-27.141 44.104 2.7141 18.999 8.1422-8.1423-2.7141 54.282z" transform="matrix(.76693 0 0 .74088 -7.109 154.76)" filter="url(#filter4709)" stroke="#433939" fill="#555753"/>
+      <path id="path4522" stroke="#2e2727" stroke-width=".77339" fill="#555753" d="m252.41 205.74v-37.047l3.6421 3.7047 6.3325-4.6999-21.941-45.578 81.165-1.0585 34.339 84.678h-103.54z"/>
+      <path id="path4524" d="m149.51 383.57 40.013-0.56211 1.1442-313.52-38.559-0.67852-2.5977 314.76z" transform="matrix(.76693 0 0 .74088 -7.109 154.76)" filter="url(#filter4705)" stroke="#663b20" stroke-width="4.6" fill="#8f5902"/>
+      <rect id="rect4526" height="65.351" width="29.141" stroke="#998028" stroke-linecap="round" y="217.31" x="164.62" stroke-width="2.4121" fill="#888a85"/>
+      <rect id="rect4528" height="65.351" width="29.141" stroke="#998028" stroke-linecap="round" y="218.31" x="199.48" stroke-width="2.4121" fill="#babdb6"/>
+      <path id="path4532" stroke="#695858" stroke-width="2.6383" fill="#465e80" d="m166.18 213.79 60.884 0.50271s-2.9838-16.13-28.101-16.086c-32.58 0.0564-32.784 15.584-32.784 15.584z"/>
+      <rect id="rect4534" height="66.781" width="29.779" stroke="#998028" stroke-linecap="round" y="348.8" x="165.86" stroke-width="2.4649" fill="#555753"/>
+      <rect id="rect4536" height="66.781" width="29.779" stroke="#998028" stroke-linecap="round" y="349.81" x="199.68" stroke-width="2.4649" fill="#555753"/>
+      <rect id="rect4538" height="13.573" width="61.405" stroke="#695858" stroke-linecap="round" y="326.9" x="165.14" stroke-width="2.6383" fill="#000004"/>
+      <rect id="rect4540" height="10.054" width="34.345" stroke="#695858" stroke-linecap="round" y="156.48" x="181.79" stroke-width="2.6383" fill="#333"/>
+      <path id="path4542" stroke-width="0" fill="#4d4d4d" d="m210.93 154.97v-39.211s-0.86699-10.256-11.969-11.059c-10.01-0.72446-12.489 13.07-12.489 13.07l-0.52036 37.2h24.978z"/>
+      <rect id="rect4552" height="102.1" width="116.64" y="203.75" x="251.27" stroke-width="0" fill="#8f5902"/>
+      <rect id="rect4572" opacity=".88942" height="131.12" width="118.45" y="307.12" x="252.06" stroke-width="0" fill="#555753"/>
+      <path id="path4574" stroke-width="0" fill="#babdb6" d="m206.88 146.82v-26.504s-0.58603-6.9324-8.0902-7.4755c-6.7661-0.4897-8.442 8.8347-8.442 8.8347l-0.35179 25.145h16.884z"/>
+      <path id="path4609" d="m456.11 65.167-57.184 98.027h-2.157v273.96h110.85v-272.97h1.0546l-52.559-99.023z" stroke="#1e3670" stroke-linecap="round" stroke-width="5.1258" fill="#3465a4"/>
+      <path id="path4611" d="m455.49 183.99c-36.621 0.0633-39.274 16.349-39.466 18.52h-0.39503v4.4794h-1.4971v78.701h1.4971v2.2497h74.399v-1.0444h1.1646v-78.681h-1.1646v-5.7047h-0.91491c-1.1104-3.7431-7.1921-18.566-33.623-18.52z" stroke="#81785a" stroke-linecap="round" stroke-width="2.9048" fill="#2e3436"/>
+      <path id="path4613" stroke="#000" stroke-width=".75379px" fill="#2e3436" d="m413.95 421.58 1.5611-103.56s24.601-2.5766 36.947-2.5134c12.878 0.0657 38.508 3.0162 38.508 3.0162l-1.0407 103.56-75.976-0.50269z"/>
+      <path id="path4615" stroke="#4c4242" stroke-width="2.4121" fill="#888a85" d="m390.56 178.82 64.527-112.85 61.925 116.14 5.7243-13.148-67.129-124.91-67.129 118.88 2.0814 15.887z"/>
+      <path id="path4617" stroke-width="0" fill="#2e3436" d="m395.22 201.39-38.508-1.0054 19.254-79.427 35.297 0.91913-20.815 44.05 0.6098 1.279 6.2445-6.0324-2.0814 40.216z"/>
+      <path id="path4619" stroke="#866a3b" stroke-width=".75379" fill="#2e3436" d="m368.07 437.52 26.272 1.0004 0.87763-235.11-29.572-0.50883 2.4232 234.62z"/>
+      <rect id="rect4621" height="65.351" width="29.141" stroke="#bfb592" stroke-linecap="round" y="214.47" x="420.72" stroke-width="2.4121" fill="#888a85"/>
+      <rect id="rect4623" height="65.351" width="29.141" stroke="#bfb592" stroke-linecap="round" y="215.47" x="455.59" stroke-width="2.4121" fill="#d3d7cf"/>
+      <path id="path4625" stroke="#695858" stroke-width="2.6383" fill="#465e80" d="m422.28 210.95 60.884 0.50271s-2.9838-16.13-28.101-16.086c-32.58 0.0564-32.784 15.584-32.784 15.584z"/>
+      <rect id="rect4627" height="66.781" width="29.779" stroke="#aea78a" stroke-linecap="round" y="345.96" x="421.96" stroke-width="2.4649" fill="#555753"/>
+      <rect id="rect4629" height="66.781" width="29.779" stroke="#aea78a" stroke-linecap="round" y="346.97" x="455.79" stroke-width="2.4649" fill="#555753"/>
+      <rect id="rect4631" height="13.573" width="61.405" stroke="#695858" stroke-linecap="round" y="324.05" x="421.24" stroke-width="2.6383" fill="#000004"/>
+      <rect id="rect4633" height="10.054" width="34.345" stroke="#695858" stroke-linecap="round" y="153.64" x="437.89" stroke-width="2.6383" fill="#333"/>
+      <path id="path4635" stroke-width="0" fill="#4d4d4d" d="m467.03 152.13v-39.211s-0.86698-10.256-11.969-11.059c-10.01-0.72446-12.489 13.07-12.489 13.07l-0.52037 37.2h24.978z"/>
+      <path id="path4637" stroke-width="0" fill="#babdb6" d="m462.99 143.98v-26.504s-0.58603-6.9324-8.0902-7.4755c-6.7661-0.48968-8.4419 8.8347-8.4419 8.8347l-0.3518 25.145h16.884z"/>
+      <rect id="rect4657" height="128" width="68.586" y="308.29" x="277.25" stroke-width="0" fill="#2e3436"/>
+      <rect id="rect4659" height="48.633" width="23.824" stroke="#998028" stroke-linecap="round" y="331.41" x="285.28" stroke-width="1.8814" fill="#2e3436"/>
+      <rect id="rect4661" height="48.633" width="23.824" stroke="#998028" stroke-linecap="round" y="332.16" x="313.79" stroke-width="1.8814" fill="#2e3436"/>
+      <path id="path4663" stroke="#695858" stroke-width="2.0578" fill="#c17d11" d="m286.56 328.79 49.774 0.37413s-2.4392-12.003-22.973-11.971c-26.634 0.0421-26.801 11.597-26.801 11.597z"/>
+      <rect id="rect4665" height="48.633" width="23.824" stroke="#998028" stroke-linecap="round" y="384.34" x="285.28" stroke-width="1.8814" fill="#c17d11"/>
+      <rect id="rect4667" height="48.633" width="23.824" stroke="#998028" stroke-linecap="round" y="385.09" x="313.79" stroke-width="1.8814" fill="#c17d11"/>
+      <rect id="rect4669" height="14.218" width="86.84" y="284.31" x="150.38" stroke-width="0" fill="#555753"/>
+      <rect id="rect4671" height="14.218" width="94.199" y="284.31" x="405.01" stroke-width="0" fill="#555753"/>
+      <rect id="rect4673" height="15.64" width="136.88" y="292.84" x="241.64" stroke-width="0" fill="#888a85"/>
+      <rect id="rect4675" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="223.74" x="261.74" stroke-width="2.0481" fill="#babdb6"/>
+      <rect id="rect4677" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="224.59" x="291.34" stroke-width="2.0481" fill="#888a85"/>
+      <rect id="rect4679" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="223.17" x="323.72" stroke-width="2.0481" fill="#babdb6"/>
+      <rect id="rect4681" height="2.8437" width="113.33" stroke="#4b452d" stroke-linecap="round" y="253.03" x="248.99" stroke-width="2.0481" fill="#c17d11"/>
+      <rect id="rect4683" height="8.5311" width="113.33" stroke="#4b452d" stroke-linecap="round" y="288.57" x="253.41" stroke-width="2.0481" fill="#c17d11"/>
+      <path id="path4685" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m250.35 255.76v23.853"/>
+      <path id="path4687" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m261.66 256.3v23.852"/>
+      <path id="path4689" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m269.54 255.76v23.853"/>
+      <path id="path4691" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m280.85 256.3v23.852"/>
+      <path id="path4693" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m288.73 255.76v23.853"/>
+      <path id="path4695" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m300.05 256.3v23.852"/>
+      <path id="path4697" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m307.93 255.76v23.853"/>
+      <path id="path4699" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m319.24 256.3v23.852"/>
+      <path id="path4701" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m327.12 255.76v23.853"/>
+      <path id="path4703" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m338.43 256.3v23.852"/>
+      <path id="path4713" stroke="#2e2727" stroke-width=".77339" fill="#2e3436" d="m512.41 205.74v-37.047l3.6421 3.7047 6.3325-4.6999-21.941-45.578 81.165-1.0585 34.339 84.678h-103.54z"/>
+      <rect id="rect4715" height="102.1" width="116.64" y="203.75" x="511.27" stroke-width="0" fill="#555753"/>
+      <rect id="rect4717" opacity=".88942" height="131.12" width="118.45" y="307.12" x="512.06" stroke-width="0" fill="#204a87"/>
+      <rect id="rect4723" height="128" width="68.586" y="308.29" x="537.25" stroke-width="0" fill="#2e3436"/>
+      <rect id="rect4725" height="48.633" width="23.824" stroke="#262010" stroke-linecap="round" y="331.41" x="545.28" stroke-width="1.8814" fill="#888a85"/>
+      <rect id="rect4727" height="48.633" width="23.824" stroke="#262010" stroke-linecap="round" y="332.16" x="573.79" stroke-width="1.8814" fill="#888a85"/>
+      <path id="path4729" stroke="#262010" stroke-width="2.0578" fill="#555753" d="m546.56 328.79 49.774 0.37413s-2.4392-12.003-22.973-11.971c-26.634 0.0421-26.801 11.597-26.801 11.597z"/>
+      <rect id="rect4731" height="48.633" width="23.824" stroke="#262010" stroke-linecap="round" y="384.34" x="545.28" stroke-width="1.8814" fill="#babdb6"/>
+      <rect id="rect4733" height="48.633" width="23.824" stroke="#262010" stroke-linecap="round" y="385.09" x="573.79" stroke-width="1.8814" fill="#babdb6"/>
+      <rect id="rect4735" height="15.64" width="136.88" y="292.84" x="501.64" stroke-width="0" fill="#888a85"/>
+      <rect id="rect4737" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="223.74" x="521.74" stroke-width="2.0481" fill="#babdb6"/>
+      <rect id="rect4739" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="224.59" x="551.34" stroke-width="2.0481" fill="#888a85"/>
+      <rect id="rect4741" height="55.488" width="24.743" stroke="#4b452d" stroke-linecap="round" y="223.17" x="583.72" stroke-width="2.0481" fill="#babdb6"/>
+      <rect id="rect4743" height="2.8437" width="113.33" stroke="#4b452d" stroke-linecap="round" y="253.03" x="508.99" stroke-width="2.0481" fill="#f2f2f2"/>
+      <rect id="rect4745" height="8.5311" width="113.33" stroke="#4b452d" stroke-linecap="round" y="288.57" x="513.41" stroke-width="2.0481" fill="#999"/>
+      <path id="path4747" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m510.35 255.76v23.853"/>
+      <path id="path4749" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m521.66 256.3v23.852"/>
+      <path id="path4751" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m529.54 255.76v23.853"/>
+      <path id="path4753" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m540.85 256.3v23.852"/>
+      <path id="path4755" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m548.73 255.76v23.853"/>
+      <path id="path4757" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m560.05 256.3v23.852"/>
+      <path id="path4759" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m567.93 255.76v23.853"/>
+      <path id="path4761" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m579.24 256.3v23.852"/>
+      <path id="path4763" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m587.12 255.76v23.853"/>
+      <path id="path4765" stroke="#625f5f" stroke-width=".52679px" fill="none" d="m598.43 256.3v23.852"/>
+      <rect id="rect4777" height="25.16" width="622.01" stroke="#bfb592" stroke-linecap="round" y="438.08" x="9.4904" stroke-width=".78932" fill="#4e9a06"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>NetAlloy-Bay-and-Gable</dc:title>
+        <dc:date>2010-04-07T19:15:24</dc:date>
+        <dc:description>Real Estate Clipart by NetAlloy</dc:description>
+        <dc:source>http://openclipart.org/detail/38875/netalloy-bay-and-gable-by-netalloy</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>netalloy</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Toronto</rdf:li>
+            <rdf:li>architecture</rdf:li>
+            <rdf:li>bay and gable</rdf:li>
+            <rdf:li>building</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>construction</rdf:li>
+            <rdf:li>home</rdf:li>
+            <rdf:li>real estate</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

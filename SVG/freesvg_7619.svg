@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg6783" viewBox="0 0 656.06 277.28" version="1.1">
+  <defs id="defs6785">
+    <linearGradient id="linearGradient6749" y2="950.61" gradientUnits="userSpaceOnUse" x2="601.32" y1="905.38" x1="601.32">
+      <stop id="stop4399" offset="0"/>
+      <stop id="stop4401" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4346" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4348" stdDeviation="5.0573507"/>
+    </filter>
+    <linearGradient id="linearGradient6751" y2="890.74" gradientUnits="userSpaceOnUse" x2="636.4" y1="765.48" x1="634.38">
+      <stop id="stop4338-8" stop-color="#faf87d" offset="0"/>
+      <stop id="stop4340-2" stop-color="#faf87d" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6753" y2="889.5" gradientUnits="userSpaceOnUse" x2="601.43" y1="706.65" x1="597.14">
+      <stop id="stop4412" stop-color="#fff" offset="0"/>
+      <stop id="stop4414" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient6755" gradientUnits="userSpaceOnUse" cy="822.49" cx="600" gradientTransform="matrix(1.2574 -.010098 .0085434 1.0624 -161.47 -46.859)" r="236.38">
+      <stop id="stop4438" stop-color="#808000" stop-opacity="0" offset="0"/>
+      <stop id="stop4444" stop-color="#808000" stop-opacity="0" offset=".23187"/>
+      <stop id="stop4440" stop-color="#808000" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(1.0041 -71.896)">
+    <g id="g6740" transform="matrix(1.322 0 0 1.322 -486.77 -890.19)">
+      <g id="g6732">
+        <g id="g4462">
+          <path id="rect4344" opacity=".63717" d="m424.5 740.95 392.24-20.274c12.376-0.63968 30.576 7.155 28.09 19.245-14.064 68.375 5.243 110.05 5.7259 162.8 0.11342 12.389-10.172 24.566-22.364 22.364-117.26-21.181-246.71-32.202-428.02 0-12.199 2.1665-24.488-10.192-22.364-22.364l24.335-139.4c2.1247-12.171 9.9882-21.724 22.364-22.364z" transform="matrix(.99797 0 0 .916 2.7635 78.747)" filter="url(#filter4346)" fill="url(#linearGradient6749)"/>
+          <rect id="rect4332" ry="20.245" height="173.75" width="472.75" y="733.15" x="377.8" fill="#a80"/>
+          <rect id="rect4334" ry="20.245" height="173.75" width="472.75" y="733.15" x="377.8" fill="url(#linearGradient6751)"/>
+          <path id="rect4405" fill="url(#linearGradient6753)" d="m827.38 738.59c-144.37 0.92356-288.79-0.35238-433.12 0.6875-9.8251 2.6433-12.48 14.39-10.688 23.156v42.156c38.827 17.922 83.117 13.414 124.05 6.628 62.44-10.939 123.54-35.99 187.98-31.108 47.753 2.8331 94.691 13.296 141.66 21.448 2.2869 0.42862 5.4282 2.2382 7.4688 1.25-0.74174-18.832 2.1616-38.187-1.6875-56.656-3.1272-5.3605-9.6955-7.8785-15.656-7.5625z"/>
+          <path id="rect4434" fill="url(#radialGradient6755)" d="m801.12 738.75c-135.62 0.63472-271.29-0.48107-406.88 0.5625-9.7023 2.491-12.6 14.397-10.68 23.094 0.55138 43.23-1.151 86.706 0.92984 129.78 3.9659 9.5018 15.78 10.227 24.562 8.9664 141.81-0.2745 283.64 0.56586 425.44-0.46641 9.8651-3.0253 12.079-15.189 10.305-24.062-0.47206-42.804 1.0127-85.681-0.80475-128.44-3.5242-9.066-14.292-10.613-22.781-9.5302-6.6979 0.0309-13.396 0.0618-20.094 0.0927z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Gold Button 002</dc:title>
+        <dc:date>2010-10-10T23:55:42</dc:date>
+        <dc:description>Golden Buttons and Banners.</dc:description>
+        <dc:source>http://openclipart.org/detail/89491/gold-button-002-by-inky2010</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>inky2010</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>3D</rdf:li>
+            <rdf:li>banner</rdf:li>
+            <rdf:li>bend</rdf:li>
+            <rdf:li>button</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>gold</rdf:li>
+            <rdf:li>golden</rdf:li>
+            <rdf:li>header</rdf:li>
+            <rdf:li>heading</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>inkscape</rdf:li>
+            <rdf:li>inky2010</rdf:li>
+            <rdf:li>internet</rdf:li>
+            <rdf:li>shadow</rdf:li>
+            <rdf:li>vector</rdf:li>
+            <rdf:li>web</rdf:li>
+            <rdf:li>web page</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
