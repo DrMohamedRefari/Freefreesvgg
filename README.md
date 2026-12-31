@@ -15623,6 +15623,7 @@
 | Vector clip art of Parma ham,a dry-cured ham. Drawing of uncooked ham. | freesvg_6531.svg |
 | Vector illustration of white bacon. Image of three peaces of meat. | freesvg_6532.svg |
 | Vector image of meat in a roll. Illustration of beef or pork product. | freesvg_6533.svg |
+| Vector illustration of sliced meat. Clip art of raw leg steak. . | freesvg_6534.svg |
 | Vector clip art of BBQ ribs with fatty end. Image of sliced meat. | freesvg_6535.svg |
 | Vector illustration of sliced meat. Drawing of raw steak. | freesvg_6536.svg |
 | Raw T-bone steak vector drawing. Illustration of peace of meat. | freesvg_6537.svg |
@@ -15641,9 +15642,108 @@
 | Vector clip art of different messages in sign languages. Illustration of Y letter in sign language. | freesvg_6550.svg |
 | Vector image of different messages in sign languages. Illustration of a clenched fist. | freesvg_6551.svg |
 | Vector illustration of different messages in sign languages. Drawing of finger pointing. | freesvg_6552.svg |
+| Nazism forbidden vector sign. Icon of crossed-out swastika. | freesvg_6553.svg |
 | Vector graphics of a road sign warning. Color image of international road sign in transport. | freesvg_6554.svg |
+| Vector graphics of a road sign warning. Color clip art of international road sign in transport. | freesvg_6555.svg |
+| Vector graphics of a traffic sign warning. Color graphics of international road sign in transport. | freesvg_6556.svg |
+| No entry for vehicles, including pedal cycles vector road sign. Color illustration of international road sign in transport. | freesvg_6557.svg |
+| Vector sign of generic danger ahead. Color drawing of international road sign in transport | freesvg_6558.svg |
 | No snowmobiles vector road sign. Color graphics of international road sign in transport. | freesvg_6559.svg |
 | No motorcycles vector road sign. Color graphics of international road sign in transport. | freesvg_6560.svg |
+| No horse riding vector road symbol. Color drawing of international road sign in transport. | freesvg_6561.svg |
+| No horse-drawn vehicles vector traffic sign. Color clip art of international road sign. | freesvg_6562.svg |
+| Vector illustration of no pedestrians road sign. Color graphics of international road sign in transport. | freesvg_6563.svg |
+| No entry for vehicular traffic vector clip art. Color graphics of international road sign in transport. | freesvg_6564.svg |
+| Pedal cycle route crossing or joining road ahead vector road symbol. | freesvg_6565.svg |
+| Vector image of traffic sign. Color graphics of international road sign in transport warning for horse riders on the road. | freesvg_6566.svg |
+| Color graphics of international road sign in transport. | freesvg_6567.svg |
+| Vector clip art of two-way traffic sign. Color graphics of international road sign in transport. | freesvg_6568.svg |
+| Low-flying aircraft or sudden aircraft noise vector road sign. Color graphics of international road sign in transport. | freesvg_6569.svg |
+| Vector image of traffic sign. Color graphics of international road sign in transport. | freesvg_6570.svg |
+| Vector clip art of cartoon color house. Simple vector drawing of a house with thick black contour. | freesvg_6571.svg |
+| Vector image of villa. Gray graphics of mansion on white background. | freesvg_6572.svg |
+| Vector drawing of bricks for construction. | freesvg_6573.svg |
+| Bank building with euro sign vector clip art. Image of financial institution. | freesvg_6576.svg |
+| Vector illustration of of an educational institution. Black and white drawing of college building. | freesvg_6577.svg |
+| Vector illustration of a construction armature profile. Color drawing of a metal framework. | freesvg_6578.svg |
+| Vector image of a mansion. Brown and blue vector graphics of home. | freesvg_6579.svg |
+| High rise building vector illustration. Drawing of block of flats in color. | freesvg_6580.svg |
+| Vector graphics of industrial building with chimneys. | freesvg_6581.svg |
+| High rise building vector illustration. Drawing of block of flats in color. | freesvg_6582.svg |
+| Apartment block vector graphics. Color drawing of communal living dwelling. | freesvg_6583.svg |
+| Drawing of a block of apartments. Graphics of two buildings. | freesvg_6584.svg |
+| Vector image of a brick. White drawing of cinder block. | freesvg_6585.svg |
+| Colorful vector image of house. Vector drawing of simple building. | freesvg_6586.svg |
+| A house with red roof vector image. | freesvg_6587.svg |
+| Vector drawing of a black and white house. | freesvg_6588.svg |
+| Vector illustration of house with gutter and red roof. | freesvg_6589.svg |
+| Vector graphics of grayscale skyscrapers. Drawing a block of apartments. | freesvg_6590.svg |
+| Vector illustration of block of buildings with park. Color drawing of communal living environment. | freesvg_6591.svg |
+| White vector illustration of cinder block. | freesvg_6592.svg |
+| Vector illustration of red country house. Clip art of red barn. | freesvg_6594.svg |
+| Vector image of "Zenith National Bank". Illustration of financial institution. | freesvg_6595.svg |
+| Vector clip art of newspaper shop viewed from above. Bird's eye view of newspaper stand. | freesvg_6596.svg |
+| Vector image of French old-fashioned style carousel. Grayscale illustration of carousel with the crown top. | freesvg_6597.svg |
+| Black and white vector image of house icon. Illustration of simple building. | freesvg_6598.svg |
+| Vector image silhouette drawing of Berlin skyline. Black and white illustration of panorama of town in Germany. | freesvg_6599.svg |
+| Vector illustration of yellow protective hat. Color drawing of a helmet used in building construction. | freesvg_6600.svg |
+| Color vector clip art of an organic supermarket carrier bag. Biodegradable shopping bag vector image. | freesvg_6601.svg |
+| Biodegradable shopping bag vector graphics. Color illustration of an organic supermarket carrier bag. | freesvg_6602.svg |
+| Vector illustration of an e-shop icon. Color drawing of a blue eShop webdesign symbol. | freesvg_6603.svg |
+| Vector illustration of an e-shop icon. Color drawing of a green eShop webdesign symbol. | freesvg_6604.svg |
+| Vector illustration of a formal navy dress with slit. Color drawing of a ladies cocktail party outfit. | freesvg_6605.svg |
+| A black and white vector image of a man in a coffee shop. Black and white drawing of a guy talking at a bar. | freesvg_6606.svg |
+| Colorful kite vector image. Rainbow color kites illustration. Color drawing of a children's entertainment toys. | freesvg_6607.svg |
+| Vector graphics of a kites. Color clip art of a toy aircrafts. | freesvg_6608.svg |
+| Vector illustration of a plastic shopping basket with handle. Green color drawing of a supermarket cart. | freesvg_6609.svg |
+| Vector illustration of aesculab pharmacy symbol. Grayscale drawing of a symbol for a chemists shop. | freesvg_6610.svg |
+| Vector drawing of a shop storefront. Color graphics of a store with one window and door. | freesvg_6611.svg |
+| Vector illustration of a 4-foot fluorescent light with suspended ceiling grids around it. Grayscale drawing of a cceiling lighting, | freesvg_6612.svg |
+| Vector clip art of hotel icons. Black and white gift shop icon image. | freesvg_6613.svg |
+| Vector drawing of man in front of traveling cheese tent. Black and white clip art of man selling cheese | freesvg_6614.svg |
+| Vector graphics of cheese store. Black and white clip art of man looking a shop window. | freesvg_6615.svg |
+| Vector illustration of an international airport symbol for shops. Black and white AIGA sign for shopping area at airport. | freesvg_6616.svg |
+| Vector illustration of an international airport symbols for a gift shop. Black and white AIGA icon for shopping area. Source: http://www.aiga.org/content.cfm/symbol-signs Converted to SVG by Jean-Victor Balin. | freesvg_6617.svg |
+| An orange paper shopping bag vector drawing. Color carrier bag drawing. | freesvg_6621.svg |
+| Vector illustration of a supermarket trolley. Color image of a simple shop icon in web design. | freesvg_6627.svg |
+| Vector graphics of selection of delivery icons. Order delivery icons color clip art. | freesvg_6628.svg |
+| Vector illustration of 17 store fronts. Color drawing of a selection of storefronts. | freesvg_6629.svg |
+| Vector drawing of pen and receipt from store. Color graphics of a blank receipt and a pencil. | freesvg_6630.svg |
+| Vector illustration of a WWF panda with question marks above him. Black and white drawing of the World Wildlife Fund logo with questionmarks. | freesvg_6633.svg |
+| Vector illustration showing a diagram of different aspects of a durable development. Color drawing of sustainable development chart. | freesvg_6638.svg |
+| Vector illustration of a battery recycling sign. Blue color sign for a recyclable car battery. | freesvg_6639.svg |
+| Vector illustration of a cross section of a water tower. Color drawing of a water tank structure. | freesvg_6647.svg |
+| Color drawing of a chemical process in nature. | freesvg_6653.svg |
+| Vector image of a girl separating waste into three boxes - one for biodegradable waste, one for plastic and PVC and third for glass. Color drawing of rubbish being grouped for recycling. | freesvg_6654.svg |
+| People hugging the planet vector clip art. Embrace the world color image. Color illustration of an ecological symbol. | freesvg_6655.svg |
+| Vector illustration of a small solar panel used on parking meters and traffic counters. Color drawing of a blue solar collector. | freesvg_6657.svg |
+| Vector drawing for the recycling signs. Green drawing of ecologically friendly icons. | freesvg_6658.svg |
+| Vector illustration of a tramway. Orange color image of a public transport vehicle. | freesvg_6659.svg |
+| Vector image of an eco cloud icon. Green ecological environment sign. | freesvg_6660.svg |
+| Vector illustration of a sign for vegetarian food. Green color drawing of a square symbol for natural product. | freesvg_6662.svg |
+| Vector image of a sign for ecological plants. Green color drawing of a square sign for vegetarian food. | freesvg_6663.svg |
+| Vector image of a green Earth. Color drawing of the world surrounded by greenery. | freesvg_6664.svg |
+| Vector illustration of recyclable Earth . Green color drawing of our planet. | freesvg_6665.svg |
+| Vector illustration of the Earth surrounded with greenery. Color drawing of our planet in green. | freesvg_6666.svg |
+| Vector illustration of a house icon. Color drawing of a simple green home. | freesvg_6667.svg |
+| Vector image of a water beaker with toxic water inside. Color drawing of a glass water jug with poisoned water. | freesvg_6668.svg |
+| Water waste vector sign. Blue color drawing of a warning for water waste disposal. | freesvg_6671.svg |
+| Vector illustration of a poster for green power movement against pollution. Color image of a fist above factories polluting air. | freesvg_6672.svg |
+| Vector image of factory chimneys polluting air. Black and white drawing of industrial air pollution. | freesvg_6673.svg |
+| Vector image of a raised fist for the green power movement. Green color drawing of clenched fist ecological revolution. | freesvg_6674.svg |
+| Vector image of fracking. Color drawing showing extraction of shale gas from under the ground. | freesvg_6675.svg |
+| Vector image of a "No Fracking" sign. Color drawing of a poster banning hydraulic fracturing. | freesvg_6676.svg |
+| Shale gas under residential area vector sign. Color drawing of a warning sign for underground natural gas. | freesvg_6677.svg |
+| Vector illustration of a sign for shale gas exploitation. Color drawing of a roadsign marking underground exploitation of natural gas. | freesvg_6678.svg |
+| Vector image of a sign symbolizing no shale gas exploitation. Color graphics of a prohibition sign of underground gas exploitation. | freesvg_6679.svg |
+| Vector illustration of a sign for "No shale gas" with red flame. Color drawing of a poster banning underground gas exploitation. | freesvg_6680.svg |
+| Vector illustration of a sign for shale gas exploitation. Black and white drawing of a poster for underground gas extraction. | freesvg_6681.svg |
+| Vector illustration symbolizing water pollution by discharge of wastewater into a sea or river. Color drawing of environment pollution. | freesvg_6683.svg |
+| Vector illustration of a sticker for Eco-friendly products. Color green label drawing for recyclable products. | freesvg_6686.svg |
+| Vector graphics of a Chinese zodiac sign for a snake. Color clip art of an astrological symbol in China. | freesvg_6689.svg |
+| Vector illustration of special type of knot. Black and white drawing of Celtic knot. | freesvg_6692.svg |
+| Vector illustration of smart people drunk at a party. Black and white drawing of a man and two women having a drink with a snake above them. | freesvg_6695.svg |
+| Vector illustration of an ouroboros symbol. Black and white image of a snake eating its own tail. | freesvg_6696.svg |
 | Vector image of red train. | freesvg_68873.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |

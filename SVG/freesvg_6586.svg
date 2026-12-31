@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 398.6 292.4" version="1.0">
+  <g id="layer1" transform="translate(-19.309 -419.29)">
+    <path id="path2417" d="m176.54 559.97l-5.51 151.72-151.72-5.52 5.516-151.71 151.71 5.51z" fill="#ff0" transform="matrix(2.5351 0 0 1 -29.642 0)"/>
+    <path id="path2421" fill="#ff2a2a" d="m406.88 557.21l-372.4-2.82 86.89-105.57 219.3-0.57 66.21 108.96z"/>
+    <rect id="rect2426" height="2.7585" width="1.3792" y="670.31" x="264.81" fill="#520"/>
+    <rect id="rect2430" height="147.58" width="85.513" y="559.97" x="222.06" fill="#520"/>
+    <path id="path2436" fill="#ff0" d="m300.67 639.97a11.724 9.6547 0 1 1 -23.44 0 11.724 9.6547 0 1 1 23.44 0z"/>
+    <path id="path2444" d="m147.58 663.42l-48.275-1.38 1.375-48.28 48.28 1.38-1.38 48.28z" fill="#0ff" transform="translate(0 -1.3792)"/>
+    <path id="path2446" stroke="#fff" stroke-width="2" fill="none" d="m124.13 613.76l-4.14 49.66"/>
+    <path id="path3218" stroke-linejoin="round" d="m96.547 638.59c48.273 1.38 49.653-1.38 49.653-1.38l-1.38 2.76" stroke="#fff" stroke-width="2" fill="none"/>
+    <rect id="rect3240" height="78.617" width="26.325" y="427.57" x="352.94" fill="#ff2a2a"/>
+    <rect id="rect3242" height="17.93" width="56.549" y="419.29" x="339.29" fill="#ff2a2a"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>house</dc:title>
+        <dc:date>2010-03-18T11:44:47</dc:date>
+        <dc:description>building, clip art, clipart, cottage, home, house, </dc:description>
+        <dc:source>http://openclipart.org/detail/32053/house-by-mich3</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>mich3</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>building</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cottage</rdf:li>
+            <rdf:li>home</rdf:li>
+            <rdf:li>house</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
