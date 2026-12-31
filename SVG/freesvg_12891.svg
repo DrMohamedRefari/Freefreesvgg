@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg1"
+    sodipodi:docname="otto_party.svg"
+    sodipodi:version="0.32"
+    height="297mm"
+    width="210mm"
+    inkscape:version="0.39cvs"
+    sodipodi:docbase="F:\JZA"
+  >
+  <author
+      id="author987"
+      date="28-08-2004"
+      nick="JZA"
+      name="Alexandro Colorado"
+  />
+  <defs
+      id="defs3"
+    >
+    <linearGradient
+        id="linearGradient1016"
+      >
+      <stop
+          id="stop1017"
+          style="stop-color:#ffffff"
+          offset="0"
+      />
+      <stop
+          id="stop1018"
+          style="stop-color:#c3c3c3"
+          offset=".5"
+      />
+      <stop
+          id="stop1019"
+          style="stop-color:#ffffff"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient981"
+      >
+      <stop
+          id="stop982"
+          style="stop-color:#b40000"
+          offset="0"
+      />
+      <stop
+          id="stop986"
+          style="stop-color:#ffa7a7"
+          offset=".5"
+      />
+      <stop
+          id="stop983"
+          style="stop-color:#ff2c2c"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient984"
+        y2=".60938"
+        xlink:href="#linearGradient981"
+        x2=".82635"
+        y1=".21094"
+        x1=".21557"
+    />
+    <radialGradient
+        id="radialGradient985"
+        xlink:href="#linearGradient1016"
+    />
+    <linearGradient
+        id="linearGradient1013"
+        y2="-1.9922"
+        xlink:href="#linearGradient981"
+        x2="-.56284"
+        y1=".82031"
+        x1=".84699"
+    />
+    <linearGradient
+        id="linearGradient1015"
+        y2="1.0547"
+        xlink:href="#linearGradient1016"
+        x2="1.0481"
+        y1=".14062"
+        x1=".13369"
+    />
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="150"
+      pagecolor="#ffffff"
+      inkscape:window-height="496"
+      inkscape:zoom="0.92058202"
+      inkscape:window-x="213"
+      borderopacity="1.0"
+      inkscape:cx="297.63779"
+      inkscape:cy="469.52765"
+      inkscape:window-width="640"
+      inkscape:pageopacity="0.0"
+  />
+  <path
+      id="path925"
+      sodipodi:nodetypes="cccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#d9dae6"
+      d="m332.01 545.87c-70.89-2.36-90.98-56.71-90.98-56.71l-15.36 13-4.72 3.54c1.18 3.55 9.45 31.9 20.08 51.99 26 49.62 66.17 51.99 66.17 51.99"
+  />
+  <path
+      id="ground"
+      sodipodi:rx="228.99231"
+      sodipodi:ry="33.124676"
+      style="fill-rule:evenodd;fill:url(#radialGradient985);stroke-opacity:0;fill-opacity:.75"
+      sodipodi:type="arc"
+      d="m629.85 755.2a228.99 33.125 0 1 0 -457.99 0 228.99 33.125 0 1 0 457.99 0z"
+      transform="translate(-14.402 -34.565)"
+      sodipodi:cy="755.20026"
+      sodipodi:cx="400.85657"
+  />
+  <path
+      id="body_f"
+      sodipodi:nodetypes="ccccccccccccccccccc"
+      style="fill-rule:evenodd;fill:#d9dae6"
+      d="m335.6 543.2l-12.33 10.27c-10.63 14.17-21.49 21.98-15.03 57.71 7.63 19.19 15.97 19.52 17.01 20.35l17.92 9.97 22.68 7.56h11.88l6.49-2.16 97.22-84.26 15.12-33.49 2.16-7.56-20.52 12.96-16.21 7.57-8.64 3.24-17.28 2.16-21.61-1.08-17.28-4.32-5.4-3.25-56.18 4.33z"
+  />
+  <path
+      id="head"
+      sodipodi:nodetypes="ccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#d9dae6"
+      d="m394.11 384.31c-1.73 25.86 1.02 40.39 2.93 57.03-0.58 13.88-10.06 32.58-34.5 48.88-17.62 5.98-31.51-9.23-35.83-14.63-5.4-6.48-12.86-28.27-21.2-46.47-2.74-11.73-1.32-37.25 4.08-44.81 0 0 61.1-48.89 84.52 0z"
+  />
+  <path
+      id="path834"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m194.81 611.53c8.12-6.87 19.99-6.87 19.99-6.87s-2.5-1.25-5-1.87c-4.37-1.25-9.37 0.62-9.37 0.62l-6.24 2.5s2.5 0.63-4.99-1.25c-7.5-1.87-16.24 3.12-16.24 3.12s-2.5 0 0 0 9.99-1.24 9.99-1.24 2.5 0 6.87 1.87 4.99 3.12 4.99 3.12z"
+  />
+  <path
+      id="path847"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m217.48 599.33c6.1-4.05 14.49-3.38 14.49-3.38s-1.7-0.96-3.43-1.52c-3.03-1.06-6.66-0.12-6.66-0.12l-4.54 1.29s1.73 0.55-3.47-1.1c-5.2-1.66-11.64 1.13-11.64 1.13s-1.77-0.14 0 0 7.13-0.25 7.13-0.25 1.76 0.14 4.76 1.62c2.99 1.48 3.36 2.33 3.36 2.33z"
+  />
+  <path
+      id="eye_r"
+      sodipodi:rx="21.603048"
+      sodipodi:ry="18.722643"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#ffffff;fill-opacity:.75"
+      sodipodi:type="arc"
+      d="m386.93 415.31a21.603 18.723 0 1 0 -43.2 0 21.603 18.723 0 1 0 43.2 0z"
+      transform="matrix(.93521 0 0 1 25.111 0)"
+      sodipodi:cy="415.31229"
+      sodipodi:cx="365.33154"
+  />
+  <path
+      id="eye_l"
+      sodipodi:rx="21.603048"
+      sodipodi:ry="18.722643"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#ffffff;fill-opacity:.75"
+      sodipodi:type="arc"
+      d="m386.93 415.31a21.603 18.723 0 1 0 -43.2 0 21.603 18.723 0 1 0 43.2 0z"
+      transform="matrix(.80577 0 0 .82896 33.936 76.797)"
+      sodipodi:cy="415.31229"
+      sodipodi:cx="365.33154"
+  />
+  <path
+      id="path836"
+      sodipodi:rx="5.7608128"
+      sodipodi:ry="5.7608128"
+      style="fill-rule:evenodd;fill:#282828"
+      sodipodi:type="arc"
+      d="m340.85 419.63a5.7608 5.7608 0 1 0 -11.52 0 5.7608 5.7608 0 1 0 11.52 0z"
+      transform="translate(5.0919)"
+      sodipodi:cy="419.63290"
+      sodipodi:cx="335.08728"
+  />
+  <path
+      id="path837"
+      sodipodi:rx="5.7608128"
+      sodipodi:ry="5.7608128"
+      style="fill-rule:evenodd;fill:#303030"
+      sodipodi:type="arc"
+      d="m340.85 419.63a5.7608 5.7608 0 1 0 -11.52 0 5.7608 5.7608 0 1 0 11.52 0z"
+      transform="translate(18.29 -1.7199)"
+      sodipodi:cy="419.63290"
+      sodipodi:cx="335.08728"
+  />
+  <path
+      id="path850"
+      style="stroke:#000000;stroke-width:1.34pt;stroke-opacity:.73034;fill:none"
+      d="m319.26 412.75c-7.77 3.56 1.09 5.54-4.03 5.54 0 1.57 5.44 4.62 2.02 4.62-1.8 0 2.01 2.25 2.01 4.62-4.18 0 4.03 0.84 4.03 3.69"
+  />
+  <path
+      id="path851"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m377.82 407.73c0 7.35-3.06 5.36-3.06 7.13 3.03 0 4.08-5.72 4.08 1.02-3.89 0 0 2.22 0 0 0-5.29-1.02 5.44-1.02 3.05 0-9.66 1.02 1.42 1.02 0 0-3.83 3.09 2.04 0 2.04-1.98 0-7.07 3.05-5.1 3.05"
+  />
+  <path
+      id="path852"
+      style="stroke-opacity:.79775;stroke:#000000;stroke-width:1pt;fill:none"
+      d="m377.82 413.84c2.81 0 4.07-3.56 4.07 1.02 0 7.5-2.04-0.06-2.04 0 0 4.17-0.77-1.02 1.02-1.02"
+  />
+  <path
+      id="path910"
+      sodipodi:nodetypes="ccccccccccc"
+      style="fill-rule:evenodd;fill-opacity:.75;stroke:black;stroke-width:1pt;fill:#79a9d4"
+      d="m339.56 495.66c-10.8 18.37 2.16 28.09 2.16 28.09s-3.24 2.16 6.49 2.16c9.72 0 21.6-5.4 21.6-5.4l19.45-16.2s-1.08 1.08 5.4-4.32c1.08-6.49-3.24-7.57-3.24-7.57l-5.4 6.48s0 3.25-9.73 8.65c-9.72 5.4-21.6 0-21.6 0l-15.13-11.89z"
+  />
+  <path
+      id="path903"
+      style="fill-rule:evenodd;fill-opacity:.74902;stroke:black;stroke-width:1pt;fill:#4758d4"
+      d="m389.26 463.26c7.56 14.04 3.24 25.92 3.24 25.92s-3.24 7.56-9.73 12.97c-6.48 5.4-5.4 5.4-14.04 7.56s-22.68-7.56-22.68-7.56l-6.49-7.57s3.24 5.41 0 0c-3.24-5.4 1.08-5.4 1.08-5.4l11.89 3.24h4.32l10.8-5.4 6.48-5.4 9.73-10.8 5.4-7.56z"
+  />
+  <path
+      id="path904"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m387.1 477.3v11.88"
+  />
+  <path
+      id="path905"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m388.18 477.3c0 3.21-1.08 9.72 2.16 9.72"
+  />
+  <path
+      id="path906"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m389.26 476.22c0 5.1 5.69 7.56 0 7.56"
+  />
+  <path
+      id="path908"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m371.97 492.42c6.02 0 8.19-2.79 11.89-6.48 3.59-3.6 7.56-4.76 7.56-9.72"
+  />
+  <path
+      id="path909"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m391.42 481.62c0 2.88-9.48 11.36-11.89 12.96-1.38 0-6.48 4.34-6.48 1.08"
+  />
+  <path
+      id="path911"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m338.48 501.07c0 3.38-1.75 15.12 0 15.12 0 2.5 2.16 1.37 2.16 3.24"
+  />
+  <path
+      id="path912"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m344.97 511.87c-2.89 0-6.56 1.08-10.81 1.08"
+  />
+  <path
+      id="path913"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m335.24 508.63c5.53 0 4.34 3.24 7.56 3.24"
+  />
+  <path
+      id="path914"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m337.4 512.95c1.31 0 7.57 4.26 7.57 4.32"
+  />
+  <path
+      id="path915"
+      sodipodi:nodetypes="cccccccccc"
+      style="fill-rule:evenodd;fill-opacity:.74902;stroke:black;stroke-width:1pt;fill:#4758d4"
+      d="m394.66 499.99c3.24 4.32-2.16 12.96-2.16 12.96l-16.21 18.36s-10.8 6.48-19.44 9.73c-8.64 3.24-20.53 2.16-20.53 2.16-5.4-17.29 5.4-19.45 5.4-19.45s-1.08 1.08 7.57 1.08c8.64 0 22.68-5.4 22.68-5.4l22.69-19.44z"
+  />
+  <path
+      id="path916"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m336.32 537.79c0-8.81 6.48-8.37 6.48 0 0 2.27-0.1 2.17 2.17 2.17"
+  />
+  <path
+      id="path917"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m335.24 533.47c3.54 0 11.89 1.81 11.89-2.16"
+  />
+  <path
+      id="path918"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m336.32 535.63c5.18 0 11.89-2.52 11.89 2.16"
+  />
+  <path
+      id="path919"
+      sodipodi:nodetypes="cccccccc"
+      style="fill-rule:evenodd;fill-opacity:.74902;stroke:black;stroke-width:1pt;fill:#79a9d4"
+      d="m352.53 543.56c2.16 20.52-9.73 35.64-9.73 44.29 0 1.08 43.22-5.4 43.22-5.4s0-6.49 3.24-18.37 3.24-37.81 3.24-37.81l-2.16-10.8-12.97 15.12-24.84 12.97z"
+  />
+  <path
+      id="path920"
+      style="fill-rule:evenodd;fill-opacity:.74902;stroke:black;stroke-width:1pt;fill:#4767d4"
+      d="m395.74 505.75c12.96 0 14.04 16.2 14.04 16.2v6.48c0 6.48-7.56 10.8-6.48 12.97 1.08 2.16 3.24 3.24 3.24 3.24s1.08 2.16-6.48-1.08-7.56-6.49-7.56-6.49l-1.08-11.88-1.08-8.64 4.32-8.64 1.08-2.16z"
+  />
+  <path
+      id="path921"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m402.22 513.31c0 0.85 2.8 10.36 4.32 11.88 0 1.77 2.4 6.48 0 6.48"
+  />
+  <path
+      id="path922"
+      sodipodi:nodetypes="ccccccc"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m391.42 538.15c21.6 14.05 48.61 8.65 48.61 8.65h2.16c33.49-3.24 55.09-25.93 55.09-25.93s4.32-6.48 4.32-7.56-5.4 15.12-5.4 15.12c-2.16 10.8-9.72 24.85-11.88 28.09"
+  />
+  <path
+      id="path924"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m327.32 632.86c25.93 16.2 49.69 17.28 49.69 17.28"
+  />
+  <path
+      id="path926"
+      style="fill-rule:evenodd;fill-opacity:.71348;stroke:#282828;stroke-width:1pt;fill:#ffffff"
+      d="m343.17 589.29l-3.25 19.44 5.41-17.28v5.4l1.08-5.4s-3.24 11.88 0 5.4l3.24-6.48-4.32 18.36 8.64-19.44v10.8l3.24-6.48s-2.16 12.96 1.08 4.32 3.24-8.64 3.24-8.64v8.64s1.08 1.08 2.16-2.16 1.08-5.4 1.08-5.4l1.08 5.4s3.24-9.72 3.24-8.64 1.08 6.48 1.08 6.48l3.24-7.56s0 6.48 2.16 5.4 2.16-5.4 2.16-5.4l3.24 5.4 4.33-8.64-42.13 6.48z"
+  />
+  <path
+      id="path927"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m274.36 676.95c10.74-8.98 26.44-8.98 26.44-8.98s-3.3-1.63-6.61-2.44c-5.78-1.64-12.39 0.81-12.39 0.81l-8.27 3.27s3.31 0.81-6.61-1.64c-9.91-2.44-21.48 4.08-21.48 4.08s-3.31 0 0 0c3.3 0 13.22-1.63 13.22-1.63s3.3 0 9.09 2.45c5.78 2.45 6.61 4.08 6.61 4.08z"
+  />
+  <path
+      id="path928"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m304.36 661.01c8.07-5.3 19.17-4.42 19.17-4.42s-2.25-1.26-4.54-1.98c-4-1.4-8.81-0.16-8.81-0.16l-6.01 1.68s2.29 0.73-4.59-1.44c-6.88-2.16-15.41 1.48-15.41 1.48s-2.33-0.18 0 0c2.34 0.19 9.44-0.33 9.44-0.33s2.33 0.18 6.29 2.12c3.96 1.93 4.46 3.05 4.46 3.05z"
+  />
+  <path
+      id="path929"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m552.84 666.15c8.12-6.87 19.98-6.87 19.98-6.87s-2.49-1.25-4.99-1.87c-4.37-1.25-9.37 0.62-9.37 0.62l-6.24 2.5s2.5 0.62-5-1.25c-7.49-1.87-16.23 3.12-16.23 3.12s-2.5 0 0 0 9.99-1.25 9.99-1.25 2.5 0 6.87 1.87c4.37 1.88 4.99 3.13 4.99 3.13z"
+  />
+  <path
+      id="path930"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill-rule:evenodd"
+      d="m575.51 653.95c6.1-4.06 14.49-3.39 14.49-3.39s-1.7-0.96-3.43-1.51c-3.03-1.07-6.66-0.12-6.66-0.12l-4.54 1.29s1.73 0.55-3.47-1.11c-5.2-1.65-11.64 1.14-11.64 1.14s-1.77-0.14 0 0c1.76 0.14 7.13-0.26 7.13-0.26s1.76 0.14 4.75 1.62c3 1.48 3.37 2.34 3.37 2.34z"
+  />
+  <path
+      id="path931"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill:#ffffff;fill-rule:evenodd"
+      d="m369.58 576.78c3.26-4.78 9.28-6.44 9.28-6.44s-1.42-0.31-2.77-0.29c-2.37-0.05-4.68 1.64-4.68 1.64l-2.85 2.2s1.34-0.02-2.69 0.04c-4.04 0.06-7.85 3.94-7.85 3.94s-1.27 0.35 0 0 4.91-2.07 4.91-2.07 1.27-0.35 3.72 0.03c2.46 0.38 2.93 0.95 2.93 0.95z"
+  />
+  <path
+      id="path932"
+      sodipodi:nodetypes="ccccccccccc"
+      style="stroke-width:1pt;fill:#ffffff;fill-rule:evenodd"
+      d="m379.56 567.14c2.58-3.01 6.92-3.83 6.92-3.83s-0.98-0.27-1.93-0.32c-1.67-0.14-3.39 0.87-3.39 0.87l-2.15 1.32s0.95 0.05-1.89-0.1c-2.85-0.14-5.77 2.24-5.77 2.24s-0.91 0.17 0 0c0.92-0.17 3.59-1.14 3.59-1.14s0.91-0.17 2.61 0.19c1.71 0.37 2.01 0.77 2.01 0.77z"
+  />
+  <path
+      id="path933"
+      sodipodi:nodetypes="ccccccccccccczcccccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#ffae1e"
+      d="m390.7 444.89c1.08 5.4-9.73 3.24-15.13 8.64l-4.32 3.24s-1.08 0-4.32 8.65c-3.24 8.64-14.04 14.04-14.04 14.04-9.72 3.24-22.69-3.24-22.69-3.24l-9.72-3.24c-18.37 0-47.66 1.02-47.66 1.02l-3.11-1.02c-8.65-4.32-4.32-7.56-6.48-7.56 2.16 0-16.21 1.08-18.37 1.08-16.2 1.08-19.75 7.44-23.95 7.44-4.07 0-9.85-7.07-10.93-7.07-1.08-14.05 26.24-19.82 26.24-19.82s-0.04-0.64 0 0c16.2-4.26 42.13-4.32 42.13-4.32h28.09s8.64-1.08 14.04-2.16c15.12 0 17.28-8.64 25.93-9.72 8.64-1.08 19.44 4.32 19.44 4.32s8.64 4.32 22.69 5.4l2.16 4.32z"
+  />
+  <path
+      id="path938"
+      sodipodi:rx="12.423080"
+      sodipodi:ry="11.882946"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#ffffff;fill-opacity:.75"
+      sodipodi:type="arc"
+      d="m388.54 617.01a12.423 11.883 0 1 0 -24.85 0 12.423 11.883 0 1 0 24.85 0z"
+      transform="translate(3.2408)"
+      sodipodi:cy="617.01422"
+      sodipodi:cx="376.11325"
+  />
+  <path
+      id="fish_b"
+      sodipodi:nodetypes="ccccccccccccccccccccccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#f70000"
+      d="m389.62 591.09c-21.61 27-17.29 49.69-17.29 49.69 12.97-1.08 23.77-8.64 23.77-8.64l-8.64 9.72-4.33 4.32-5.4 2.16 10.81 6.48 7.56 1.08 9.72-2.16 12.96-7.56 10.81-11.88 36.73-17.29 12.96-14.04v1.08c6.48 11.88 14.04 28.09 19.44 30.25l12.97-20.53 8.64-23.76-16.21-5.4 9.73-1.08 9.72-3.24 12.96-46.46s-21.6 3.24-35.65 12.97c-14.04 6.48-18.36 17.28-18.36 17.28s1.08 1.08 0 0c-10.8-9.72-22.69-4.32-22.69-4.32l-70.21 31.33z"
+  />
+  <path
+      id="path937"
+      sodipodi:rx="13.503347"
+      sodipodi:ry="12.423080"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#ffffff"
+      sodipodi:type="arc"
+      d="m410.14 618.63a13.503 12.423 0 1 0 -27.01 0 13.503 12.423 0 1 0 27.01 0z"
+      sodipodi:cy="618.63464"
+      sodipodi:cx="396.63834"
+  />
+  <path
+      id="path939"
+      sodipodi:rx="2.7006695"
+      sodipodi:ry="3.2408035"
+      style="stroke:#000000;stroke-width:1pt;fill-rule:evenodd"
+      sodipodi:type="arc"
+      d="m392.86 618.81a2.7007 3.2408 0 1 0 -5.4 0 2.7007 3.2408 0 1 0 5.4 0z"
+      transform="translate(0 -5)"
+      sodipodi:cy="618.81470"
+      sodipodi:cx="390.15674"
+  />
+  <path
+      id="path940"
+      sodipodi:rx="2.7006695"
+      sodipodi:ry="3.2408035"
+      style="stroke:#000000;stroke-width:1pt;fill-rule:evenodd"
+      sodipodi:type="arc"
+      d="m392.86 618.81a2.7007 3.2408 0 1 0 -5.4 0 2.7007 3.2408 0 1 0 5.4 0z"
+      transform="matrix(.67517 0 0 .72056 108.17 165.02)"
+      sodipodi:cy="618.81470"
+      sodipodi:cx="390.15674"
+  />
+  <path
+      id="wing_r"
+      sodipodi:nodetypes="ccccccccccccccccccccccccccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#d9dae6"
+      d="m390.7 582.81c11.88-25.93 42.13-31.33 42.13-31.33h10.8c17.28 0 22.69 17.28 22.69 17.28l-1.08 11.89s0-2.17-1.08 2.16c-1.09 4.32-6.49 11.88-6.49 11.88s-1.08 0-4.32 9.72 6.48 12.96 6.48 12.96h5.41 1.08l-2.16 3.25s5.4-5.41-3.25 5.4c-8.64 10.8-19.44 10.8-19.44 10.8l-10.8-3.24s-4.32-3.24-7.57-9.72c-3.24-6.49 3.25-19.45 3.25-19.45l-1.08-5.4s-5.41 3.24 0 0c5.4-3.24 10.8-7.56 10.8-7.56l7.56-7.56c3.24-3.24-4.32 5.4-4.32 5.4l-14.04 9.72h-8.65l11.89-10.8 5.4-6.48-6.48 7.56-10.81 8.64s6.48-4.32-5.4 3.24-20.52-6.48-20.52-6.48v-11.88z"
+  />
+  <path
+      id="path942"
+      sodipodi:nodetypes="ccccccccccccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#ffae1e"
+      d="m357.57 647.26c0 34.57 7.56 55.1 7.56 55.1v10.8l-2.16 2.16h-31.33c-25.92 0-74.54 14.04-74.54 14.04-10.8 0-15.12-3.24-15.12-3.24l-1.08-3.24 6.48-6.48c14.04-10.8 82.1-15.12 82.1-15.12l29.17-1.09 1.08-1.08-3.24-12.96-4.32-23.76-1.08-17.29 6.48 2.16z"
+  />
+  <path
+      id="leg_r"
+      sodipodi:nodetypes="cccccccccccccccc"
+      style="fill-rule:evenodd;stroke:black;stroke-width:1pt;fill:#ffae1e"
+      d="m407.62 652.66c1.08 16.21-21.6 56.18-21.6 56.18l1.08 6.48s1.08 3.24 10.8 2.16 59.41-5.4 59.41-5.4h50.78s-15.13 0 0 0c15.12 0 16.2-11.89 16.2-11.89s0-1.08-6.48-3.24c-12.96-5.4-24.85-5.4-41.05-4.32l-44.29 5.4-22.69 4.33-10.8 1.08s1.08-1.08 4.32-9.73c11.88-29.16 14.04-42.13 12.96-45.37l-8.64 4.32z"
+  />
+  <path
+      id="path944"
+      sodipodi:nodetypes="cc"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m483.24 568.76c-5.4 7.56 3.24 8.64 3.24 8.64"
+  />
+  <path
+      id="path945"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m475.68 569.84c-2.16 8.64 2.16 9.72 2.16 9.72h3.24"
+  />
+  <path
+      id="path946"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m474.6 579.56c-4.32 7.57 5.4 8.65 5.4 8.65"
+  />
+  <path
+      id="path947"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m471.36 583.89c-6.48 10.8 4.32 11.88 4.32 11.88"
+  />
+  <path
+      id="path948"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m470.28 570.92c-4.32 6.48 1.08 8.64 1.08 8.64"
+  />
+  <path
+      id="path949"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m415.18 624.94c1.08 9.72 7.56 3.24 7.56 3.24"
+  />
+  <path
+      id="path950"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m417.34 611.97c0 7.56 3.24 5.4 3.24 5.4"
+  />
+  <path
+      id="path951"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m419.5 602.25c-4.32 6.48 3.24 6.48 3.24 6.48"
+  />
+  <path
+      id="path952"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m488.64 596.85c0 4.76 7.56 7.76 7.56 10.8"
+  />
+  <path
+      id="path953"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m490.8 592.53c5.14 5.14 11.88 7.82 11.88 16.2 0 2.22-1.08 3.58-1.08 5.4"
+  />
+  <path
+      id="path954"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m494.04 589.29c3.98 3.98 7.56 6.14 7.56 11.88"
+  />
+  <path
+      id="path955"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m497.28 577.4h14.05"
+  />
+  <path
+      id="path956"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m491.88 572c6.03 0 12.14-3.24 16.21-3.24 1.94 0 2.61-1.08 4.32-1.08"
+  />
+  <path
+      id="path957"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m494.04 566.6c6.71 0 11.57-8.64 17.29-8.64"
+  />
+  <path
+      id="path958"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m495.12 559.04c4.24 0 14.77-10.45 17.29-12.96 1.95 0 2.61-1.08 4.32-1.08"
+  />
+  <text
+      id="text959"
+      style="font-size:12;stroke-width:1pt;font-weight:bold;font-family:Bitstream Vera Sans"
+      xml:space="preserve"
+      transform="scale(3.0019 3.4797)"
+      sodipodi:linespacing="100%"
+      y="81.734718"
+      x="119.73519"
+    >
+    <tspan
+        id="tspan960"
+      >Open</tspan
+    >
+  </text
+  >
+  <text
+      id="text965"
+      style="font-size:12;stroke-width:1pt;font-weight:bold;font-family:Bitstream Vera Sans;fill:#0c009c"
+      xml:space="preserve"
+      transform="scale(3.0019 3.4797)"
+      sodipodi:linespacing="100%"
+      y="81.750771"
+      x="154.42990"
+    >
+    <tspan
+        id="tspan966"
+      >Office.org</tspan
+    >
+  </text
+  >
+  <path
+      id="path997"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:url(#linearGradient984);fill-opacity:.75"
+      d="m309.3 383.96c57.8-23.15 85.14 0.32 85.14 0.32l3.53-75.25-88.67 74.93z"
+  />
+  <path
+      id="path1010"
+      sodipodi:rx="3.5643213"
+      sodipodi:ry="5.0918875"
+      style="stroke:#000000;stroke-width:1pt;fill-rule:evenodd"
+      sodipodi:type="arc"
+      d="m270.89 460.35a3.5643 5.0919 0 1 1 -6.8 -2.15l3.23 2.15z"
+      transform="translate(0 5.0919)"
+      sodipodi:cy="460.34540"
+      sodipodi:cx="267.32410"
+      sodipodi:end="3.5761006"
+      sodipodi:start="0.00000000"
+  />
+  <path
+      id="path1012"
+      sodipodi:nodetypes="cccccc"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:url(#linearGradient1013);fill-opacity:.75"
+      d="m179.48 467.35l88.6-5.09s1.38 0.12 2.04 2.04c1.02 4.07 0 6.11 0 6.11l-75.36 56.01-16.3-57.03"
+  />
+  <path
+      id="path1011"
+      sodipodi:rx="13.748096"
+      sodipodi:ry="30.042135"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#fbc6c6"
+      sodipodi:type="arc"
+      sodipodi:start="0.00000000"
+      sodipodi:open="true"
+      transform="matrix(.97204 -.23480 .23480 .97204 -89.761 83.284)"
+      sodipodi:cy="467.30432"
+      sodipodi:cx="170.91769"
+      sodipodi:end="5.8707658"
+      d="m184.67 467.3a13.748 30.042 0 1 1 -1.16 -12.04"
+  />
+  <path
+      id="path1014"
+      sodipodi:nodetypes="ccccccc"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:.99497pt;fill:url(#linearGradient1015);fill-opacity:.75"
+      d="m190.68 466.68c29.54 16.13 38.7 33.26 38.7 33.26l8.15-6.04 4.07-3.03c-12.22-24.19-28.51-25.2-28.51-25.2l-22.41 1.01z"
+  />
+  <path
+      id="path1020"
+      sodipodi:nodetypes="ccccccc"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:.45933pt;fill:url(#linearGradient1015);fill-opacity:.75"
+      d="m240.22 463.79c12.24 8.29 16.03 17.11 16.03 17.11l3.38-3.11 1.69-1.56c-5.07-12.44-11.82-12.96-11.82-12.96l-9.28 0.52z"
+  />
+  <path
+      id="path923"
+      sodipodi:nodetypes="ccscc"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m327.56 632.97c-7.08-3.55-13.82-12.44-13.82-12.44s-4.26-5.3-7.09-13.58c-4.13-12.1-2.36-18.3 0-26.57 12.99-28.34 30.7-37.79 30.7-37.79"
+  />
+  <path
+      id="path943"
+      style="stroke:black;stroke-width:1pt;fill:none"
+      d="m231.58 504.52c-2.36 5.91 2.37 7.09 2.37 7.09s1.18-3.55 0 0c-1.19 3.54 4.72 5.91 4.72 5.91s2.36-3.55 0 0c-2.36 3.54 3.55 7.09 3.55 7.09s1.18-4.73 0 0c-1.19 4.72 4.72 7.09 4.72 7.09h2.37"
+  />
+  <path
+      id="path959"
+      style="stroke:#000000;stroke-width:1.2932pt;fill:none"
+      d="m257.35 555.76c-0.61 8.66 5.35 8.28 5.35 8.28s0.09-5.1 0 0 7.68 5.78 7.68 5.78 1.47-5.58 0 0 6.73 7.8 6.73 7.8-0.34-6.64 0 0 8.11 7.32 8.11 7.32l2.76-0.96"
+  />
+  <text
+      id="text960"
+      style="font-size:56;stroke-width:1pt;stroke:#1a204a;font-family:Comic Sans MS;fill:#1f68a9"
+      xml:space="preserve"
+      transform="matrix(2.4048 -.89038 .86865 2.3461 0 0)"
+      y="113.13084"
+      x="-4.9622073"
+      sodipodi:linespacing="100%"
+    >
+    <tspan
+        id="tspan961"
+      >4</tspan
+    >
+  </text
+  >
+  <text
+      id="text967"
+      style="font-size:40;font-weight:bold;font-family:Comic Sans MS;stroke:#1a204a;stroke-width:1pt;fill:#1f68a9"
+      xml:space="preserve"
+      transform="matrix(2.472 -.68205 .66540 2.4116 0 0)"
+      y="102.93944"
+      x="48.853207"
+      sodipodi:linespacing="100%"
+    >
+    <tspan
+        id="tspan968"
+      >years</tspan
+    >
+  </text
+  >
+  <rect
+      id="rect970"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:.65931pt;fill:#4040ff;fill-opacity:.75"
+      transform="rotate(39.069)"
+      height="8.8537"
+      width="20.368"
+      y="133.91"
+      x="463.17"
+  />
+  <rect
+      id="rect971"
+      style="fill-rule:evenodd;fill-opacity:.75;stroke:#2d6975;stroke-width:.78939pt;fill:#5a5aff"
+      transform="rotate(39.069)"
+      height="12.692"
+      width="20.368"
+      y="26.806"
+      x="666.52"
+  />
+  <rect
+      id="rect972"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#ff1990;fill-opacity:.75"
+      transform="rotate(39.069)"
+      height="16.294"
+      width="16.294"
+      y="67.777"
+      x="605.41"
+  />
+  <rect
+      id="rect973"
+      style="fill-rule:evenodd;fill-opacity:.75;stroke:#000000;stroke-width:1pt;fill:#ffe140"
+      height="16.294"
+      width="16.294"
+      y="387.02"
+      x="218.61"
+  />
+  <rect
+      id="rect974"
+      style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;fill:#0000ff;fill-opacity:.75"
+      height="8.147"
+      width="12.221"
+      y="378.88"
+      x="483.39"
+  />
+  <path
+      id="path975"
+      style="stroke:#7e7700;stroke-width:1pt;fill:none"
+      d="m270.81 458.39c6.93 3 7.06 11.35 7.06 11.35"
+  />
+  <text
+      id="text976"
+      style="font-size:12;stroke-width:1pt;font-family:Bitstream Vera Sans"
+      xml:space="preserve"
+      transform="scale(4.658 4.5086)"
+      y="47.160831"
+      x="82.561630"
+    >
+    <tspan
+        id="tspan977"
+      >of</tspan
+    >
+  </text
+  >
+  <path
+      id="path980"
+      style="stroke:#000000;stroke-width:3.125;fill:none"
+      d="m101.84 471.21l52.95 4.07"
+  />
+  <path
+      id="path981"
+      style="stroke:black;stroke-width:3.125;fill:none"
+      d="m142.57 548.6l24.44-20.36"
+  />
+  <path
+      id="path982"
+      style="stroke:black;stroke-width:3.125;fill:none"
+      d="m154.79 499.72l-36.66 12.22"
+  />
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Otto 4 year celebration</dc:title
+        >
+        <dc:date
+          >2010-04-18T21:23:14</dc:date
+        >
+        <dc:description
+          >Otto celebrating 4 year aniversary of OpenOffice.org</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/48871/otto-4-year-celebration-by-jza</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >JZA</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >Otto</rdf:li
+            >
+            <rdf:li
+              >aniversary</rdf:li
+            >
+            <rdf:li
+              >celebration</rdf:li
+            >
+            <rdf:li
+              >mascot</rdf:li
+            >
+            <rdf:li
+              >openoffice.org</rdf:li
+            >
+            <rdf:li
+              >party</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

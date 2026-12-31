@@ -2014,6 +2014,8 @@
 | Vector drawing of a woman wearing a green dress playing a guitar in front of a blue flame-like background. Color image of a lady playing music. | freesvg_12808.svg |
 | Vector drawing of a grayscale acoustic guitar. Illustration of a simple guitar. | freesvg_12809.svg |
 | Vector illustration of a teddy bear playing a drum. Black and white drawing of an animal playing an instrument. | freesvg_12811.svg |
+| Vector illustration of a teddy bear playing a bugle. Black and white drawing of an animal playing blowing instrument. | freesvg_12812.svg |
+| Vector image of music player. Photo-realistic color drawing of an old music playing device. | freesvg_12813.svg |
 | Vector image of a man listening music. Black and white drawing of a cartoon character with headphones. | freesvg_12815.svg |
 | Black and white vector image of headphones symbol. Illustration of DJ head phones. | freesvg_12816.svg |
 | Vector illustration of man playing keyboard. Color drawing of musician. | freesvg_12817.svg |
@@ -2021,12 +2023,110 @@
 | Grayscale clip art of headphones icon. Image of DJ head phones. | freesvg_12819.svg |
 | Vector image of a jack plug used for analog signals, primarily audio. Black and gray illustration of phone jack. | freesvg_12821.svg |
 | Vector illustration of diagram of individual ukulele notes. Color drawing of musical notebook. | freesvg_12822.svg |
+| Vector graphics of musical notes in music notation book. Black and white clip art of wavy musical notes. Image of winding musical notes. | freesvg_12823.svg |
 | Vector clip art of a Bowlback mandolin instrument. Black and white line image of a string instrument. | freesvg_12824.svg |
+| Vector image of ''Romance'', composition of Sergei Rachmaninoff in music notes book. | freesvg_12826.svg |
 | Vector image of ''Romance'', composition of Sergei Rachmaninoff in musical notebook. | freesvg_12827.svg |
 | Vector silhouette illustration of two popular composers. Black and white silhouette drawing of Richard Wagner and Anton Bruckner. | freesvg_12828.svg |
 | Vector drawing of a woman in harem playing lute. Black and white graphics of a female playing a guitar. | freesvg_12830.svg |
+| Vector graphics of loudspeaker. Color clip art of loud speaker, used for music on abstract background. | freesvg_12831.svg |
+| Speaker on abstract background vector image. Color wallpaper with a speaker and green and black decoration behind it. | freesvg_12832.svg |
 | Vector illustration of a standard icon for a mic. Black and white silhouette image of a microphone. | freesvg_12833.svg |
+| Vector illustration of a standard icon of an old microphone. Black and white silhouette image of a mic. | freesvg_12834.svg |
+| Vector illustration of simple musical notes. Black and white drawing of a few music notes on notepaper. | freesvg_12835.svg |
+| Vector illustration of an old tape recorder. Grayscale drawing of a retro tape recorder. | freesvg_12836.svg |
+| Vector illustration of DJ cactus making music. Color image of a cactus playing music at a party. | freesvg_12838.svg |
+| Vector illustration of stylized headphones. Black and white silhouette drawing of DJ head phones. | freesvg_12839.svg |
+| Vector illustration of colorful music notes. Blue, green, pink and purple musical notes. | freesvg_12840.svg |
+| Vector illustration of a RAM memory card. Color drawing of a computer component. | freesvg_12841.svg |
+| Vector illustration of a shrouded banana plug. Red color illustration of a stackable banana plug. | freesvg_12842.svg |
+| Vector illustration of a personal avatar for a business person. Color drawing of a logo for a CV. | freesvg_12843.svg |
+| Vector illustration of a flat camera icon. Simple color drawing of a manual photo camera. | freesvg_12844.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
+| Vector image of a Bitcoin on an iPad screen. Color drawing of a virtual currency on a tablet computer. | freesvg_12846.svg |
+| Vector image of a Bitcoin on an iPhone screen. Color drawing of a virtual currency on a smartphone. | freesvg_12847.svg |
+| Vector illustrations of a lot of Bitcoina. Color drawing of virtual currency coins. | freesvg_12848.svg |
+| Vector image of a Bitcoin on a laptop screen. Color drawing of a virtual currency unit on computer screen. | freesvg_12849.svg |
+| Vector illustration of a bag of Bitcoins. Color drawing of a large sum of virtual currency. | freesvg_12850.svg |
+| Vector illustration of digital beamforming process. Black and white diagram of radar signal processing. | freesvg_12852.svg |
+| Vector illustration of a BNC female plug axis view. Grayscale drawing of a computer cable connector. | freesvg_12853.svg |
+| Vector illustration of a BNC male plug side view. Grayscale drawing of a computer cable connector. | freesvg_12854.svg |
+| Vector illustration of a BNC female plug side view. Grayscale drawing of a computer cable connector. | freesvg_12855.svg |
+| Vector illustration of the side view of BNC male connector. Black and white drawing of a computer cable connection. | freesvg_12856.svg |
+| Mitigating Bitcoin risks in the world of cryptocurrency demands strategic risk management. Employ dollar-cost averaging to counter price fluctuations and prioritize security with encryption methods and cautious transaction practices. Stay informed about regulatory changes, avoid scams through thorough due diligence, an... | freesvg_12857.svg |
+| Vector illustration of a digital weight measuring scale. Color drawing of a weighting scale. | freesvg_12858.svg |
+| Vector drawing for a file being recovered from a previous backup.Color image of data restore. | freesvg_12859.svg |
+| Vector illustration of a digital clock. Color drawing of an LCD display with a clock. | freesvg_12860.svg |
+| Vector illustration of a reel of movie film. Grayscale drawing of a moving picture tape. | freesvg_12863.svg |
+| Vector illustration of the blow-up pilot Otto, from the movie: Airplane. Color drawing of a large inflatable pilot doll. | freesvg_12864.svg |
+| Vector illustration of magnetic film strips. | freesvg_12865.svg |
+| Vector illustration of a drive-in cinema speaker. Grayscale drawing of a car cinema theater speaker. | freesvg_12866.svg |
+| Vector illustration of the Dino Monster. Pixel peep color drawing of a cartoon character. | freesvg_12867.svg |
+| Vector illustration of an Orca sign. Black and white drawing of the killer whale symbol. | freesvg_12868.svg |
+| Color vector graphics of movie projector, an opto-mechanical device for displaying motion picture film. | freesvg_12869.svg |
+| Vector illustration of Video Coming Soon webicon. Color drawing of a banner to use where a video will soon be in its place instead. | freesvg_12870.svg |
+| Vector illustration of lady leg's lamp. Color drawing of table lamp with stand in shape of ladies legs. | freesvg_12872.svg |
+| Vector illustration of a Start Trek Phaser. Color drawing of a TV series weapon. | freesvg_12873.svg |
+| Vector illustration of a heart pendant. Color drawing of a crystal necklace brosch. | freesvg_12875.svg |
+| Color illustration of friends having a drink.Vector drawing of friends holding glasses and enjoying. | freesvg_12876.svg |
+| Vector illustration of a red balloon with ribbon Color drawing of a party decoration. | freesvg_12877.svg |
+| Vector illustration of a blue balloon on a string. Color drawing of a party decoration. | freesvg_12878.svg |
+| Vector illustration of am orange balloon on a string. Color drawing of a party decoration. | freesvg_12879.svg |
+| Vector illustration of a green balloon on a string. Color drawing of a party decoration. | freesvg_12880.svg |
+| Vector illustration of a pink balloon on a string. Color drawing of a party decoration. | freesvg_12881.svg |
+| Vector illustration of a yellow balloon on a string. Color drawing of a party decoration. | freesvg_12882.svg |
+| Vector image of a grey balloon on a string. Color drawing of a party decoratio | freesvg_12883.svg |
+| Vector illustration of a black balloon on a string. Color drawing of a party decoration. | freesvg_12884.svg |
+| Vector illustration of a party woman sipping a drink. Color drawing of a lady in party outfit. | freesvg_12885.svg |
+| Vector illustration of a silhouette of a guitarist with a rock guitar. Orange color drawing of a guy playing a guitar. | freesvg_12886.svg |
+| Vector illustration of a silhouette of a guitarist with a bass rock guitar. Green color drawing of a guy playing a guitar. | freesvg_12887.svg |
+| Vector illustration of a silhouette of a rock star with a guitar. Orange color drawing of a guy playing at concert. | freesvg_12888.svg |
+| Vector illustration of a beach towel. Color drawing of a blue and white bath towel. | freesvg_12889.svg |
+| Vector image of a summer umbrella. Color drawing of a beach shade. | freesvg_12890.svg |
+| Vector illustration of Otto celebrating 4 year aniversary of OpenOffice.org. Color drawing of a duck with fish. | freesvg_12891.svg |
+| Vector illustration of two purple ribbons. Color drawing of celebration confetti. | freesvg_12892.svg |
+| Vector image of a fireworks explosion. Pink and yellow drawing of a dispersing fire works. | freesvg_12893.svg |
+| Vector illustration of a fireworks explosion. Green and yellow drawing of a dispersing fire works. | freesvg_12894.svg |
+| Vector image of a fireworks explosion. Blue and yellow illustration of a dispersing fire works. | freesvg_12895.svg |
+| Vector illustration of an old German communist logo. Red and white color drawing of a sign for antifa. | freesvg_12896.svg |
+| Vector illustration of two champagne glasses tilted towards each other. Color drawing of a blue and orange party glasses in a toast. | freesvg_12897.svg |
+| Vector illustration of a wine or champagne bottle and a half-full glass next to it. Color drawing of an anniversary icon. | freesvg_12899.svg |
+| Vector illustration of a birthday cake with one candle. Color chocolate cake drawing. | freesvg_12900.svg |
+| Vector illustration of a birthday hat and a trumpet. Color drawing of a birthday icon. | freesvg_12901.svg |
+| Vector illustration of a balloon dog made from blue balloons. Color kid's balloon in shape of an animal. | freesvg_12903.svg |
+| Black silhouette of dancer moving hands vector graphics. Clip art of man having performance. | freesvg_12906.svg |
+| Gray silhouette drawing of a male rapper. Image of man having performance. | freesvg_12907.svg |
+| Silhouette vector portrait of a punker. Color illustration of a male punker. | freesvg_12908.svg |
+| Color vector silhouette clip art of thinking man. Black and white drawing of a guy. | freesvg_12909.svg |
+| Color vector clip art of man dancing. Gray silhouette image of cool dancer. | freesvg_12910.svg |
+| Vector graphics of an AIGA black sign for "No dogs." Black and white clip art of a round airport sign forbidding dogs. | freesvg_12911.svg |
+| Vector drawing of an AIGA sign for "No pets." Black and white graphics of an airport sign forbidding dogs. | freesvg_12912.svg |
+| Hot-dog vector illustration. Color drawing of sausage in bun with mustard and salad. | freesvg_12914.svg |
+| Vector image big eared dog. Color illustration of sad dog. | freesvg_12916.svg |
+| Black and white clip art of bull terrier on the couch. Cartoon image of dog laying. | freesvg_12921.svg |
+| Vector graphics of a dog with a short legs. Black and white line clip art of a bull terrier. | freesvg_12924.svg |
+| Vector graphics of a bullterrier portrait. Black and white line illustration of a dog's head. | freesvg_12925.svg |
+| Comic line art vector illustration of bullterrier head. Black and white cartoon drawing of a dog's face. | freesvg_12926.svg |
+| Comic line art vector image of bullterrier head. Color cartoon line illustration of a dog's face. | freesvg_12927.svg |
+| Vector illustration of a standing dog. Black silhouette image of a standing puppy. | freesvg_12929.svg |
+| Vector graphics of beware of dog sign. Black and white clip art of sign for dangerous dog. | freesvg_12930.svg |
+| Vector drawing of a dog portrait. Black and white line illustration of a dog's face. | freesvg_12933.svg |
+| Vector illustration of samurai riding horse and holding sward. | freesvg_12934.svg |
+| Vector image of hotel sign for "No dogs." Black and white illustration of a round hotel sign forbidding dogs. | freesvg_12935.svg |
+| Vector image of hotel sign for "dogs allowed." Black and white image of a square hotel sign. | freesvg_12936.svg |
+| Vector graphics of a sitting Rottweiler dog. Black and white clip art of a sitting pet. | freesvg_12937.svg |
+| Vector illustration of a bull terrier. Gray drawing of a terrier breed of dog. | freesvg_12939.svg |
+| Vector illustration of a happy running puppy. Color drawing of a pet on the run. | freesvg_12940.svg |
+| Vector illustration of on old man for China. Black and white drawing of man wearing traditional Chinese clothes. | freesvg_12946.svg |
+| Vector drawing of an archer in action. Japanese male arch and arrow thrower in black and white drawing. | freesvg_12947.svg |
+| Vector drawing of an old car model. Black and white line art graphics of a vehicle. | freesvg_12954.svg |
+| Robber mask vector graphics. Black and white clip art of thief mask. | freesvg_12955.svg |
+| Vector illustration of the T-Rex growling as a bone skeleton! Black and white silhouette drawing of a dinosaur. | freesvg_12956.svg |
+| Vector illustration of lighting speed cup. Color drawing of a red emblem for a car race. | freesvg_12957.svg |
+| A grumpy old man sitting in a wheel chair vector image.Black and white illustration of paraplegic. | freesvg_12958.svg |
+| Vector illustration of a Tango computer icon. Drawing of a computer screen and keyboard. | freesvg_12959.svg |
+| Vector image of icon for computer monitor. Grayscale drawing of a PC screen. | freesvg_12961.svg |
+| Vector illustration of a PS2 keyboard port for a computer. Color drawing of a the input plug for a Playstation 2. | freesvg_12964.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1344.svg |
