@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 768 768" version="1.1">
+  <defs id="defs4">
+    <clipPath id="clipPathFlag" clipPathUnits="userSpaceOnUse">
+      <rect id="rect3918" fill-opacity=".67" ry="57" height="511" width="511" y=".5" x=".5"/>
+    </clipPath>
+    <linearGradient id="linearGradient3852-0">
+      <stop id="stop3854-6" stop-color="#dbe3db" offset="0"/>
+      <stop id="stop3856-1" stop-color="#dbe3db" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5122" x1="342.19" xlink:href="#linearGradient3852-0" gradientUnits="userSpaceOnUse" y1="705.76" gradientTransform="matrix(1.1571 0 0 1.3167 -91.204 -253.99)" x2="358.08" y2="523.41"/>
+    <linearGradient id="linearGradient5125" x1="405.26" xlink:href="#linearGradient3852-0" gradientUnits="userSpaceOnUse" y1="118.06" gradientTransform="matrix(.95303 0 0 .86647 11.575 -4.5016)" x2="405.75" y2="360.92"/>
+    <filter id="filter5740">
+      <feGaussianBlur id="feGaussianBlur5742" stdDeviation="5.12"/>
+    </filter>
+    <clipPath id="clipPath5796" clipPathUnits="userSpaceOnUse">
+      <rect id="rect5798" ry="57" height="512" width="512" stroke="#00fa00" y="0" x="0" stroke-width="20" fill="none"/>
+    </clipPath>
+    <filter id="filter5912">
+      <feGaussianBlur id="feGaussianBlur5914" stdDeviation="17.92"/>
+    </filter>
+  </defs>
+  <g id="template-button">&gt;
+  <g id="00" transform="translate(90,90)"><rect id="shadow" ry="57" height="512" filter="url(#filter5912)" width="512" stroke="#a8a8a8" y="56" x="38" stroke-width="5"/></g>
+  <g id="01" transform="translate(128,128)" clip-path="url(#clipPathFlag)"><rect id="mask" ry="57" height="512" width="512" y="0" x="0" fill="#00f"/><g id="flag" clip-path="url(#clipPath4392)"><rect id="rect628" fill-rule="evenodd" height="512" width="512" y="2.3315e-15" x="0" fill="#fff"/><g id="g4284" transform="translate(-102.4)"><path id="path623" fill-rule="evenodd" fill="#3662a2" d="m-5.8379 0.23864 0.8561 368.58 573.98-368.82-574.84 0.23864z"/><path id="path624" fill-rule="evenodd" fill="#38a100" d="m733.09 511.53-1.3468-383.25-578.98 383.54 580.33-0.2831z"/><path id="path625" fill-rule="evenodd" fill="#c70000" d="m-5.4684 396.61 0.4866 115.39 125.25-0.16 611.76-410.14-0.69-100.32-123.76-1.1414-613.05 396.37z"/></g><g id="g4279"><polygon id="polygon715" d="m 223.81121,249.35391 -37.97017,-20.97471 -19.93871,38.52427 -22.39578,-37.14972 -36.52956,23.39363 -0.82045,-43.37048 -43.332351,1.9947 20.97471,-37.97017 -38.524264,-19.93871 37.149716,-22.39578 -23.393635,-36.529562 43.370484,-0.820453 -1.9947,-43.332348 37.97017,20.97471 19.93871,-38.524264 22.39578,37.149717 36.52956,-23.393636 0.82046,43.370487 43.33234,-1.994702 -20.97471,37.970171 38.52427,19.93871 -37.14972,22.39578 23.39364,36.52956 -43.37049,0.82045 z" fill-rule="evenodd" transform="matrix(.62436 .023795 -.024998 .62440 20.58 22.369)" points="223.81 249.35 185.84 228.38 165.9 266.9 143.51 229.75 106.98 253.15 106.16 209.78 62.824 211.77 83.799 173.8 45.275 153.86 82.424 131.47 59.031 94.937 102.4 94.117 100.41 50.785 138.38 71.759 158.32 33.235 180.71 70.385 217.24 46.991 218.06 90.362 261.39 88.367 240.42 126.34 278.94 146.28 241.79 168.67 265.19 205.2 221.82 206.02" stroke-width="1pt" fill="#ffe700"/><path id="path716" fill-rule="evenodd" fill="#3662a2" transform="matrix(.87763 0 0 .87083 -42.442 -41.528)" d="m239.52 185.41c0 31.289-25.365 56.654-56.654 56.654s-56.654-25.365-56.654-56.654 25.365-56.654 56.654-56.654 56.654 25.365 56.654 56.654z"/><path id="path717" fill-rule="evenodd" fill="#ffe700" transform="matrix(.68714 0 0 .68714 -7.608 -7.4702)" d="m239.52 185.41c0 31.289-25.365 56.654-56.654 56.654s-56.654-25.365-56.654-56.654 25.365-56.654 56.654-56.654 56.654 25.365 56.654 56.654z"/></g></g></g>
+  <g id="02" transform="translate(0,38)"><path id="path3862-8" style="color:#000000" fill="url(#linearGradient5125)" d="m214.21 111.21c-45.245 0.18809-68.716 7.7308-64.094 83.553l2.8252 46.345c47.474 5.5124 56.664 18.445 104.36 21.914 68.073 4.9513 67.937 5.4209 130.56-14.384 62.628-19.805 5.8248-65.247 207.32-57.82 4.6033 0.16968 17.314-3.0527 27.462-12.15 5.5817-46.524-2.7842-69.143-66.934-68.876z"/><path id="path3079-9" style="color:#000000" fill="url(#linearGradient5122)" d="m531.03 495.17c-31.605 19.022-27.601 31.26-37.913 32.573-94.704 12.053-145.98-0.72701-165.8-12.061-59.588-34.078-68.468-13.014-100.22-16.574-20.115-2.2551-59.245 12.984-73.388 44.344 3.4722 27.608 18.111 32.098 44.281 31.986l356.06-1.5268c69.692-0.29885 56.335-8.4926 65.543-56.039-14.772-21.671-13.157 9.109-44.224-30.717z"/><rect id="rect5734" transform="translate(128,90)" clip-path="url(#clipPath5796)" ry="57" height="512" filter="url(#filter5740)" width="512" stroke="#000" y="0" x="0" stroke-width="20" fill="none"/></g>
+ </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>na</dc:title>
+        <dc:date>2011-08-21T12:01:26</dc:date>
+        <dc:description>country flag buttons (with ISO-3166-1 naming convention)</dc:description>
+        <dc:source>http://openclipart.org/detail/156865/na-by-koppi</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>koppi</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ISO3166-1</rdf:li>
+            <rdf:li>button</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>country</rdf:li>
+            <rdf:li>flag</rdf:li>
+            <rdf:li>flags</rdf:li>
+            <rdf:li>squared</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg5572" viewBox="0 0 272.39 542.91" version="1.1">
+  <defs id="defs5574">
+    <linearGradient id="linearGradient5687" x1="978.5" gradientUnits="userSpaceOnUse" y1="906.36" gradientTransform="matrix(2.6385 0 0 2.6385 -2099.1 -2415.8)" x2="949" y2="1058.9">
+      <stop id="stop5217" stop-color="#f9f9f9" offset="0"/>
+      <stop id="stop5219" stop-color="#f9f9f9" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5707" x1="937.59" gradientUnits="userSpaceOnUse" y1="1137.4" gradientTransform="matrix(2.6385 0 0 2.6385 -2099.1 -2415.8)" x2="937.59" y2="930.23">
+      <stop id="stop5175" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop5177" stop-color="#333" offset=".1"/>
+      <stop id="stop5179" stop-color="#4d4d4d" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-234.81 -38.05)">
+    <rect id="rect5093" ry="9.7297" height="542.91" width="272.39" y="38.05" x="234.81" fill="url(#linearGradient5707)"/>
+    <rect id="rect5095" ry="10.591" height="281.72" width="236.94" stroke="#000" y="54.841" x="253.47" stroke-width="7.1238" fill="#1d1d1d"/>
+    <path id="path5097" fill="#ececec" d="m371.03 371.98c-49.458 0-89.543 40.084-89.543 89.542s40.084 89.625 89.543 89.625c49.458 0 89.543-40.167 89.543-89.625s-40.084-89.542-89.543-89.542zm0 35.454c29.881 0 54.088 24.207 54.088 54.088s-24.207 54.171-54.088 54.171-54.088-24.29-54.088-54.171 24.207-54.088 54.088-54.088z"/>
+    <path id="path5185" d="m371.03 398.1c-35.038 0-63.435 28.397-63.435 63.435s28.397 63.494 63.435 63.494 63.435-28.456 63.435-63.494-28.397-63.435-63.435-63.435zm0 25.117c21.169 0 38.318 17.149 38.318 38.318s-17.149 38.377-38.318 38.377-38.318-17.208-38.318-38.377 17.149-38.318 38.318-38.318z" fill="#ececec"/>
+    <g id="g5130" transform="matrix(-.83046 0 0 .83046 1141.3 -445.39)">
+      <path id="path5132" d="m1013.8 1056.9-14.668 8.4687v-16.937z" fill="#b3b3b3" transform="translate(-7.5 35.25)"/>
+      <path id="path5134" transform="translate(8.5 35.25)" fill="#b3b3b3" d="m1013.8 1056.9-14.668 8.4687v-16.937z"/>
+      <path id="path5136" d="m1023.9 1085.2v13.868" stroke="#b3b3b3" stroke-linecap="square" stroke-width="3.1581" fill="none"/>
+    </g>
+    <g id="g5125" transform="matrix(.83046 0 0 .83046 -401.68 -445.39)">
+      <path id="path5112" transform="translate(-7.5 35.25)" fill="#b3b3b3" d="m1013.8 1056.9-14.668 8.4687v-16.937z"/>
+      <path id="path5114" d="m1013.8 1056.9-14.668 8.4687v-16.937z" fill="#b3b3b3" transform="translate(8.5 35.25)"/>
+      <path id="path5118" d="m1023.9 1085.2v13.868" stroke="#b3b3b3" stroke-linecap="square" stroke-width="3.1581" fill="none"/>
+    </g>
+    <g id="g5152" transform="matrix(.49064 0 0 .49064 -151.61 -13.163)">
+      <path id="path5142" transform="matrix(2.0662 0 0 2.0662 -1026.7 -1083.7)" fill="#b3b3b3" d="m1013.8 1056.9-14.668 8.4687v-16.937z"/>
+      <path id="path5144" d="m1077.4 1085.7v28.654" stroke="#b3b3b3" stroke-linecap="square" stroke-width="6.5253" fill="none"/>
+      <path id="path5150" d="m1089.4 1085.7v28.654" stroke="#b3b3b3" stroke-linecap="square" stroke-width="6.5253" fill="none"/>
+    </g>
+    <text id="text5106" style="text-anchor:middle;text-align:center" font-family="Sans" xml:space="preserve" font-size="15.62px" line-height="100%" y="403.47571" x="371.0325" font-weight="bold" fill="#b3b3b3">
+      <tspan id="tspan5108" y="403.47571" x="371.0325">MENU</tspan>
+    </text>
+    <path id="rect5205" opacity=".57895" fill="url(#linearGradient5687)" d="m399.06 54.866-48.399 281.66h129.12c5.8674 0 10.636-4.6864 10.636-10.554v-260.55c0-5.8674-4.7689-10.554-10.636-10.554h-80.72z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Apple iPod</dc:title>
+        <dc:date>2011-06-29T12:41:40</dc:date>
+        <dc:description>apple, clip art, clipart, iphone, ipod, mac, music, </dc:description>
+        <dc:source>http://openclipart.org/detail/147673/apple-ipod-by-nikla88</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>nikla88</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>apple</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>iphone</rdf:li>
+            <rdf:li>ipod</rdf:li>
+            <rdf:li>mac</rdf:li>
+            <rdf:li>music</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3110" viewBox="0 0 218.16 217.36" version="1.1">
+  <defs id="defs3112">
+    <filter id="filter3932" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3934" stdDeviation="2.1415432"/>
+    </filter>
+    <linearGradient id="linearGradient3962" y2="209.51" gradientUnits="userSpaceOnUse" x2="-495.71" y1="875.22" x1="-495.71">
+      <stop id="stop3695-4" stop-color="#fff" offset="0"/>
+      <stop id="stop3697-0" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3964" y2="883.38" gradientUnits="userSpaceOnUse" x2="-154.18" y1="-115.89" x1="-1181.8">
+      <stop id="stop3948" stop-color="#fff" offset="0"/>
+      <stop id="stop3950" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-29.863 -37.104)">
+    <g id="g3954" transform="matrix(.49057 0 0 .49057 -2.6238 -8.8524)">
+      <path id="path2930" d="m-162.86 542.36c0 183.83-149.03 332.86-332.86 332.86s-332.86-149.03-332.86-332.86 149.03-332.86 332.86-332.86 332.86 149.03 332.86 332.86z" transform="matrix(.63921 0 0 .63686 605.44 -30.189)" stroke="#008000" stroke-width="30" fill="none"/>
+      <path id="path3790" d="m-162.86 542.36c0 183.83-149.03 332.86-332.86 332.86s-332.86-149.03-332.86-332.86 149.03-332.86 332.86-332.86 332.86 149.03 332.86 332.86z" fill="#cf0" transform="matrix(.55942 0 0 .55736 565.88 12.928)"/>
+      <path id="path2999" fill="#008000" d="m288.56 129.69c-102.84 0-186.19 83.069-186.19 185.53s83.353 185.53 186.19 185.53 186.22-83.069 186.22-185.53-83.381-185.53-186.22-185.53zm47.034 56.942c2.7877-0.39886 3.9957 4.545 5.6945 6.1192 13.261 23.487 27.489 46.852 38.739 71.334 15.168 32.809 2.7633 80.099-30.69 94.479-19.115 6.0574-23.585-23.401-8.2132-30.907 24.639-20.463 11.396-55.933 2.0807-81.136l-27.24 93.459c-12.561 33.906-13.535 79.849-48.348 98.785-36.903 18.94-83.613-18.471-76.136-59.804 3.4882-44.013 63.656-64.424 91.659-31.502l30.389-99.465c7.6151-19.785 10.133-43.113 20.779-60.823 0.46945-0.29986 0.88849-0.48129 1.2867-0.53826z"/>
+      <path id="path2936" opacity=".64192" d="m-162.86 542.36c0 183.83-149.03 332.86-332.86 332.86s-332.86-149.03-332.86-332.86 149.03-332.86 332.86-332.86 332.86 149.03 332.86 332.86z" fill="url(#linearGradient3962)" transform="matrix(.55942 0 0 .55736 565.88 12.928)"/>
+      <path id="path2934" opacity=".23451" d="m288.89 127.45c-102.84 0-186.21 83.044-186.21 185.5 0 59.86 28.473 113.1 72.641 147.02-29.944-32.923-48.188-76.594-48.188-124.52 0-102.46 83.371-185.52 186.21-185.52 42.745 0 82.12 14.354 113.55 38.482-34.069-37.446-83.28-60.961-138-60.961z" fill-opacity=".96447" filter="url(#filter3932)" fill="#fff"/>
+      <path id="path3936" d="m-162.86 542.36c0 183.83-149.03 332.86-332.86 332.86s-332.86-149.03-332.86-332.86 149.03-332.86 332.86-332.86 332.86 149.03 332.86 332.86z" transform="matrix(.63921 0 0 .63686 605.44 -30.189)" stroke="url(#linearGradient3964)" stroke-width="30" fill="none"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Music Icon-Green-1</dc:title>
+        <dc:date>2011-03-31T15:23:08</dc:date>
+        <dc:description>Music icon</dc:description>
+        <dc:source>http://openclipart.org/detail/130039/music-icon-green-1-by-gsagri04</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Music</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>green songs</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
