@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 232.65 149.58" version="1.0">
+  <defs id="defs4">
+    <linearGradient id="linearGradient2778" y2="766.83" gradientUnits="userSpaceOnUse" x2="420.71" gradientTransform="matrix(.10425 0 0 .12939 175.48 91.335)" y1="467.3" x1="-226.77">
+      <stop id="stop2774" stop-opacity=".72258" offset="0"/>
+      <stop id="stop2780" stop-color="#fff" stop-opacity=".39355" offset=".25"/>
+      <stop id="stop2782" stop-opacity=".39355" offset=".5"/>
+      <stop id="stop2784" stop-opacity="0" offset=".75"/>
+      <stop id="stop2776" stop-opacity=".41935" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-145.38 -145.52)">
+    <g id="g2141" fill-rule="evenodd" transform="matrix(2.8688 0 0 2.8688 -271.69 -271.96)">
+      <g id="g2136" transform="translate(0 -1.6252)">
+        <rect id="rect1878" height="17.707" width="81.096" y="147.15" x="145.38" fill="#2e3436"/>
+        <rect id="rect1880" height="17.707" width="81.096" y="181.58" x="145.38" fill="#fcaf3e"/>
+        <rect id="rect1874" height="17.707" width="81.096" y="164.36" x="145.38" fill="#c00"/>
+      </g>
+      <rect id="rect1884" height="52.14" width="81.096" y="145.52" x="145.38" fill="url(#linearGradient2778)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Flag of Germany (with wind)</dc:title>
+        <dc:date>2007-01-30T05:35:22</dc:date>
+        <dc:description>clip art, clipart, flag, flag, germany, germany, image, media, public domain, svg, symbol, symbol, waving, waving, wind, wind, </dc:description>
+        <dc:source>http://openclipart.org/detail/2986/flag-of-germany-(with-wind)-by-mcpower</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>McPower</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>flag</rdf:li>
+            <rdf:li>germany</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>waving</rdf:li>
+            <rdf:li>wind</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
