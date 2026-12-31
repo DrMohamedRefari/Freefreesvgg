@@ -773,14 +773,114 @@
 | Vector clip art of political map of the world showing all the continents. Outline map of each continent in the world. | freesvg_15892.svg |
 | Vector illustration of yellow location pin. Color drawing of map pinpoint icon. | freesvg_15896.svg |
 | Vector illustration of red location pin. Color drawing of map pinpoint icon. | freesvg_15897.svg |
+| Vector illustration of green location pin. Color drawing of map pinpoint icon. | freesvg_15898.svg |
+| Vector illustration of location pin with shadow. Color drawing of map pinpoint icon. | freesvg_15902.svg |
+| Vector drawing of 3D map of Europe. Outline map of each country in Europe. | freesvg_15905.svg |
+| Blue silhouette vector drawing of map of Europe. Color map of each country in Europe. | freesvg_15906.svg |
 | Vector illustration of an outline map of the Taiwan. Simple gray silhouette image of Taiwanese political map. | freesvg_15908.svg |
 | Vector illustration of the map of Spain. Spanish flag colored map of Spain. | freesvg_15909.svg |
+| Vector illustration of United Republic of Tanzania, a country in East Africa in the African Great Lakes region. | freesvg_15912.svg |
 | A key vector illustration. Grayscale drawing of computer keyboard key. | freesvg_15913.svg |
+| Vector silhouette map of People's Republic of Bangladesh, a country in South Asia. | freesvg_15914.svg |
+| Silhouette illustration of map of Aruba, an island in the southern Caribbean Sea. | freesvg_15915.svg |
 | Vector graphics of Japanese kid from the back. Image of boy standing in traditional clothes. | freesvg_15916.svg |
 | Scottish independence vote vector image. Color illustration of voting box at Scotland's independence election. | freesvg_15918.svg |
+| Vector illustration of tango favorite symbol. Color image of tango operating desktop icons. | freesvg_15920.svg |
 | Polar bear with '' no new oil'' sign vector illustration. Color drawing of white bear against oil rigs at North Pole. | freesvg_15926.svg |
+| Vector image of Chinese zodiac sign for a tiger. Graphics of astrological symbol in China. | freesvg_15929.svg |
+| Vector image of Chinese zodiac sign for a rooster. Graphics of astrological symbol in China. | freesvg_15930.svg |
+| Vector silhouette graphics of Chinese zodiac sign for a rat. Drawing of astrological symbol in China. | freesvg_15931.svg |
+| Vector image of Chinese zodiac sign for a rabbit. Drawing of astrological symbol in China. | freesvg_15932.svg |
+| Vector image of Chinese zodiac sign for a pig. Drawing of astrological symbol in China. | freesvg_15933.svg |
+| Vector of Chinese zodiac sign for an ox. Graphics of astrological symbol in China. | freesvg_15934.svg |
+| Vector illustration of Chinese zodiac sign for a monkey. Drawing of astrological symbol in China. | freesvg_15935.svg |
+| Vector illustration of Chinese zodiac sign for horse. Drawing of astrological symbol in China. | freesvg_15936.svg |
+| Vector image of Chinese zodiac sign of goat. Color illustration drawing of chevre. | freesvg_15937.svg |
+| Vector illustration of Chinese zodiac sign for dragon. Drawing of astrological symbol in China. | freesvg_15938.svg |
+| Vector of Chinese zodiac sign of dog. Drawing of astrological symbol in China. | freesvg_15939.svg |
+| Vector image of a Chinese New Year black poster with dragon. Black and white line drawing of a Chinese new year sign. | freesvg_15940.svg |
+| Vector image of the coat of arms of Demmin. Color drawing of a shield shaped emblem of a municipality in the district of Mecklenburg-Western Pomerania in Germany | freesvg_15942.svg |
+| Vector illustration of a simple saw. Grayscale drawing of a tool for cutting wood. | freesvg_15943.svg |
+| Vector image of a female profile silhouette. Black and white outline drawing of a lady's face side view. | freesvg_15944.svg |
+| Vector image of a male profile silhouette. Black and white outline drawing of a man's face side view. | freesvg_15945.svg |
+| Vector image of Vlad the impaler profile silhouette. Black and white outline drawing of a man's face side view. | freesvg_15946.svg |
+| Vector illustration of silhouette of winding stairs. Dark blue drawing of a circular stairway. | freesvg_15948.svg |
+| Vector illustration of silhouette of books on shelf. Dark blue outline drawing a stack of books. | freesvg_15949.svg |
+| Vector illustration of silhouette of shelf rack Dark blue outline drawing of a storage rack. | freesvg_15950.svg |
+| Vector illustration of silhouette of an old-fashioned armchair. Dark blue outline drawing a Louis-XIV style living room chair. | freesvg_15951.svg |
+| Vector illustration of silhouette of an inkwell with a quill. Dark blue outline drawing an old fashioned writing pen. | freesvg_15952.svg |
+| Vector illustration of silhouette of a modern double bed. Dark blue outline drawing of a king sized bed. | freesvg_15953.svg |
+| Vector illustration of silhouette of an old fashioned cradle. Dark blue outline drawing an baby cot. | freesvg_15954.svg |
+| Vector illustration of silhouette of a wooden bed. Dark blue outline drawing of side view of a bed. | freesvg_15955.svg |
+| Vector illustration of silhouette of an armchair, side table and foot stool. Dark blue outline drawing three pieces of classis furniture. | freesvg_15956.svg |
+| Vector illustration of silhouettes of a group of jars and tins. Blue color outline drawing of food storage containers. | freesvg_15957.svg |
+| Vector illustration of a silhouette of an old-fashioned cooker with smoke outlet, a pot and kitchen utensils. Blue color outline drawing of a kitchen cooker. | freesvg_15958.svg |
+| Vector illustration of silhouette of a sink with faucet and sewer pipe. Blue color outline drawing of bathroom sink. | freesvg_15959.svg |
+| Vector illustration of a silhouette of an old-fashioned bath tub with fittings. Blue color outline drawing of a bathroom bath basin. | freesvg_15960.svg |
+| Vector illustration of a silhouette of an old-fashioned smoothing iron. Blue color outline drawing of an embers iron. | freesvg_15961.svg |
+| Vector illustration of a silhouette of clothes hung up on a clothes line. Blue color outline drawing of drying clothes. | freesvg_15962.svg |
+| Vector illustration of a silhouette of an old wash board. Blue color outline drawing of a washing board. | freesvg_15963.svg |
+| Vector illustration of a silhouette of a wash tub. Blue color outline drawing of a wooden washbasin. | freesvg_15964.svg |
+| Vector illustration of silhouette of a log cabin with a pond in front and bushes around. Blue color outline drawing of a blockhouse. | freesvg_15967.svg |
+| Vector illustration of a vane dancer silhouette. Blue color figure drawing of a decorative man silhouette. | freesvg_15969.svg |
+| Vector illustration of a medieval guard silhouette. Black and red color figure drawing of a guardian keeper. | freesvg_15970.svg |
+| Vector illustration of a silhouette of Sydney skyline. Black and white drawing of a city panorama. | freesvg_15971.svg |
+| Vector illustration of a 60s style angel with rainbow colored wings. Color drawing of a silhouette of a human with colorful angel wings. | freesvg_15973.svg |
+| Vector illustration of a chimney wind vane. Black silhouette drawing of a wind pointer for the chimney. | freesvg_15974.svg |
+| Vector illustration of a chimney sweep silhouette. Black and white outline drawing of a man cleaning a chimney. | freesvg_15975.svg |
+| Vector image of chimney sweep silhouette. Black and white outline drawing of a man who cleans chimneys. | freesvg_15976.svg |
+| Vector illustration of a tree silhouette. Black and white drawing of a high tree. | freesvg_15980.svg |
+| Vector illustration of a Che Guevara silhouette side view. Black and white drawing of portrait of a militant revolution icon. | freesvg_15984.svg |
+| Vector illustration of an African American male silhouette. Black and white side profile outline drawing of a male person. | freesvg_15987.svg |
+| Vector illustration of an African American female silhouette. Black and white side profile outline drawing of a girl. | freesvg_15988.svg |
+| Vector illustration of a Puritan silhouette side view. Black and white drawing of portrait of British Protestant from 16th and 17th century. | freesvg_15989.svg |
+| Vector illustration of a male astronaut silhouette. Black and white drawing of a mas in astronaut suit. | freesvg_15990.svg |
+| Vector illustration of a Robin Hood side view profile silhouette. Black and white outline drawing of a famous fictional character. | freesvg_15991.svg |
+| Vector illustration of Sherlock Holmes silhouette side view. Black and white drawing of portrait of a detective. | freesvg_15992.svg |
+| Vector cartoon illustration of the Sun, Earth and Moon in space. Color drawing of the outer space. | freesvg_15994.svg |
+| Vector illustration of a top-down view of a single-seater space craft. Color drawing of a spacecraft. | freesvg_15996.svg |
+| Vector illustration of a scene from Space Pioneers 135 scene. Black and white drawing of a man in space suit filming with a TV camera. | freesvg_15997.svg |
+| Vector illustration of part of International Space Station. Black and white technical drawing of the ISS. | freesvg_15998.svg |
+| Vector image of the space shuttle ready to take off. Black and white drawing of space craft at standby. | freesvg_15999.svg |
+| The International Space Station vector image. Black and white drawing of the ISS. | freesvg_16000.svg |
+| Vector illustration of an opened can of soda drink. Grayscale drawing of a tin of soda. | freesvg_16003.svg |
+| Vector illustration of a fizzing soda can and glass. Grayscale drawing of a half-full glass of soda drink and a can next to it. | freesvg_16004.svg |
+| Vector illustration of a kid breathing into a bag with a girl holding a stopwatch. Hrayscale drawing of a boy and a girl conducting an experiment. | freesvg_16005.svg |
+| The International Space Station with part of Earth in background vector image. Color photorealistic illustration of the ISS above planet Earth. | freesvg_16007.svg |
+| The International Space Station vector image. Color photorealistic illustration of the ISS. | freesvg_16008.svg |
+| Vector image of an astronaut meeting aliens in space. Color drawing of a green and brown alien encountering an astronaut on a space walk. | freesvg_16009.svg |
+| Vector illustration of an astronaut on a space walk. Color drawing of a man in space suit next to a space rocket. | freesvg_16011.svg |
+| Vector image of the visible space diagram. Black and white illustration of the visible space formula. | freesvg_16015.svg |
+| Astronaut's helmet vector image. Color drawing of a space walk helmet. | freesvg_16016.svg |
+| Vector illustration of Space invaders pixel icons. Green color drawing of space invaders. | freesvg_16018.svg |
+| Space Shuttle takeoff vector illustration. Grey image of a space craft taking off from the launch pad. | freesvg_16019.svg |
+| Vector image of the Spaceship Enterprise in space. Color drawing of a space ship with sun and stars in background. | freesvg_16020.svg |
+| Vector cartoon illustration of a man in space armour. Color drawing of an astronaut in a spacewalk suit. | freesvg_16021.svg |
+| Vector drawing of a space craft used for exploration. Color drawing of a small manned spacecraft. | freesvg_16022.svg |
+| Vector image of a satellite in space. Color drawing of a communications spacecraft floating in Earth orbit. | freesvg_16023.svg |
+| Vector illustration of a retro spaceship taking off to space. Blue color drawing of a spacecraft at full power. | freesvg_16025.svg |
+| Vector illustration of two men in alien costumes talking to a third man in comic style drawing. Black and white graphics of a science fiction scene. | freesvg_16027.svg |
+| Vector illustration of an alien snake. Black and white comic drawing of a snake. | freesvg_16028.svg |
+| Vector illustration of a fight between two men in a comic style drawing. Black and white graphics of two men fighting. | freesvg_16029.svg |
+| Vector image form the Tom Corbett space cadet adventure Danger in Deep space. Blakc and white comic drawing of three men and a boy close-up. | freesvg_16030.svg |
+| Vector illustration of waving American flag. Image of the flag of the United States of America. | freesvg_16039.svg |
 | Cross Templar - free use of for your job | freesvg_160435.svg |
 | Cross Templar - free use of for your job | freesvg_160436.svg |
+| Vector graphics of a small red flag on a pole. | freesvg_16044.svg |
+| Vector image of a small red flag on black pole. | freesvg_16046.svg |
+| Set of free flags of countries of European Union. | freesvg_16048.svg |
+| This is a SVG remake of the free speech flag at http://www.badmouth.net/free-speech-flag/. | freesvg_16051.svg |
+| Small colored flags which can be used as game marbles. | freesvg_16053.svg |
+| Illustration of The Alliance flag, a fictional, corporate super-government. | freesvg_16054.svg |
+| Vector image of historic flag of the duchy Sachsen-Meiningen 1874-1918. | freesvg_16057.svg |
+| Historic vector flag of Alsace-Lorraine region in France. | freesvg_16058.svg |
+| Vector graphics of a ribbon with grey outline. | freesvg_16059.svg |
+| Vector drawing of an AIGA elevator sign. Black and white clip art of an international airport symbol. | freesvg_16066.svg |
+| Vector image of an AIGA lift sign. Black and white clip art of an international airport symbol. | freesvg_16067.svg |
+| Vector illustration of AIGA stairs and arrow pointing up. Black and white clip art of an international airport symbol. | freesvg_16069.svg |
+| Vector illustration of an escalator symbol and arrow pointing down. | freesvg_16074.svg |
+| Vector image of an escalator sign and arrow pointing up. | freesvg_16075.svg |
+| Vector image of an AIGA escalator and arrow pointing down. Black and white clip art of an international airport symbol. | freesvg_16077.svg |
 | A drawing of flower. | freesvg_163049.svg |
 | Futurama Fray in vector svg. | freesvg_164895.svg |
 | bonsai-05 remix+246921 | freesvg_165136.svg |
