@@ -47,6 +47,7 @@
 | Steppe vector drawing with green trees and birds. | Steppe illustration SVG – Free Vector Download |
 | Cartoon style tiger vector image. | Tiger clip art SVG – Free Vector Download |
 | 2 Black &amp; White Spotted Cows. | Two cows vector drawing SVG – Free Vector Download |
+| Country vector flag buttons (with ISO-3166-1 naming convention). | United Arab Emirates flag button SVG – Free Vector Download |
 | Veterinary vector sticker. | Veterinary sticker logo SVG – Free Vector Download |
 | Chilean Flag drawn with Inkscape. | Wavy Chilean Vector Flag SVG – Free Vector Download |
 | A Chilean Flag with Shading effect using layers. Drawn with Inkscape. | Wavy flag of Chile SVG – Free Vector Download |
