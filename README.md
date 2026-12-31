@@ -4386,14 +4386,114 @@
 | Simple vector drawing of a skier. | freesvg_3430.svg |
 | Vector graphics of a snowboarder created in cartoon style. | freesvg_3431.svg |
 | Traced vector image of a glove. | freesvg_3433.svg |
+| Vector illustration of a Japanese Kendo Warrior wearing face mask. | freesvg_3435.svg |
 | Rough vector illustration of a soccer ball. | freesvg_3436.svg |
 | Gone are the days when soccer players were only seen during match days or on the back pages of newspapers. Today, they are omnipresent, engaging with fans through various digital platforms, offering glimpses into their training routines, personal lives, and even endorsing products. This shift has been monumental in rev... | freesvg_3437.svg |
+| Vector illustration of a girl in rowboat, extracted from a public domain illustration by Penfield, found in the Library of Congress Prints and Photographs Online catalog. | freesvg_3438.svg |
 | Vector graphics of karate or judo martial arts belt. | freesvg_3439.svg |
 | Vector graphics of a snooker ball with flames. | freesvg_3440.svg |
+| Simple vector drawing of a billiard ball with flames. | freesvg_3441.svg |
 | Vector illustration of a billiard ball with flames. | freesvg_3442.svg |
 | Simple vector illustration of billiard ball with flames. | freesvg_3443.svg |
+| Vector illustration of three juggling pins in three different colors. | freesvg_3444.svg |
 | Vector graphics of a rugby ball. Image of a ball used in American football. | freesvg_3445.svg |
+| Vector graphics of a basketball. | freesvg_3446.svg |
 | Vector graphics of a volleyball net. | freesvg_3447.svg |
+| Vector graphics of a skier. Image of a man skiing. | freesvg_3448.svg |
+| Vector sketch of a sports car. Simple drawing of an automobile. | freesvg_3449.svg |
+| Vector graphics of a soccer ball. | freesvg_3450.svg |
+| Vector image of a statue for cartography. It is part of the fantasy RPG map elements collection. | freesvg_3458.svg |
+| This vector is part of the fantasy RPG map elements collection. | freesvg_3459.svg |
+| Vector graphics of a tent. It is part of the fantasy RPG map elements collection. | freesvg_3460.svg |
+| Vector graphics of round tower. It is part of the fantasy RPG map elements collection. | freesvg_3461.svg |
+| Vector graphics of round tower map symbol. It is part of the fantasy RPG map elements collection. | freesvg_3462.svg |
+| Vector graphics of tower square for cartography. It is part of the fantasy RPG map elements collection. | freesvg_3463.svg |
+| Vector graphics of town hall. This image is part of the fantasy RPG map elements collection. | freesvg_3464.svg |
+| Vector map symbol for university. This image is part of the fantasy RPG map elements collection. | freesvg_3465.svg |
+| Colorful village illustration used in cartography. It is part of the fantasy RPG map elements collection. | freesvg_3466.svg |
+| This image is part of the fantasy RPG map elements collection (houses and various buildings). | freesvg_3467.svg |
+| Part of the fantasy RPG map elements collection (houses and various buildings): a watch tower | freesvg_3468.svg |
+| Vector illustration of a windmill. This image is a part of the fantasy RPG map elements collection (houses and various buildings). | freesvg_3469.svg |
+| Vector icon of a jailhouse. This image is part of the fantasy RPG map elements collection (houses and various buildings). | freesvg_3470.svg |
+| Map vector symbol for jail, used in cartography. It is part of the fantasy RPG map elements collection. | freesvg_3471.svg |
+| Vector illustration of famous landmark in city of Paris - Eiffel Tower. | freesvg_3472.svg |
+| Vector icon of a house. Illustration of red building with human face. | freesvg_3473.svg |
+| Vector graphics of sand castle created with dashed lines. | freesvg_3474.svg |
+| Vector graphics of pigeons. The Laughing Prince, A Book of Jugoslav Fairy Tales and Folk Tales by Parker Fillmore, 1921. | freesvg_3475.svg |
+| Vector illustration of mosques and minarets. Taken from "The Laughing Prince", A Book of Jugoslav Fairy Tales and Folk Tales by Parker Fillmore, 1921. | freesvg_3476.svg |
+| Vector illustration of a house in the forest. | freesvg_3479.svg |
+| Vector illustration of The Building of an Automobile by Henry B. Lent New York THE MACMILLAN COMPANY 1934. Archive.org states this image as public domain. | freesvg_3480.svg |
+| Image is taken from "The Building of an Automobile" by Henry B. Lent New York THE MACMILLAN COMPANY 1934. Archive.org states this image as public domain. | freesvg_3481.svg |
+| Vector graphics of a couple of industrial buildings with chimneys. | freesvg_3485.svg |
+| Vector illustration of a nuclear plant. Simple drawing of a industrial plant. | freesvg_3486.svg |
+| Vector illustration of urban and natural landscape. | freesvg_3487.svg |
+| Vector graphics of a stereotypical red and white striped lighthouse. | freesvg_3488.svg |
+| Vintage black and white vector illustration of Girard college in Philadelphia. Image is taken from a handbook for a stranger in Philadelphia from 1849. | freesvg_3489.svg |
+| Image is taken from "A handbook for stranger in Philadelphia", from 1849. | freesvg_3490.svg |
+| Vector illustration from "A handbook for the stranger in Philadelphia" from 1849. | freesvg_3491.svg |
+| Black and white illustration of a building. Image is taken from "A handbook for the stranger in Philadelphia" from 1849. | freesvg_3492.svg |
+| Vector illustration from a "Handbook for the stranger in Philadelphia" from 1849. | freesvg_3493.svg |
+| Vector illustration of a lightouse. Bells Latin Course book, J. G. SPENCER, B.A. 1901. | freesvg_3494.svg |
+| Vector graphics of a mausoleum. Image is taken from "Bells Latin Course for first year in three parts" from 1901. | freesvg_3495.svg |
+| Vector illustration of a custom house in Philadelphia. Image is taken from a book about Philadelphia from 1849. | freesvg_3496.svg |
+| Vector illustration of merchants exchange. Image taken from a handbook for the stranger in Philadelphia from 1849. | freesvg_3497.svg |
+| Vector graphics of state penitentiary from a "Handbook for the stranger in Philadelphia" from 1849. | freesvg_3498.svg |
+| Vector illustration of carpenters hall from a vintage book about Philadelphia. | freesvg_3499.svg |
+| Vector icon of a yellow building. | freesvg_3500.svg |
+| Vector icon of an apartment building. Image of tall, yellow building. | freesvg_3501.svg |
+| Vector illustration of an old barn. Traced from a reference photo. | freesvg_3502.svg |
+| Outline vector graphics of a house. | freesvg_3503.svg |
+| Free vector graphics of world landmarks - Statue of Liberty, Eiffel Tower, Sydney Opera and others. | freesvg_3504.svg |
+| Vector illustration of a stylized city with reflecting shadow effect. | freesvg_3505.svg |
+| A simple vector drawing of a wooden board. | freesvg_3506.svg |
+| Vector illustration of an apartment building. Simple building in isometric perspective. | freesvg_3507.svg |
+| Simple vector image of a house with thick black contour. | freesvg_3508.svg |
+| Vector image of a red house. Red building in natural environment. | freesvg_3510.svg |
+| Vector graphics of an apartment building. Image of a building with windows. | freesvg_3511.svg |
+| A nicely detailed Victorian House vector graphics. | freesvg_3512.svg |
+| Vector silhouette outline of the houses of parliament in the United Kingdom and a tower also known as "Big Ben". | freesvg_3513.svg |
+| Vector illustration of small and simple house. Image of house icon. | freesvg_3515.svg |
+| Vector illustration of Oxford with sunset. | freesvg_3516.svg |
+| Bill of the Black Hand, A very tall story by Wolf Durian Published in 1900, Barrows Mussey (New York). | freesvg_3517.svg |
+| Vector color drawing of a man and woman sitting on stools having drinks with umbrellas in them. | freesvg_3518.svg |
+| Color vector drawing of older male bartender pouring a tropical cocktail from a cocktail shaker. | freesvg_3519.svg |
+| Color drawing of grass hut style tiki bar with wood front and bottle sitting on bar top. | freesvg_3520.svg |
+| Vector illustration of glass of beer with frothy foam on top of the glass. | freesvg_3521.svg |
+| Vector illustration of tea cup. This Clip Art is part of a fast food menu set. | freesvg_3531.svg |
+| Vector graphics of tea cup. This Clip Art is part of a fast food menu set. | freesvg_3533.svg |
+| Vector illustration of a yellow bottle. This image is part of a fast food menu set. | freesvg_3536.svg |
+| Vector image of tea or coffee cup. This Clip Art is part of a fast food menu set. | freesvg_3537.svg |
+| Vector graphics of blue milk box. This Clip Art is part of a fast food menu set. | freesvg_3538.svg |
+| Vector graphics of a red soda can. This Clip Art is part of a fast food menu set. | freesvg_3540.svg |
+| Vector image of soda can. This Clip Art is part of a fast food menu set. | freesvg_3541.svg |
+| Black and white illustration of a bottle. This Clip Art is part of a fast food menu set. | freesvg_3543.svg |
+| Black and white vector illustration of a coffee or tea cup. | freesvg_3544.svg |
+| Vector graphics of a milk container. Carton box used to carry and consume milk. | freesvg_3545.svg |
+| Vector drawing of a carton, small container used to carry and consume drinks. | freesvg_3546.svg |
+| Vector drawing of a soda can. Simple image of a beverage can. | freesvg_3547.svg |
+| Stylized vector drawing of a racing car in a display area. | freesvg_3567.svg |
+| Vector image of an automobile. Illustration of a green vehicle. | freesvg_3568.svg |
+| Simple vector drawing of a red car. Front view of a passenger vehicle. | freesvg_3569.svg |
+| Vector illustration of a blue car. Image of a small vehicle. | freesvg_3570.svg |
+| Vector image of a car toy. | freesvg_3572.svg |
+| Vector illustration from "Physics for Entertainment" by Yakov Isidorovich Perelman from archive.org. | freesvg_3575.svg |
+| Vector illustration of an old train from 19th century. Image is taken from "Ethels Keepsake" circa 1888 - archive.org. | freesvg_3576.svg |
+| Simple vector graphics of a small vehicle. | freesvg_3577.svg |
+| Vector illustration of a red Lada vehicle. Image of tuned Lada car. | freesvg_3578.svg |
+| Outline vector drawing of a tuned car model Lada, manufactured in Russia. | freesvg_3579.svg |
+| Vector illustration of a blue spots car. Image of a racing vehicle. | freesvg_3583.svg |
+| Vector graphics of a funny car with big wheels. | freesvg_3584.svg |
+| Outline vector image of a spark plug. | freesvg_3585.svg |
+| Vector illustration of a spark plug. | freesvg_3586.svg |
+| Vector caricature of a couple going to hiolidays. Adapted from AbiClipart project. http://www.ibiblio.org/abiclipart | freesvg_3587.svg |
+| Outline vector illustration of people driving car to the beach. Adapted from AbiClipart project. http://www.ibiblio.org/abiclipart | freesvg_3588.svg |
+| Vector illustration of a racing car. Image of Formula 1 vehicle. | freesvg_3589.svg |
+| Vector graphics of a car. Front view of a passenger vehicle. | freesvg_3590.svg |
+| Vector graphics of a happy man driving a car. Adapted from AbiClipart project. http://www.ibiblio.org/abiclipart | freesvg_3592.svg |
+| Vector image of an old car. Illustration of a vintage vehicle. | freesvg_3593.svg |
+| Vector graphics of a red car. Image of a red vehicle. | freesvg_3595.svg |
+| Vector illustration of an ambulance vehicle. Illustration is taken from a technical drawing. | freesvg_3596.svg |
+| Vector sketch of a car. Outline image of a vehicle. | freesvg_3606.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
