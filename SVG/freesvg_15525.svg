@@ -1,0 +1,741 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="&#x56FE;&#x5C42;_1"
+    xml:space="preserve"
+    viewBox="0 0 595.28 841.89"
+    y="0px"
+    version="1.1"
+    enable-background="new 0 0 595.28 841.89"
+    x="0px"
+  >
+<path
+      stroke="#ccc"
+      d="m50.34 554.8s-24.596 30.182-51.711 35.962 5.676 22.475 65.586-4.501l-42.883 17.342s10.088 21.194 64.326-8.987l-39.103 19.916s26.487 10.913 44.146-4.501l39.099-48.171 15.768-34.035-56.758-4.501-38.472 31.48z"
+      fill="#fff"
+  />
+<radialGradient
+      id="SVGID_1_"
+      gradientUnits="userSpaceOnUse"
+      cy="131.22"
+      cx="18.547"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="23.027"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0ECEB"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0E7E1"
+        offset=".0703"
+    />
+	<stop
+        stop-color="#EED5BD"
+        offset=".3459"
+    />
+	<stop
+        stop-color="#ECC9A3"
+        offset=".6016"
+    />
+	<stop
+        stop-color="#EBC194"
+        offset=".8276"
+    />
+	<stop
+        stop-color="#EBBE8E"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m126.02 547.09s-53.606 69.373-36.579 113.04 11.98 42.391 39.099-5.78 17.659-28.255 23.335-44.316-18.288 83.493 53.606 89.273 46.663 7.067 55.495-34.683 26.487 53.311 89.554 35.97c0 0 19.555-14.135-13.244-45.604l-58.019-68.078 76.938 80.927s45.406 17.988 44.771-17.342l-68.73-85.428s-25.228-24.401-54.87 6.428 4.412-19.268 3.152-25.048 46.042-32.116 43.515-70.014-1.261-19.908-25.856-4.493l-33.427 24.409-63.694 35.322-75.04 15.41z"
+      fill="url(#SVGID_1_)"
+  />
+<radialGradient
+      id="SVGID_2_"
+      gradientUnits="userSpaceOnUse"
+      cy="112.24"
+      cx="10.871"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="12.008"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0ECEB"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0E7E1"
+        offset=".0703"
+    />
+	<stop
+        stop-color="#EED5BD"
+        offset=".3459"
+    />
+	<stop
+        stop-color="#ECC9A3"
+        offset=".6016"
+    />
+	<stop
+        stop-color="#EBC194"
+        offset=".8276"
+    />
+	<stop
+        stop-color="#EBBE8E"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m270.05 408.85c21.1 48.69-5.022 107.58-58.336 131.54s-113.63 3.929-134.73-44.769c-1.459-3.364-2.694-6.781-3.706-10.229-0.311-1.062-0.603-2.115-0.872-3.184l71.905-104.68 125.74 31.32z"
+      fill="url(#SVGID_2_)"
+  />
+			<linearGradient
+      id="SVGID_3_"
+      x1="-22.627"
+      gradientUnits="userSpaceOnUse"
+      y1="310.38"
+      gradientTransform="translate(8.4619 46.697)"
+      x2="168.47"
+      y2="224.33"
+    >
+			<stop
+        stop-color="#fff"
+        offset="0"
+    />
+			<stop
+        stop-color="#B7D338"
+        offset="0"
+    />
+			<stop
+        stop-color="#B4D238"
+        offset=".3122"
+    />
+			<stop
+        stop-color="#ACCD37"
+        offset=".4907"
+    />
+			<stop
+        stop-color="#9EC337"
+        offset=".6355"
+    />
+			<stop
+        stop-color="#89B636"
+        offset=".7623"
+    />
+			<stop
+        stop-color="#6CA636"
+        offset=".8761"
+    />
+			<stop
+        stop-color="#439538"
+        offset=".9775"
+    />
+		</linearGradient
+  >
+		<path
+      d="m168.53 271.44c-8.972-18.79-49.886-17.364-91.386 3.18-41.501 20.551-67.866 52.446-58.898 71.236 8.972 18.791 49.885 17.364 91.386-3.184 41.5-20.56 67.87-52.45 58.9-71.24zm-66.85 57.7c-28.616 14.169-55.775 17.364-60.664 7.132-4.881-10.236 14.352-30.024 42.968-44.193 28.619-14.169 55.779-17.36 60.664-7.124 4.89 10.23-14.35 30.01-42.97 44.18z"
+      fill="url(#SVGID_3_)"
+  />
+<path
+      stroke="#ccc"
+      d="m544.77 383.95s25.23 29.546 37.211 37.253 56.758 37.258-52.975-5.133 39.73 19.9 56.13 23.121-23.967 16.047-62.434-7.707 15.135 13.488 32.163 14.768-22.704 19.269-52.347 1.927l-35.947-30.182-17.655-50.745s22.067-28.259 23.96-28.259c1.892 0 44.15 2.566 44.15 2.566l27.76 42.38z"
+      fill="#fff"
+  />
+<radialGradient
+      id="SVGID_4_"
+      gradientUnits="userSpaceOnUse"
+      cy="113.38"
+      cx="48.05"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="31.492"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0ECEB"
+        offset="0"
+    />
+	<stop
+        stop-color="#F1E9E1"
+        offset=".0484"
+    />
+	<stop
+        stop-color="#F3DDB8"
+        offset=".2756"
+    />
+	<stop
+        stop-color="#F5D396"
+        offset=".4915"
+    />
+	<stop
+        stop-color="#F6CB7D"
+        offset=".6903"
+    />
+	<stop
+        stop-color="#F6C76D"
+        offset=".866"
+    />
+	<stop
+        stop-color="#F7C567"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m318.37 314.59s-31.535-15.411-39.103-12.201-36.579 1.287 51.083 82.854-42.883 104.05 72.522 155.43-8.189-21.194-35.312-50.744 54.238 80.927 85.138 110.48 26.487 19.916 31.527-14.767c0 0-9.46-99.563-42.251-147.09 0 0 27.122 77.072 52.346 73.219 0 0 44.15-10.921-28.379-135.52l-46.042-13.488-78.198-32.756-23.34-15.41z"
+      fill="url(#SVGID_4_)"
+  />
+<linearGradient
+      id="SVGID_5_"
+      y2="454.62"
+      gradientUnits="userSpaceOnUse"
+      y1="454.62"
+      x2="361.56"
+      x1="309.88"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F5C51E"
+        offset="0"
+    />
+	<stop
+        stop-color="#F5B624"
+        offset=".3831"
+    />
+	<stop
+        stop-color="#F3962A"
+        offset="1"
+    />
+</linearGradient
+  >
+<polygon
+      points="353.25 430.43 309.88 469.14 318.19 478.8 361.56 440.1"
+      fill="url(#SVGID_5_)"
+  />
+<radialGradient
+      id="SVGID_6_"
+      gradientUnits="userSpaceOnUse"
+      cy="101.1"
+      cx="4.0439"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="12.857"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#EE9AAD"
+        offset="0"
+    />
+	<stop
+        stop-color="#ED8EA2"
+        offset=".1818"
+    />
+	<stop
+        stop-color="#E96B85"
+        offset=".526"
+    />
+	<stop
+        stop-color="#E4225E"
+        offset=".9932"
+    />
+	<stop
+        stop-color="#E4205D"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m116.88 542.6s-53.92 21.195-99.327-2.89 26.487-4.817 28.379-52.987-40.677-126.21 61.488-149.33 93.651-57.805 165.54 51.061 10.406 13.488 19.866-3.854 11.351 49.134-18.919 77.072c0 0 4.729-25.048-4.73-52.023 0 0-66.218 68.402-193.92 72.256-0.007-0.01 2.831 34.67 41.62 60.69z"
+      fill="url(#SVGID_6_)"
+  />
+<radialGradient
+      id="SVGID_7_"
+      gradientUnits="userSpaceOnUse"
+      cy="90.23"
+      cx="36.594"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="15.586"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0ECEB"
+        offset="0"
+    />
+	<stop
+        stop-color="#F0E7E1"
+        offset=".0703"
+    />
+	<stop
+        stop-color="#EED5BD"
+        offset=".3459"
+    />
+	<stop
+        stop-color="#ECC9A3"
+        offset=".6016"
+    />
+	<stop
+        stop-color="#EBC194"
+        offset=".8276"
+    />
+	<stop
+        stop-color="#EBBE8E"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m518.63 321.1c-15.069 47.512-72.227 71.229-127.68 52.991-55.465-18.233-88.205-71.522-73.143-119.03 1.042-3.289 2.291-6.465 3.717-9.514 0.437-0.933 0.898-1.855 1.364-2.77l120.84-25.531 74.9 103.85z"
+      fill="url(#SVGID_7_)"
+  />
+<radialGradient
+      id="SVGID_8_"
+      gradientUnits="userSpaceOnUse"
+      cy="103.23"
+      cx="39.878"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="4.5542"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#EBC3D9"
+        offset="0"
+    />
+	<stop
+        stop-color="#E7B7D0"
+        offset=".1329"
+    />
+	<stop
+        stop-color="#DD96B9"
+        offset=".3846"
+    />
+	<stop
+        stop-color="#CF5F96"
+        offset=".7255"
+    />
+	<stop
+        stop-color="#C41F7D"
+        offset="1"
+    />
+</radialGradient
+  >
+<polygon
+      points="366.37 383.2 377.28 405.72 401.69 409.33 384.02 426.86 388.19 451.61 366.37 439.92 344.54 451.61 348.71 426.86 331.05 409.33 355.45 405.72"
+      fill="url(#SVGID_8_)"
+  />
+<radialGradient
+      id="SVGID_9_"
+      gradientUnits="userSpaceOnUse"
+      cy="75.383"
+      cx="47.187"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="18.556"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#EBC3D9"
+        offset="0"
+    />
+	<stop
+        stop-color="#E1B5D0"
+        offset=".1243"
+    />
+	<stop
+        stop-color="#CA90B8"
+        offset=".3596"
+    />
+	<stop
+        stop-color="#A65897"
+        offset=".6798"
+    />
+	<stop
+        stop-color="#7F177C"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m313.95 275.41s-39.731-25.049-22.704-66.795 2.52 21.838 24.595 13.488 82.621-120.11 156.41-50.741 105.31 8.994 81.354 130.38-17.663 52.668 23.324 67.439-35.312 33.396-100.89 2.566c0 0 44.135-30.182 42.243-52.664 0 0-137.48-4.498-192.34-79 0.01-0.02-11.98 18.61-11.98 35.31z"
+      fill="url(#SVGID_9_)"
+  />
+<linearGradient
+      id="SVGID_10_"
+      y2="264.49"
+      gradientUnits="userSpaceOnUse"
+      y1="264.49"
+      x2="296.95"
+      x1="206.14"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#F5C51E"
+        offset="0"
+    />
+	<stop
+        stop-color="#F4AB26"
+        offset=".5879"
+    />
+	<stop
+        stop-color="#F3962A"
+        offset="1"
+    />
+</linearGradient
+  >
+<polygon
+      points="288.02 315.3 206.14 221.8 215.09 213.68 296.95 307.18"
+      fill="url(#SVGID_10_)"
+  />
+			<linearGradient
+      id="SVGID_11_"
+      x1="410.18"
+      gradientUnits="userSpaceOnUse"
+      y1="108.44"
+      gradientTransform="translate(8.4619 46.697)"
+      x2="561.86"
+      y2="108.44"
+    >
+			<stop
+        stop-color="#fff"
+        offset="0"
+    />
+			<stop
+        stop-color="#B7D338"
+        offset="0"
+    />
+			<stop
+        stop-color="#B4D238"
+        offset=".3122"
+    />
+			<stop
+        stop-color="#ACCD37"
+        offset=".4907"
+    />
+			<stop
+        stop-color="#9EC337"
+        offset=".6355"
+    />
+			<stop
+        stop-color="#89B636"
+        offset=".7623"
+    />
+			<stop
+        stop-color="#6CA636"
+        offset=".8761"
+    />
+			<stop
+        stop-color="#439538"
+        offset=".9775"
+    />
+		</linearGradient
+  >
+		<path
+      d="m511.91 121.72c-40.759-22.042-81.598-24.943-91.22-6.492-9.623 18.456 15.615 51.279 56.366 73.325 40.758 22.042 81.59 24.943 91.22 6.492 9.61-18.45-15.62-51.28-56.37-73.33zm31.57 61.65c-5.232 10.052-32.267 5.878-60.364-9.322-28.099-15.2-46.642-35.665-41.401-45.717 5.247-10.048 32.273-5.882 60.38 9.318 28.09 15.2 46.63 35.67 41.38 45.72z"
+      fill="url(#SVGID_11_)"
+  />
+<radialGradient
+      id="SVGID_12_"
+      gradientUnits="userSpaceOnUse"
+      cy="75.054"
+      cx="17.359"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="10.28"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#FFFEFE"
+        offset=".2198"
+    />
+	<stop
+        stop-color="#FCF8FB"
+        offset=".3644"
+    />
+	<stop
+        stop-color="#F8ECF4"
+        offset=".4874"
+    />
+	<stop
+        stop-color="#F2DBEA"
+        offset=".5982"
+    />
+	<stop
+        stop-color="#EAC5DD"
+        offset=".701"
+    />
+	<stop
+        stop-color="#E0A7CA"
+        offset=".7978"
+    />
+	<stop
+        stop-color="#D583B4"
+        offset=".8899"
+    />
+	<stop
+        stop-color="#CA589C"
+        offset=".9761"
+    />
+	<stop
+        stop-color="#C74995"
+        offset="1"
+    />
+</radialGradient
+  >
+<polygon
+      points="141.55 128.2 191.91 151.34 239.19 122.22 233.13 178.15 274.93 214.95 220.83 226.36 199.39 278.22 172.02 229.35 116.96 224.6 154.14 182.98"
+      fill="url(#SVGID_12_)"
+  />
+<radialGradient
+      id="SVGID_13_"
+      gradientUnits="userSpaceOnUse"
+      cy="75.909"
+      cx="41.829"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="2.9663"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#EBC3D9"
+        offset="0"
+    />
+	<stop
+        stop-color="#EECFE0"
+        offset=".2447"
+    />
+	<stop
+        stop-color="#F9ECF3"
+        offset=".706"
+    />
+	<stop
+        stop-color="#fff"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      opacity=".37"
+      d="m403.58 206.82c0 12.623-10.051 22.858-22.444 22.858-12.401 0-22.452-10.236-22.452-22.858 0-12.629 10.051-22.866 22.452-22.866 12.39 0 22.44 10.24 22.44 22.87z"
+      fill="url(#SVGID_13_)"
+  />
+<radialGradient
+      id="SVGID_14_"
+      gradientUnits="userSpaceOnUse"
+      cy="101.58"
+      cx="1.3291"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="3.6331"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#EBC3D9"
+        offset="0"
+    />
+	<stop
+        stop-color="#EECFE0"
+        offset=".2447"
+    />
+	<stop
+        stop-color="#F9ECF3"
+        offset=".706"
+    />
+	<stop
+        stop-color="#fff"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      opacity=".37"
+      d="m102.13 404.64c0 15.463-12.309 27.996-27.489 27.996-15.191 0-27.5-12.532-27.5-27.996 0-15.471 12.309-28.007 27.5-28.007 15.182 0.01 27.489 12.54 27.489 28.01z"
+      fill="url(#SVGID_14_)"
+  />
+<radialGradient
+      id="SVGID_15_"
+      gradientUnits="userSpaceOnUse"
+      cy="115.08"
+      cx="10.573"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="1.055"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#040000"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m154.97 509.51c0 5.841-4.645 10.575-10.38 10.575s-10.379-4.734-10.379-10.575 4.645-10.567 10.379-10.567c5.73 0.01 10.38 4.74 10.38 10.58z"
+      fill="url(#SVGID_15_)"
+  />
+<radialGradient
+      id="SVGID_16_"
+      gradientUnits="userSpaceOnUse"
+      cy="109.83"
+      cx="23.831"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="1.0548"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#040000"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m255.3 469.03c0 5.841-4.645 10.567-10.38 10.567s-10.379-4.727-10.379-10.567 4.645-10.566 10.379-10.566c5.74 0 10.38 4.73 10.38 10.57z"
+      fill="url(#SVGID_16_)"
+  />
+<radialGradient
+      id="SVGID_17_"
+      gradientUnits="userSpaceOnUse"
+      cy="88.159"
+      cx="37.831"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="1.0548"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#040000"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m361.25 302.04c0 5.841-4.648 10.571-10.383 10.571s-10.376-4.73-10.376-10.571c0-5.84 4.641-10.571 10.376-10.571 5.73 0 10.38 4.73 10.38 10.57z"
+      fill="url(#SVGID_17_)"
+  />
+<radialGradient
+      id="SVGID_18_"
+      gradientUnits="userSpaceOnUse"
+      cy="93.158"
+      cx="50.498"
+      gradientTransform="matrix(7.5678 0 0 7.7073 64.581 -378.24)"
+      r="1.055"
+    >
+	<stop
+        stop-color="#fff"
+        offset="0"
+    />
+	<stop
+        stop-color="#040000"
+        offset="1"
+    />
+</radialGradient
+  >
+<path
+      d="m457.12 340.57c0 5.841-4.641 10.571-10.376 10.571s-10.384-4.73-10.384-10.571 4.648-10.571 10.384-10.571 10.38 4.73 10.38 10.57z"
+      fill="url(#SVGID_18_)"
+  />
+<path
+      stroke="#E4C39D"
+      d="m277.38 571.5s3.152 20.556-47.299 55.238"
+      fill="none"
+  />
+<path
+      stroke="#E4C39D"
+      d="m365.16 465.25s8.824 39.815 36.575 71.939"
+      fill="none"
+  />
+<metadata
+    ><rdf:RDF
+      ><cc:Work
+        ><dc:format
+          >image/svg+xml</dc:format
+        ><dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        /><cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        /><dc:publisher
+          ><cc:Agent
+              rdf:about="http://openclipart.org/"
+            ><dc:title
+              >Openclipart</dc:title
+            ></cc:Agent
+          ></dc:publisher
+        ><dc:title
+          >Cute Angel</dc:title
+        ><dc:date
+          >2013-07-28T06:08:05</dc:date
+        ><dc:description
+          >Free Angel Cute </dc:description
+        ><dc:source
+          >https://openclipart.org/detail/181222/cute-angel-by-vectorsme-181222</dc:source
+        ><dc:creator
+          ><cc:Agent
+            ><dc:title
+              >vectorsme</dc:title
+            ></cc:Agent
+          ></dc:creator
+        ><dc:subject
+          ><rdf:Bag
+            ><rdf:li
+              >Free Angel Cute</rdf:li
+            ></rdf:Bag
+          ></dc:subject
+        ></cc:Work
+      ><cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        ><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        /></cc:License
+      ></rdf:RDF
+    ></metadata
+  ></svg
+>
