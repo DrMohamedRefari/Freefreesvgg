@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2"
+    sodipodi:docname="trefoil-draft.svg"
+    viewBox="0 0 261.95 261.95"
+    version="1.1"
+    inkscape:version="0.47pre4 r22446"
+  >
+  <title
+      id="title2823"
+    >Trefoil</title
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="25"
+      pagecolor="#ffffff"
+      inkscape:snap-global="true"
+      inkscape:window-maximized="1"
+      inkscape:zoom="1.4"
+      inkscape:window-x="0"
+      inkscape:window-height="694"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="-374.00021"
+      inkscape:cy="133.81904"
+      inkscape:window-width="1366"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="px"
+    >
+    <inkscape:grid
+        id="grid2818"
+        enabled="true"
+        visible="true"
+        snapvisiblegridlinesonly="true"
+        type="xygrid"
+        empspacing="5"
+    />
+  </sodipodi:namedview
+  >
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(-169.02 -281.39)"
+    >
+    <g
+        id="g3691"
+        transform="matrix(1 0 0 -1 0 824.72)"
+      >
+      <path
+          id="path3635"
+          sodipodi:rx="200"
+          sodipodi:ry="200"
+          style="stroke:#000000;stroke-width:3;fill:#ffff00"
+          sodipodi:type="arc"
+          d="m290-107.64c0 110.46-89.54 200-200 200s-200-89.543-200-200 89.543-200 200-200 200 89.543 200 200z"
+          transform="matrix(.65 0 0 .65 241.5 482.33)"
+          sodipodi:cy="-107.63782"
+          sodipodi:cx="90"
+      />
+      <path
+          id="path3656"
+          sodipodi:rx="70"
+          sodipodi:ry="70"
+          style="fill:#000000"
+          sodipodi:type="arc"
+          d="m370 412.36c0 25.009-13.342 48.117-35 60.622l-35-60.622z"
+          transform="matrix(1.4286 0 0 1.4286 -128.57 -176.73)"
+          sodipodi:cy="412.36218"
+          sodipodi:cx="300"
+          sodipodi:end="1.0471976"
+          sodipodi:start="0"
+      />
+      <path
+          id="path3671"
+          sodipodi:rx="70"
+          sodipodi:ry="70"
+          style="fill:#000000"
+          sodipodi:type="arc"
+          d="m370 412.36c0 25.009-13.342 48.117-35 60.622l-35-60.622z"
+          transform="matrix(-1.4286 0 0 1.4286 728.57 -176.73)"
+          sodipodi:cy="412.36218"
+          sodipodi:cx="300"
+          sodipodi:end="1.0471976"
+          sodipodi:start="0"
+      />
+      <path
+          id="path3673"
+          sodipodi:rx="70"
+          sodipodi:ry="70"
+          style="fill:#000000"
+          sodipodi:type="arc"
+          d="m370 412.36c0 25.009-13.342 48.117-35 60.622l-35-60.622z"
+          transform="matrix(-.71429 -1.2372 1.2372 -.71429 4.1198 1078.1)"
+          sodipodi:cy="412.36218"
+          sodipodi:cx="300"
+          sodipodi:end="1.0471976"
+          sodipodi:start="0"
+      />
+      <path
+          id="path2855"
+          sodipodi:rx="30"
+          sodipodi:ry="40"
+          style="fill:#ffff00"
+          sodipodi:type="arc"
+          d="m110 372.36c0 22.091-13.431 40-30 40s-30-17.909-30-40 13.431-40 30-40 30 17.909 30 40z"
+          transform="matrix(1 0 0 -0.75 220 691.63)"
+          sodipodi:cy="372.36218"
+          sodipodi:cx="80"
+      />
+      <path
+          id="path2851"
+          sodipodi:rx="20"
+          sodipodi:ry="20"
+          style="fill:#000000"
+          sodipodi:type="arc"
+          d="m300 442.36c0 11.046-8.9543 20-20 20s-20-8.9543-20-20 8.9543-20 20-20 20 8.9543 20 20z"
+          transform="matrix(1 0 0 -1 20 854.72)"
+          sodipodi:cy="442.36218"
+          sodipodi:cx="280"
+      />
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Trefoil</dc:title
+        >
+        <dc:date
+          >2010-09-04T21:46:42</dc:date
+        >
+        <dc:description
+        />
+        <dc:source
+          >https://openclipart.org/detail/83557/trefoil-by-smok</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >smok</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >danger</rdf:li
+            >
+            <rdf:li
+              >radioactive</rdf:li
+            >
+            <rdf:li
+              >sign</rdf:li
+            >
+            <rdf:li
+              >trefoil</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

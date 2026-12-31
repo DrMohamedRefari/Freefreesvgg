@@ -1901,13 +1901,113 @@
 | Save to disk computer OS icon vector graphics. Color clip art of desktop symbol for a Save As symbol. | freesvg_17740.svg |
 | Save as file computer OS icon. Color clip art of desktop symbol for a Save To Disk symbol. | freesvg_17741.svg |
 | Vector image of document properties computer OS icon. Color illustration of desktop symbol for a settings symbol. | freesvg_17742.svg |
+| Vector illustration of search printer computer OS icon. Color drawing of desktop symbol for a printer device finder. | freesvg_17743.svg |
 | Vector drawing of computer printer OS icon. Color graphics of desktop symbol for a printing device. | freesvg_17744.svg |
 | My Documents computer OS icon vector graphics. Color clip art of desktop symbol for a document folder. | freesvg_17745.svg |
 | Vector image of forbidden document computer OS icon. Color illustration of desktop symbol for an unavailable document symbol. | freesvg_17747.svg |
+| Vector image of undone computer OS icon. Color illustration of desktop symbol for a cancelled symbol. | freesvg_17748.svg |
+| Vector illustration of wordprocessing document computer OS icon. Color drawing of desktop symbol for a textual symbol. | freesvg_17750.svg |
+| Vector drawing of wordprocessing document hard copy photo. Printed document color drawing. | freesvg_17751.svg |
+| Vector graphics of mortgage agreement. Color clip art of house buying contract with line for signature. | freesvg_17752.svg |
 | Vector clip art of set of computer OS icon. Black and white image of desktop symbol for a set of functions on a PC. | freesvg_17754.svg |
+| Vector illustration of a GIS document template. Grayscale drawing of a submisison form for Geographic Information Systems data. | freesvg_17755.svg |
+| Vector illustration of a glossy smartphone icon for wordprocessing. Orange modern symbol for word processing software. | freesvg_17756.svg |
+| Vector illustration of Go Green banners. Color drawing of go green and go print icons for documents. | freesvg_17757.svg |
+| Vector illustration of a smartphone icon for a finance document. Pastel color drawing of a spreadsheet symbol. | freesvg_17758.svg |
+| Vector illustration of a combined printer scanner. Color image of a photorealistic computer pripheral. | freesvg_17759.svg |
+| Vector illustration of a simple letter icon. Black and white sign for an A4 document. | freesvg_17760.svg |
+| Vector illustration of a Tango X office document template. Color drawing of a computer operating system symbol for a document template. | freesvg_17761.svg |
+| Vector illustration of a Tango X office document. Color drawing of a computer operating system symbol for a new document. | freesvg_17762.svg |
+| Vector illustration of a silver bars gradient. Vector drawing of a set of silver bars on a blue background. | freesvg_17763.svg |
+| Vector illustration of a yellow peace sign. Color drawing of a peace symbol. | freesvg_17764.svg |
+| Vector illustration of a simple bicycle silhouette. Black and white drawing of a bike. | freesvg_17765.svg |
+| Vector illustration of a road intersection traffic sign. Color drawing of a warning roadsign. | freesvg_17766.svg |
+| Vector illustration of a "buses and bikes only" information traffic sign. Color drawing of a roadsign allowing buses and bikes only. | freesvg_17767.svg |
+| Vector illustration of a "Bus in opposite lane" information traffic sign. Color drawing of a roadsign informing about buses coming from opposite direction. | freesvg_17768.svg |
+| Vector illustration of a "Bus and bicycle lane" information traffic sign. Color drawing of a roadsign signalling a traffic lane for buses and bicycles only. | freesvg_17769.svg |
+| Vector illustration of a "Drive straight on only" information traffic sign. Color drawing of a roadsign informing about obligatory traffic direction. | freesvg_17770.svg |
+| Vector illustration of an AIGA forward left arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17771.svg |
+| Vector illustration of an AIGA forward left arrow sign inverted. White and black drawing of an airport map direction symbol. | freesvg_17772.svg |
+| Vector illustration of an AIGA left arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17773.svg |
+| Vector illustration of an AIGA left arrow sign inverted. White and black drawing of an airport map direction symbol on black background. | freesvg_17774.svg |
+| Vector illustration of an AIGA backward left arrow sign. White and black drawing of an airport map direction symbol. | freesvg_17775.svg |
+| Vector illustration of an AIGA backward left arrow sign inverted. White and black drawing of an airport map direction symbol. | freesvg_17776.svg |
+| Vector illustration of an AIGA back or down arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17777.svg |
+| Vector illustration of an AIGA back or down inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17778.svg |
+| Vector illustration of an AIGA backward right arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17779.svg |
+| Vector illustration of an AIGA backward right inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17780.svg |
+| Vector illustration of an AIGA right arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17781.svg |
+| Vector illustration of an AIGA right inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17782.svg |
+| Vector illustration of an AIGA forward right arrow sign. White and black drawing of an airport map direction symbol. | freesvg_17783.svg |
+| Vector illustration of an AIGA forward right inverted arrow sign. White and black drawing of an airport map direction symbol. | freesvg_17784.svg |
+| Vector illustration of an AIGA up or forward arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17785.svg |
+| Vector illustration of an AIGA up or forward inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17786.svg |
+| Vector illustration of an AIGA proper litter disposal inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17788.svg |
+| Vector illustration of an AIGA fire extinguisher inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17790.svg |
+| Vector illustration of an AIGA exit sign. Black and white drawing of an airport map direction symbol. | freesvg_17791.svg |
+| Vector illustration of an AIGA exit inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17792.svg |
+| Vector illustration of a blank orange warning sign. Color drawing of a caution sign with space for danger description. | freesvg_17797.svg |
+| Vector illustration of a blank green warning sign. Color drawing of a caution sign with space for danger description. | freesvg_17798.svg |
+| Vector illustration of a blank white danger sign. Color drawing of a caution sign with space for danger description. | freesvg_17800.svg |
 | This grunge pattern is a cleanup of a toaster traced version of a generated thumbnail. | freesvg_178055.svg |
 | Background with a colorful vortex. | freesvg_178061.svg |
+| Vector illustration of a high voltage white danger sign. Color drawing of a caution sign for electricity voltage. | freesvg_17809.svg |
+| Vector illustration of a blank white voltage danger sign. Color drawing of a caution sign with space for adding volts strength. | freesvg_17810.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 13,200 volts current. | freesvg_17813.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 10,000 volts current. | freesvg_17814.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 880 volts current. | freesvg_17815.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 600 volts current. | freesvg_17816.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 440 volts current. | freesvg_17817.svg |
+| Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 220 volts current. | freesvg_17818.svg |
+| Vector image of selection of reflective shapes and signs. Color illustration of set of geometrical shapes. | freesvg_17819.svg |
+| Fire fighting warning signs vector illustration. Color drawing of set of caution symbols for fire management. | freesvg_17820.svg |
 | Tree top view. | freesvg_178331.svg |
+| Vector image of crossed hanging rope. Black and white drawing of no death penalty symbol. | freesvg_17845.svg |
+| Vector illustration of set of signposts with shadows. Color drawing of selection of information signs with shadow. | freesvg_17846.svg |
+| Vector image of selection of blue computer icons. Color drawing of set of different symbol icons. | freesvg_17848.svg |
+| Vector illustration of a blank blue warning sign. Color drawing of a caution sign with space for danger description. | freesvg_17850.svg |
+| Round nuclear waste warning sign vector drawing. Color graphics of radioactive danger label. | freesvg_17852.svg |
+| Tilted Stop sign vector clip art. Color drawing of traffic sign. | freesvg_17853.svg |
+| Vector image of selection of ""no smoking" signs. Color clip art of set of round forbidden smoking signs. | freesvg_17854.svg |
+| No baby carriage sign vector image. Color drawing of no baby buggy symbol. | freesvg_17855.svg |
+| Vector image of percentage sign. Black and white illustration of Italic percentage sigh. | freesvg_17858.svg |
+| Vector illustration of caution drunk people sign. Color drawing of drunken pedestrians traffic sign. | freesvg_17860.svg |
+| Vector illustration of yellow fire sign. Color drawing of ground prone to fire warning sign. | freesvg_17861.svg |
+| Vector clip art of triangular radioactivity sign. Color graphics of nuclear radiation warning symbol. | freesvg_17862.svg |
+| Vector image of aliens caution sign. Color graphics of yellow warning sign for alien. | freesvg_17864.svg |
+| A man at work sign vector image. Color illustration of men at work parody information roadsign. | freesvg_17866.svg |
+| Vector image of round bio-hazard sign. Color drawing of biological waste symbol. | freesvg_17867.svg |
+| Vector image of man at work warning sign. Color drawing of men at work parody warning roadsign. | freesvg_17869.svg |
+| Triangular warning sign with an exclamation mark vector image. Color illustration of yellow warning roadsign. | freesvg_17873.svg |
+| Vector illustration of triangular laser ray warning sign. Color drawing of yellow warning roadsign. | freesvg_17874.svg |
+| Vector drawing of triangular freeze warning sign. Color graphics of yellow warning roadsign. | freesvg_17875.svg |
+| Vector graphics of triangular acid burns warning sign. Color clip art of yellow warning label. | freesvg_17876.svg |
+| Vector clip art of triangular watch your step warning sign. Color image of yellow warning roadsign. | freesvg_17877.svg |
+| Vector illustration of triangular radio signal warning sign. Color drawing of yellow warning roadsign. | freesvg_17879.svg |
+| Vector graphics of triangular EX warning sign. Color clip art of yellow warning roadsign. | freesvg_17881.svg |
+| Vector clip art of triangular X warning sign. Color image of yellow warning roadsign. | freesvg_17882.svg |
+| Vector illustration of triangular blank warning sign. Color drawing of yellow warning roadsign. | freesvg_17883.svg |
+| Vector drawing of triangular forklift warning sign. Color graphics of yellow warning roadsign. | freesvg_17884.svg |
+| Green rectangular exit sign with border vector illustration. Color drawing of safety instruction label. | freesvg_17885.svg |
+| Green rectangular exit door behind sign with border vector image. Color illustration of safety instruction label. | freesvg_17887.svg |
+| Red fire hose sign label with border vector image . Color illustration of safety instruction label. | freesvg_17888.svg |
+| Vector image of emergency telephone sign label with border. Color drawing of safety instruction label. | freesvg_17889.svg |
+| Vector illustration of fire extinguisher sign label with border. Red and white safety instruction label. | freesvg_17891.svg |
+| Vector illustration of emergency exit direction sign label with border. Red and white safety instruction label. | freesvg_17892.svg |
+| Vector illustration of exit direction sign label with border. Red and white safety instruction label. | freesvg_17893.svg |
+| Vector illustration of emergency exit direction left label with border. Red and white safety instruction label. | freesvg_17894.svg |
+| Vector illustration of emergency exit direction right label with border. Red and white safety instruction label. | freesvg_17895.svg |
+| Vector illustration of no smoking label. Red, black and white safety instruction label. | freesvg_17896.svg |
+| Vector illustration of electricity danger label. Red, black and white safety instruction sign. | freesvg_17897.svg |
+| Vector illustration of a dark grey plus sign. Grayscale drawing of a cross symbol. | freesvg_17899.svg |
+| Smoking forbidden vector illustration. Color drawing of a no smoking label. | freesvg_17900.svg |
+| Vector illustration of a florescent radioactive sign. Neon colored nuclear waste symbol clip art. | freesvg_17901.svg |
+| Vector illustration of a 3D minus token. Color drawing of a 3D perspective token with embedded line sign. | freesvg_17902.svg |
+| Vector illustration of a 3D plus token. Color drawing of a 3D perspective token with embedded cross sign. | freesvg_17903.svg |
+| Vector clip art of a yellow and black sign warning of danger from electric current. Color illustration for a sign to warn for electricity. | freesvg_17905.svg |
+| Vector clip art of an informative sign against dogs peeing in public. Color drawing of a sign saying "Dogs peeing not allowed here!" | freesvg_17907.svg |
+| Prayer zone sign vector image. Color illustration of yellow and black sign for prayer area. | freesvg_17910.svg |
+| Vector illustration of tilted blank stop sign. Color drawing of roadsign standing at an angle. | freesvg_17911.svg |
 | Tree top view | freesvg_179510.svg |
 | A drawing of plant. | freesvg_179747.svg |
 | Vector pack in SVG format. | freesvg_189439.svg |
