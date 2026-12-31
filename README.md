@@ -6038,7 +6038,107 @@
 | An art deco air terminal. | freesvg_45199.svg |
 | Late-1930s or early-1940s minimalist Art Deco or Streamline Moderne shoplot. | freesvg_45200.svg |
 | Blue fixed gear bicycle based off English 50s racing frame. | freesvg_45206.svg |
+| Simple image of retro bar. | freesvg_45207.svg |
+| Vector illustration of 50s style jukebox. | freesvg_45208.svg |
 | One of the history's fastest military jets. | freesvg_45209.svg |
+| Vector image of cartoon city street. | freesvg_45216.svg |
+| Detailed outline of the counties of Minnesota. | freesvg_45217.svg |
+| Vector image of frame with borders. | freesvg_45220.svg |
+| Blue headphones and tape player. | freesvg_45225.svg |
+| Old walkman icon. | freesvg_45226.svg |
+| Black and white simple frame. | freesvg_45228.svg |
+| Black and white frame made of chains. | freesvg_45230.svg |
+| Black and white border made of bows. | freesvg_45231.svg |
+| Simple frame in black and white. | freesvg_45232.svg |
+| Simplified icon of female scientist. | freesvg_45233.svg |
+| A simple allergen symbol for lupins showing three white lupin beans in a yellow circle above the Spanish word "ALTRAMUCES" (lupins). | freesvg_45234.svg |
+| Vector image of celery. | freesvg_45235.svg |
+| Round icon of peanuts. | freesvg_45236.svg |
+| Icon for crustaceans. | freesvg_45237.svg |
+| Vector image of chemical icon. | freesvg_45238.svg |
+| Symbol for peeling fruits. | freesvg_45239.svg |
+| Vector symbol of sesame grains. | freesvg_45240.svg |
+| Symbol for chicken eggs. | freesvg_45241.svg |
+| Icon for dairy products. | freesvg_45242.svg |
+| Vector image of mollusks symbol. | freesvg_45243.svg |
+| Sign for mustard. | freesvg_45244.svg |
+| Blue fish symbol. | freesvg_45245.svg |
+| Icon for soy plant. | freesvg_45246.svg |
+| An old Mexican drawing. | freesvg_45247.svg |
+| Chef with cooking pot, typical white cap and frying pan with eggs. | freesvg_45248.svg |
+| Simplified icon of mason or bricklayer with a brick wall and a trowel. | freesvg_45249.svg |
+| Vector image of a lawyer. | freesvg_45250.svg |
+| Simplified icon of molecular biologist. | freesvg_45251.svg |
+| Simplified icon of a woman with hat, hand hoe and tomato plant. | freesvg_45252.svg |
+| Symbol of a butcher with cleaver and a big piece of meat. | freesvg_45253.svg |
+| icons for web | freesvg_45254.svg |
+| Icon of female project manager, with money and project schedule. | freesvg_45255.svg |
+| Round red circle with information sign. | freesvg_45256.svg |
+| Simple image with magnifying glass. | freesvg_45257.svg |
+| Vector image of wood piece. | freesvg_45259.svg |
+| Simplified laboratory worker icon, with conical flask. | freesvg_45261.svg |
+| A coffee pot pouring coffee into a cup. | freesvg_45263.svg |
+| Simple icon of pathologist with circular saw tool, before autopsy. | freesvg_45264.svg |
+| Simplified surgeon icon with protective surgical mask and scalpel. | freesvg_45265.svg |
+| Symbol for a parade. | freesvg_45266.svg |
+| A simple mosque pictogram. | freesvg_45267.svg |
+| Minimalist flower with petals. | freesvg_45268.svg |
+| Vector image of ad for new product. | freesvg_45270.svg |
+| Vector image of icon for Winbox applications. | freesvg_45273.svg |
+| Floral icon for baby changing. | freesvg_45274.svg |
+| Icons used in different applications. | freesvg_45275.svg |
+| An engineer icon. | freesvg_45276.svg |
+| Icon of a man wearing glasses. | freesvg_45277.svg |
+| Icon of a guy wearing glasses. | freesvg_45278.svg |
+| Icon for technical support. | freesvg_45279.svg |
+| Icon for tech support. | freesvg_45280.svg |
+| Gray and white user icon. | freesvg_45281.svg |
+| Icon user in white and grey. | freesvg_45282.svg |
+| White and gray image of an engineer. | freesvg_45283.svg |
+| The classic black and white yin yang symbol representing balance. | freesvg_45284.svg |
+| A circle with a plus icon in the center. | freesvg_45285.svg |
+| Simple gray and white house icon. | freesvg_45286.svg |
+| Gray image of settings icon. | freesvg_45287.svg |
+| Faceless pilot of a deone. | freesvg_45288.svg |
+| Simple image of citizen monitoring. | freesvg_45289.svg |
+| Simple image of citizen monitoring symbol. | freesvg_45290.svg |
+| Symbol for emergency exit. | freesvg_45291.svg |
+| Simple icon of an installer or technician. | freesvg_45292.svg |
+| Icon for a network switch. | freesvg_45293.svg |
+| Gray silhouette of satellite dish. | freesvg_45295.svg |
+| Internet and globe icon. | freesvg_45296.svg |
+| Router icon in gray. | freesvg_45297.svg |
+| Simple technician icon in gray color. | freesvg_45298.svg |
+| Circle icon for installer or technician. | freesvg_45299.svg |
+| Stylized fighter pilot icon with helmet, big black glasses and falcon styled patch. | freesvg_45300.svg |
+| Paramedic icon with typical logo and first aid kit. | freesvg_45301.svg |
+| Female doctor icon. | freesvg_45302.svg |
+| Worker in HAZMAT safety, in protection suit with a measuring device. | freesvg_45303.svg |
+| Operator icon with headset. | freesvg_45304.svg |
+| Soldier icon with a khaki helmet, gray hair and automatic gun. | freesvg_45305.svg |
+| Typical policeman icon in blue uniform, with handcuffs. | freesvg_45306.svg |
+| First responder icon - firefighter with extinguisher. | freesvg_45307.svg |
+| Prismatic silhouette of a man. | freesvg_45314.svg |
+| Prismatic silhouette of a woman. | freesvg_45315.svg |
+| Black silhouette of a male icon. | freesvg_45316.svg |
+| Black silhouette of woman's icon. | freesvg_45317.svg |
+| Colorful male sign. | freesvg_45318.svg |
+| olorful female symbol. | freesvg_45319.svg |
+| Black silhouette of male symbol. | freesvg_45320.svg |
+| Silhouette of standard female symbol. | freesvg_45321.svg |
+| Blue icon for baby. | freesvg_45323.svg |
+| Vector image of telephone icon. | freesvg_45324.svg |
+| Vector image of two flames and a match. | freesvg_45328.svg |
+| Vector image of carrot drawing. | freesvg_45329.svg |
+| Simple image of pencil and checklist. | freesvg_45330.svg |
+| Vector image of writing tools. | freesvg_45331.svg |
+| Two charts examples. | freesvg_45332.svg |
+| Pictogram of a railroad station. | freesvg_45333.svg |
+| Vector image of paper plane icon. | freesvg_45334.svg |
+| Symbol of a diet. | freesvg_45335.svg |
+| Settings icon in white and blue. | freesvg_45336.svg |
+| Floppy disk on blue background. | freesvg_45337.svg |
+| List symbol in white and blue. | freesvg_45338.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
