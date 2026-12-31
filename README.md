@@ -4836,9 +4836,109 @@
 | Profile drawing of a typewriter machine. | freesvg_42819.svg |
 | ALT and CTRL keys. | freesvg_42826.svg |
 | Simple keyboard icon. | freesvg_42827.svg |
+| Computer keyboard with colored keys. | freesvg_42833.svg |
+| Heart shape made of piano keys. | freesvg_42834.svg |
 | Vector image of a penguin holding red flag with computer keyboard and a mouse. | freesvg_42836.svg |
 | Illustration of "panic" button on a computer keyboard. | freesvg_42837.svg |
+| Drawing of a retro piano with candlesticks. | freesvg_42838.svg |
+| Vector illustration of an old wooden piano. | freesvg_42839.svg |
+| Keyboard with a sign for public data. | freesvg_42840.svg |
+| "Home", "print screen" and red "Delete" button. | freesvg_42841.svg |
+| Musician playing piano. | freesvg_42842.svg |
+| Retro drawing of a jewlery from India. | freesvg_42863.svg |
+| Western India drawing of a traditional piece of jewlery. | freesvg_42864.svg |
+| Old illustration of a traditional bracelet. | freesvg_42865.svg |
+| Shiny necklace in green color. | freesvg_42866.svg |
+| Retro image of a golden crown with gems. | freesvg_42872.svg |
+| Black and white, retro image of a tiara. | freesvg_42873.svg |
+| Black and white image of a simple, decorative bracelet. | freesvg_42874.svg |
+| Sparkly, cut diamonds in different colors. | freesvg_42875.svg |
+| Minerals in different colors. | freesvg_42876.svg |
+| A checker board wallpaper with an engineering theme. | freesvg_42877.svg |
+| A seamless checker board pattern with an engineering theme. | freesvg_42878.svg |
+| Comic image of an engineer explaining. | freesvg_42879.svg |
+| Girl engineer in uniform in standing position. | freesvg_42880.svg |
+| Lady engineer working on a laptop. | freesvg_42881.svg |
+| Vector image of a girl technician. | freesvg_42882.svg |
+| Woman with glasses, working as an engineer. | freesvg_42883.svg |
+| girl technician sitting on the floor and filming. | freesvg_42884.svg |
+| Lady engineer standing. | freesvg_42885.svg |
+| Lady in uniform, working as an engineer. | freesvg_42886.svg |
+| Vector image of an engineer working. | freesvg_42887.svg |
+| Vector image of a woman engineering. | freesvg_42888.svg |
+| Girl technician sitting on the floor. | freesvg_42889.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
+| Icon silhouette for green engineering. | freesvg_42891.svg |
+| Cartoon image of a disappointed man that looks funny. | freesvg_42892.svg |
+| Black and white image of two gears. | freesvg_42899.svg |
+| Silhouette of a brain washing machine. | freesvg_42951.svg |
+| Drawing of a sewing machine. | freesvg_42952.svg |
+| A simple washing machine with its shadow. | freesvg_42953.svg |
+| Vector image of meat grinder machine. | freesvg_42954.svg |
+| Slot machine from a casino. | freesvg_42955.svg |
+| Racing machine in orange color. | freesvg_42956.svg |
+| Vector image of a factory machine. | freesvg_42957.svg |
+| Drawing of a modern fax machine. | freesvg_42959.svg |
+| A washing machine with a smiley. | freesvg_42960.svg |
+| Coffee machine in black and white color. | freesvg_42962.svg |
+| Fresh made coffee from a coffee machine. | freesvg_42964.svg |
+| Transparent virtual machine with several different virtual machines inside. | freesvg_42965.svg |
+| Vector image of a gray, metal screw. | freesvg_42968.svg |
+| An electronic voting machine with a blue screen and grey privacy side panels standing on a black table with four thin grey legs. | freesvg_42969.svg |
+| Vector image of a simple sewing machine. | freesvg_42970.svg |
+| Animated image of a girl working with a drill. | freesvg_42972.svg |
+| Franking machine used as a network symbol. | freesvg_42973.svg |
+| Comic image of a torture machine. | freesvg_42974.svg |
+| Two legs walking. | freesvg_42975.svg |
+| Generic machine with wheels and gauges. | freesvg_42976.svg |
+| Drawing of machine used to wrap cinder blocks. | freesvg_42977.svg |
+| A very basic and old-fashioned slot machine. | freesvg_42979.svg |
+| Comic image of a shoe with human face. | freesvg_43144.svg |
+| Vector image of a lady's shoe. | freesvg_43145.svg |
+| Black and white sketch of a woman's sandal. | freesvg_43146.svg |
+| One brown shoe for a man. | freesvg_43147.svg |
+| A pair of green platforms. | freesvg_43148.svg |
+| White silhouette of ''shoe repair'' sign on a red background. | freesvg_43149.svg |
+| Vector image of a lucky charm. | freesvg_43151.svg |
+| Vector image of black high heel. | freesvg_43153.svg |
+| Vector illustration of girl's high heels. | freesvg_43155.svg |
+| A big giant foot is stomping on a guy. | freesvg_43156.svg |
+| Toe shoes for ballet in pink color. | freesvg_43157.svg |
+| Different pairs of ballerina shoes. | freesvg_43158.svg |
+| Vector image of a red, trendy shoes. | freesvg_43159.svg |
+| High heels in beautiful pink color. | freesvg_43160.svg |
+| Man with red shirt and jeans, scratching his head. | freesvg_43162.svg |
+| Vector image of green high heels. | freesvg_43163.svg |
+| Vector image of glossy pink shoes. | freesvg_43164.svg |
+| Glossy pink high heels. | freesvg_43165.svg |
+| Woman's high heels. | freesvg_43166.svg |
+| A pair of white platform shoes. | freesvg_43167.svg |
+| High heels in yellow color. | freesvg_43168.svg |
+| A pair of high heels with a platform. | freesvg_43170.svg |
+| Pair of high stiletto shoes. | freesvg_43171.svg |
+| A pair of light blue high heels. | freesvg_43173.svg |
+| A pair of blue high heels. | freesvg_43174.svg |
+| A pair of black high heels. | freesvg_43175.svg |
+| Pair of high heels in black and red. | freesvg_43176.svg |
+| High heels in black color. | freesvg_43177.svg |
+| Silhouette of a hammer. | freesvg_43178.svg |
+| Vector image of a girl running. | freesvg_43179.svg |
+| Vector image of a piece of clothing. | freesvg_43184.svg |
+| Rubber boots in red color. | freesvg_43185.svg |
+| Woman's black shoe with high stiletto. | freesvg_43187.svg |
+| Vector image of summer flip-flops. | freesvg_43192.svg |
+| Vector image of green flip flops with blue circles. | freesvg_43193.svg |
+| Vector image of summer footwear. | freesvg_43194.svg |
+| Vector illustration of yellow flip flops with orange dots. | freesvg_43195.svg |
+| Summer flip-flops with hearts. | freesvg_43196.svg |
+| Vector image of a woman's pink pumps. | freesvg_43197.svg |
+| Silhouette of different dresses and accessories. | freesvg_43198.svg |
+| Wooden wheelbarrow pushed by a girl. | freesvg_43199.svg |
+| Vector image of retro shoe closet. | freesvg_43201.svg |
+| High heel platforms in blue color. | freesvg_43203.svg |
+| High heels in red and white stripes. | freesvg_43204.svg |
+| Vector image of high heels with dots. | freesvg_43205.svg |
+| Simple illustration of violet stiletto shoes. | freesvg_43208.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
