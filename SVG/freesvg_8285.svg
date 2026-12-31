@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg5129" viewBox="0 0 98.07 174.07" version="1.0">
+  <defs id="defs5131">
+    <filter id="filter12823">
+      <feGaussianBlur id="feGaussianBlur12825" stdDeviation="1.0222126"/>
+    </filter>
+    <linearGradient id="linearGradient6160" y2="465.22" gradientUnits="userSpaceOnUse" y1="155.22" x2="651.43" x1="554.29">
+      <stop id="stop12850" stop-color="#555753" offset="0"/>
+      <stop id="stop12852" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6162" y2="429.11" gradientUnits="userSpaceOnUse" y1="335.22" x2="630" x1="628.31">
+      <stop id="stop12838" stop-color="#ce5c00" offset="0"/>
+      <stop id="stop12840" stop-color="#fcaf3e" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-2.4228 -5.0844)">
+    <g id="g12875" transform="matrix(.69870 0 0 .69870 -386.48 -175.09)">
+      <path id="path12774" fill="#eeeeec" d="m627.56 270.78c-26.88 0.56-53.63 18.68-55.47 52.69v106c-4.36 81.93 117.42 84.54 111.66 0v-106c-2.32-36.25-29.31-53.25-56.19-52.69zm-24.9 185.84h50.81c0.06 0.41 0.09 0.81 0.09 1.22v0.04c0 7.8-11.42 14.15-25.5 14.15s-25.5-6.35-25.5-14.15c0-0.43 0.03-0.84 0.1-1.26z"/>
+      <path id="path12776" filter="url(#filter12823)" fill="#babdb6" d="m629.56 272.78c-26.88 0.55-53.63 18.38-55.47 51.84v104.29c-2.25 41.53 29 62.32 59.03 61.36-28.73-0.93-57.18-21.68-55.03-61.36v-104.29c1.82-33.15 28.1-50.94 54.72-51.81-1.08-0.03-2.17-0.05-3.25-0.03z"/>
+      <path id="path11791" opacity=".8172" fill="url(#linearGradient6160)" d="m628.06 279.28c-23.36 0.02-46.61 17.66-48.25 49.47v96.16c-3.77 74.32 101.48 76.68 96.5 0v-96.16c-4.26-33.96-26.3-49.49-48.25-49.47zm-25.4 177.34h50.81c0.06 0.41 0.09 0.81 0.09 1.22v0.04c0 7.8-11.42 14.15-25.5 14.15s-25.5-6.35-25.5-14.15c0-0.43 0.03-0.84 0.1-1.26z"/>
+      <rect id="rect11789" ry="4.1989" height="104.55" width="82.833" y="324.55" x="586.9" fill="url(#linearGradient6162)"/>
+      <path id="path12827" filter="url(#filter12823)" transform="matrix(-1 0 0 1 1257.1 0)" fill="#babdb6" d="m629.56 272.78c-26.88 0.55-53.63 18.38-55.47 51.84v104.29c-2.25 41.53 29 62.32 59.03 61.36-28.73-0.93-57.18-21.68-55.03-61.36v-104.29c1.82-33.15 28.1-50.94 54.72-51.81-1.08-0.03-2.17-0.05-3.25-0.03z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>neo1973</dc:title>
+        <dc:date>2007-10-04T23:26:46</dc:date>
+        <dc:description>a drawing of the first openmoko phone, the neo1973&#xD;\n&#xD;\nhttp://openmoko.org</dc:description>
+        <dc:source>http://openclipart.org/detail/6632/neo1973-by-ryanlerch</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>ryanlerch</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cellphone</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>mobile phone</rdf:li>
+            <rdf:li>neo1973</rdf:li>
+            <rdf:li>openmoko</rdf:li>
+            <rdf:li>opensource</rdf:li>
+            <rdf:li>phone</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>smartphone</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
