@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg2"
+    viewBox="0 0 339.91 218.97"
+    version="1.1"
+  >
+  <defs
+      id="defs4521"
+    >
+    <linearGradient
+        id="linearGradient3910-0-6"
+        y2="732.36"
+        gradientUnits="userSpaceOnUse"
+        x2="668.71"
+        y1="372.36"
+        x1="334.14"
+      >
+      <stop
+          id="stop3868-60-7"
+          style="stop-color:#cccccc"
+          offset="0"
+      />
+      <stop
+          id="stop3874-54-9"
+          style="stop-color:#e3e3e3"
+          offset=".5"
+      />
+      <stop
+          id="stop3870-96-6"
+          style="stop-color:#cccccc"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient3912-12-4"
+        y2="660.93"
+        gradientUnits="userSpaceOnUse"
+        x2="786.21"
+        y1="423.79"
+        x1="228.07"
+      >
+      <stop
+          id="stop3756-40-9"
+          style="stop-color:#ffffff"
+          offset="0"
+      />
+      <stop
+          id="stop3758-76-2"
+          style="stop-color:#000000"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient3886-53"
+        y2="732.36"
+        xlink:href="#linearGradient3866-44"
+        gradientUnits="userSpaceOnUse"
+        x2="668.71"
+        y1="372.36"
+        x1="334.14"
+    />
+    <linearGradient
+        id="linearGradient3866-44"
+      >
+      <stop
+          id="stop3868-551"
+          style="stop-color:#ffffff"
+          offset="0"
+      />
+      <stop
+          id="stop3874-41"
+          style="stop-color:#e3e3e3"
+          offset=".5"
+      />
+      <stop
+          id="stop3870-26"
+          style="stop-color:#dbdbdb"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient3888-63"
+        y2="660.93"
+        xlink:href="#linearGradient3754-30"
+        gradientUnits="userSpaceOnUse"
+        x2="786.21"
+        y1="423.79"
+        x1="228.07"
+    />
+    <linearGradient
+        id="linearGradient3754-30"
+      >
+      <stop
+          id="stop3756-081"
+          style="stop-color:#dfdfdf"
+          offset="0"
+      />
+      <stop
+          id="stop3758-3"
+          style="stop-color:#585858"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <radialGradient
+        id="radialGradient5675"
+        gradientUnits="userSpaceOnUse"
+        cy="529.16"
+        cx="469.44"
+        gradientTransform="matrix(.48640 -.013784 .0066201 .23361 -642.15 14.737)"
+        r="296.99"
+      >
+      <stop
+          id="stop4672-6"
+          style="stop-color:#ffffff"
+          offset="0"
+      />
+      <stop
+          id="stop4674-9"
+          style="stop-color:#e3e3e3"
+          offset=".73129"
+      />
+      <stop
+          id="stop4676-8"
+          style="stop-color:#c7c7c7;stop-opacity:.99160"
+          offset="1"
+      />
+    </radialGradient
+    >
+    <linearGradient
+        id="linearGradient5677"
+        y2="660.93"
+        gradientUnits="userSpaceOnUse"
+        x2="786.21"
+        gradientTransform="matrix(-.48659 0 0 -.48659 -148.21 407.18)"
+        y1="423.79"
+        x1="228.07"
+      >
+      <stop
+          id="stop5681"
+          style="stop-color:#ffffff"
+          offset="0"
+      />
+      <stop
+          id="stop5683"
+          style="stop-color:#b4b4b4"
+          offset=".5"
+      />
+      <stop
+          id="stop5685"
+          style="stop-color:#636363"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient4518"
+        y2="676.65"
+        xlink:href="#linearGradient3754-30"
+        gradientUnits="userSpaceOnUse"
+        x2="754.79"
+        y1="385.22"
+        x1="269.5"
+    />
+  </defs
+  >
+  <g
+      id="layer1"
+      transform="translate(563.57 -30.217)"
+    >
+    <path
+        id="path2984-6"
+        style="stroke:url(#linearGradient4518);stroke-width:10;fill:url(#linearGradient3886-53)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.48659 0 0 .48659 -638.99 -127.68)"
+    />
+    <path
+        id="path3762-5"
+        style="stroke:url(#linearGradient5677);stroke-width:4.8659;fill:url(#radialGradient5675)"
+        d="m-398.24 55.163c-40.057 0.61511-80.831 11.483-113.01 35.993-15.64 11.975-28.266 30.759-27.295 51.259 1.1027 19.567 13.896 36.559 29.368 47.603 29.683 22.587 67.198 32.244 104 34.053 43.179 2.1973 87.992-6.686 123.91-31.55 15.958-10.985 29.865-27.367 32.335-47.232 2.1692-18.319-7.0595-36.311-20.237-48.391-15.946-15.131-36.466-24.982-57.298-31.851-23.118-7.3224-47.53-10.105-71.772-9.8839z"
+    />
+    <path
+        id="path3884-54"
+        style="stroke:url(#linearGradient3888-63);stroke-width:84.564;fill:url(#linearGradient3886-53)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -532.44 70.452)"
+    />
+    <path
+        id="path3884-5-5"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -470.09 36.631)"
+    />
+    <path
+        id="path3884-6-6"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -398.9 27.903)"
+    />
+    <path
+        id="path3884-9-5"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -338.78 36.195)"
+    />
+    <path
+        id="path3884-0-8"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -275.72 67.536)"
+    />
+    <path
+        id="path3884-4-6"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -246.43 122.44)"
+    />
+    <path
+        id="path3884-53-2"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -275.35 180.14)"
+    />
+    <path
+        id="path3884-47-5"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -332.53 209.91)"
+    />
+    <path
+        id="path3884-02-5"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -401.5 220.85)"
+    />
+    <path
+        id="path3884-43-7"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -466.11 210.97)"
+    />
+    <path
+        id="path3884-89-8"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -529.39 180.19)"
+    />
+    <path
+        id="path3884-93-0"
+        style="stroke:url(#linearGradient3912-12-4);stroke-width:84.564;fill:url(#linearGradient3910-0-6)"
+        d="m848.57 549.51a344.29 220 0 1 1 -688.57 0 344.29 220 0 1 1 688.57 0z"
+        transform="matrix(.018399 0 0 .028793 -560.5 127.01)"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >flange</dc:title
+        >
+        <dc:date
+          >2013-01-18T17:21:21</dc:date
+        >
+        <dc:description
+        />
+        <dc:source
+          >https://openclipart.org/detail/174335/flange-by-jarda-174335</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >jarda</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >portal</rdf:li
+            >
+            <rdf:li
+              >boat</rdf:li
+            >
+            <rdf:li
+              >window</rdf:li
+            >
+            <rdf:li
+              >cover</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
