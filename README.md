@@ -3834,9 +3834,109 @@
 | Vector drawing of wild animal. | freesvg_40782.svg |
 | Vector illustration of blue fruit. | freesvg_40783.svg |
 | Colorful peacock drawing. | freesvg_40784.svg |
+| Vector illustration of a peacock for coloring book. | freesvg_40785.svg |
 | Vector image of kitchen dish. | freesvg_40786.svg |
 | Vector image of school work sheets. | freesvg_40788.svg |
 | Yellow warning sign with image of school bus. | freesvg_40789.svg |
+| Vector drawing of a red apple. | freesvg_40791.svg |
+| Vector image of a blackboard with text "Back to school". | freesvg_40792.svg |
+| Vector image of a blackboard with message on it. | freesvg_40793.svg |
+| A school desk and chair set up for testing. | freesvg_40794.svg |
+| A girl in green dress sitting at the desk. | freesvg_40795.svg |
+| Vector image of cool school pattern. | freesvg_40796.svg |
+| Vector image of clipboard with paper. | freesvg_40797.svg |
+| Vector image of yellow street sign warning for school crossing. | freesvg_40798.svg |
+| Little girl graduating from school. | freesvg_40799.svg |
+| Girl sitting at a school table and thinking. | freesvg_40800.svg |
+| Image of a boy sitting at a school table and thinking. | freesvg_40801.svg |
+| Yellow warning sign with text "School". | freesvg_40802.svg |
+| Vector illustration of a kid wearing uniform. | freesvg_40804.svg |
+| vector image of a road sign warning for school crossing. | freesvg_40805.svg |
+| Vector image of empty notebook. | freesvg_40806.svg |
+| Cartoon image of a girl in school uniform. | freesvg_40807.svg |
+| Cartoon image of school building and school bus. | freesvg_40808.svg |
+| Picture of an old American house used as a school. | freesvg_40809.svg |
+| Redhead girl with bunch of school stuff. | freesvg_40811.svg |
+| Vector image of American school. | freesvg_40812.svg |
+| Vector illustration of pupil's bus. | freesvg_40813.svg |
+| Vector image of black and white shield symbol. | freesvg_40815.svg |
+| Vector image of retro mobile phone. | freesvg_40821.svg |
+| Vector image of simple desk for classrooms. | freesvg_40822.svg |
+| Vector silhouette of a pupil at school consultation. | freesvg_40823.svg |
+| A girl holding a protractor, ready for school. | freesvg_40824.svg |
+| History is the only true teacher, the revolution the best school for the proletariat. | freesvg_40825.svg |
+| Vector image of a school book for Chinese language. | freesvg_40830.svg |
+| Silhouette of things needed for school. | freesvg_40831.svg |
+| Vector image of classroom blackboard. | freesvg_40832.svg |
+| Old-school jam label for mirabelle jam. | freesvg_40833.svg |
+| Vector image of different pencils for coloring. | freesvg_40834.svg |
+| An African-American girl taking a standardized test. | freesvg_40835.svg |
+| A student dropping a pencil at the end of testing. | freesvg_40836.svg |
+| A desk with a test, bubble sheet, and pencil. | freesvg_40837.svg |
+| An empty desk with a worksheet and pencil. | freesvg_40838.svg |
+| Vector image of a sign for clubs. | freesvg_40839.svg |
+| Vector icon for a package. | freesvg_40841.svg |
+| Black and white package. | freesvg_40842.svg |
+| Vector illustration of a computer chip symbol. | freesvg_40844.svg |
+| Vector image of a cardboard box. | freesvg_40845.svg |
+| Vector image of card box. | freesvg_40846.svg |
+| Vector image of a colorful cube. | freesvg_40849.svg |
+| Vegetarian and non-vegetarian symbols for food package. | freesvg_40850.svg |
+| Download icon with green arrow. | freesvg_40851.svg |
+| Vector image of a wooden toolbox. | freesvg_40853.svg |
+| Vector image of big gray bag. | freesvg_40854.svg |
+| Vector illustration of a big green bag. | freesvg_40855.svg |
+| Vector illustration of a pouch. | freesvg_40856.svg |
+| Vector image of a big brown bag. | freesvg_40857.svg |
+| Vector image of toy made of cloth. | freesvg_40858.svg |
+| Vector image of a simple brown bag. | freesvg_40859.svg |
+| Vector image of a simple pouch. | freesvg_40860.svg |
+| Vector image of an old bag. | freesvg_40861.svg |
+| Vector image of a simple green bag. | freesvg_40862.svg |
+| Vector image of a sack in pink color. | freesvg_40863.svg |
+| Vector image of tied brown bag. | freesvg_40864.svg |
+| Vector image of a badge with a sign that says ''Hi''. | freesvg_40865.svg |
+| Vector image of a wooden bulletin board. | freesvg_40866.svg |
+| Vector image of wooden spice keeper. | freesvg_40867.svg |
+| Vector image of a metal toolbox. | freesvg_40868.svg |
+| Vector image of classic toolbox. | freesvg_40869.svg |
+| Vector image of a toolbox with lock. | freesvg_40870.svg |
+| Vector image of a sea creature. | freesvg_40871.svg |
+| Vector image of a white powder. | freesvg_40872.svg |
+| Vector image of colorful beach ball. | freesvg_40873.svg |
+| Vector image of simple beam. | freesvg_40874.svg |
+| Vector image of beryl. | freesvg_40875.svg |
+| Vector image of a cartoon doll. | freesvg_40876.svg |
+| Digital single-lens reflex camera with metallic shutter. | freesvg_40901.svg |
+| Camera with colorful shutter around the lens. | freesvg_40902.svg |
+| Vector image of camera lens with zoom. | freesvg_40903.svg |
+| Image of magnifying lens on red Â¸background. | freesvg_40906.svg |
+| Vector image of magnifying lens with green handle. | freesvg_40907.svg |
+| Guy wearing suit and glasses. | freesvg_40911.svg |
+| Vector illustration of magnifying glass. | freesvg_40913.svg |
+| Vector image of simple monocle. | freesvg_40914.svg |
+| Vector illustration of yellow magnifying lens. | freesvg_40917.svg |
+| Vector image of "zoom out" symbol. | freesvg_40918.svg |
+| White telescope on black background. | freesvg_40920.svg |
+| Silhouette of a camera lens. | freesvg_40924.svg |
+| Vector image of edible plant. | freesvg_40925.svg |
+| Vector image of gray digital lens. | freesvg_40927.svg |
+| Vector silhouette of glasses frame. | freesvg_40928.svg |
+| Vector image of colorful aperture symbol. | freesvg_40929.svg |
+| Silhouette of a camera shutter. | freesvg_40931.svg |
+| Vector image of photography shutter. | freesvg_40951.svg |
+| Vector silhouette of a shutter symbol. | freesvg_40959.svg |
+| Vector image of simple eye wear. | freesvg_40973.svg |
+| Black dots making a round shape. | freesvg_40992.svg |
+| Vector drawing of a puzzled man on his knees. | freesvg_40998.svg |
+| Puzzle template for laser cutting. | freesvg_41004.svg |
+| Vector image of a standard jigsaw puzzle. | freesvg_41006.svg |
+| Contour image of jigsaw puzzle. | freesvg_41008.svg |
+| Another version of jigsaw puzzle. | freesvg_41011.svg |
+| Four puzzle pieces in different color. | freesvg_41012.svg |
+| Vector image of colorful jigsaw puzzle pieces. | freesvg_41013.svg |
+| Vector image of a completed puzzle. | freesvg_41014.svg |
+| Vector image of colorful puzzle pieces. | freesvg_41018.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
