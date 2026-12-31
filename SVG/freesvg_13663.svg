@@ -1,0 +1,4818 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg2"
+    viewBox="0 0 849.76 727.65"
+    version="1.0"
+  >
+  <defs
+      id="defs3"
+    >
+    <linearGradient
+        id="linearGradient21138"
+      >
+      <stop
+          id="stop21140"
+          offset="0"
+      />
+      <stop
+          id="stop21142"
+          stop-opacity="0"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient4873"
+      >
+      <stop
+          id="stop4875"
+          stop-color="#0046c8"
+          offset="0"
+      />
+      <stop
+          id="stop4877"
+          stop-color="#93a7ac"
+          stop-opacity="0"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient21156"
+        y2="118.52"
+        xlink:href="#linearGradient21138"
+        gradientUnits="userSpaceOnUse"
+        x2="6.2793"
+        y1="262.16"
+        x1="121.31"
+    />
+    <linearGradient
+        id="linearGradient4858"
+        y2="663.2"
+        xlink:href="#linearGradient21138"
+        gradientUnits="userSpaceOnUse"
+        x2="322.94"
+        gradientTransform="matrix(1.2362 0 0 1.3007 38.035 -258.04)"
+        y1="675.27"
+        x1="262.1"
+    />
+    <linearGradient
+        id="linearGradient4860"
+        y2="-66.717"
+        xlink:href="#linearGradient4873"
+        gradientUnits="userSpaceOnUse"
+        x2="365.77"
+        y1="270.79"
+        x1="618.71"
+    />
+    <linearGradient
+        id="linearGradient4862"
+        y2="663.2"
+        xlink:href="#linearGradient21138"
+        gradientUnits="userSpaceOnUse"
+        x2="322.94"
+        gradientTransform="matrix(.076243 .0084686 -.0064344 .057929 641.17 230.29)"
+        y1="675.27"
+        x1="262.1"
+    />
+    <linearGradient
+        id="linearGradient4864"
+        y2="-66.717"
+        xlink:href="#linearGradient4873"
+        gradientUnits="userSpaceOnUse"
+        x2="365.77"
+        gradientTransform="matrix(.061676 .0068506 -.0049470 .044537 637.55 241.52)"
+        y1="270.79"
+        x1="618.71"
+    />
+    <linearGradient
+        id="linearGradient4866"
+        y2="142.34"
+        gradientUnits="userSpaceOnUse"
+        y1="371.78"
+        x2="41.1"
+        x1="201.45"
+      >
+      <stop
+          id="stop21106"
+          stop-color="#999"
+          offset="0"
+      />
+      <stop
+          id="stop21108"
+          stop-color="#999"
+          stop-opacity="0"
+          offset="1"
+      />
+    </linearGradient
+    >
+  </defs
+  >
+  <g
+      id="layer1"
+      transform="translate(-74.435 -12.062)"
+    >
+    <g
+        id="g4289"
+      >
+      <path
+          id="path7451"
+          d="m92.56 587.86l224.33-116.38 14.02-1.64 482.94 91.79s0-14.75-104.37 55.73c-99.93 67.48-104.38 86.88-104.38 86.88l-512.54-116.38z"
+          fill="#323232"
+          fill-rule="evenodd"
+      />
+      <path
+          id="path9201"
+          d="m321.61 570.41l153.83 31.88 14.76-9.81-5.44-3.26-145.28-29.43-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1314"
+          d="m276.16 562.24l45.84 8.99 14.76-9.81-5.44-3.27-37.29-6.54-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1316"
+          d="m232.07 553.45l45.84 8.99 14.76-9.81-5.44-3.27-37.29-6.54-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1318"
+          d="m201.38 547.32l31.08 6.13 14.76-9.81-5.44-3.27-22.53-3.68-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1320"
+          d="m473.5 602.7l47.39 9.81 14.76-9.81-5.44-3.27-38.85-7.35-17.86 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1322"
+          d="m520.11 612.92l47.39 9.81 14.76-9.81-5.43-3.27-38.85-7.36-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1324"
+          d="m564.18 625.79l25.16 6.51 11.78-7.12-3.55-2.44-21.71-4.87-11.68 7.92z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width=".88563px"
+      />
+      <path
+          id="path1326"
+          d="m590.3 632.44l25.16 6.5 9.65-7.32-3.55-2.44-19.57-4.67-11.69 7.93z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width=".88563px"
+      />
+      <path
+          id="path1328"
+          d="m601.76 624.26l25.16 6.5 9.65-7.32-3.56-2.44-19.56-4.67-11.69 7.93z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width=".88563px"
+      />
+      <path
+          id="path1330"
+          d="m615.65 638.77l25.16 6.5 11.78-7.11-3.55-2.44-21.71-4.88-11.68 7.93z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width=".88563px"
+      />
+      <path
+          id="path1333"
+          d="m290.92 550.18l27.19 5.32 14.76-9.81-5.43-3.27-18.65-2.87-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1335"
+          d="m318.5 555.9l27.19 5.32 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1337"
+          d="m346.86 561.22l27.19 5.31 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1339"
+          d="m373.66 566.74l31.08 5.92 14.76-9.19-5.44-3.27-22.53-4.09-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1341"
+          d="m404.54 572.87l30.3 6.13 14.77-9.81-5.44-3.27-21.76-3.68-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1343"
+          d="m436.2 579.81l27.2 5.32 14.76-9.81-5.44-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1345"
+          d="m463.78 585.54l29.39 6.18 14.76-9.81-5.43-3.27-20.85-3.73-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1349"
+          d="m493.35 592.32l29.39 5.31 14.77-9.81-5.44-3.27-20.85-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1351"
+          d="m523.02 598.39l30.49 5.6 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1353"
+          d="m552.96 604.89l30.49 5.6 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path1356"
+          d="m621.36 602l68.66 15.43 14.77-9.81-5.44-3.27-62.32-13.56-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#00007f"
+      />
+      <path
+          id="path2232"
+          d="m290.12 535.79l27.19 5.32 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2234"
+          d="m317.7 541.52l27.19 5.31 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2236"
+          d="m346.06 546.83l27.19 5.31 14.76-9.81-5.44-3.27-18.65-2.86-17.86 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2238"
+          d="m372.86 552.35l31.08 5.92 14.76-9.19-5.44-3.27-22.53-4.09-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2240"
+          d="m403.74 558.48l30.3 6.13 14.76-9.81-5.44-3.27-21.75-3.68-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2242"
+          d="m435.4 565.43l27.19 5.31 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2244"
+          d="m462.98 571.15l29.39 6.18 14.76-9.81-5.44-3.27-20.84-3.73-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2246"
+          d="m492.55 577.93l29.39 5.31 14.76-9.81-5.44-3.27-20.84-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2248"
+          d="m522.22 584l30.49 5.6 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2250"
+          d="m552.16 590.5l30.49 5.6 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2252"
+          d="m586.23 596.04l30.49 5.6 14.76-9.81-5.43-3.27-24.14-3.73-15.68 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2254"
+          d="m228.27 537.25l61.83 12.99 14.76-9.81-5.44-3.27-53.28-10.53-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2256"
+          d="m245.26 526.95l45.84 8.99 14.76-9.81-5.44-3.27-37.29-6.54-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2258"
+          d="m263.26 516.01l45.83 8.99 14.77-9.81-5.44-3.27-37.29-6.54-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2261"
+          d="m583.99 609.69l88.89 19.2 14.76-9.81-5.44-3.27-80.34-16.74-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2286"
+          d="m332.7 529.04l27.19 5.31 14.77-9.81-5.44-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2288"
+          d="m360.28 534.76l27.2 5.31 14.76-9.8-5.44-3.27-18.65-2.87-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2290"
+          d="m388.64 540.07l27.19 5.32 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2292"
+          d="m415.44 545.59l31.08 5.93 14.76-9.2-5.44-3.27-22.53-4.08-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2294"
+          d="m446.33 551.72l30.3 6.13 14.76-9.81-5.44-3.26-21.75-3.68-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2296"
+          d="m477.99 558.67l27.19 5.32 14.76-9.81-5.44-3.27-18.65-2.87-17.86 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2298"
+          d="m505.57 564.39l29.39 6.18 14.76-9.8-5.44-3.27-20.84-3.73-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2300"
+          d="m535.14 571.17l29.39 5.32 14.76-9.81-5.44-3.27-20.84-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2302"
+          d="m564.8 577.24l30.49 5.61 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.2z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2304"
+          d="m594.74 583.75l30.49 5.6 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.21z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2306"
+          d="m628.82 589.28l30.49 5.61 14.76-9.81-5.44-3.27-24.14-3.73-15.67 11.2z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2308"
+          d="m307.78 524.11l27.19 5.32 14.76-9.81-5.44-3.27-18.65-2.87-17.86 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path2310"
+          d="m332.4 632.21a7.0627 3.907 0 1 1 -14.13 0 7.0627 3.907 0 1 1 14.13 0z"
+          transform="matrix(1.2362 0 0 1.3007 38.035 -258.04)"
+          stroke="#000"
+          stroke-width="1.7"
+          fill="#7f0000"
+      />
+      <path
+          id="path3186"
+          d="m318.38 507.7l27.19 5.31 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3188"
+          d="m345.96 513.42l27.19 5.31 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3190"
+          d="m374.32 518.73l27.19 5.32 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3192"
+          d="m293.45 502.77l27.19 5.31 14.77-9.81-5.44-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3194"
+          d="m433.55 530.14l27.2 5.31 14.76-9.81-5.44-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3196"
+          d="m461.13 535.86l27.2 5.31 14.76-9.81-5.44-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3198"
+          d="m489.49 541.17l27.19 5.32 14.77-9.81-5.44-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3200"
+          d="m408.63 525.21l27.19 5.31 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3202"
+          d="m552.46 553.55l27.19 5.31 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3204"
+          d="m580.04 559.27l27.19 5.31 14.76-9.8-5.43-3.27-18.65-2.87-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3206"
+          d="m608.4 564.58l27.19 5.32 14.76-9.81-5.44-3.27-18.64-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3208"
+          d="m527.53 548.62l27.19 5.32 14.77-9.81-5.44-3.27-18.65-2.87-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3210"
+          d="m674.69 576.86l27.19 5.32 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3212"
+          d="m702.27 582.58l27.19 5.32 14.76-9.81-5.43-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3214"
+          d="m649.76 571.93l27.2 5.32 14.76-9.81-5.44-3.27-18.65-2.86-17.87 10.62z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path3217"
+          d="m74.435 607.69c8.031-3.05 14.972-8.98 18.904-20.65l511.61 117.01c-1.27 8.5-4.77 16.7-10.19 20.84l-520.32-117.2z"
+          fill="#4b4b4b"
+          fill-rule="evenodd"
+      />
+      <path
+          id="path4965"
+          d="m76.203 606.71l15.578 13.93 17.919 1.64 7.79 6.56 487.61 110.64c1.65-10.04-6.18-12.6-12.46-16.39l-516.44-116.38z"
+          fill-rule="evenodd"
+      />
+      <path
+          id="path2249"
+          d="m347.53 581.24c-15.02 4.73-33.65 18.22-31.26 20.58 9.92 8.25 86.27 22.56 94.16 19.73 12.75-5.76 19.2-6.68 29.04-17.82l-91.94-22.49z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="url(#linearGradient4858)"
+      />
+      <path
+          id="path3132"
+          d="m317.08 457.35l98.39-403.92-4.84-10.185 8.07-30.549 493.57 59.4 11.29 22.063-101.61 463.32-504.87-100.13z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#323232"
+      />
+      <path
+          id="path5766"
+          d="m768.72 552.42l-0.1-23.92h12.9l-0.8 26.3-12-2.38z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#a0a0a0"
+      />
+      <path
+          id="path3097"
+          d="m440.5 44.03l448.41 56.01-82.27 409.01-459.7-88.25 93.56-376.77z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#fff"
+      />
+      <path
+          id="path4891"
+          d="m350.03 472.91l0.12-22.35h12.9l-1.04 24.68-11.98-2.33z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#a0a0a0"
+      />
+      <path
+          id="path5768"
+          d="m763.07 526.93l-209.69-39.03c-5.71-0.99-8.33 9.05 0 11.03l208.88 39.88 0.81-11.88z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#919191"
+      />
+      <path
+          id="path14501"
+          d="m913.89 73.794l-9.68 40.736 6.45 8.48-93.55 432.77"
+          stroke="#646464"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path16255"
+          d="m605.81 739.07c-1.74-10.06-7.39-11.93-11.19-15.48l10.38-19.31c35.01-51.68 148.27-121 200.82-143.41l14.51 2.55 1.62 22.91-216.14 152.74z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#323232"
+      />
+      <path
+          id="path17130"
+          d="m682.7 679.35l120.18 27.02 0.63 7.68 7.83-2.01 0.49-21.53-129.77-27.85 0.64 16.69z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#191919"
+      />
+      <path
+          id="path20633"
+          d="m682.38 661.66s120.5 28.7 128.74 28.7c8.25 0 100.12-75.66 100.12-75.66l-5.55-1.55-9.87 7.08-24.82-6.4-7.87 7.8 5.71 9.34-6.98 4h-11.42l-82.44-20.68-85.62 47.37z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#6e6e6e"
+      />
+      <path
+          id="path18880"
+          d="m683.02 662l105.27-74.07 0.32 11.34-95.45 65.4-10.14-2.67z"
+          fill-rule="evenodd"
+          fill-opacity=".78431"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <path
+          id="path19755"
+          d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+          fill-opacity=".78431"
+          transform="matrix(1.2362 0 0 1.3007 39.937 -256.04)"
+          stroke="#646464"
+          stroke-width="1.7"
+          fill="#c9c9c9"
+      />
+      <path
+          id="path18005"
+          d="m760.7 701.37l-76.73-17.02-0.32-7.34 78.01 17.35-0.96 7.01z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#cacaca"
+      />
+      <path
+          id="path20631"
+          d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+          fill-opacity=".78431"
+          transform="matrix(.43232 0 0 .44955 499.49 319.43)"
+          stroke="#646464"
+          stroke-width="1.7"
+      />
+      <path
+          id="path21508"
+          d="m811.76 711.71v-21.35l100.2-74.74v13.35l-15.85 10.67-1.27 8.68-83.08 63.39z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#474747"
+      />
+      <path
+          id="path24129"
+          d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+          fill-opacity=".78431"
+          transform="matrix(.2398 0 0 .24450 608.51 458.39)"
+          stroke="#646464"
+          stroke-width="1.7"
+      />
+      <path
+          id="path25004"
+          d="m594.61 722.6l71.68-49.15 6.45-16.1 111.15-74.58 12.89 4.23 24.16-15.25"
+          stroke="#646464"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path25879"
+          d="m817.17 692.02l0.14 11.23 22.79-16.63v-11.83l-22.93 17.23z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#969696"
+      />
+      <path
+          id="path26754"
+          d="m825.71 694.56l6.55-4.79"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path26756"
+          d="m825.57 692.61l6.55-4.79"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path26758"
+          d="m825 690.52c0.71-0.9 2.14-4.5 2.14-4.5l3.7 0.75-5.84 3.75z"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path26760"
+          d="m847.32 668.57v8.27c1.46-1.19 4.26-2.48 4.23-5.72-0.14-2.21-3.04-3.93-4.23-2.55z"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path26762"
+          d="m853.01 666.24l3.87 4.56 0.86-6.94"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path26764"
+          d="m861.31 659.99v8.27c1.47-1.19 4.26-2.48 4.23-5.72-0.13-2.21-3.03-3.93-4.23-2.55z"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path29405"
+          d="m317.13 488.27c-0.14-0.12 34.19 10.25 43.09 8.48 9.36-1.41 10.22-5.98 10.47-5.94 0.11-0.15-37.85-9.37-43.09-8.05-5.45 1.5-10.43 5.47-10.47 5.51z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="#777"
+      />
+      <path
+          id="path30280"
+          d="m340.38 488.27c-2.42-0.83-4.06 2.47-0.3 3.5 2.53 0.82 5.01-2.39 2.52-2.97"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <path
+          id="path30282"
+          d="m340.48 490.29c0.41 0 1.82-3.82 1.82-3.82"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="none"
+      />
+      <text
+          id="text30284"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36423 -.68288 .50004 0 0)"
+          y="740.82001"
+          x="477.18185"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan30286"
+            y="740.82001"
+            x="477.18185"
+          >ctrl</tspan
+        >
+      </text
+      >
+      <g
+          id="g31173"
+          fill-rule="evenodd"
+          transform="matrix(.74428 .25213 -.40768 .35874 310.09 315.07)"
+          stroke="#000"
+          stroke-width="1px"
+          fill="#fff"
+        >
+        <path
+            id="path31165"
+            d="m202.03 498.78c5.07 4.12 9.13 2.89 12.85-0.16l0.17 10.14c-5.56 4.16-9.18 2.51-12.51 0l-0.51-9.98z"
+        />
+        <path
+            id="path31167"
+            d="m202.62 510.36c5.07 4.12 9.13 2.89 12.85-0.17l0.17 10.15c-5.56 4.16-9.18 2.51-12.51 0l-0.51-9.98z"
+        />
+        <path
+            id="path31169"
+            d="m216.15 508.51c5.06-4.12 9.13-2.89 12.85 0.17l0.16-10.15c-5.55-4.16-9.17-2.51-12.51 0l-0.5 9.98z"
+        />
+        <path
+            id="path31171"
+            d="m216.65 520.17c5.07-4.11 9.13-2.88 12.85 0.17l0.17-10.14c-5.56-4.16-9.18-2.51-12.51 0l-0.51 9.97z"
+        />
+      </g
+      >
+      <text
+          id="text32052"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="734.81207"
+          x="530.51782"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan32054"
+            y="734.81207"
+            x="530.51782"
+          >alt</tspan
+        >
+      </text
+      >
+      <g
+          id="g32935"
+          transform="matrix(.99979 .020453 -.020453 .99979 11.062 -5.3569)"
+        >
+        <path
+            id="path32056"
+            d="m241.11 536.78l5.63-4-3.68-0.63 8.31-1.61 1.32 3.36-3.44-0.68-5.59 4.1-2.55-0.54z"
+            stroke="#fff"
+            stroke-width=".46913px"
+            fill="none"
+        />
+        <text
+            id="text32931"
+            font-size="11.89px"
+            xml:space="preserve"
+            transform="matrix(1.5119 .32274 -.66886 .51865 0 0)"
+            y="732.05298"
+            x="493.082"
+            font-family="Bitstream Vera Sans"
+            fill="white"
+          >
+          <tspan
+              id="tspan32933"
+              y="732.05298"
+              x="493.082"
+            >shift</tspan
+          >
+        </text
+        >
+      </g
+      >
+      <text
+          id="text32940"
+          font-size="7.3484px"
+          xml:space="preserve"
+          transform="matrix(1.6598 .34708 -.75279 .44507 0 0)"
+          y="773.45862"
+          x="508.34833"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan32942"
+            y="773.45862"
+            x="508.34833"
+          >caps</tspan
+        >
+        <tspan
+            id="tspan32944"
+            y="782.64412"
+            x="508.34833"
+          >lock</tspan
+        >
+      </text
+      >
+      <g
+          id="g33827"
+          stroke="#fff"
+          transform="matrix(.648 .13178 -.24969 .14009 308.88 408.37)"
+          fill="none"
+        >
+        <rect
+            id="rect32946"
+            ry="0"
+            height="17.636"
+            width="4.7885"
+            y="552.34"
+            x="177.19"
+            stroke-width="1.2271"
+        />
+        <path
+            id="path33821"
+            stroke-width="1.7"
+            transform="matrix(.78395 -.11618 .10846 .83974 -13.075 118.84)"
+            d="m193.25 564.26l-9-6.98-8.99-6.97 10.54-4.31 10.54-4.3-1.55 11.28-1.54 11.28z"
+        />
+        <rect
+            id="rect33823"
+            transform="rotate(180.23)"
+            ry="0"
+            height="17.636"
+            width="4.7885"
+            y="-590.85"
+            x="-202.14"
+            stroke-width="1.2271"
+        />
+        <path
+            id="path33825"
+            stroke-width="1.7"
+            transform="matrix(-.78441 .11301 -.10506 -.84017 388.26 1025.9)"
+            d="m193.25 564.26l-9-6.98-8.99-6.97 10.54-4.31 10.54-4.3-1.55 11.28-1.54 11.28z"
+        />
+      </g
+      >
+      <text
+          id="text1999"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="712.38196"
+          x="526.24017"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2001"
+            y="712.38196"
+            x="526.24017"
+          >Y</tspan
+        >
+      </text
+      >
+      <text
+          id="text2005"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="711.07117"
+          x="543.71307"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2007"
+            y="711.07117"
+            x="543.71307"
+          >X</tspan
+        >
+      </text
+      >
+      <text
+          id="text2009"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="710.09174"
+          x="562.7771"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2011"
+            y="710.09174"
+            x="562.7771"
+          >C</tspan
+        >
+      </text
+      >
+      <text
+          id="text2013"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="707.98169"
+          x="580.24817"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2015"
+            y="707.98169"
+            x="580.24817"
+          >V</tspan
+        >
+      </text
+      >
+      <text
+          id="text2017"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="707.11505"
+          x="599.12585"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2019"
+            y="707.11505"
+            x="599.12585"
+          >B</tspan
+        >
+      </text
+      >
+      <text
+          id="text2021"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="704.44458"
+          x="619.51752"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2023"
+            y="704.44458"
+            x="619.51752"
+          >N</tspan
+        >
+      </text
+      >
+      <text
+          id="text2025"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="703.15826"
+          x="638.45764"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2027"
+            y="703.15826"
+            x="638.45764"
+          >M</tspan
+        >
+      </text
+      >
+      <text
+          id="text2029"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="680.21478"
+          x="645.87286"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2031"
+            y="680.21478"
+            x="645.87286"
+          >K</tspan
+        >
+      </text
+      >
+      <text
+          id="text2033"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="678.42883"
+          x="665.02222"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2035"
+            y="678.42883"
+            x="665.02222"
+          >L</tspan
+        >
+      </text
+      >
+      <text
+          id="text2037"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="653.89752"
+          x="663.14722"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2039"
+            y="653.89752"
+            x="663.14722"
+          >O</tspan
+        >
+      </text
+      >
+      <text
+          id="text2041"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="652.97015"
+          x="680.89954"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2043"
+            y="652.97015"
+            x="680.89954"
+          >P</tspan
+        >
+      </text
+      >
+      <text
+          id="text2045"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="655.56189"
+          x="645.77777"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2047"
+            y="655.56189"
+            x="645.77777"
+          >I</tspan
+        >
+      </text
+      >
+      <text
+          id="text2049"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="655.16174"
+          x="623.67548"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2051"
+            y="655.16174"
+            x="623.67548"
+          >U</tspan
+        >
+      </text
+      >
+      <text
+          id="text2053"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="657.95197"
+          x="605.40814"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2055"
+            y="657.95197"
+            x="605.40814"
+          >Z</tspan
+        >
+      </text
+      >
+      <text
+          id="text2057"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="658.50348"
+          x="585.67078"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2059"
+            y="658.50348"
+            x="585.67078"
+          >T</tspan
+        >
+      </text
+      >
+      <text
+          id="text2061"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="660.36548"
+          x="567.64557"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2063"
+            y="660.36548"
+            x="567.64557"
+          >R</tspan
+        >
+      </text
+      >
+      <text
+          id="text2065"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="661.83527"
+          x="548.69183"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2067"
+            y="661.83527"
+            x="548.69183"
+          >E</tspan
+        >
+      </text
+      >
+      <text
+          id="text2069"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="664.51282"
+          x="531.12964"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2071"
+            y="664.51282"
+            x="531.12964"
+          >W</tspan
+        >
+      </text
+      >
+      <text
+          id="text2073"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="666.41364"
+          x="515.50958"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2075"
+            y="666.41364"
+            x="515.50958"
+          >Q</tspan
+        >
+      </text
+      >
+      <text
+          id="text2077"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="690.16431"
+          x="515.03528"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2079"
+            y="690.16431"
+            x="515.03528"
+          >A</tspan
+        >
+      </text
+      >
+      <text
+          id="text2081"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="687.45532"
+          x="532.48138"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2083"
+            y="687.45532"
+            x="532.48138"
+          >S</tspan
+        >
+      </text
+      >
+      <text
+          id="text2085"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="685.96338"
+          x="550.74054"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2087"
+            y="685.96338"
+            x="550.74054"
+          >D</tspan
+        >
+      </text
+      >
+      <text
+          id="text2089"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="684.97833"
+          x="569.59076"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2091"
+            y="684.97833"
+            x="569.59076"
+          >F</tspan
+        >
+      </text
+      >
+      <text
+          id="text2093"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="682.64233"
+          x="587.4679"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2095"
+            y="682.64233"
+            x="587.4679"
+          >G</tspan
+        >
+      </text
+      >
+      <text
+          id="text2097"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="680.18854"
+          x="609.2749"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2099"
+            y="680.18854"
+            x="609.2749"
+          >H</tspan
+        >
+      </text
+      >
+      <text
+          id="text2101"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="681.09784"
+          x="627.68018"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2103"
+            y="681.09784"
+            x="627.68018"
+          >J</tspan
+        >
+      </text
+      >
+      <text
+          id="text2105"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="723.89178"
+          x="657.21326"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2107"
+            y="723.89178"
+            x="657.21326"
+          >alt</tspan
+        >
+      </text
+      >
+      <text
+          id="text2109"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36423 -.68288 .50004 0 0)"
+          y="721.83246"
+          x="685.09052"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan2111"
+            y="721.83246"
+            x="685.09052"
+          >ctrl</tspan
+        >
+      </text
+      >
+      <g
+          id="g2113"
+          transform="matrix(.99979 .020453 -.020453 .99979 367.79 67.43)"
+        >
+        <path
+            id="path2115"
+            d="m241.11 536.78l5.63-4-3.68-0.63 8.31-1.61 1.32 3.36-3.44-0.68-5.59 4.1-2.55-0.54z"
+            stroke="#fff"
+            stroke-width=".46913px"
+            fill="none"
+        />
+        <text
+            id="text2117"
+            font-size="11.89px"
+            xml:space="preserve"
+            transform="matrix(1.5119 .32274 -.66886 .51865 0 0)"
+            y="732.05298"
+            x="493.082"
+            font-family="Bitstream Vera Sans"
+            fill="white"
+          >
+          <tspan
+              id="tspan2119"
+              y="732.05298"
+              x="493.082"
+            >shift</tspan
+          >
+        </text
+        >
+      </g
+      >
+      <path
+          id="path2123"
+          d="m614.31 625.27l4.34-3.05-2.79-0.56 6.34-1.13 0.94 2.66-2.59-0.59-4.31 3.13-1.93-0.46z"
+          stroke="#fff"
+          stroke-width=".36216px"
+          fill="none"
+      />
+      <path
+          id="path2132"
+          d="m613.27 629.43l-4.34 3.05 2.79 0.55-6.33 1.13-0.95-2.65 2.59 0.59 4.31-3.13 1.93 0.46z"
+          stroke="#fff"
+          stroke-width=".36216px"
+          fill="none"
+      />
+      <path
+          id="path2134"
+          d="m628.8 636.87l5.15 1.26-2.4 1.53 6.31-1.25-0.08-2.82-2.2 1.5-5.15-1.35-1.63 1.13z"
+          stroke="#fff"
+          stroke-width=".36216px"
+          fill="none"
+      />
+      <path
+          id="path2136"
+          d="m587.99 624.83l-5.15-1.26 2.4-1.53-6.31 1.25 0.08 2.82 2.2-1.5 5.15 1.35 1.63-1.13z"
+          stroke="#fff"
+          stroke-width=".36216px"
+          fill="none"
+      />
+      <g
+          id="g3055"
+        >
+        <path
+            id="path3049"
+            d="m645.81 596.78l-3.71 2.44-5.93-1.4 2.34-1.62-6.26 1.47 0.19 2.82 2.14-1.57 8.53 2.04 4.3-3.82-1.6-0.36z"
+            stroke="#fff"
+            stroke-width=".36216px"
+            fill="none"
+        />
+        <text
+            id="text3051"
+            font-size="11.89px"
+            xml:space="preserve"
+            transform="matrix(1.5024 .36423 -.68288 .50004 0 0)"
+            y="669.70172"
+            x="733.80115"
+            font-family="Bitstream Vera Sans"
+            fill="white"
+          >
+          <tspan
+              id="tspan3053"
+              y="669.70172"
+              x="733.80115"
+            >Enter</tspan
+          >
+        </text
+        >
+      </g
+      >
+      <path
+          id="path4880"
+          d="m441.28 43.245l448.41 56.006-82.26 409.01-459.7-88.25 93.55-376.76z"
+          fill-rule="evenodd"
+          stroke="#000"
+          stroke-width="1.268px"
+          fill="url(#linearGradient4860)"
+      />
+      <path
+          id="path4881"
+          d="m656.97 75.351l-85.56 383.04"
+          stroke="#fff"
+          stroke-linecap="round"
+          stroke-width="3"
+          fill="none"
+      />
+      <text
+          id="text5768"
+          font-size="38.277px"
+          xml:space="preserve"
+          transform="matrix(.96134 .13879 -.32150 .99379 0 0)"
+          font-style="italic"
+          y="175.22391"
+          x="513.51172"
+          font-family="Arial Black"
+          line-height="125%"
+          fill="white"
+        >
+        <tspan
+            id="tspan5770"
+            y="175.22391"
+            x="513.51172"
+          >V&#xED;tejte</tspan
+        >
+      </text
+      >
+      <path
+          id="path9360"
+          d="m659.45 594.98l47.39 9.81 14.76-9.81-5.44-3.27-38.84-7.36-17.87 10.63z"
+          fill-rule="evenodd"
+          fill-opacity=".49804"
+          stroke="#000"
+          stroke-width="1.268px"
+      />
+      <text
+          id="text9362"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="846.77319"
+          x="681.49615"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9364"
+            y="846.77319"
+            x="681.49615"
+          >&lt; ?</tspan
+        >
+        <tspan
+            id="tspan9366"
+            y="855.22255"
+            x="681.49615"
+          >,</tspan
+        >
+      </text
+      >
+      <text
+          id="text9368"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="847.1297"
+          x="698.75641"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9370"
+            y="847.1297"
+            x="698.75641"
+          >&gt; :</tspan
+        >
+        <tspan
+            id="tspan9372"
+            y="855.57906"
+            x="698.75641"
+          >.</tspan
+        >
+      </text
+      >
+      <text
+          id="text9374"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="848.17706"
+          x="717.36108"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9378"
+            y="848.17706"
+            x="717.36108"
+          >? _</tspan
+        >
+        <tspan
+            id="tspan9382"
+            y="856.62642"
+            x="717.36108"
+          > /  -</tspan
+        >
+      </text
+      >
+      <text
+          id="text9384"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="822.98456"
+          x="705.20178"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9388"
+            y="822.98456"
+            x="705.20178"
+          >:  "</tspan
+        >
+        <tspan
+            id="tspan9392"
+            y="831.43392"
+            x="705.20178"
+          >;  &#x16F;</tspan
+        >
+      </text
+      >
+      <text
+          id="text9394"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="822.19971"
+          x="725.31775"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9398"
+            y="822.19971"
+            x="725.31775"
+          >"  !</tspan
+        >
+        <tspan
+            id="tspan9402"
+            y="830.64907"
+            x="725.31775"
+          >'  &#xA7;</tspan
+        >
+      </text
+      >
+      <text
+          id="text9404"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="798.31635"
+          x="719.56317"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9408"
+            y="798.31635"
+            x="719.56317"
+          >{  /</tspan
+        >
+        <tspan
+            id="tspan9412"
+            y="806.76571"
+            x="719.56317"
+          >[  &#xFA;</tspan
+        >
+      </text
+      >
+      <text
+          id="text9414"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="796.80945"
+          x="738.20624"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9418"
+            y="796.80945"
+            x="738.20624"
+          >}  (</tspan
+        >
+        <tspan
+            id="tspan9422"
+            y="805.25882"
+            x="738.20624"
+          >]  )</tspan
+        >
+      </text
+      >
+      <text
+          id="text9424"
+          font-size="6.7595px"
+          xml:space="preserve"
+          transform="matrix(1.7192 .31848 -.78153 .43689 0 0)"
+          y="797.69885"
+          x="756.56348"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9436"
+            y="797.69885"
+            x="756.56348"
+          >|  '</tspan
+        >
+        <tspan
+            id="tspan9440"
+            y="806.14823"
+            x="756.56348"
+          >\  &#xA8;</tspan
+        >
+      </text
+      >
+      <text
+          id="text9442"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="638.98932"
+          x="492.76459"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9444"
+            y="638.98932"
+            x="492.76459"
+          >F1</tspan
+        >
+      </text
+      >
+      <text
+          id="text9446"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="638.28937"
+          x="508.83929"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9448"
+            y="638.28937"
+            x="508.83929"
+          >F2</tspan
+        >
+      </text
+      >
+      <text
+          id="text9450"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="636.67773"
+          x="525.76672"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9452"
+            y="636.67773"
+            x="525.76672"
+          >F3</tspan
+        >
+      </text
+      >
+      <text
+          id="text9454"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="633.95135"
+          x="543.44086"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9456"
+            y="633.95135"
+            x="543.44086"
+          >F4</tspan
+        >
+      </text
+      >
+      <text
+          id="text9458"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="631.15863"
+          x="564.8067"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9460"
+            y="631.15863"
+            x="564.8067"
+          >F5</tspan
+        >
+      </text
+      >
+      <text
+          id="text9462"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="630.62537"
+          x="581.35107"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9464"
+            y="630.62537"
+            x="581.35107"
+          >F6</tspan
+        >
+      </text
+      >
+      <text
+          id="text9466"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="628.4939"
+          x="598.99182"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9468"
+            y="628.4939"
+            x="598.99182"
+          >F7</tspan
+        >
+      </text
+      >
+      <text
+          id="text9470"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="626.25085"
+          x="616.31592"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9472"
+            y="626.25085"
+            x="616.31592"
+          >F8</tspan
+        >
+      </text
+      >
+      <text
+          id="text9474"
+          font-size="11.89px"
+          xml:space="preserve"
+          transform="matrix(1.5024 .36444 -.68295 .49995 0 0)"
+          y="622.5661"
+          x="640.31458"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9476"
+            y="622.5661"
+            x="640.31458"
+          >F9</tspan
+        >
+      </text
+      >
+      <text
+          id="text9478"
+          font-size="7.9859px"
+          xml:space="preserve"
+          transform="matrix(1.5413 .35524 -.70065 .48732 0 0)"
+          y="646.8587"
+          x="659.43347"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9480"
+            y="646.8587"
+            x="659.43347"
+          >F10</tspan
+        >
+      </text
+      >
+      <text
+          id="text9482"
+          font-size="7.9859px"
+          xml:space="preserve"
+          transform="matrix(1.5413 .35524 -.70065 .48732 0 0)"
+          y="646.11023"
+          x="676.53351"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9484"
+            y="646.11023"
+            x="676.53351"
+          >F11</tspan
+        >
+      </text
+      >
+      <text
+          id="text9486"
+          font-size="7.9859px"
+          xml:space="preserve"
+          transform="matrix(1.5413 .35524 -.70065 .48732 0 0)"
+          y="644.17432"
+          x="693.6449"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan9488"
+            y="644.17432"
+            x="693.6449"
+          >F12</tspan
+        >
+      </text
+      >
+      <g
+          id="g10427"
+        >
+        <text
+            id="text9490"
+            font-size="4.4622px"
+            xml:space="preserve"
+            transform="matrix(1.6078 .34054 -.73089 .46716 0 0)"
+            y="683.50726"
+            x="722.99426"
+            font-family="Bitstream Vera Sans"
+            fill="white"
+          >
+          <tspan
+              id="tspan9494"
+              y="683.50726"
+              x="722.99426"
+            >PrtSc</tspan
+          >
+          <tspan
+              id="tspan9498"
+              y="689.08496"
+              x="722.99426"
+            >SysRq</tspan
+          >
+        </text
+        >
+        <path
+            id="path9500"
+            d="m661.93 566.02l20.71 4.45"
+            stroke="#fff"
+            stroke-width=".5"
+            fill="none"
+        />
+      </g
+      >
+      <text
+          id="text10403"
+          font-size="4.4622px"
+          xml:space="preserve"
+          transform="matrix(1.6078 .34054 -.73089 .46716 0 0)"
+          y="683.87073"
+          x="739.42517"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan10407"
+            y="683.87073"
+            x="739.42517"
+          >Scroll</tspan
+        >
+        <tspan
+            id="tspan10411"
+            y="689.44842"
+            x="739.42517"
+          >Lock</tspan
+        >
+      </text
+      >
+      <text
+          id="text10413"
+          font-size="4.4622px"
+          xml:space="preserve"
+          transform="matrix(1.6078 .34054 -.73089 .46716 0 0)"
+          y="682.24695"
+          x="755.22455"
+          font-family="Bitstream Vera Sans"
+          fill="white"
+        >
+        <tspan
+            id="tspan10417"
+            y="682.24695"
+            x="755.22455"
+          >Pause</tspan
+        >
+        <tspan
+            id="tspan10421"
+            y="687.82464"
+            x="755.22455"
+          >Break</tspan
+        >
+      </text
+      >
+      <path
+          id="path10433"
+          d="m715.02 576.57l20.71 4.45"
+          stroke="#fff"
+          stroke-width=".5"
+          fill="none"
+      />
+      <g
+          id="g18423"
+          transform="matrix(.50473 0 0 .58041 182.7 173.63)"
+        >
+        <g
+            id="g17525"
+            transform="matrix(.35658 .071149 -.067951 .34055 360.78 292.02)"
+          >
+          <rect
+              id="rect10435"
+              stroke-linejoin="round"
+              fill-rule="evenodd"
+              ry="17.23"
+              height="79.276"
+              width="86.34"
+              stroke="#000"
+              stroke-linecap="round"
+              y="267.65"
+              x="56.514"
+              stroke-width="3.5"
+              fill="red"
+          />
+          <path
+              id="path12207"
+              stroke-linejoin="round"
+              d="m121.86 301.99a31.887 32.966 0 1 1 -63.777 0 31.887 32.966 0 1 1 63.777 0z"
+              transform="translate(8.634 5.1019)"
+              stroke="#fff"
+              stroke-linecap="round"
+              stroke-width="3.5"
+              fill="none"
+          />
+          <path
+              id="path14864"
+              d="m99.095 278.84l-0.196 56.51"
+              stroke="#fff"
+              stroke-width="3.5"
+              fill="none"
+          />
+          <path
+              id="path15751"
+              d="m57.887 319.46c-2.376-12.47-1.082-33.12 1.766-46.12 6.61-7.96 77.937-9.4 77.317 0.4 7.12 5.95 6.55 23.28 3.92 31-37.36-4.63-68.258 8.47-83.003 14.72z"
+              fill-opacity=".29412"
+              fill="#fff"
+              fill-rule="evenodd"
+          />
+          <rect
+              id="rect16638"
+              stroke-linejoin="round"
+              ry="17.23"
+              height="79.276"
+              width="86.34"
+              stroke="#000"
+              stroke-linecap="round"
+              y="267.46"
+              x="56.71"
+              stroke-width="3.5"
+              fill="none"
+          />
+        </g
+        >
+        <text
+            id="text17534"
+            font-size="17.839px"
+            xml:space="preserve"
+            transform="matrix(.90951 .14670 -.30416 1.0504 0 0)"
+            line-height="125%"
+            y="319.87521"
+            x="538.20148"
+            font-family="Arial Black"
+            fill="white"
+          >
+          <tspan
+              id="tspan17536"
+              y="319.87521"
+              x="538.20148"
+            >Vypnout</tspan
+          >
+        </text
+        >
+      </g
+      >
+      <g
+          id="g24807"
+        >
+        <rect
+            id="rect5772"
+            stroke-linejoin="round"
+            transform="matrix(.98726 .15908 -.17502 .98456 0 0)"
+            fill-rule="evenodd"
+            ry="4.2978"
+            height="48.181"
+            width="54.14"
+            stroke="#000"
+            stroke-linecap="round"
+            y="127.18"
+            x="677.23"
+            stroke-width="1.7697"
+            fill="#fff"
+        />
+        <g
+            id="g22694"
+            transform="translate(1.766 .78491)"
+          >
+          <path
+              id="path22092"
+              d="m640.35 268.33l14.41-3.64 0.88 0.02 29.33 7.4s0.07-0.66-6.72 1.76c-6.49 2.32-6.86 3.16-6.86 3.16l-31.04-8.7z"
+              fill="#323232"
+              fill-rule="evenodd"
+          />
+          <path
+              id="path22094"
+              d="m654.56 269.13l9.33 2.47 0.96-0.34-0.32-0.18-8.81-2.3-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22096"
+              d="m651.8 268.45l2.78 0.72 0.96-0.34-0.32-0.18-2.26-0.55-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22098"
+              d="m649.13 267.76l2.78 0.71 0.96-0.33-0.32-0.19-2.27-0.54-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22100"
+              d="m647.26 267.27l1.89 0.49 0.96-0.34-0.32-0.18-1.37-0.32-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22102"
+              d="m663.77 271.6l2.88 0.77 0.96-0.34-0.32-0.18-2.36-0.6-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22104"
+              d="m666.6 272.38l2.87 0.76 0.96-0.34-0.32-0.18-2.36-0.59-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22106"
+              d="m669.25 273.25l1.52 0.47 0.76-0.24-0.2-0.13-1.32-0.37-0.76 0.27z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".046702px"
+          />
+          <path
+              id="path22108"
+              d="m670.83 273.73l1.52 0.46 0.63-0.26-0.21-0.13-1.18-0.34-0.76 0.27z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".046702px"
+          />
+          <path
+              id="path22110"
+              d="m671.58 273.44l1.52 0.47 0.63-0.26-0.21-0.14-1.18-0.34-0.76 0.27z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".046702px"
+          />
+          <path
+              id="path22112"
+              d="m672.36 274.18l1.52 0.47 0.76-0.24-0.2-0.13-1.32-0.37-0.76 0.27z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".046702px"
+          />
+          <path
+              id="path22114"
+              d="m652.77 268.01l1.65 0.43 0.96-0.34-0.32-0.18-1.13-0.26-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22116"
+              d="m654.44 268.46l1.66 0.42 0.95-0.33-0.31-0.19-1.14-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22118"
+              d="m656.17 268.89l1.65 0.42 0.96-0.33-0.32-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22120"
+              d="m657.79 269.32l1.89 0.48 0.96-0.31-0.32-0.19-1.37-0.33-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22122"
+              d="m659.67 269.8l1.84 0.48 0.96-0.33-0.32-0.18-1.33-0.32-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22124"
+              d="m661.59 270.33l1.65 0.42 0.96-0.33-0.32-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22126"
+              d="m663.26 270.77l1.78 0.48 0.96-0.34-0.32-0.18-1.27-0.31-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22128"
+              d="m665.05 271.28l1.79 0.44 0.95-0.34-0.32-0.18-1.27-0.27-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22130"
+              d="m666.85 271.75l1.85 0.46 0.96-0.34-0.32-0.18-1.47-0.33-1.02 0.39z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22132"
+              d="m668.66 272.25l1.86 0.45 0.95-0.33-0.31-0.18-1.48-0.34-1.02 0.4z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22134"
+              d="m672.9 272.59l4.15 1.15 0.96-0.33-0.32-0.18-3.77-1.04-1.02 0.4z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#00007f"
+          />
+          <path
+              id="path22136"
+              d="m652.79 267.37l1.65 0.42 0.96-0.33-0.32-0.19-1.13-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22138"
+              d="m654.47 267.81l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22140"
+              d="m656.19 268.24l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22142"
+              d="m657.82 268.67l1.88 0.48 0.96-0.31-0.32-0.18-1.37-0.34-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22144"
+              d="m659.69 269.16l1.84 0.48 0.96-0.34-0.32-0.18-1.33-0.31-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22146"
+              d="m661.61 269.68l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22148"
+              d="m663.28 270.13l1.78 0.47 0.96-0.33-0.32-0.18-1.26-0.31-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22150"
+              d="m665.07 270.63l1.79 0.44 0.96-0.34-0.32-0.18-1.27-0.27-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22152"
+              d="m666.87 271.11l1.85 0.45 0.96-0.33-0.32-0.19-1.47-0.33-1.02 0.4z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22154"
+              d="m668.68 271.6l1.86 0.46 0.96-0.34-0.32-0.18-1.47-0.33-1.03 0.39z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22156"
+              d="m670.76 272.08l1.85 0.46 0.96-0.34-0.32-0.18-1.47-0.33-1.02 0.39z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22158"
+              d="m648.97 267.01l3.75 1 0.96-0.33-0.32-0.19-3.23-0.83-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22160"
+              d="m650.07 266.67l2.78 0.71 0.96-0.33-0.32-0.19-2.26-0.54-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22162"
+              d="m651.24 266.3l2.78 0.72 0.96-0.34-0.32-0.18-2.27-0.55-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22164"
+              d="m670.55 272.67l5.39 1.47 0.96-0.34-0.32-0.18-4.87-1.3-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22166"
+              d="m655.45 267.36l1.65 0.42 0.96-0.33-0.32-0.19-1.13-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22168"
+              d="m657.13 267.8l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22170"
+              d="m658.85 268.23l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22172"
+              d="m660.47 268.66l1.89 0.48 0.96-0.31-0.32-0.18-1.37-0.34-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22174"
+              d="m662.35 269.15l1.84 0.48 0.96-0.34-0.32-0.18-1.33-0.31-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22176"
+              d="m664.27 269.67l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22178"
+              d="m665.94 270.12l1.78 0.47 0.96-0.33-0.32-0.18-1.27-0.31-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22180"
+              d="m667.73 270.62l1.79 0.44 0.96-0.34-0.32-0.18-1.27-0.27-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22182"
+              d="m669.53 271.1l1.85 0.45 0.96-0.33-0.32-0.18-1.47-0.34-1.02 0.4z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22184"
+              d="m671.34 271.59l1.86 0.46 0.96-0.34-0.32-0.18-1.47-0.33-1.03 0.39z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22186"
+              d="m673.42 272.07l1.85 0.46 0.96-0.34-0.32-0.18-1.47-0.33-1.02 0.39z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22188"
+              d="m653.94 266.97l1.65 0.42 0.96-0.33-0.32-0.19-1.13-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22190"
+              d="m332.4 632.21a7.0627 3.907 0 1 1 -14.13 0 7.0627 3.907 0 1 1 14.13 0z"
+              transform="matrix(.076243 .0084686 -.0064344 .057929 641.17 230.29)"
+              stroke="#000"
+              stroke-width="1.7"
+              fill="#7f0000"
+          />
+          <path
+              id="path22192"
+              d="m654.68 266.31l1.65 0.42 0.96-0.33-0.32-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22194"
+              d="m656.35 266.75l1.65 0.43 0.96-0.34-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22196"
+              d="m658.07 267.19l1.65 0.42 0.96-0.34-0.32-0.18-1.13-0.26-1.16 0.36z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22198"
+              d="m653.16 265.92l1.65 0.42 0.96-0.33-0.32-0.19-1.13-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22200"
+              d="m661.67 268.1l1.65 0.42 0.96-0.33-0.32-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22202"
+              d="m663.34 268.54l1.65 0.43 0.96-0.34-0.32-0.18-1.13-0.26-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22204"
+              d="m665.06 268.97l1.65 0.43 0.96-0.34-0.32-0.18-1.13-0.26-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22206"
+              d="m660.16 267.71l1.65 0.42 0.95-0.33-0.31-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22208"
+              d="m668.89 269.96l1.65 0.42 0.96-0.34-0.32-0.18-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22210"
+              d="m670.56 270.4l1.65 0.42 0.96-0.33-0.32-0.19-1.14-0.25-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22212"
+              d="m672.28 270.83l1.65 0.42 0.96-0.33-0.32-0.18-1.13-0.26-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22214"
+              d="m667.37 269.57l1.65 0.42 0.96-0.34-0.32-0.18-1.13-0.25-1.16 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22216"
+              d="m676.31 271.83l1.65 0.42 0.96-0.33-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22218"
+              d="m677.98 272.28l1.65 0.42 0.96-0.34-0.32-0.18-1.13-0.26-1.16 0.36z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22220"
+              d="m674.8 271.44l1.65 0.42 0.96-0.33-0.32-0.18-1.14-0.26-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22222"
+              d="m639.14 269.09c0.51-0.08 0.96-0.29 1.26-0.79l30.98 8.72c-0.12 0.37-0.38 0.71-0.73 0.86l-31.51-8.79z"
+              fill="#4b4b4b"
+              fill-rule="evenodd"
+          />
+          <path
+              id="path22224"
+              d="m639.25 269.06l0.89 0.73 1.1 0.19 0.45 0.35 29.52 8.27c0.15-0.44-0.32-0.61-0.68-0.82l-31.28-8.72z"
+              fill-rule="evenodd"
+          />
+          <path
+              id="path22226"
+              d="m656.11 269.79c-0.95 0.1-2.17 0.58-2.03 0.7 0.57 0.43 5.21 1.59 5.71 1.52 0.81-0.17 1.22-0.16 1.88-0.59l-5.56-1.63z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="url(#linearGradient4862)"
+          />
+          <path
+              id="path22228"
+              d="m654.84 264.06l8.07-17.32-0.25-0.48 0.65-1.31 30.15 6.03 0.59 1.06-8.56 19.94-30.65-7.92z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#323232"
+          />
+          <path
+              id="path22230"
+              d="m682.23 271.39l0.11-1.07 0.8 0.09-0.18 1.17-0.73-0.19z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#a0a0a0"
+          />
+          <path
+              id="path22232"
+              d="m664.5 246.5l27.38 5.56-7.1 17.66-27.91-7.08 7.63-16.14z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#fff"
+          />
+          <path
+              id="path22234"
+              d="m656.8 264.98l0.12-1 0.79 0.09-0.18 1.09-0.73-0.18z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#a0a0a0"
+          />
+          <path
+              id="path22236"
+              d="m682.01 270.21l-12.74-3.17c-0.35-0.08-0.56 0.34-0.06 0.49l12.69 3.21 0.11-0.53z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#919191"
+          />
+          <path
+              id="path22238"
+              d="m693.55 251.07l-0.8 1.74 0.36 0.43-7.91 18.63"
+              stroke="#646464"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22240"
+              d="m671.26 278.58c-0.06-0.46-0.4-0.58-0.62-0.76l0.74-0.79c2.42-2.06 9.74-4.37 13.1-5.01l0.88 0.21-0.02 1.03-14.08 5.32z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#323232"
+          />
+          <path
+              id="path22242"
+              d="m676.3 276.45l7.27 2.03 0.01 0.34 0.49-0.03 0.14-0.96-7.87-2.13-0.04 0.75z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#191919"
+          />
+          <path
+              id="path22244"
+              d="m676.36 275.66s7.29 2.1 7.8 2.16 6.55-2.68 6.55-2.68l-0.33-0.11-0.65 0.25-1.5-0.46-0.52 0.3 0.31 0.45-0.45 0.13-0.71-0.08-4.98-1.48-5.52 1.52z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#6e6e6e"
+          />
+          <path
+              id="path22246"
+              d="m676.4 275.68l6.86-2.58-0.04 0.51-6.21 2.26-0.61-0.19z"
+              fill-rule="evenodd"
+              fill-opacity=".78431"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <path
+              id="path22248"
+              d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+              fill-opacity=".78431"
+              transform="matrix(.076243 .0084686 -.0064344 .057929 641.28 230.39)"
+              stroke="#646464"
+              stroke-width="1.7"
+              fill="#c9c9c9"
+          />
+          <path
+              id="path22250"
+              d="m681 277.97l-4.65-1.29 0.02-0.33 4.72 1.31-0.09 0.31z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#cacaca"
+          />
+          <path
+              id="path22252"
+              d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+              fill-opacity=".78431"
+              transform="matrix(.026664 .0029617 -.0022239 .020021 666.78 259.17)"
+              stroke="#646464"
+              stroke-width="1.7"
+          />
+          <path
+              id="path22254"
+              d="m684.1 278.78l0.1-0.95 6.55-2.65-0.06 0.6-1.04 0.36-0.12 0.38-5.43 2.26z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#474747"
+          />
+          <path
+              id="path22256"
+              d="m605.11 654a84.393 32.064 0 1 1 -81.8 54.54"
+              fill-opacity=".78431"
+              transform="matrix(.014790 .0016428 -.0012095 .010889 672.81 266.1)"
+              stroke="#646464"
+              stroke-width="1.7"
+          />
+          <path
+              id="path22258"
+              d="m670.65 277.77l4.66-1.69 0.48-0.68 7.23-2.56 0.77 0.28 1.56-0.51"
+              stroke="#646464"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22260"
+              d="m684.53 277.94l-0.05 0.5 1.49-0.59 0.06-0.52-1.5 0.61z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#969696"
+          />
+          <path
+              id="path22262"
+              d="m685.04 278.11l0.43-0.17"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22264"
+              d="m685.04 278.02l0.43-0.17"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22266"
+              d="m685.02 277.92c0.05-0.03 0.15-0.18 0.15-0.18l0.23 0.06-0.38 0.12z"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22268"
+              d="m686.5 277.1l-0.04 0.37c0.1-0.05 0.28-0.08 0.29-0.23 0-0.1-0.17-0.19-0.25-0.14z"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22270"
+              d="m686.87 277.03l0.21 0.23 0.09-0.3"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22272"
+              d="m687.41 276.81l-0.04 0.37c0.09-0.04 0.27-0.08 0.29-0.22 0-0.1-0.17-0.2-0.25-0.15z"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22274"
+              d="m654.69 265.44c0-0.01 2.06 0.69 2.62 0.67 0.58 0 0.66-0.2 0.68-0.19 0-0.01-2.29-0.68-2.62-0.66-0.35 0.03-0.67 0.18-0.68 0.18z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="#777"
+          />
+          <path
+              id="path22276"
+              d="m656.13 265.6c-0.15-0.06-0.26 0.08-0.04 0.15 0.15 0.05 0.32-0.07 0.17-0.11"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <path
+              id="path22278"
+              d="m656.13 265.69c0.02 0 0.13-0.16 0.13-0.16"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="none"
+          />
+          <text
+              id="text22280"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50281 -.84560 .33361 0 0)"
+              y="134.64656"
+              x="442.08606"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22282"
+                y="134.64656"
+                x="442.08606"
+              >ctrl</tspan
+            >
+          </text
+          >
+          <g
+              id="g22284"
+              fill-rule="evenodd"
+              transform="matrix(.044656 .016328 -.026919 .013184 655.12 257.68)"
+              stroke="#000"
+              stroke-width="1px"
+              fill="#fff"
+            >
+            <path
+                id="path22286"
+                d="m202.03 498.78c5.07 4.12 9.13 2.89 12.85-0.16l0.17 10.14c-5.56 4.16-9.18 2.51-12.51 0l-0.51-9.98z"
+            />
+            <path
+                id="path22288"
+                d="m202.62 510.36c5.07 4.12 9.13 2.89 12.85-0.17l0.17 10.15c-5.56 4.16-9.18 2.51-12.51 0l-0.51-9.98z"
+            />
+            <path
+                id="path22290"
+                d="m216.15 508.51c5.06-4.12 9.13-2.89 12.85 0.17l0.16-10.15c-5.55-4.16-9.17-2.51-12.51 0l-0.5 9.98z"
+            />
+            <path
+                id="path22292"
+                d="m216.65 520.17c5.07-4.11 9.13-2.88 12.85 0.17l0.17-10.14c-5.56-4.16-9.18-2.51-12.51 0l-0.51 9.97z"
+            />
+          </g
+          >
+          <text
+              id="text22294"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84567 .33352 0 0)"
+              y="134.20146"
+              x="444.85855"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22296"
+                y="134.20146"
+                x="444.85855"
+              >alt</tspan
+            >
+          </text
+          >
+          <g
+              id="g22298"
+              transform="matrix(.061562 .0077601 -.0062073 .044388 638.26 241.36)"
+            >
+            <path
+                id="path22300"
+                d="m241.11 536.78l5.63-4-3.68-0.63 8.31-1.61 1.32 3.36-3.44-0.68-5.59 4.1-2.55-0.54z"
+                stroke="#fff"
+                stroke-width=".46913px"
+                fill="none"
+            />
+            <text
+                id="text22302"
+                font-size="11.89px"
+                xml:space="preserve"
+                transform="matrix(1.5119 .32274 -.66886 .51865 0 0)"
+                y="732.05298"
+                x="493.082"
+                font-family="Bitstream Vera Sans"
+                fill="white"
+              >
+              <tspan
+                  id="tspan22304"
+                  y="732.05298"
+                  x="493.082"
+                >shift</tspan
+              >
+            </text
+            >
+          </g
+          >
+          <text
+              id="text22306"
+              font-size=".3875px"
+              xml:space="preserve"
+              transform="matrix(1.9087 .50876 -.92221 .27810 0 0)"
+              y="177.41565"
+              x="426.83893"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22308"
+                y="177.41565"
+                x="426.83893"
+              >caps</tspan
+            >
+            <tspan
+                id="tspan22310"
+                y="177.90003"
+                x="426.83893"
+              >lock</tspan
+            >
+          </text
+          >
+          <g
+              id="g22312"
+              stroke="#fff"
+              transform="matrix(.039314 .010308 -.016093 .0045287 654.58 261.82)"
+              fill="none"
+            >
+            <rect
+                id="rect22314"
+                ry="0"
+                height="17.636"
+                width="4.7885"
+                y="552.34"
+                x="177.19"
+                stroke-width="1.2271"
+            />
+            <path
+                id="path22316"
+                d="m193.25 564.26l-9-6.98-8.99-6.97 10.54-4.31 10.54-4.3-1.55 11.28-1.54 11.28z"
+                stroke-width="1.7"
+                transform="matrix(.78395 -.11618 .10846 .83974 -13.075 118.84)"
+            />
+            <rect
+                id="rect22318"
+                ry="0"
+                transform="rotate(180.23)"
+                height="17.636"
+                width="4.7885"
+                y="-590.85"
+                x="-202.14"
+                stroke-width="1.2271"
+            />
+            <path
+                id="path22320"
+                d="m193.25 564.26l-9-6.98-8.99-6.97 10.54-4.31 10.54-4.3-1.55 11.28-1.54 11.28z"
+                stroke-width="1.7"
+                transform="matrix(-.78441 .11301 -.10506 -.84017 388.26 1025.9)"
+            />
+          </g
+          >
+          <text
+              id="text22322"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="133.01845"
+              x="444.63333"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22324"
+                y="133.01845"
+                x="444.63333"
+              >Y</tspan
+            >
+          </text
+          >
+          <text
+              id="text22326"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.94933"
+              x="445.55472"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22328"
+                y="132.94933"
+                x="445.55472"
+              >X</tspan
+            >
+          </text
+          >
+          <text
+              id="text22330"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.89766"
+              x="446.56003"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22332"
+                y="132.89766"
+                x="446.56003"
+              >C</tspan
+            >
+          </text
+          >
+          <text
+              id="text22334"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.78642"
+              x="447.48129"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22336"
+                y="132.78642"
+                x="447.48129"
+              >V</tspan
+            >
+          </text
+          >
+          <text
+              id="text22338"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.74071"
+              x="448.47678"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22340"
+                y="132.74071"
+                x="448.47678"
+              >B</tspan
+            >
+          </text
+          >
+          <text
+              id="text22342"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.59987"
+              x="449.55209"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22344"
+                y="132.59987"
+                x="449.55209"
+              >N</tspan
+            >
+          </text
+          >
+          <text
+              id="text22346"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="132.53206"
+              x="450.55087"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22348"
+                y="132.53206"
+                x="450.55087"
+              >M</tspan
+            >
+          </text
+          >
+          <text
+              id="text22350"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.32219"
+              x="450.94186"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22352"
+                y="131.32219"
+                x="450.94186"
+              >K</tspan
+            >
+          </text
+          >
+          <text
+              id="text22354"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.22801"
+              x="451.95166"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22356"
+                y="131.22801"
+                x="451.95166"
+              >L</tspan
+            >
+          </text
+          >
+          <text
+              id="text22358"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="129.9344"
+              x="451.85281"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22360"
+                y="129.9344"
+                x="451.85281"
+              >O</tspan
+            >
+          </text
+          >
+          <text
+              id="text22362"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="129.88551"
+              x="452.78894"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22364"
+                y="129.88551"
+                x="452.78894"
+              >P</tspan
+            >
+          </text
+          >
+          <text
+              id="text22366"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.02217"
+              x="450.93686"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22368"
+                y="130.02217"
+                x="450.93686"
+              >I</tspan
+            >
+          </text
+          >
+          <text
+              id="text22370"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.00108"
+              x="449.77136"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22372"
+                y="130.00108"
+                x="449.77136"
+              >U</tspan
+            >
+          </text
+          >
+          <text
+              id="text22374"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.14821"
+              x="448.80804"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22376"
+                y="130.14821"
+                x="448.80804"
+              >Z</tspan
+            >
+          </text
+          >
+          <text
+              id="text22378"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.17729"
+              x="447.76727"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22380"
+                y="130.17729"
+                x="447.76727"
+              >T</tspan
+            >
+          </text
+          >
+          <text
+              id="text22382"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.27547"
+              x="446.81677"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22384"
+                y="130.27547"
+                x="446.81677"
+              >R</tspan
+            >
+          </text
+          >
+          <text
+              id="text22386"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.35298"
+              x="445.81726"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22388"
+                y="130.35298"
+                x="445.81726"
+              >E</tspan
+            >
+          </text
+          >
+          <text
+              id="text22390"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.49419"
+              x="444.89117"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22392"
+                y="130.49419"
+                x="444.89117"
+              >W</tspan
+            >
+          </text
+          >
+          <text
+              id="text22394"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="130.59441"
+              x="444.06747"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22396"
+                y="130.59441"
+                x="444.06747"
+              >Q</tspan
+            >
+          </text
+          >
+          <text
+              id="text22398"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.84685"
+              x="444.04248"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22400"
+                y="131.84685"
+                x="444.04248"
+              >A</tspan
+            >
+          </text
+          >
+          <text
+              id="text22402"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.70399"
+              x="444.96246"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22404"
+                y="131.70399"
+                x="444.96246"
+              >S</tspan
+            >
+          </text
+          >
+          <text
+              id="text22406"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.62532"
+              x="445.92529"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22408"
+                y="131.62532"
+                x="445.92529"
+              >D</tspan
+            >
+          </text
+          >
+          <text
+              id="text22410"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.57338"
+              x="446.91931"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22412"
+                y="131.57338"
+                x="446.91931"
+              >F</tspan
+            >
+          </text
+          >
+          <text
+              id="text22414"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.45021"
+              x="447.862"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22416"
+                y="131.45021"
+                x="447.862"
+              >G</tspan
+            >
+          </text
+          >
+          <text
+              id="text22418"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.32082"
+              x="449.01196"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22420"
+                y="131.32082"
+                x="449.01196"
+              >H</tspan
+            >
+          </text
+          >
+          <text
+              id="text22422"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="131.36876"
+              x="449.98251"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22424"
+                y="131.36876"
+                x="449.98251"
+              >J</tspan
+            >
+          </text
+          >
+          <text
+              id="text22426"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="133.62538"
+              x="451.53989"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22428"
+                y="133.62538"
+                x="451.53989"
+              >alt</tspan
+            >
+          </text
+          >
+          <text
+              id="text22430"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50281 -.84560 .33361 0 0)"
+              y="133.64528"
+              x="453.04965"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22432"
+                y="133.64528"
+                x="453.04965"
+              >ctrl</tspan
+            >
+          </text
+          >
+          <g
+              id="g22434"
+              transform="matrix(.061562 .0077601 -.0062073 .044388 659.9 247.04)"
+            >
+            <path
+                id="path22436"
+                d="m241.11 536.78l5.63-4-3.68-0.63 8.31-1.61 1.32 3.36-3.44-0.68-5.59 4.1-2.55-0.54z"
+                stroke="#fff"
+                stroke-width=".46913px"
+                fill="none"
+            />
+            <text
+                id="text22438"
+                font-size="11.89px"
+                xml:space="preserve"
+                transform="matrix(1.5119 .32274 -.66886 .51865 0 0)"
+                y="732.05298"
+                x="493.082"
+                font-family="Bitstream Vera Sans"
+                fill="white"
+              >
+              <tspan
+                  id="tspan22440"
+                  y="732.05298"
+                  x="493.082"
+                >shift</tspan
+              >
+            </text
+            >
+          </g
+          >
+          <path
+              id="path22442"
+              d="m672.35 273.57l0.28-0.1-0.17-0.05h0.4l0.04 0.12-0.16-0.04-0.28 0.11-0.11-0.04z"
+              stroke="#fff"
+              stroke-width=".019098px"
+              fill="none"
+          />
+          <path
+              id="path22444"
+              d="m672.26 273.75l-0.28 0.11 0.17 0.04-0.4 0.01-0.04-0.13 0.15 0.05 0.28-0.11 0.12 0.03z"
+              stroke="#fff"
+              stroke-width=".019098px"
+              fill="none"
+          />
+          <path
+              id="path22446"
+              d="m673.18 274.19l0.31 0.09-0.15 0.05 0.39-0.01 0.01-0.13-0.14 0.06-0.31-0.1-0.11 0.04z"
+              stroke="#fff"
+              stroke-width=".019098px"
+              fill="none"
+          />
+          <path
+              id="path22448"
+              d="m670.72 273.37l-0.31-0.09 0.16-0.05-0.4 0.01-0.01 0.13 0.15-0.05 0.31 0.09 0.1-0.04z"
+              stroke="#fff"
+              stroke-width=".019098px"
+              fill="none"
+          />
+          <g
+              id="g22450"
+              transform="matrix(.061676 .0068506 -.0049470 .044537 637.55 241.52)"
+            >
+            <path
+                id="path22452"
+                d="m645.81 596.78l-3.71 2.44-5.93-1.4 2.34-1.62-6.26 1.47 0.19 2.82 2.14-1.57 8.53 2.04 4.3-3.82-1.6-0.36z"
+                stroke="#fff"
+                stroke-width=".36216px"
+                fill="none"
+            />
+            <text
+                id="text22454"
+                font-size="11.89px"
+                xml:space="preserve"
+                transform="matrix(1.5024 .36423 -.68288 .50004 0 0)"
+                y="669.70172"
+                x="733.80115"
+                font-family="Bitstream Vera Sans"
+                fill="white"
+              >
+              <tspan
+                  id="tspan22456"
+                  y="669.70172"
+                  x="733.80115"
+                >Enter</tspan
+              >
+            </text
+            >
+          </g
+          >
+          <g
+              id="g22458"
+              transform="matrix(.061676 .0068506 -.0049470 .044537 637.55 241.52)"
+            >
+            <g
+                id="g22460"
+                font-size="8px"
+                font-family="Impact"
+                transform="matrix(3.7822 -.72515 .98034 2.7689 -1722.5 -987.1)"
+              >
+              <text
+                  id="text22462"
+                  xml:space="preserve"
+                  line-height="125%"
+                  y="714.41913"
+                  x="418.1095"
+                  fill="lime"
+                >
+                <tspan
+                    id="tspan22464"
+                    y="714.41913"
+                    x="418.1095"
+                  >I</tspan
+                >
+              </text
+              >
+              <text
+                  id="text22466"
+                  xml:space="preserve"
+                  line-height="125%"
+                  y="714.3656"
+                  x="421.53699"
+                  fill="red"
+                >
+                <tspan
+                    id="tspan22468"
+                    y="714.3656"
+                    x="421.53699"
+                  >B</tspan
+                >
+              </text
+              >
+              <text
+                  id="text22470"
+                  xml:space="preserve"
+                  line-height="125%"
+                  y="714.3656"
+                  x="426.74951"
+                  fill="blue"
+                >
+                <tspan
+                    id="tspan22472"
+                    y="714.3656"
+                    x="426.74951"
+                  >M</tspan
+                >
+              </text
+              >
+            </g
+            >
+            <path
+                id="path22474"
+                d="m551.19 672.36l59.94-11.47"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22476"
+                d="m549.1 674.75l59.95-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22478"
+                d="m550.86 676.41l59.94-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22480"
+                d="m552.57 678.21l59.94-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22482"
+                d="m552.4 680.42l59.95-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22484"
+                d="m551.38 682.9l59.95-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22486"
+                d="m556.08 684.3l59.95-11.47"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+            <path
+                id="path22488"
+                d="m557.19 686.35l59.95-11.48"
+                stroke="#323232"
+                stroke-width="1px"
+                fill="none"
+            />
+          </g
+          >
+          <path
+              id="path22490"
+              d="m664.55 246.47l27.38 5.56-7.09 17.66-27.92-7.08 7.63-16.14z"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width=".066866px"
+              fill="url(#linearGradient4864)"
+          />
+          <path
+              id="path22492"
+              d="m677.7 249.37l-7.17 16.48"
+              stroke="#fff"
+              stroke-linecap="round"
+              stroke-width=".1582"
+              fill="none"
+          />
+          <text
+              id="text22494"
+              font-size="2.0185px"
+              xml:space="preserve"
+              transform="matrix(1.1114 .24211 -.46925 .79757 0 0)"
+              font-style="italic"
+              y="123.29572"
+              x="648.90411"
+              font-family="Arial Black"
+              line-height="125%"
+              fill="white"
+            >
+            <tspan
+                id="tspan22496"
+                y="123.29572"
+                x="648.90411"
+              >V&#xED;tejte</tspan
+            >
+          </text
+          >
+          <rect
+              id="rect22498"
+              stroke-linejoin="round"
+              transform="matrix(.97447 .22453 -.34477 .93869 0 0)"
+              fill-rule="evenodd"
+              ry=".19528"
+              height="2.1892"
+              width="3.3393"
+              stroke="#000"
+              stroke-linecap="round"
+              y="98.714"
+              x="728.91"
+              stroke-width=".093683"
+              fill="#fff"
+          />
+          <path
+              id="path22500"
+              d="m675.28 272.53l2.87 0.77 0.96-0.34-0.32-0.18-2.36-0.6-1.15 0.35z"
+              fill-rule="evenodd"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width=".066866px"
+          />
+          <text
+              id="text22502"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="209.19142"
+              x="437.11765"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22504"
+                y="209.19142"
+                x="437.11765"
+              >&lt; ?</tspan
+            >
+            <tspan
+                id="tspan22506"
+                y="209.63698"
+                x="437.11765"
+              >,</tspan
+            >
+          </text
+          >
+          <text
+              id="text22508"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="209.21025"
+              x="438.0278"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22510"
+                y="209.21025"
+                x="438.0278"
+              >&gt; :</tspan
+            >
+            <tspan
+                id="tspan22512"
+                y="209.65581"
+                x="438.0278"
+              >.</tspan
+            >
+          </text
+          >
+          <text
+              id="text22514"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="209.26546"
+              x="439.00891"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22516"
+                y="209.26546"
+                x="439.00891"
+              >? _</tspan
+            >
+            <tspan
+                id="tspan22518"
+                y="209.71102"
+                x="439.00891"
+              > /  -</tspan
+            >
+          </text
+          >
+          <text
+              id="text22520"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="207.937"
+              x="438.36771"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22522"
+                y="207.937"
+                x="438.36771"
+              >:  "</tspan
+            >
+            <tspan
+                id="tspan22524"
+                y="208.38255"
+                x="438.36771"
+              >;  &#x16F;</tspan
+            >
+          </text
+          >
+          <text
+              id="text22526"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="207.89561"
+              x="439.42847"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22528"
+                y="207.89561"
+                x="439.42847"
+              >"  !</tspan
+            >
+            <tspan
+                id="tspan22530"
+                y="208.34117"
+                x="439.42847"
+              >'  &#xA7;</tspan
+            >
+          </text
+          >
+          <text
+              id="text22532"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="206.63618"
+              x="439.125"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22534"
+                y="206.63618"
+                x="439.125"
+              >{  /</tspan
+            >
+            <tspan
+                id="tspan22536"
+                y="207.08174"
+                x="439.125"
+              >[  &#xFA;</tspan
+            >
+          </text
+          >
+          <text
+              id="text22538"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="206.55672"
+              x="440.10812"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22540"
+                y="206.55672"
+                x="440.10812"
+              >}  (</tspan
+            >
+            <tspan
+                id="tspan22542"
+                y="207.00228"
+                x="440.10812"
+              >]  )</tspan
+            >
+          </text
+          >
+          <text
+              id="text22544"
+              font-size=".35645px"
+              xml:space="preserve"
+              transform="matrix(1.9809 .49232 -.95505 .26746 0 0)"
+              y="206.60359"
+              x="441.07614"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22546"
+                y="206.60359"
+                x="441.07614"
+              >|  '</tspan
+            >
+            <tspan
+                id="tspan22548"
+                y="207.04915"
+                x="441.07614"
+              >\  &#xA8;</tspan
+            >
+          </text
+          >
+          <text
+              id="text22550"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="129.14827"
+              x="442.86807"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22552"
+                y="129.14827"
+                x="442.86807"
+              >F1</tspan
+            >
+          </text
+          >
+          <text
+              id="text22554"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="129.11134"
+              x="443.71576"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22556"
+                y="129.11134"
+                x="443.71576"
+              >F2</tspan
+            >
+          </text
+          >
+          <text
+              id="text22558"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="129.02635"
+              x="444.60837"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22560"
+                y="129.02635"
+                x="444.60837"
+              >F3</tspan
+            >
+          </text
+          >
+          <text
+              id="text22562"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.88258"
+              x="445.54037"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22564"
+                y="128.88258"
+                x="445.54037"
+              >F4</tspan
+            >
+          </text
+          >
+          <text
+              id="text22566"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.73531"
+              x="446.66705"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22568"
+                y="128.73531"
+                x="446.66705"
+              >F5</tspan
+            >
+          </text
+          >
+          <text
+              id="text22570"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.7072"
+              x="447.53946"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22572"
+                y="128.7072"
+                x="447.53946"
+              >F6</tspan
+            >
+          </text
+          >
+          <text
+              id="text22574"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.5948"
+              x="448.4697"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22576"
+                y="128.5948"
+                x="448.4697"
+              >F7</tspan
+            >
+          </text
+          >
+          <text
+              id="text22578"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.47652"
+              x="449.38327"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22580"
+                y="128.47652"
+                x="449.38327"
+              >F8</tspan
+            >
+          </text
+          >
+          <text
+              id="text22582"
+              font-size=".62699px"
+              xml:space="preserve"
+              transform="matrix(1.723 .50298 -.84568 .33352 0 0)"
+              y="128.28221"
+              x="450.64877"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22584"
+                y="128.28221"
+                x="450.64877"
+              >F9</tspan
+            >
+          </text
+          >
+          <text
+              id="text22586"
+              font-size=".42112px"
+              xml:space="preserve"
+              transform="matrix(1.7694 .50026 -.86519 .32056 0 0)"
+              y="142.50352"
+              x="448.10428"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22588"
+                y="142.50352"
+                x="448.10428"
+              >F10</tspan
+            >
+          </text
+          >
+          <text
+              id="text22590"
+              font-size=".42112px"
+              xml:space="preserve"
+              transform="matrix(1.7694 .50026 -.86519 .32056 0 0)"
+              y="142.46407"
+              x="449.00604"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22592"
+                y="142.46407"
+                x="449.00604"
+              >F11</tspan
+            >
+          </text
+          >
+          <text
+              id="text22594"
+              font-size=".42112px"
+              xml:space="preserve"
+              transform="matrix(1.7694 .50026 -.86519 .32056 0 0)"
+              y="142.36198"
+              x="449.90836"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22596"
+                y="142.36198"
+                x="449.90836"
+              >F12</tspan
+            >
+          </text
+          >
+          <g
+              id="g22598"
+              transform="matrix(.061676 .0068506 -.0049470 .044537 637.55 241.52)"
+            >
+            <text
+                id="text22600"
+                font-size="4.4622px"
+                xml:space="preserve"
+                transform="matrix(1.6078 .34054 -.73089 .46716 0 0)"
+                y="683.50726"
+                x="722.99426"
+                font-family="Bitstream Vera Sans"
+                fill="white"
+              >
+              <tspan
+                  id="tspan22602"
+                  y="683.50726"
+                  x="722.99426"
+                >PrtSc</tspan
+              >
+              <tspan
+                  id="tspan22604"
+                  y="689.08496"
+                  x="722.99426"
+                >SysRq</tspan
+              >
+            </text
+            >
+            <path
+                id="path22606"
+                d="m661.93 566.02l20.71 4.45"
+                stroke="#fff"
+                stroke-width=".5"
+                fill="none"
+            />
+          </g
+          >
+          <text
+              id="text22608"
+              font-size=".2353px"
+              xml:space="preserve"
+              transform="matrix(1.8485 .49649 -.89866 .29960 0 0)"
+              y="165.97838"
+              x="447.04678"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22610"
+                y="165.97838"
+                x="447.04678"
+              >Scroll</tspan
+            >
+            <tspan
+                id="tspan22612"
+                y="166.27251"
+                x="447.04678"
+              >Lock</tspan
+            >
+          </text
+          >
+          <text
+              id="text22614"
+              font-size=".2353px"
+              xml:space="preserve"
+              transform="matrix(1.8485 .49649 -.89866 .29960 0 0)"
+              y="165.89275"
+              x="447.87994"
+              font-family="Bitstream Vera Sans"
+              fill="white"
+            >
+            <tspan
+                id="tspan22616"
+                y="165.89275"
+                x="447.87994"
+              >Pause</tspan
+            >
+            <tspan
+                id="tspan22618"
+                y="166.18687"
+                x="447.87994"
+              >Break</tspan
+            >
+          </text
+          >
+          <path
+              id="path22620"
+              d="m678.8 272.1l1.25 0.34"
+              stroke="#fff"
+              stroke-width=".026366"
+              fill="none"
+          />
+          <g
+              id="g22622"
+              transform="matrix(.031130 .0034577 -.0028713 .025850 647.96 250.5)"
+            >
+            <g
+                id="g22624"
+                transform="matrix(.35658 .071149 -.067951 .34055 360.78 292.02)"
+              >
+              <rect
+                  id="rect22626"
+                  stroke-linejoin="round"
+                  fill-rule="evenodd"
+                  ry="17.23"
+                  height="79.276"
+                  width="86.34"
+                  stroke="#000"
+                  stroke-linecap="round"
+                  y="267.65"
+                  x="56.514"
+                  stroke-width="3.5"
+                  fill="red"
+              />
+              <path
+                  id="path22628"
+                  stroke-linejoin="round"
+                  d="m121.86 301.99a31.887 32.966 0 1 1 -63.777 0 31.887 32.966 0 1 1 63.777 0z"
+                  transform="translate(8.634 5.1019)"
+                  stroke="#fff"
+                  stroke-linecap="round"
+                  stroke-width="3.5"
+                  fill="none"
+              />
+              <path
+                  id="path22630"
+                  d="m99.095 278.84l-0.196 56.51"
+                  stroke="#fff"
+                  stroke-width="3.5"
+                  fill="none"
+              />
+              <path
+                  id="path22632"
+                  d="m57.887 319.46c-2.376-12.47-1.082-33.12 1.766-46.12 6.61-7.96 77.937-9.4 77.317 0.4 7.12 5.95 6.55 23.28 3.92 31-37.36-4.63-68.258 8.47-83.003 14.72z"
+                  fill-opacity=".29412"
+                  fill="#fff"
+                  fill-rule="evenodd"
+              />
+              <rect
+                  id="rect22634"
+                  stroke-linejoin="round"
+                  ry="17.23"
+                  height="79.276"
+                  width="86.34"
+                  stroke="#000"
+                  stroke-linecap="round"
+                  y="267.46"
+                  x="56.71"
+                  stroke-width="3.5"
+                  fill="none"
+              />
+            </g
+            >
+            <text
+                id="text22636"
+                font-size="17.839px"
+                xml:space="preserve"
+                transform="matrix(.90951 .14670 -.30416 1.0504 0 0)"
+                line-height="125%"
+                y="319.87521"
+                x="538.20148"
+                font-family="Arial Black"
+                fill="white"
+              >
+              <tspan
+                  id="tspan22638"
+                  y="319.87521"
+                  x="538.20148"
+                >Vypnout</tspan
+              >
+            </text
+            >
+          </g
+          >
+          <text
+              id="text22640"
+              font-size=".287px"
+              fill-opacity=".7451"
+              xml:space="preserve"
+              transform="matrix(1.5751 .30217 -.32903 .57176 0 0)"
+              line-height="125%"
+              y="228.62209"
+              x="478.64633"
+              font-family="Comic Sans MS"
+              fill="black"
+            >
+            <tspan
+                id="tspan22642"
+                y="228.62209"
+                x="478.64633"
+              >       Windows XP-HE</tspan
+            >
+            <tspan
+                id="tspan22644"
+                y="228.98083"
+                x="478.64633"
+              >3F42-4F2V-AN71-</tspan
+            >
+            <tspan
+                id="tspan22646"
+                y="229.33958"
+                x="478.64633"
+              >        CC24</tspan
+            >
+          </text
+          >
+          <g
+              id="g22648"
+              fill-rule="evenodd"
+              transform="matrix(.011732 .0030624 -.0035551 .0081862 676.98 255.24)"
+            >
+            <path
+                id="path22650"
+                d="m89.48 280.21c1.886 60.69 7.536 91.57 32.97 91.05 24.51 0.93 26.69-31.45 29.04-93.4 0.39-17.24 50.35-23.89 49.45-55.73-0.88-35.18-32.01-80.07-76.14-79.28-41.331 0.19-82.942 48.4-83.2 83.2 1.048 34.54 47.276 36.03 47.88 54.16z"
+                stroke="#000"
+                stroke-width="1px"
+                fill="url(#linearGradient4866)"
+            />
+            <g
+                id="g22652"
+                fill="url(#linearGradient21156)"
+              >
+              <g
+                  id="g22654"
+                  stroke="#000"
+                  stroke-width=".56043px"
+                >
+                <path
+                    id="path22656"
+                    d="m60.213 187.07c7.904 34.84 20.872 45.58 55.547 56.42-8.93-31.62-25.745-44.01-55.547-56.42z"
+                />
+                <path
+                    id="path22658"
+                    d="m126.86 243.27c7.9-34.83 20.87-45.57 55.54-56.41-8.93 31.62-25.74 44.01-55.54 56.41z"
+                />
+              </g
+              >
+              <path
+                  id="path22660"
+                  d="m138.93 315.53a16.091 40.815 0 1 1 -32.18 0 16.091 40.815 0 1 1 32.18 0z"
+              />
+            </g
+            >
+          </g
+          >
+          <g
+              id="g22662"
+              fill-rule="evenodd"
+              stroke="#000"
+              stroke-width="1px"
+              transform="matrix(.055789 .045760 -.048956 .039254 702.64 222.81)"
+            >
+            <path
+                id="path22664"
+                d="m228.45 492.63c-3.99 6.22-8.11 6.9-12.27 5.68l1.89 9.74c6.14 1.44 9.26-1.78 11.92-5.69l-1.54-9.73z"
+                fill="lime"
+            />
+            <path
+                id="path22666"
+                d="m230.43 504.63c-3.99 6.23-7.86 6.25-12.07 5.65l1.75 9.29c6.13 1.44 9-2 11.67-5.91l-1.35-9.03z"
+                fill="#ff0"
+            />
+            <path
+                id="path22668"
+                d="m215.91 507.77c-6.18-1.02-10.96 3.32-12.21 6.01l-2.22-9.59c4.45-6.49 8.88-7.28 12.56-6.4l1.87 9.98z"
+                fill="red"
+            />
+            <path
+                id="path22670"
+                d="m218.1 519.09c-5.66-1.61-8.52 1.97-11.45 6.58l-2.22-9.59c3.86-6.69 8.17-7.04 11.86-6.17l1.81 9.18z"
+                fill="blue"
+            />
+          </g
+          >
+          <text
+              id="text22672"
+              font-size=".94541px"
+              xml:space="preserve"
+              transform="matrix(1.2294 .24405 -.49953 .71427 0 0)"
+              font-style="italic"
+              y="141.98795"
+              x="611.29688"
+              font-family="Arial Black"
+              line-height="125%"
+              fill="white"
+            >
+            <tspan
+                id="tspan22674"
+                y="141.98795"
+                x="611.29688"
+              >Microsoft</tspan
+            >
+            <tspan
+                id="tspan22676"
+                y="143.16971"
+                x="611.29688"
+              >Windows XP</tspan
+            >
+          </text
+          >
+        </g
+        >
+        <g
+            id="g23001"
+            fill-rule="evenodd"
+            transform="matrix(.19334 .039021 -.042376 .19032 655.88 207.22)"
+          >
+          <path
+              id="path23003"
+              d="m89.48 280.21c1.886 60.69 7.536 91.57 32.97 91.05 24.51 0.93 26.69-31.45 29.04-93.4 0.39-17.24 50.35-23.89 49.45-55.73-0.88-35.18-32.01-80.07-76.14-79.28-41.331 0.19-82.942 48.4-83.2 83.2 1.048 34.54 47.276 36.03 47.88 54.16z"
+              fill-opacity=".49804"
+              stroke="#000"
+              stroke-width="1px"
+              fill="#fff"
+          />
+          <g
+              id="g23005"
+              fill="url(#linearGradient21156)"
+            >
+            <g
+                id="g23007"
+                stroke="#000"
+                stroke-width=".56043px"
+              >
+              <path
+                  id="path23009"
+                  d="m60.213 187.07c7.904 34.84 20.872 45.58 55.547 56.42-8.93-31.62-25.745-44.01-55.547-56.42z"
+              />
+              <path
+                  id="path23011"
+                  d="m126.86 243.27c7.9-34.83 20.87-45.57 55.54-56.41-8.93 31.62-25.74 44.01-55.54 56.41z"
+              />
+            </g
+            >
+            <path
+                id="path23013"
+                d="m138.93 315.53a16.091 40.815 0 1 1 -32.18 0 16.091 40.815 0 1 1 32.18 0z"
+            />
+          </g
+          >
+        </g
+        >
+        <g
+            id="g21146"
+            fill-rule="evenodd"
+            transform="matrix(.19334 .039021 -.042376 .19032 655.88 207.22)"
+          >
+          <path
+              id="path20211"
+              d="m89.48 280.21c1.886 60.69 7.536 91.57 32.97 91.05 24.51 0.93 26.69-31.45 29.04-93.4 0.39-17.24 50.35-23.89 49.45-55.73-0.88-35.18-32.01-80.07-76.14-79.28-41.331 0.19-82.942 48.4-83.2 83.2 1.048 34.54 47.276 36.03 47.88 54.16z"
+              stroke="#000"
+              stroke-width="1px"
+              fill="url(#linearGradient4866)"
+          />
+          <g
+              id="g21132"
+              fill="url(#linearGradient21156)"
+            >
+            <g
+                id="g21120"
+                stroke="#000"
+                stroke-width=".56043px"
+              >
+              <path
+                  id="path20213"
+                  d="m60.213 187.07c7.904 34.84 20.872 45.58 55.547 56.42-8.93-31.62-25.745-44.01-55.547-56.42z"
+              />
+              <path
+                  id="path21100"
+                  d="m126.86 243.27c7.9-34.83 20.87-45.57 55.54-56.41-8.93 31.62-25.74 44.01-55.54 56.41z"
+              />
+            </g
+            >
+            <path
+                id="path21102"
+                d="m138.93 315.53a16.091 40.815 0 1 1 -32.18 0 16.091 40.815 0 1 1 32.18 0z"
+            />
+          </g
+          >
+        </g
+        >
+      </g
+      >
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >laptop with disc drive</dc:title
+        >
+        <dc:date
+          >2006-12-27T04:05:06</dc:date
+        >
+        <dc:description
+        />
+        <dc:source
+          >https://openclipart.org/detail/176010/Clipart-by-Machovka</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >Machovka</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >laptop</rdf:li
+            >
+            <rdf:li
+              >screen</rdf:li
+            >
+            <rdf:li
+              >open</rdf:li
+            >
+            <rdf:li
+              >disc</rdf:li
+            >
+            <rdf:li
+              >CD</rdf:li
+            >
+            <rdf:li
+              >dvd</rdf:li
+            >
+            <rdf:li
+              >computer</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

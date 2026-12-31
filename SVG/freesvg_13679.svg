@@ -1,0 +1,700 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg2"
+    viewBox="0 0 962 768"
+    version="1.0"
+  >
+  <title
+      id="title2842"
+    >Baby silhouette</title
+  >
+  <defs
+      id="defs6"
+    >
+    <linearGradient
+        id="linearGradient6302"
+      >
+      <stop
+          id="stop6304"
+          stop-color="#2d8982"
+          offset="0"
+      />
+      <stop
+          id="stop6306"
+          stop-color="#76c29d"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient6308"
+        x1="509.63"
+        xlink:href="#linearGradient6302"
+        gradientUnits="userSpaceOnUse"
+        x2="541.5"
+        y1="441.44"
+        y2="441.44"
+    />
+  </defs
+  >
+  <flowRoot
+      id="flowRoot3046"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="32px"
+      line-height="125%"
+      font-family="Droid Sans"
+      fill="#000000"
+    >
+    <flowRegion
+        id="flowRegion3048"
+      >
+      <rect
+          id="rect3050"
+          y="167.6"
+          width="447.49"
+          x="67.461"
+          height="96.694"
+      />
+    </flowRegion
+    >
+    <flowPara
+        id="flowPara3052"
+    />
+  </flowRoot
+  >
+  <text
+      id="text3054-3"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="21.433px"
+      line-height="125%"
+      y="537.22577"
+      x="425.80679"
+      font-family="Droid Sans"
+      fill="#000000"
+    >
+    <tspan
+        id="tspan3117"
+        y="537.22577"
+        x="425.80679"
+        font-size="50.011px"
+    />
+  </text
+  >
+  <text
+      id="text3054-1"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="20.414px"
+      line-height="125%"
+      y="122.1096"
+      x="47.061611"
+      font-family="Droid Sans"
+      fill="#2d8982"
+    >
+    <tspan
+        id="tspan3137"
+        y="122.1096"
+        x="47.061611"
+        font-size="47.633px"
+        fill="#2d8982"
+    />
+  </text
+  >
+  <text
+      id="text3054-9-9"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="50.011px"
+      line-height="125%"
+      y="90.703751"
+      x="594.09863"
+      font-family="Droid Sans"
+      fill="#2d8982"
+    >
+    <tspan
+        id="tspan4286"
+        y="90.703751"
+        x="594.09863"
+        style="text-anchor:middle;text-align:center"
+      >Support Vector Machines</tspan
+    >
+    <tspan
+        id="tspan4476"
+        y="153.21788"
+        x="594.09863"
+        style="text-anchor:middle;text-align:center"
+    />
+  </text
+  >
+  <text
+      id="text3054-9-9-7-5-8"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="14.919px"
+      line-height="125%"
+      y="699.99298"
+      x="500.28238"
+      font-family="Droid Sans"
+      fill="#000000"
+    >
+    <tspan
+        id="tspan4403-6-8"
+        style="text-anchor:middle;text-align:center"
+        font-size="34.81px"
+        y="699.99298"
+        x="500.28238"
+        fill="#2d8982"
+      >feature 1</tspan
+    >
+  </text
+  >
+  <g
+      id="g6037"
+      stroke="#000"
+      fill="none"
+      transform="translate(0,40)"
+    >
+    <path
+        id="path5439"
+        stroke-width="3"
+        d="m240 128v480"
+    />
+    <path
+        id="path5439-2"
+        stroke-width="3"
+        d="m240 608h480"
+    />
+    <path
+        id="path5439-9"
+        stroke-width="2.1214"
+        d="m240 128-20 20"
+    />
+    <path
+        id="path5439-9-3"
+        stroke-width="2.1214"
+        d="m240 128 20 20"
+    />
+    <path
+        id="path5439-9-7"
+        stroke-width="2.1214"
+        d="m720 608-20-20"
+    />
+    <path
+        id="path5439-9-3-3"
+        stroke-width="2.1214"
+        d="m720 608-20 20"
+    />
+  </g
+  >
+  <g
+      id="g6054-85"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-145.54 137.35)"
+    >
+    <path
+        id="path5439-9-4-567"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-1"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-218.68 123.04)"
+    >
+    <path
+        id="path5439-9-4-567-4"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-2"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-8"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-207.55 41.944)"
+    >
+    <path
+        id="path5439-9-4-567-6"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-9"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-9"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-97.839 172.33)"
+    >
+    <path
+        id="path5439-9-4-567-1"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-1"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-4"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-81.938 103.96)"
+    >
+    <path
+        id="path5439-9-4-567-3"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-34"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-2"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-134.41 -237.91)"
+    >
+    <path
+        id="path5439-9-4-567-2"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-25"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-81"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(213.81 -209.29)"
+    >
+    <path
+        id="path5439-9-4-567-79"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-8"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <text
+      id="text3054-9-9-7-5-8-3"
+      style="word-spacing:0px;letter-spacing:0px"
+      transform="rotate(-90)"
+      xml:space="preserve"
+      font-size="14.919px"
+      y="207.13495"
+      x="-430.78949"
+      font-family="Droid Sans"
+      line-height="125%"
+      fill="#000000"
+    >
+    <tspan
+        id="tspan4403-6-8-0"
+        style="text-anchor:middle;text-align:center"
+        font-size="34.81px"
+        y="207.13495"
+        x="-430.78949"
+        fill="#2d8982"
+      >feature 2</tspan
+    >
+  </text
+  >
+  <g
+      id="g6054-85-5-7"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-53.317 -169.53)"
+    >
+    <path
+        id="path5439-9-4-567-9-1"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-9"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-72"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(123.18 -161.58)"
+    >
+    <path
+        id="path5439-9-4-567-9-3"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-0"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-8"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(43.677 -75.721)"
+    >
+    <path
+        id="path5439-9-4-567-9-13"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-5"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-46"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(135.9 -93.212)"
+    >
+    <path
+        id="path5439-9-4-567-9-30"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-8"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-43"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(104.1 -218.83)"
+    >
+    <path
+        id="path5439-9-4-567-9-33"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-7"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-5"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(221.76 -82.081)"
+    >
+    <path
+        id="path5439-9-4-567-9-2"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-6"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-0"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(16.646 156.43)"
+    >
+    <path
+        id="path5439-9-4-567-9-6"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-03"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-5-9"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(223.35 -121.83)"
+    >
+    <path
+        id="path5439-9-4-567-9-11"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-4"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-4-9"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-37.416 75.335)"
+    >
+    <path
+        id="path5439-9-4-567-3-5"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-34-2"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <g
+      id="g6054-85-4-3"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(-70.807 21.273)"
+    >
+    <path
+        id="path5439-9-4-567-3-2"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-34-80"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <path
+      id="path8318"
+      stroke="#c44d58"
+      stroke-width="3"
+      fill="none"
+      d="m278.26 273.49c492.92 298.93 496.1 300.52 496.1 300.52"
+  />
+  <text
+      id="text3054-9-9-7-5-8-0"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="14.919px"
+      line-height="125%"
+      y="432.92374"
+      x="720.41547"
+      font-family="Droid Sans"
+      fill="#000000"
+    >
+    <tspan
+        id="tspan4403-6-8-1"
+        style="text-anchor:middle;text-align:center"
+        font-size="34.81px"
+        y="432.92374"
+        x="720.41547"
+        fill="#2d8982"
+      >Support Vectors</tspan
+    >
+  </text
+  >
+  <path
+      id="path8341"
+      stroke-linejoin="round"
+      d="m601.04 368.1a37.366 34.186 0 1 1 -74.733 0 37.366 34.186 0 1 1 74.733 0z"
+      transform="matrix(.73995 0 0 .73995 150.33 92.283)"
+      stroke="#c44d58"
+      stroke-linecap="round"
+      stroke-width="3"
+      fill="none"
+  />
+  <g
+      id="g6054-85-5-43-6"
+      stroke="url(#linearGradient6308)"
+      stroke-width="3"
+      fill="none"
+      transform="translate(29.366 -187.03)"
+    >
+    <path
+        id="path5439-9-4-567-9-33-0"
+        d="m540 428-28.487 28.08"
+    />
+    <path
+        id="path5439-9-3-2-46-3-7-6"
+        d="m511.13 426.79 28.08 27.57"
+    />
+  </g
+  >
+  <path
+      id="path8341-2"
+      stroke-linejoin="round"
+      d="m601.04 368.1a37.366 34.186 0 1 1 -74.733 0 37.366 34.186 0 1 1 74.733 0z"
+      transform="matrix(.73995 0 0 .73995 32.894 188.74)"
+      stroke="#c44d58"
+      stroke-linecap="round"
+      stroke-width="3"
+      fill="none"
+  />
+  <text
+      id="text3054-9-9-7-5-8-0-4"
+      style="word-spacing:0px;letter-spacing:0px"
+      xml:space="preserve"
+      font-size="34.81px"
+      line-height="125%"
+      y="625.82599"
+      x="855.47894"
+      font-family="Droid Sans"
+      fill="#c44d58"
+    >
+    <tspan
+        id="tspan4403-6-8-1-8"
+        y="625.82599"
+        x="855.47894"
+        style="text-anchor:middle;text-align:center"
+      >Maximal</tspan
+    >
+    <tspan
+        id="tspan8489"
+        y="669.33893"
+        x="855.47894"
+        style="text-anchor:middle;text-align:center"
+      >Margin</tspan
+    >
+    <tspan
+        id="tspan8491"
+        y="712.85181"
+        x="855.47894"
+        style="text-anchor:middle;text-align:center"
+      >Hyperplane</tspan
+    >
+  </text
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >SVM (Support Vector Machines)</dc:title
+        >
+        <dc:date
+          >2013-09-04T23:53:58</dc:date
+        >
+        <dc:description
+          >Support Vector Machines</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/182977/svm-support-vector-machines-by-suzana_k-182977</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >Suzana_K</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >classification algorithm</rdf:li
+            >
+            <rdf:li
+              >computer science</rdf:li
+            >
+            <rdf:li
+              >machine learning</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
