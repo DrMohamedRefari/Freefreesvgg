@@ -4292,8 +4292,108 @@
 | Vector graphics of the Les Paul Guitar in black. | freesvg_3249.svg |
 | Vector drawing of a piano in front of a curtain used on the cover of a brochure from the Library of Congress. | freesvg_3250.svg |
 | Vector graphics of pan flute. This is from a concert brochure from Library of Congress. | freesvg_3251.svg |
+| Vector portrait of German composer and conductor, Richard Wagner. | freesvg_3253.svg |
+| Vector graphics of a lute. Image of a musical instrument with strings. | freesvg_3255.svg |
+| Vector illustration of a parachute based on image from a public domain US military crest. | freesvg_3284.svg |
+| Vector image of a tank. Cartoon graphics of an armored military vehicle. | freesvg_3285.svg |
+| Vector cartoon of a soldier running away from the battlefield. | freesvg_3286.svg |
 | Vector illustration of a cartoon soldier running away from the war. | freesvg_3287.svg |
 | Vector graphics of toy soldier. | freesvg_3288.svg |
+| Vector illustration of an old style worker poster of a lady factory worker saying "We Can Do It!" | freesvg_3289.svg |
+| Vector illustration of nursing sister gazing into the future of postmodern health care. | freesvg_3290.svg |
+| Simple vector graphics of a small jet fighter. | freesvg_3291.svg |
+| Vector background graphic for decorating explosion-themed things. | freesvg_3292.svg |
+| Vector illustration of a modern battleship in the middle of the battle in the open sea. | freesvg_3293.svg |
+| Vector graphics of US military barracks. Simple drawing of military shelter. | freesvg_3294.svg |
+| Cartoon vector illustration of a wounded soldier. | freesvg_3295.svg |
+| Vector graphics of military aircraft. Cartoon image of an army transport airplane. | freesvg_3297.svg |
+| Vector illustration of a soldier in uniform. Image of a soldier in costume parade. | freesvg_3298.svg |
+| Vector graphics of a Predator drone firing twin Hellfire missiles. | freesvg_3299.svg |
+| Vector graphics of a gas mask. Image of a mask used to protect from inhaling toxic gases. | freesvg_3300.svg |
+| Vector graphics of an American military airplane with a single piston engine. Image of P 47 Thunderbolt aircraft. | freesvg_3301.svg |
+| Vector illustration of a German military vehicle. Image of an army tank, manufactured by Germany. | freesvg_3303.svg |
+| Vector graphics of Veterans Day square banner with US Flag motifs. | freesvg_3304.svg |
+| Vector illustration of an armored military vehicle. | freesvg_3306.svg |
+| Vector illustration of Soviet military airplane MIG 15. Image of jet fighter manufactured in Soviet Union. | freesvg_3308.svg |
+| Vector graphics of American military airplane F-16 Fighting Falcon. | freesvg_3309.svg |
+| Vector graphics of a soldier. Colorized version of an Italian soldier of World War Two. | freesvg_3310.svg |
+| Illustration of general John J Pershing. Taken from "The Art of Caricaturing" by Mitchell Smith, 1941 Frederick J. Drake & Co. Image is stated as Public Domain by Archive.org. | freesvg_3311.svg |
+| Image is taken from "The Art of Caricaturing" by Mitchell Smith, 1941 Frederick J. Drake & Co. This image is stated as Public Domain by Archive.org. | freesvg_3312.svg |
+| Marquis de Lafayette portrait. Image is taken from "The Art of Caricaturing" by Mitchell Smith, 1941 Frederick J. Drake & Co. Image is stated as Public Domain by Archive.org | freesvg_3313.svg |
+| Vector image of French marshal Joseph Joffre. The Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_3314.svg |
+| Vector graphics of French Marshal Ferdinand Foch. The Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_3315.svg |
+| The Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_3316.svg |
+| The Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_3317.svg |
+| Vector illustration of admiral Robert Coontz. The Art of Caricaturing by Mitchell Smith, 1941 Frederick J. Drake & Co. - stated as Public Domain by Archive.org | freesvg_3318.svg |
+| Vector graphics of simple radar screen with green circles and black background. | freesvg_3319.svg |
+| Vector graphics of Russian rifle Kalashnikov or AK47. | freesvg_3320.svg |
+| Vector illustration of a parody on orders and obedience. Image of a confused soldier reading orders. | freesvg_3321.svg |
+| Vector illustration of a Spanish frigate. Image of Spanish military ship. | freesvg_3322.svg |
+| Vector image of simplified illustration of a gauntlet based on an ancient coat of arms. | freesvg_3325.svg |
+| Vector illustration of radar icon. Image of an instrument for tracking military or civil vehicles and airplanes. | freesvg_3326.svg |
+| Vector illustration of a stick figure doing military salute. | freesvg_3328.svg |
+| Vector graphics of hand grenade. Image of military, explosive device. | freesvg_3330.svg |
+| Vector image of an aircraft carrier sketch, drawn in Inkscape. Based on a photo by Kyle D. Gahlau, U.S. Navy, of the USS Nimitz (as a work of the U.S. federal government, more specifically here the Navy, the image is in the public domain.) | freesvg_3331.svg |
+| Vector illustration of a military radar. Image of an instrument for tracking vessels and vehicles. | freesvg_3333.svg |
+| Vector graphics of the insignia for soldier rank. | freesvg_3334.svg |
+| Vector illustration of the insignia for the rank of corporal. Drawn in Inkscape. | freesvg_3335.svg |
+| Vector graphics of the insignia for the rank of sergeant. | freesvg_3336.svg |
+| Vector graphics of Ganesh, the Hindu god of luck. Traced from an illustration in an old (public domain) world history book. | freesvg_3354.svg |
+| Sacred Hindu syllable Aum (Om) in Devanagari script in vector format. | freesvg_3356.svg |
+| Vector graphics of a Yin Yang symbol. Image of a symbol of interconnected opposite forces. | freesvg_3357.svg |
+| The Chinese vector symbol for "Dao". | freesvg_3358.svg |
+| Vector illustration contains an ashkenazi type open tora scroll with the text "And God said: E=mc2, and there was light". | freesvg_3359.svg |
+| Vector drawing of the baby Moses in the bulrushes from program from the Library of Congress. | freesvg_3360.svg |
+| Vector illustration of a bible and roses from an 1876 version of Mark Twains "The Adventures of Tom Sawyer". | freesvg_3361.svg |
+| Vector illustration of the children going to Sunday School at the church from an 1876 version of Mark Twains "The Adventures of Tom Sawyer". | freesvg_3362.svg |
+| Vector illustration of Jesus Christ. Taken from The Decorative Illustration of Books by Walter Crane in 1896. | freesvg_3363.svg |
+| Vector illustration of praying hands. Taken from The Principles of Design by G. Woolliscroft Rhead 1905. | freesvg_3364.svg |
+| Vector graphics of Holy spirit. Taken from The Principles of Design by G. Woolliscroft Rhead 1905. | freesvg_3365.svg |
+| Black and white image of a nun. | freesvg_3366.svg |
+| Colorful vector graphics of number 1. The days of creation - completed originally to fulfill a request on the OpenClipart wiki. | freesvg_3367.svg |
+| Vector illustration of number 2. The days of creation - completed originally to fulfill a request on the OpenClipart wiki. | freesvg_3368.svg |
+| Colorful illustration of number 3. The days of creation - completed originally to fulfill a request on the OpenClipart wiki. | freesvg_3369.svg |
+| Vector illustration of colorful number 4 image. The days of creation - completed originally to fulfill a request on the OpenClipart wiki. | freesvg_3370.svg |
+| Vector graphics of colorful number 5. The days of creation - completed originally to fulfill a request on the OpenClipart wiki. | freesvg_3371.svg |
+| Black and white vector graphics of an angel and a Bible. Taken from Parochialia, or Instructions to thee Clergy by The Right Rev. Thomas Wilson , D.D. 1860. | freesvg_3373.svg |
+| Vector illustration of an old cross. Taken from book called Instructions to thee Clergy by The Right Rev. Thomas Wilson , D.D. 1860. | freesvg_3374.svg |
+| Vector illustration of a snake and the Bible. Taken from Parochialia, or Instructions to thee Clergy by The Right Rev. Thomas Wilson , D.D. 1860. | freesvg_3375.svg |
+| Black and white vector illustration of an angel. | freesvg_3376.svg |
+| Vector graphics of bread and wine. Colored image of bread and glass of wine. | freesvg_3377.svg |
+| Vector illustration of praying hands. | freesvg_3379.svg |
+| Vector symbol of two intersecting arcs known in Christianity as Ichthys or Jesus fish. | freesvg_3380.svg |
+| Blue hockey mask for a goalkeeper. Protection mask for hockey players. | freesvg_3396.svg |
+| Green hockey mask for protection of a goalkeeper. | freesvg_3397.svg |
+| Vector silhouette of a snowboarder. | freesvg_3400.svg |
+| Vector graphics of a wooden baseball bat. | freesvg_3401.svg |
+| Black and white vector image of a golf ball. | freesvg_3402.svg |
+| Vector graphics of a cartoon of a girl playing soccer from http://www.usda.gov/cnpp/KidsPyra/ | freesvg_3404.svg |
+| Vector road sign showing forbidden area for skiers. Taken from http://commons.wikimedia.org/wiki/Category:Road_signs_of_Sweden | freesvg_3405.svg |
+| Vector silhouette of a wind surfer. | freesvg_3406.svg |
+| Vector graphics of a baseball glove or mitt from a U.S. patent drawing. | freesvg_3408.svg |
+| Vector graphics of a golfers glove from a U.S. patent drawing. | freesvg_3409.svg |
+| Vector illustration of a golfer taking a shit. Taken from http://www.gutenberg.org/files/16316/16316-h/16316-h.htm. | freesvg_3410.svg |
+| Vector graphics of a snooker table. Illustration of a billiard game. | freesvg_3411.svg |
+| Vector illustration of 9 ball pool table. Image of a snooker table with balls. | freesvg_3412.svg |
+| Vector illustration showing a man walking outside. | freesvg_3414.svg |
+| Vector illustration of an American football, taken from a U.S. patent drawing. | freesvg_3415.svg |
+| Vector illustration of a skateboard from a U.S. patent drawing. | freesvg_3416.svg |
+| Vector illustration of a snooker ball with number 2. Illustration of a billiard ball. | freesvg_3417.svg |
+| Vector graphics of athletic shoes. Image of pair of sneakers. | freesvg_3422.svg |
+| Vector illustration of a man jogging. Silhouette image of a runner. | freesvg_3426.svg |
+| Vector graphics of a mountain bike. Illustration of an BMX bicycle. | freesvg_3427.svg |
+| Vector illustration of a mountain bicycle. Image of a mountain bike. | freesvg_3429.svg |
+| Simple vector drawing of a skier. | freesvg_3430.svg |
+| Vector graphics of a snowboarder created in cartoon style. | freesvg_3431.svg |
+| Traced vector image of a glove. | freesvg_3433.svg |
+| Rough vector illustration of a soccer ball. | freesvg_3436.svg |
+| Gone are the days when soccer players were only seen during match days or on the back pages of newspapers. Today, they are omnipresent, engaging with fans through various digital platforms, offering glimpses into their training routines, personal lives, and even endorsing products. This shift has been monumental in rev... | freesvg_3437.svg |
+| Vector graphics of karate or judo martial arts belt. | freesvg_3439.svg |
+| Vector graphics of a snooker ball with flames. | freesvg_3440.svg |
+| Vector illustration of a billiard ball with flames. | freesvg_3442.svg |
+| Simple vector illustration of billiard ball with flames. | freesvg_3443.svg |
+| Vector graphics of a rugby ball. Image of a ball used in American football. | freesvg_3445.svg |
+| Vector graphics of a volleyball net. | freesvg_3447.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
