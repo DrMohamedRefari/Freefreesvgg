@@ -7101,6 +7101,7 @@
 | Illustration of Jesus Christ in Stained Glass. Source Pixabay. | freesvg_43927.svg |
 | Silhouette of a male chicken. | freesvg_43928.svg |
 | Vector illustration of a girl with flower. | freesvg_43929.svg |
+| Vector illustration of Ducato van. Greyscale image of Fiat delivery vehicle. | freesvg_4393.svg |
 | Flower Silhouette. Source: Pixabay. | freesvg_43930.svg |
 | Drum Set Silhouette from an image on Pixabay. | freesvg_43931.svg |
 | Silhouette of an elk. | freesvg_43932.svg |
@@ -7257,6 +7258,7 @@
 | Vector image of a magician's hat. | freesvg_44124.svg |
 | Vector image of different poisons. | freesvg_44126.svg |
 | Cartoon image of a magician with cards. | freesvg_44127.svg |
+| Vector illustration of woman asking for charity. Black and white drawing of lady begging for donation. | freesvg_4413.svg |
 | Child's doodle of having fun at school park. | freesvg_44130.svg |
 | Vector image of preschool child's drawing. | freesvg_44131.svg |
 | Art from a child's perspective. | freesvg_44132.svg |
@@ -7275,6 +7277,8 @@
 | One path to depict the only path. | freesvg_44150.svg |
 | Heptagram with overlapping beams. | freesvg_44152.svg |
 | Stamp of a seahorse for scrap book . | freesvg_44153.svg |
+| Loaf of bread vector illustration. Yellow color illustration of bakery product. | freesvg_4416.svg |
+| Vector image of colorful birthday cake with candles. Pink, yellow and red illustration of celebration dessert. | freesvg_4418.svg |
 | Fairy silhouette made of black circles. | freesvg_44181.svg |
 | Silhouette of a wizard and his cat. | freesvg_44182.svg |
 | Cartoon image of a bold dude. | freesvg_44183.svg |
@@ -7282,14 +7286,20 @@
 | Vector image of a man with red hair. | freesvg_44185.svg |
 | Bold man with tattoos. | freesvg_44186.svg |
 | Black silhouette of a sorcerer. | freesvg_44187.svg |
+| Vector illustration of metallic spoon. Gray-scale graphics of cutlery. | freesvg_4419.svg |
 | Cartoon image of St Nicolas. | freesvg_44191.svg |
 | Rainbow colors on wallpaper. | freesvg_44192.svg |
 | Vector image of gray scale pattern. | freesvg_44193.svg |
+| Vector image of sausage. Brown frankfurter color graphics. | freesvg_4420.svg |
+| Vector illustration of parsnip with stem. Color image of vegetable. | freesvg_4421.svg |
+| Vector illustration of a mushroom. Single color image of vegetable. | freesvg_4422.svg |
+| Black and white vector illustration of hanging grapes. | freesvg_4423.svg |
 | Green poster with love message. | freesvg_44234.svg |
 | Golden Chinese letters saying ''True love''. | freesvg_44235.svg |
 | Vector image of summer love wallpaper. | freesvg_44236.svg |
 | Vector image of ''I love you'' sign. | freesvg_44237.svg |
 | Vector image of red people icons holding hands. | freesvg_44238.svg |
+| Vector illustration of melon. Black and white image of fruit. | freesvg_4424.svg |
 | Simple silhouette of a pregnant woman. | freesvg_44240.svg |
 | Letter for Valentine's day. | freesvg_44242.svg |
 | An office cup with various office tools like pencils and scissors. | freesvg_44245.svg |
@@ -7297,6 +7307,7 @@
 | Simple gray icon of a pencil. | freesvg_44247.svg |
 | Pencil case in white color. | freesvg_44248.svg |
 | Set of colored pencils for coloring.. | freesvg_44249.svg |
+| Vector illustration of parsley stem. Black and white image of vegetable. | freesvg_4425.svg |
 | Cartoon image of pencil. | freesvg_44250.svg |
 | Simple image of colorful color pencil case. | freesvg_44251.svg |
 | Frame with pencils and pencil marks. | freesvg_44252.svg |
@@ -7346,6 +7357,7 @@
 | Felt tip as a logo. | freesvg_44297.svg |
 | Set of red pencils. | freesvg_44298.svg |
 | Simple image of coloring pencil set in a glass. | freesvg_44299.svg |
+| Vector illustration of flower. Black and white drawing of decorative bloom. | freesvg_4430.svg |
 | Red silhouette of a pencil. | freesvg_44300.svg |
 | Brown silhouette of a writing pencil. | freesvg_44301.svg |
 | Simple icon of a pencil. | freesvg_44302.svg |
@@ -7356,6 +7368,7 @@
 | Simple image of green pencil. | freesvg_44307.svg |
 | Simple icon of a gray pencil. | freesvg_44308.svg |
 | Simple rounded pencil. | freesvg_44309.svg |
+| Vector image of butterfly. Color abstract drawing of insect. | freesvg_4431.svg |
 | Pen laying on a piece of paper. | freesvg_44310.svg |
 | Plain piece of paper with a pencil. | freesvg_44311.svg |
 | Brush, pencil and pen in a simple glass. | freesvg_44312.svg |
@@ -7402,6 +7415,10 @@
 | Silhouette of dog's head. Source: Pixabay. | freesvg_44400.svg |
 | Silhouette of human hands exchanging keys. Source: Pixabay. | freesvg_44403.svg |
 | Contour image of a firearm. | freesvg_44404.svg |
+| Yellow block vector illustration. | freesvg_4448.svg |
+| Red block vector image. | freesvg_4449.svg |
+| Green block/cube vector image. | freesvg_4450.svg |
+| Vector illustration of a green cube. Image of three-dimensional geometric shape. | freesvg_4451.svg |
 | Official organic food labeling used in Brazil. | freesvg_44520.svg |
 | Freshly sliced bacon pieces. | freesvg_44521.svg |
 | Vector image of a big salad. | freesvg_44522.svg |
@@ -7422,6 +7439,7 @@
 | Freshly picked onion. | freesvg_44537.svg |
 | Simple illustration of fresh orange. | freesvg_44538.svg |
 | Vector image of sour pickle. | freesvg_44539.svg |
+| Vector illustration of ornament. Black and white drawing of adornment | freesvg_4454.svg |
 | Simple illustration of four pineapples. | freesvg_44540.svg |
 | Glossy images of violet plums. | freesvg_44541.svg |
 | Vector image of a pineapple fruit. | freesvg_44542.svg |
@@ -7442,6 +7460,7 @@
 | Abbasid ribs on a plate. | freesvg_44557.svg |
 | Blurred image of food cooking. | freesvg_44558.svg |
 | Simple image of seed food. | freesvg_44559.svg |
+| Vector drawing of geometrical shape. Black and white graphics of four symmetrical motifs. | freesvg_4456.svg |
 | Vector image of big glossy tomato. | freesvg_44560.svg |
 | Glossy image of red cherries. | freesvg_44561.svg |
 | Logo of the ''Food Not Bombs'' movement. | freesvg_44562.svg |
@@ -7452,6 +7471,7 @@
 | Single bean image. | freesvg_44567.svg |
 | Blue bowls filled with berries. | freesvg_44568.svg |
 | Dip in a bowl made of beans. | freesvg_44569.svg |
+| Nuclear symbol vector image. Color illustration of radiation sign. | freesvg_4457.svg |
 | Slice of crisp bacon. | freesvg_44570.svg |
 | Caramel wrapped in paper. | freesvg_44571.svg |
 | Logo of a birch syrup. | freesvg_44572.svg |
@@ -7482,6 +7502,7 @@
 | Simple logo on a paper bag. | freesvg_44597.svg |
 | Two juicy burgers in a bun. | freesvg_44598.svg |
 | Simple image of berries in a bag. | freesvg_44599.svg |
+| Faceless man vector image. Color graphics of man icon. | freesvg_4460.svg |
 | Vector image of strawberry crepes. | freesvg_44600.svg |
 | Simple illustration of an Easter egg. | freesvg_44601.svg |
 | Vector image of colorful Easter egg. | freesvg_44602.svg |
@@ -7492,6 +7513,7 @@
 | Scrambled eggs on a plate. | freesvg_44607.svg |
 | Vector image of two grilled cheese sandwiches. | freesvg_44608.svg |
 | Flummery on a plate with blueberries. | freesvg_44609.svg |
+| Vector illustration of female icon. Color drawing of faceless woman . | freesvg_4461.svg |
 | Vector image of porridge in a bowl. | freesvg_44610.svg |
 | Fried eggs for healthy breakfast. | freesvg_44611.svg |
 | Simple illustration of green noodles on plates. | freesvg_44612.svg |
@@ -7500,11 +7522,13 @@
 | Outline image of an elf fairy. Source: Pixabay. | freesvg_44625.svg |
 | Vector illustration of Islamic ornament. | freesvg_44626.svg |
 | Silhouette of a ship with sails. | freesvg_44627.svg |
+| Vector image of pregnant women. Graphics of female person carrying a baby. | freesvg_4463.svg |
 | Silhouette of Statue of Liberty. Derived from an image on Pixabay. | freesvg_44630.svg |
 | Silhouette of a decorative element. Source: Pixabay. | freesvg_44633.svg |
 | Vector graphics of a vintage frame with ornaments. | freesvg_44634.svg |
 | Contour image of African American lady. Source: Pixabay. | freesvg_44638.svg |
 | Silhouette of the word "love" made with human fingers. | freesvg_44639.svg |
+| Contour vector image of a woman. Outline drawing of a girl. | freesvg_4464.svg |
 | Silhouette of a crown, derived from an image on Pixabay. | freesvg_44640.svg |
 | Silhouette of flower branches. Source: Pixabay. | freesvg_44641.svg |
 | Image is derived from Pixabay. | freesvg_44642.svg |
@@ -7514,6 +7538,7 @@
 | Hand-drawn Mandala sign. Source: Pixabay. | freesvg_44647.svg |
 | Hand-drawn Mandala sign from Pixabay. | freesvg_44648.svg |
 | Black and white image of spherical ornament. | freesvg_44649.svg |
+| Vector illustration of soldiers. Drawing of silhouetted scene of two soldiers with a biplane overhead. | freesvg_4465.svg |
 | Vector image of rose flowers and leaves. | freesvg_44650.svg |
 | Vector image of flip flops. Source: Pixabay. | freesvg_44655.svg |
 | Silhouette of a decorative frame. Source: Pixabay. | freesvg_44657.svg |
@@ -7524,6 +7549,7 @@
 | Human hand clicking on a tablet screen. Source: Pixabay. | freesvg_44665.svg |
 | Vector illustration of kids playing. | freesvg_44666.svg |
 | Outline image of a lighthouse. Source: Pixabay. | freesvg_44669.svg |
+| Vector illustration of an eye. Simple color drawing of eye, an organ of vision. | freesvg_4467.svg |
 | Illustration of a raven with key from Karen Arnold from Pixabay. | freesvg_44670.svg |
 | Silhouette of a woman with long hair. Source: Pixabay. | freesvg_44671.svg |
 | Silhouette of an elegant woman with long hair. Source: Pixabay. | freesvg_44672.svg |
@@ -7532,11 +7558,13 @@
 | Two kittens playing. Source: Pixabay. | freesvg_44677.svg |
 | This vector image is traced from an image on Pixabay. | freesvg_44678.svg |
 | Silhouette of a boy with raised hands. Source: Pixabay. | freesvg_44679.svg |
+| Vector image of hand and pen. Drawing of a hand holding a pen and writing. | freesvg_4468.svg |
 | Silhouette of an insect. Source: Pixabay. | freesvg_44680.svg |
 | Vector image of a retro motorbike. Source: Pixabay. | freesvg_44681.svg |
 | Vector image of snuggling birds. Source: Pixabay. | freesvg_44682.svg |
 | Intricate floral design element. Source: Pixabay. | freesvg_44686.svg |
 | Silhouette of birds on tree branches. Source: Pixabay. | freesvg_44689.svg |
+| Vector illustration of child in bed. Drawing of little boy sleeping. | freesvg_4469.svg |
 | Bicycle Silhouette. Source: Pixabay. | freesvg_44691.svg |
 | Lemonade drink. Source: Pixabay. | freesvg_44692.svg |
 | Outline image of characters from fairy tales. | freesvg_44693.svg |
@@ -7551,11 +7579,13 @@
 | Silhouette of a unicorn with colorful pattern. | freesvg_44704.svg |
 | Sheet of paper with a checklist. | freesvg_44705.svg |
 | Map of the United States of America. Source: Pixabay. | freesvg_44706.svg |
+| Vector image of older lady. Color illustration of grandmother in a dress. | freesvg_4471.svg |
 | Brown, gloved hand giving thumbs up. | freesvg_44711.svg |
 | Black silhouette of like sign. | freesvg_44712.svg |
 | This man is giving us a classic Western thumbs up gesture. | freesvg_44717.svg |
 | Man shrugging his shoulders. | freesvg_44718.svg |
 | Black and white chef with thumbs up. | freesvg_44719.svg |
+| Vector illustration of Judge Ito from OJ Simpson trial. Color drawing of Superior Court Judge. | freesvg_4472.svg |
 | Cartoon girl blowing in rude gesture with thumbs in ears. | freesvg_44720.svg |
 | Symbol of a zoom out. | freesvg_44721.svg |
 | Hand sign for zoom in action. | freesvg_44722.svg |
@@ -7565,6 +7595,8 @@
 | Hand cursor made with pixels. | freesvg_44726.svg |
 | Pixel cursor with rotate sign. | freesvg_44727.svg |
 | Simple image of wave cursor sign. | freesvg_44728.svg |
+| Boy reading a book vector image. Color drawing of a man studying at table. | freesvg_4473.svg |
+| Vector illustration of a black man with beard speaking. Color drawing depicting speech. | freesvg_4474.svg |
 | Silhouette of thumbs up sign. | freesvg_44740.svg |
 | Black and white statue of two men standing. | freesvg_44741.svg |
 | Little greyish-brown mouse carrying a huge sack on its back. | freesvg_44742.svg |
@@ -7576,21 +7608,27 @@
 | Symbol of a multi touch mouse with hand. | freesvg_44750.svg |
 | Thumbs Up for Germany. | freesvg_44766.svg |
 | Thumbs Up sign in American flag. | freesvg_44769.svg |
+| Handwriting vector image. Color graphics showing a hand holding pen. | freesvg_4477.svg |
 | Retro image of floral thumbs up. | freesvg_44774.svg |
 | Retro image of floral thumbs up sign. | freesvg_44775.svg |
+| Native American girl vector image. Simple drawing of indigenous peoples. | freesvg_4479.svg |
 | Floral silhouette of heart hands. | freesvg_44797.svg |
 | Retro silhouette of floral thumbs up sign. | freesvg_44798.svg |
+| Vector image of two children reading a book. Simple black and white drawing of a boy and girl on a sofa. | freesvg_4480.svg |
 | Thumbs up for Slovakia. | freesvg_44808.svg |
+| Vector image of a clown. Black and white drawing of a buffoon. | freesvg_4481.svg |
 | Thumbs up sign for Philippines. | freesvg_44812.svg |
 | Thumbs Up sign for Europe. | freesvg_44814.svg |
 | Thumbs up sign for Scotland. | freesvg_44815.svg |
 | Thumbs Up for Scotland. | freesvg_44816.svg |
 | Thumbs up symbol for Britain. | freesvg_44817.svg |
+| Vector image of a girl with purple hair. Color image of a young female in a mini skirt. | freesvg_4482.svg |
 | Black silhouette of a hearth made of thumbs up sign, peace sign and peace dove. | freesvg_44825.svg |
 | Vector image of a cursor on screen. | freesvg_44826.svg |
 | Hand cursor on screen. | freesvg_44827.svg |
 | Mouse icon on screen. | freesvg_44828.svg |
 | Vector image of mouse pinching. | freesvg_44829.svg |
+| Vector image of a girl with silver hair. Color image of a young female in a black skirt. | freesvg_4483.svg |
 | Mouse holding hand. | freesvg_44830.svg |
 | Set of multi touch functions icon in cartoon style. | freesvg_44831.svg |
 | Checker board pattern with bird and snake theme. | freesvg_44833.svg |
@@ -7600,6 +7638,7 @@
 | Yellow piece of paper. | freesvg_44837.svg |
 | Sticky note in purple color with folded corner. | freesvg_44838.svg |
 | Sticky note in orange color. | freesvg_44839.svg |
+| Vector image of a DVD recorder. Color graphics of a DVD player. | freesvg_4484.svg |
 | Sticky note in pink color with folded corner. | freesvg_44840.svg |
 | Thumbtack note with message "E-mail". | freesvg_44841.svg |
 | Yellow circle with musical note in the middle. | freesvg_44842.svg |
@@ -7626,10 +7665,12 @@
 | Sermon notes written in black font and underlined. | freesvg_44873.svg |
 | Simple post-it in yellow color. | freesvg_44874.svg |
 | Round image with exclamation symbol in the middle. | freesvg_44878.svg |
+| Lamp on a table vector illustration. Yellow light shade graphics of a shining lantern. | freesvg_4488.svg |
 | A yellow emoticon singing, with dark red musical note. | freesvg_44880.svg |
 | Musical notation in black color. | freesvg_44881.svg |
 | Vector image of post-it papers. | freesvg_44883.svg |
 | Yellow post-it with red pin. | freesvg_44885.svg |
+| Vector image of a clown. Yellow, red and blue illustration of a buffoon. | freesvg_4489.svg |
 | Grey profile image of a man and a woman. | freesvg_44894.svg |
 | Silhouette version of squirrel's profile. | freesvg_44895.svg |
 | Image of an icon of profile. | freesvg_44896.svg |
@@ -7652,12 +7693,14 @@
 | Man's head in profile. | freesvg_44916.svg |
 | Cartoon monster head in profile. | freesvg_44917.svg |
 | Simple image of a teacher. | freesvg_44919.svg |
+| Vector illustration of a TV remote control. | freesvg_4492.svg |
 | Profile picture of a man wearing monocle. | freesvg_44921.svg |
 | Vector illustration of generic profile of a person. | freesvg_44923.svg |
 | Face or head in profile with tonal color shading. | freesvg_44925.svg |
 | Icon for a user profile. | freesvg_44926.svg |
 | Abstract icon for a user profile. | freesvg_44927.svg |
 | An abstract icon for a user profile. | freesvg_44928.svg |
+| Vector graphics of a washing machine. Simple grayscale illustration of laundry washer. | freesvg_4493.svg |
 | Vector image of human skull. | freesvg_44930.svg |
 | Simple image of a squirrel. | freesvg_44931.svg |
 | Silhouette of wolf's head. | freesvg_44932.svg |
@@ -7667,6 +7710,7 @@
 | Simple illustration of multicultural faces. | freesvg_44936.svg |
 | Vector image of a cute dog. | freesvg_44938.svg |
 | Red head woman on yellow background. | freesvg_44939.svg |
+| Vector image of a washing machine. Simple color illustration of laundry washer. | freesvg_4494.svg |
 | Cartoon image of a frog. | freesvg_44940.svg |
 | Silhouette of navigation icons. | freesvg_44942.svg |
 | A set of four racing jackets of various colour combinations. | freesvg_44944.svg |
@@ -7674,6 +7718,7 @@
 | A back of a penguin. | freesvg_44946.svg |
 | Color drawing of a giraffe. | freesvg_44947.svg |
 | Penguin faced away. | freesvg_44948.svg |
+| Vector image of a laundry machine. Simple color illustration of clothes washer. | freesvg_4495.svg |
 | Cartoon profile of an angry face. | freesvg_44950.svg |
 | Two people talking on the telephone to each other. | freesvg_44952.svg |
 | Illustration of an old gentleman. | freesvg_44953.svg |
@@ -7683,6 +7728,7 @@
 | Simple illustration of a Titanic. | freesvg_44957.svg |
 | Black silhouette of a Viking. | freesvg_44958.svg |
 | Comic image of fat penguin. | freesvg_44959.svg |
+| Vector image of a washing machine. Simple grey illustration of laundry washer. | freesvg_4496.svg |
 | Penguin talking or just being happy. | freesvg_44960.svg |
 | Very mad penguin. | freesvg_44961.svg |
 | Penguin in a funny mood. | freesvg_44962.svg |
@@ -7690,11 +7736,13 @@
 | Cartoon head of a man screaming. | freesvg_44966.svg |
 | Comic illustration of old woman's face. | freesvg_44967.svg |
 | Icon of a personal document. | freesvg_44968.svg |
+| Simple vector illustration of a radio cassette player. Color graphics of old music player. | freesvg_4497.svg |
 | Illustration of a proud lady's profile. | freesvg_44970.svg |
 | Brown silhouette of a woman with long hair. | freesvg_44974.svg |
 | Vector image of digital camera lens. | freesvg_44975.svg |
 | Black silhouette of a digital camera lens. | freesvg_44976.svg |
 | Vector image of a pink cat licking lollipop. | freesvg_44979.svg |
+| Simple vector image of a shredder. Color illustration of shredding machine. | freesvg_4498.svg |
 | Vector image of a black sports car. | freesvg_44980.svg |
 | Portrait of beautiful lady. | freesvg_44981.svg |
 | Dog and cat silhouette together. | freesvg_44982.svg |
@@ -7705,18 +7753,24 @@
 | Tux with naive face expression. | freesvg_44987.svg |
 | Cartoon image of a tux. | freesvg_44988.svg |
 | Penguin feeling great. | freesvg_44989.svg |
+| Vector image of a home cinema system. Grayscale drawing of TV set and loudspeakers home entertainment system. | freesvg_4499.svg |
 | Cartoon tux laughing. | freesvg_44991.svg |
 | Cartoon image of a penguin smiling. | freesvg_44993.svg |
 | Just a normal tux penguin. | freesvg_44994.svg |
 | Cartoon image of confused tux. | freesvg_44995.svg |
 | Vector image of confused tux. | freesvg_44996.svg |
+| Vector image of a person sleeping. Red color drawing of a woman at sleep. | freesvg_4500.svg |
 | Female accountant or bank officer with a safe. | freesvg_45006.svg |
 | Safe working tools: ear mask, noise-canceling headphones and safety glasses. | freesvg_45007.svg |
 | Strongbox for valuables. | freesvg_45008.svg |
+| Vector image of a woman with green eyes. Color image of African lady with yellow earrings. | freesvg_4501.svg |
 | Three image of a protective suit. | freesvg_45010.svg |
 | Simple electronic safety locker with keypad and display. | freesvg_45011.svg |
 | Vector image of a closed safe. | freesvg_45012.svg |
 | Vector image of yellow construction hat. | freesvg_45013.svg |
+| Vector image of a woman. Color portrait drawing of a lady. | freesvg_4502.svg |
+| Vector illustration of handsaw. Red and grey drawing of a saw. | freesvg_4503.svg |
+| Simple vector image of bottle and glass of red wine. Illustration of alcoholic drink with reflection. | freesvg_4504.svg |
 | A green and pink lock, one locked and one unlocked. | freesvg_45042.svg |
 | Graph with a green arrow. | freesvg_45043.svg |
 | Financial graph with green arrow going up. | freesvg_45044.svg |
@@ -7724,31 +7778,40 @@
 | Big cooking pot filled with golden coins. | freesvg_45046.svg |
 | Simple bank logo. | freesvg_45047.svg |
 | Stack of money. | freesvg_45048.svg |
+| Simple vector icon used as international symbol for hotel bar. Black and white icon of bar serving drinks. | freesvg_4505.svg |
 | Steam whistle whistling for break. | freesvg_45051.svg |
 | Cartoon image of a broken skull. | freesvg_45053.svg |
 | Spring break announcement. | freesvg_45055.svg |
 | Wooden stick broken in two parts. | freesvg_45056.svg |
+| Simple vector icon used as international symbol for coffee in room. Black and white silhouette icon illustration of in-room coffee service. | freesvg_4506.svg |
 | Cartoon image of a man with a broken heart. | freesvg_45063.svg |
 | Silhouette of a broken heart. | freesvg_45066.svg |
 | Yellow broken water heater. | freesvg_45067.svg |
+| Vector illustration of bottle cap. Green and grey bottle lid graphics. | freesvg_4507.svg |
 | Black and white image of a broken stick. | freesvg_45071.svg |
 | Picket fence with missing nails. | freesvg_45072.svg |
 | Iron fence with a broken gate. | freesvg_45074.svg |
 | Red and black unavailable or broken status. | freesvg_45075.svg |
 | Vector image of a broken chain. | freesvg_45078.svg |
+| Vector illustration of dark beer. Drawing of ale with foam. | freesvg_4509.svg |
+| Vector illustration of jug. Brown and black drawing of pitcher. | freesvg_4510.svg |
+| Vector image of glass with pink cocktail. Photorealistic graphics with reflections. | freesvg_4511.svg |
 | Illustration of a city skyline. | freesvg_45111.svg |
 | Vector illustration of abstract birds. | freesvg_45112.svg |
 | Silhouette of a violin. Source: Pixabay. | freesvg_45113.svg |
 | Silhouette of a human hand. Source: Pixabay. | freesvg_45114.svg |
+| Vector graphics of hot coffee cup on white background. | freesvg_4512.svg |
 | Outline image of a swallow. Source: Pixabay. | freesvg_45121.svg |
 | Silhouette of BMX bike rider. Source: Pixabay. | freesvg_45124.svg |
 | Illustration of colorful leaves and flowers. | freesvg_45129.svg |
+| Coffee cup vector graphics with white background. Red and white mug of black coffee. | freesvg_4513.svg |
 | Vector image of a man dressed as superhero. | freesvg_45131.svg |
 | Silhouette of a fairy. | freesvg_45132.svg |
 | Vector image of red rose. Source: Pixabay. | freesvg_45133.svg |
 | Vector image of intricate religious symbol. | freesvg_45136.svg |
 | Contour image of keys. | freesvg_45137.svg |
 | Vector illustration of a blonde mermaid. | freesvg_45139.svg |
+| Vector illustration of drink in a glass with straw. Drawing of glass of beverage. | freesvg_4514.svg |
 | Outline image of Moai Statues. | freesvg_45140.svg |
 | Contour image of intricate ornament. | freesvg_45141.svg |
 | Vector image of a sign with decorative elements. | freesvg_45143.svg |
@@ -7756,10 +7819,12 @@
 | Shopping on smartphones and tablets. | freesvg_45146.svg |
 | Contour image of a bird. Source: Pixabay. | freesvg_45147.svg |
 | Vector image of a skeleton key silhouette. | freesvg_45148.svg |
+| Russian vodka label vector graphics. | freesvg_4515.svg |
 | Vector image of reproduction health poster. | freesvg_45154.svg |
 | Chinese symbol for health. | freesvg_45155.svg |
 | Health ad with gaming hearts. | freesvg_45156.svg |
 | Syringe ad for Health Stack Exchange. | freesvg_45157.svg |
+| Hot coffee cup vector drawing with white background. Image of brown mug of coffee. | freesvg_4516.svg |
 | White and blue logo for health. | freesvg_45160.svg |
 | Vector image of a hospital icon. | freesvg_45161.svg |
 | Vector image Asclepius logo. | freesvg_45162.svg |
@@ -7769,32 +7834,38 @@
 | Black silhouette of first aid sign. | freesvg_45167.svg |
 | A drop of blood. | freesvg_45168.svg |
 | An orange silhouette of a man standing on a hilltop with both arms raised in celebration. | freesvg_45169.svg |
+| Vector illustration of a mug full of beer. Beer pint drawing in yellow and white color. | freesvg_4517.svg |
 | Simple image of green tropical fruit. | freesvg_45171.svg |
 | Beautiful fairy image. | freesvg_45176.svg |
 | This is a sad cloud. | freesvg_45177.svg |
 | Just a happy cartoon sun. | freesvg_45178.svg |
 | Silhouette of hands reaching for the stars. | freesvg_45179.svg |
+| Vector image of beer bottle. Illustration of alcoholic drink. | freesvg_4518.svg |
 | AAARGH comic bubble in black and white. | freesvg_45180.svg |
 | Simple emoticon crying. | freesvg_45181.svg |
 | Silhouette of a happy, jumping guy. | freesvg_45184.svg |
 | Sad face emoticon with an added sweat drop, to indicate a stressful situation. | freesvg_45185.svg |
 | Colorful multi-directional arrow. | freesvg_45186.svg |
+| Vector illustration of two mugs full of beer and two bottles of beer. Color drawing of alcoholic drinks. | freesvg_4519.svg |
 | Vector image of pink potion. | freesvg_45192.svg |
 | Advertisement for a desk. | freesvg_45193.svg |
 | Soviet Red Army soldiers. | freesvg_45194.svg |
 | Vector image of an airport hangar. | freesvg_45198.svg |
 | An art deco air terminal. | freesvg_45199.svg |
+| Vector image of glass with pink cocktail. Drawing of an alcoholic drink for hot, summer days. | freesvg_4520.svg |
 | Late-1930s or early-1940s minimalist Art Deco or Streamline Moderne shoplot. | freesvg_45200.svg |
 | Blue fixed gear bicycle based off English 50s racing frame. | freesvg_45206.svg |
 | Simple image of retro bar. | freesvg_45207.svg |
 | Vector illustration of 50s style jukebox. | freesvg_45208.svg |
 | One of the history's fastest military jets. | freesvg_45209.svg |
+| Vector image of a cup of coffee. Illustration of coffee serving with shadow effects. | freesvg_4521.svg |
 | Vector image of cartoon city street. | freesvg_45216.svg |
 | Detailed outline of the counties of Minnesota. | freesvg_45217.svg |
 | Vector image of frame with borders. | freesvg_45220.svg |
 | Blue headphones and tape player. | freesvg_45225.svg |
 | Old walkman icon. | freesvg_45226.svg |
 | Black and white simple frame. | freesvg_45228.svg |
+| Vector illustration of man drinking hot cup of tea or coffee. | freesvg_4523.svg |
 | Black and white frame made of chains. | freesvg_45230.svg |
 | Black and white border made of bows. | freesvg_45231.svg |
 | Simple frame in black and white. | freesvg_45232.svg |
@@ -7805,6 +7876,7 @@
 | Icon for crustaceans. | freesvg_45237.svg |
 | Vector image of chemical icon. | freesvg_45238.svg |
 | Symbol for peeling fruits. | freesvg_45239.svg |
+| Vector image of cork. Color graphics of bottle cap. | freesvg_4524.svg |
 | Vector symbol of sesame grains. | freesvg_45240.svg |
 | Symbol for chicken eggs. | freesvg_45241.svg |
 | Icon for dairy products. | freesvg_45242.svg |
@@ -7815,6 +7887,7 @@
 | An old Mexican drawing. | freesvg_45247.svg |
 | Chef with cooking pot, typical white cap and frying pan with eggs. | freesvg_45248.svg |
 | Simplified icon of mason or bricklayer with a brick wall and a trowel. | freesvg_45249.svg |
+| Vector illustration of milk shake in pink glass. Color drawing of thick milkshake in a cup. | freesvg_4525.svg |
 | Vector image of a lawyer. | freesvg_45250.svg |
 | Simplified icon of molecular biologist. | freesvg_45251.svg |
 | Simplified icon of a woman with hat, hand hoe and tomato plant. | freesvg_45252.svg |
@@ -7839,6 +7912,7 @@
 | Icon of a man wearing glasses. | freesvg_45277.svg |
 | Icon of a guy wearing glasses. | freesvg_45278.svg |
 | Icon for technical support. | freesvg_45279.svg |
+| Vector illustration of two glasses of white wine or champagne with red ribbon. Color image of anniversary sign. | freesvg_4528.svg |
 | Icon for tech support. | freesvg_45280.svg |
 | Gray and white user icon. | freesvg_45281.svg |
 | Icon user in white and grey. | freesvg_45282.svg |
@@ -7849,6 +7923,7 @@
 | Gray image of settings icon. | freesvg_45287.svg |
 | Faceless pilot of a deone. | freesvg_45288.svg |
 | Simple image of citizen monitoring. | freesvg_45289.svg |
+| Vector illustration of a mug full of beer. Image of mug full of light beer slightly spilling over. | freesvg_4529.svg |
 | Simple image of citizen monitoring symbol. | freesvg_45290.svg |
 | Symbol for emergency exit. | freesvg_45291.svg |
 | Simple icon of an installer or technician. | freesvg_45292.svg |
@@ -7858,6 +7933,7 @@
 | Router icon in gray. | freesvg_45297.svg |
 | Simple technician icon in gray color. | freesvg_45298.svg |
 | Circle icon for installer or technician. | freesvg_45299.svg |
+| Photorealistic vector image of wine. glass Transparent illustration of glassware used to serve this beverage. | freesvg_4530.svg |
 | Stylized fighter pilot icon with helmet, big black glasses and falcon styled patch. | freesvg_45300.svg |
 | Paramedic icon with typical logo and first aid kit. | freesvg_45301.svg |
 | Female doctor icon. | freesvg_45302.svg |
@@ -7866,12 +7942,14 @@
 | Soldier icon with a khaki helmet, gray hair and automatic gun. | freesvg_45305.svg |
 | Typical policeman icon in blue uniform, with handcuffs. | freesvg_45306.svg |
 | First responder icon - firefighter with extinguisher. | freesvg_45307.svg |
+| Vector image of one hot cup of coffee. Graphics of coffee serving with shadow. | freesvg_4531.svg |
 | Prismatic silhouette of a man. | freesvg_45314.svg |
 | Prismatic silhouette of a woman. | freesvg_45315.svg |
 | Black silhouette of a male icon. | freesvg_45316.svg |
 | Black silhouette of woman's icon. | freesvg_45317.svg |
 | Colorful male sign. | freesvg_45318.svg |
 | olorful female symbol. | freesvg_45319.svg |
+| Vector illustration of black bottle on white background. Simple liquid container graphics. | freesvg_4532.svg |
 | Black silhouette of male symbol. | freesvg_45320.svg |
 | Silhouette of standard female symbol. | freesvg_45321.svg |
 | Blue icon for baby. | freesvg_45323.svg |
@@ -7879,6 +7957,7 @@
 | Old Jesus Christ's image. | freesvg_45325.svg |
 | Vector image of two flames and a match. | freesvg_45328.svg |
 | Vector image of carrot drawing. | freesvg_45329.svg |
+| Vector illustration of black soda drink. Simple image of glass bottle. | freesvg_4533.svg |
 | Simple image of pencil and checklist. | freesvg_45330.svg |
 | Vector image of writing tools. | freesvg_45331.svg |
 | Two charts examples. | freesvg_45332.svg |
@@ -7897,6 +7976,7 @@
 | Vector image of package icon. | freesvg_45345.svg |
 | Icons for weather forecast. | freesvg_45347.svg |
 | Generic document icon. | freesvg_45349.svg |
+| Vector image of cup of tea with glass saucer, spoon and sugar cubes. Graphics of tea serving with shadow. | freesvg_4535.svg |
 | Gray hard drive icon. | freesvg_45350.svg |
 | Simple laptop computer icon. | freesvg_45351.svg |
 | Simple mobile phone icon. | freesvg_45352.svg |
@@ -7904,10 +7984,12 @@
 | Fork and knife in a square frame. | freesvg_45355.svg |
 | Simple symbol in black and white. | freesvg_45356.svg |
 | Vector image of bingo icon. | freesvg_45357.svg |
+| Realistic vector drawing of glass of juice. Transparent vector graphics of a glass full of juice, with straw and bubbles. | freesvg_4536.svg |
 | Simple cloud silhouette. | freesvg_45360.svg |
 | Simple cloud icon. | freesvg_45361.svg |
 | Vector image of wizard emblem. | freesvg_45362.svg |
 | Flat, round weather icons. | freesvg_45364.svg |
+| Transparent vector graphics of a glass full of cocktail, with straw, ice and lemon slice. Simple drawing of beverage drink in dishware. | freesvg_4537.svg |
 | Icon of a bag with money. | freesvg_45377.svg |
 | Eco-aware people in green frame. | freesvg_45378.svg |
 | Female icon designed for a user. | freesvg_45379.svg |
@@ -7917,9 +7999,12 @@
 | Red icon of wireless signal. | freesvg_45385.svg |
 | Wireless signal icon in blue color. | freesvg_45386.svg |
 | Wireless signal icon in yellow. | freesvg_45387.svg |
+| Vector image of stove espresso maker. Simple drawing of coffee beaker on white background. | freesvg_4539.svg |
 | Standard icon for wireless signal. | freesvg_45391.svg |
 | Symbol of ideas incoming. | freesvg_45392.svg |
 | Vector image of five cartoon icons. | freesvg_45393.svg |
+| Illustration of green coconut fruit with shadow. Fresh produce drawing in color. | freesvg_4541.svg |
+| Photorealistic vector image of cocktail glass used for Martini with olive. Transparent illustration of glassware used to serve this aperitif. | freesvg_4542.svg |
 | Simple Sun icon. | freesvg_45420.svg |
 | Icon of three people. | freesvg_45421.svg |
 | Icon of a big light bulb. | freesvg_45422.svg |
@@ -7930,10 +8015,12 @@
 | Symbol for voice communication. | freesvg_45427.svg |
 | Blue image of download symbol. | freesvg_45428.svg |
 | Blue image of download icon. | freesvg_45429.svg |
+| Vector illustration of person who toasts with shadow. Black and white drawing of man holding a glass. | freesvg_4543.svg |
 | Simple download icon with arrow and cloud. | freesvg_45430.svg |
 | Black silhouette of download symbol. | freesvg_45433.svg |
 | Silhouette of a cloud icon. | freesvg_45434.svg |
 | Silhouette of power cable symbol. | freesvg_45435.svg |
+| Strawberry cup vector illustration. Color graphics of a glass full of strawberry, with straw, ice and red umbrella. | freesvg_4544.svg |
 | Vector image of tree sort. | freesvg_45444.svg |
 | Purple to green shaded double arrow as play button. | freesvg_45445.svg |
 | Purple to green rewind button. | freesvg_45446.svg |
@@ -7945,6 +8032,9 @@
 | Purple to green circle with white question mark inside. | freesvg_45452.svg |
 | Purple to green refresh or restart button. | freesvg_45453.svg |
 | Purple to green bell-topped alarm clock. | freesvg_45454.svg |
+| Illustration of red apple fruit with green leaf shadow. Fresh produce drawing in color. | freesvg_4546.svg |
+| Vector illustration of red apple with worm sticking out and green leaf . Fresh produce drawing in color. | freesvg_4547.svg |
+| Vector illustration of friends of wine sign. Color graphics of red wine bottle and three glaces. | freesvg_4548.svg |
 | Ocean landscape seen through window. | freesvg_45480.svg |
 | Vector image of restore view icon. | freesvg_45481.svg |
 | Full screen icon. | freesvg_45482.svg |
@@ -7952,6 +8042,7 @@
 | Vector icon for refresh action. | freesvg_45484.svg |
 | A bee from the top view. | freesvg_45486.svg |
 | The image of a runner which is depicted as a back-view. | freesvg_45487.svg |
+| Vector illustration of red soda drink with straw. Red image of beverage. | freesvg_4549.svg |
 | Vector image of three skewers. | freesvg_45492.svg |
 | Various meat types in a basket. | freesvg_45493.svg |
 | Loaf of meat. | freesvg_45494.svg |
@@ -7960,6 +8051,7 @@
 | Braised meat in bowls. | freesvg_45497.svg |
 | Vector image of bean bowl. | freesvg_45498.svg |
 | Simple steak illustration. | freesvg_45499.svg |
+| Vector illustration fast food menu. Color image of bread, French fries, coke, chicken nuggets and ketchup. | freesvg_4550.svg |
 | Simple drawing of a golden folded dish with melted yellow cheese, meat and mushroom pieces, labelled as tetrazzini, an American dish. | freesvg_45500.svg |
 | Vector image of meat piece. | freesvg_45501.svg |
 | Vector image of tux's profile. | freesvg_45502.svg |
@@ -7970,6 +8062,7 @@
 | Sandwich with many components. | freesvg_45507.svg |
 | Simple image of meat piece. | freesvg_45508.svg |
 | Black and white image of butcher working. | freesvg_45509.svg |
+| Vector illustration of breakfast. Graphics of two poached eggs on plate and glass of juice. | freesvg_4551.svg |
 | Old drawing of a butcher preparing meat. | freesvg_45510.svg |
 | Simple image of steak. | freesvg_45511.svg |
 | Vector image of Tokyo train on the Yamanote line | freesvg_45512.svg |
@@ -7979,6 +8072,7 @@
 | A big mangal, the metal charcoal barbecue grill used for shashlik in Russia and the Caucasus, with a skewer lying beneath it. | freesvg_45517.svg |
 | Fried bacon image. | freesvg_45518.svg |
 | Cartoon image of a hamburger telling you to eat it. | freesvg_45519.svg |
+| Vector illustration of a bottle of light lemon flavored beer. Color drawing of yellow beverage bottle with green label. | freesvg_4552.svg |
 | Vector image of barbecue meat. | freesvg_45520.svg |
 | Fried egg with sausages - A new version of the same work I had done for one of my projects. | freesvg_45522.svg |
 | Sausage and egg in simple wok. | freesvg_45523.svg |
@@ -7987,6 +8081,7 @@
 | Owl cooking a sausage. | freesvg_45527.svg |
 | A round slice of mortadella, the typical Italian sausage from Bologna, pink with white fat spots. | freesvg_45528.svg |
 | Vector image of sausage in bagel. | freesvg_45529.svg |
+| Vector image of mug of coffee with shadow. Color graphics of beverage serving . | freesvg_4553.svg |
 | Vector image of pizza slice. | freesvg_45530.svg |
 | Hot dog with a pickle. | freesvg_45531.svg |
 | Outdoor charcoal barbecue with some sausages and burgers cooking on it. | freesvg_45532.svg |
@@ -7995,6 +8090,7 @@
 | Slice of green lemon. | freesvg_45537.svg |
 | Slice of delicious lemon meringue pie. | freesvg_45538.svg |
 | A lime slice with various line styles. | freesvg_45539.svg |
+| Vector image of cup of coffee with saucer. Graphics of coffee beverage serving with shadow. | freesvg_4554.svg |
 | Slice of pepperoni pizza with extra cheese. | freesvg_45540.svg |
 | Slice of cherry pie. | freesvg_45541.svg |
 | Circle made of different rainbow colors. | freesvg_45542.svg |
@@ -8003,6 +8099,7 @@
 | Orange or tangerine and a slice. | freesvg_45545.svg |
 | Vector image of furnace slice bar. | freesvg_45548.svg |
 | Vector image of watermelon slice. | freesvg_45549.svg |
+| Vector image of cup of coffee or tea with saucer and some steamy rising. Graphics of beverage serving with shadow. | freesvg_4555.svg |
 | Papaya sliced in half. | freesvg_45551.svg |
 | Black and white image of sliced champignons. | freesvg_45552.svg |
 | A delicious slice of mincemeat pie. | freesvg_45553.svg |
@@ -8010,6 +8107,7 @@
 | Slice of green cucumber. | freesvg_45555.svg |
 | Icon of lemon slices. | freesvg_45556.svg |
 | Vector image of one lemon and another half. | freesvg_45558.svg |
+| Vector illustration of blue water canister. Color drawing of rectangular liquid container. | freesvg_4556.svg |
 | A lemon slice. | freesvg_45561.svg |
 | Vector image of papaya fruit. | freesvg_45562.svg |
 | An orange or tangerine with a leaf. | freesvg_45563.svg |
@@ -8017,6 +8115,7 @@
 | Vector image of two carrot halves. | freesvg_45566.svg |
 | Smiling man made out of watermelon slice. | freesvg_45568.svg |
 | Watermelon slice with ''I love summer'' sentence. | freesvg_45569.svg |
+| Vector illustration a brown beer bottle. Simple liquid glass container graphics. | freesvg_4557.svg |
 | Vector image of watermelon popsicle. | freesvg_45571.svg |
 | Simple watermelon image. | freesvg_45575.svg |
 | Juice, cake, cupcake, soup made of carrot. | freesvg_45576.svg |
@@ -8039,6 +8138,7 @@
 | Man tired from running. | freesvg_45597.svg |
 | Simple image of runner. | freesvg_45598.svg |
 | Blue silhouette of a running man. | freesvg_45599.svg |
+| Vector image of ice cube. Grayscale graphics of iced water. | freesvg_4560.svg |
 | Running chicken with a man on his back. | freesvg_45600.svg |
 | Cartoon man looking behind in anger. | freesvg_45602.svg |
 | Stick man walking fast to the right. | freesvg_45603.svg |
