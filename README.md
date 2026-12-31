@@ -819,8 +819,108 @@
 | Vector illustration of an e-book in a tablet frame for use as an icon on a web page. Color drawing of a web design icon for electronic books. | freesvg_11150.svg |
 | Vector illustration of a book. Color icon drawing for a paper publication. | freesvg_11151.svg |
 | Vector illustration of an Oni, a Japanese Demon. Brown line drawing of a Japanese troll. | freesvg_11152.svg |
+| Vector illustration of a dotted starfish. Black and white drawing of a sea fish. | freesvg_11153.svg |
+| Vector illustration of Alice in Wonderland wearing a blue dress while sitting on a red mushroom. Color drawing of a fairy tale character. | freesvg_11154.svg |
 | Vector graphics of woman with two children in nature. Black and white image of family enjoying at the park. | freesvg_11155.svg |
+| Vector illustration of a DIY tool. Black and white image of a wood chisel. | freesvg_11156.svg |
+| Black and white image of a hatchet. Simple vector drawing of an axe. | freesvg_11157.svg |
+| Black and white vector image of a marking gauge. Drawing of a scratch gauge used in woodworking and metalworking to mark out lines for cutting or other operations. | freesvg_11158.svg |
 | Vector illustration of a screwdriver in black and white. Simple image of a DIY tool for removing screws. | freesvg_11159.svg |
+| Vector image of a plug spanner. Black and white drawing of a DIY tool. | freesvg_11160.svg |
+| Vector illustration of the plane tool. Black and white image of a wood shaping tool. | freesvg_11161.svg |
+| Vector illustration of a billhook. Black and white drawing of a cutting tool used in agriculture for cutting shrubs and branches. | freesvg_11162.svg |
+| Black and white clip art of a hand saw. Drawing of cutting tool. | freesvg_11163.svg |
+| Black and white vector image of set square. Drawing of a tool used in engineering and technical drawing | freesvg_11164.svg |
+| Black and white vector graphics of traditional draw knife. Image of a traditional woodworking hand tool used to shape wood by removing shavings. | freesvg_11165.svg |
+| Black and white vector image of hacksaw. Clip art of a fine-tooth hand saw with a blade held. | freesvg_11166.svg |
+| Black and white vector clip art of wood rasp. Illustration of a tool used for shaping wood or other material. | freesvg_11167.svg |
+| Black and white vector illustration of hand plane. Drawing of tool for shaping wood. | freesvg_11168.svg |
+| Black and white illustration of wood chisel. Drawing of steel woodworking chisel. | freesvg_11169.svg |
+| Black and white vector image of gouge. Illustration of steel woodworking chisel . | freesvg_11170.svg |
+| Black and white vector clip art of shears. Image of special pliers. | freesvg_11171.svg |
+| Vector image of a pair of household pliers. | freesvg_11172.svg |
+| Vector clip art of needlenose pliers. Black and white illustration of thin pincers. | freesvg_11173.svg |
+| Vector image of handsaw. Black and white drawing of a saw. | freesvg_11174.svg |
+| Vector drawing of pinchers. Black and white illustration of special pliers. | freesvg_11175.svg |
+| Vector illustration of a hammer. Black and white drawing of a wooden tool. Graphics of an icon for mechanical equipment. | freesvg_11176.svg |
+| Black and white vector clip art of a pair of compasses. Illustration of a technical drawing instrument. | freesvg_11177.svg |
+| Vector illustration of a screwdriver and a wrench. Color drawing of basic repair tools. Image of a simple sign for a tools. | freesvg_11178.svg |
+| Vector illustration of a selection of screws. Grayscale drawing of five screws. | freesvg_11179.svg |
+| Vector illustration of a spanner and a screwdriver. Color drawing of DIY tools. | freesvg_11180.svg |
+| Vector illustration of a panel saw. Color drawing of a hand saw used for cutting wood. | freesvg_11181.svg |
+| Vector image of a panel saw. Color drawing of a hand saw used for cutting wood. | freesvg_11182.svg |
+| Vector image of a pipe wrench. Color drawing of a plumber wrench. | freesvg_11183.svg |
+| Vector illustration of a pantyhose sign. Grayscale drawing of ladies tights. | freesvg_11184.svg |
+| Vector illustration of tights sign. Grayscale drawing of ladies pantyhose. | freesvg_11185.svg |
+| Vector illustration of a pantyhose foot sign. Grayscale drawing of ladies foot in tights. | freesvg_11186.svg |
+| Vector illustration of a tights foot sign. Grayscale drawing of ladies foot in tights. | freesvg_11187.svg |
+| Vector illustration of tights sign. Grayscale graphics of ladies pantyhose. | freesvg_11188.svg |
+| Vector illustration of a ladies pink dress. Color drawing of a female dress with pink and purple pattern. | freesvg_11189.svg |
+| Vector illustration of a wire clothing hanger. Color drawing of a blue hook for hanging clothes. | freesvg_11190.svg |
+| Vector illustration of a ladies brown dress. Color drawing of a long classic female dress. | freesvg_11191.svg |
+| Vector illustration of a pair of pants with bootleg cut. Black and white drawing of a pair of ladies trousers. | freesvg_11192.svg |
+| Vector illustration of a ladies black dress. Color drawing of a female dress. | freesvg_11193.svg |
+| Vector illustration of a pair of blue jeans with star and musical note pattern. Color drawing of a pair of ladies trousers. | freesvg_11194.svg |
+| Vector illustration of a pair of blue jeans. Color drawing of a pair of ladies trousers. | freesvg_11195.svg |
+| Vector illustration of a blue hat worn by a wizard. Color drawing of a fortuneteller's hat. | freesvg_11196.svg |
+| Vector illustration of a male boot. Brown leather boot drawing. | freesvg_11197.svg |
+| Vector illustration of a simple red cap. Color drawing of a red berret. | freesvg_11198.svg |
+| Vector illustration of a zip slider. Photorealistic color drawing of a yellow zipper handle. | freesvg_11200.svg |
+| Vector illustration of a folded blue shirt. Color drawing of a folded blouse. | freesvg_11201.svg |
+| Vector illustration of a pair of socks. Black and white line drawing of high sports socks. | freesvg_11202.svg |
+| Vector illustration of a purple pimp hat. Color drawing of a hustler's hat with a feather. | freesvg_11203.svg |
+| Vector illustration of a King's crown. Color photorealistic image of a golden royal crown. | freesvg_11204.svg |
+| Vector image of a cartoon cat in rainbow socks. Color drawing of a happy pet. | freesvg_11206.svg |
+| Vector illustration of a simple deck of cards. Color drawing of a set of playing cards. | freesvg_11216.svg |
+| Vector illustration of a small card scanner. Photorealistic graphics of a scanning machine for ID cards. | freesvg_11217.svg |
+| Vector image of a magic man's card trick. Color drawing of a casino guy card trick. | freesvg_11218.svg |
+| Vector illustration of two bingo cards and some bingo chips. Color drawing of bingo playing cards. | freesvg_11219.svg |
+| Vector illustration of two playing cards: black spades and red hearts. Color drawing of two gaming cards. | freesvg_11221.svg |
+| Vector illustration of selection of playing cards signs: spades, hearts, diamonds and clover or clubs. Color graphics of gaming cards images. | freesvg_11222.svg |
+| Vector illustration of a playing card pique sign. Black spade image drawing. | freesvg_11223.svg |
+| Vector illustration of a playing card heart sign. Red hearts image drawing. | freesvg_11224.svg |
+| Vector illustration of a playing card carreau sign. Red diamonds image drawing. | freesvg_11225.svg |
+| Vector illustration of a playing card trefle sign. Black clover image drawing. | freesvg_11226.svg |
+| Vector illustration of Red Joker card in a deck of playing cards. Photorealistic color drawing of a gambling card. | freesvg_11227.svg |
+| Vector illustration of black Joker card in a deck of playing cards. Photorealistic color drawing of a gambling card. | freesvg_11228.svg |
+| Vector clip art of the Queen of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11229.svg |
+| Vector illustration of the King of Spades playing card from the plain set. Color graphics of a gambling card. | freesvg_11230.svg |
+| Vector image of the Jack of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11231.svg |
+| Vector image of the Ace of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11232.svg |
+| Vector image of the ten of Spades playing card from the Ornamental set. Color drawing of a gambling card. | freesvg_11233.svg |
+| Vector clip art of nine of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11234.svg |
+| Vector image of seven of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11236.svg |
+| Vector illustration of six of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11237.svg |
+| Vector image of five of Spades playing card from the plain set. Color illustration of a gambling card. | freesvg_11238.svg |
+| Vector image of four of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11239.svg |
+| Vector image of three of Spades playing card from the plain set. Color clip art of a gambling card. | freesvg_11240.svg |
+| Vector image of two of Spades playing card from the plain set. Color drawing of a gambling card. | freesvg_11241.svg |
+| Vector clip art of queen of hearts playing card. Color illustration of queen of hearts cards. Photorealistic color drawing of a gambling card. | freesvg_11242.svg |
+| Vector image of king of hearts playing card. Color illustration of king of hearts cards. Photorealistic color drawing of a gambling card. | freesvg_11243.svg |
+| Vector illustration of a modern clock. Colro drawing of a wall clock with Roman numbers. | freesvg_11246.svg |
+| Vector image of a clock that winds itself. Color drawing of a self-winding clock. | freesvg_11248.svg |
+| Vector photorealistic illustration of a classic wristwatch with a chronometer. Color drawing of a brown wrist watch with leather strap. | freesvg_11250.svg |
+| Vector photorealistic illustration of a wristwatch with a chronometer. Color drawing of a wrist watch with metal strap. | freesvg_11251.svg |
+| Old vector drawing of a pocket watch. Black and white illustration of a small pocket clock. | freesvg_11252.svg |
+| Vector image of a time flies metaphor. Black and white line drawing of a sandwatch with wings. | freesvg_11253.svg |
+| Vector illustration of a stopwatch with a moving hand. Color drawing of a chronomoter without shading. | freesvg_11254.svg |
+| Vector illustration of a stopwatch with a moving hand. Color drawing of a chronomoter without shading. | freesvg_11255.svg |
+| Vector illustration of a clock divided into minutes. Brown wall clock background,. | freesvg_11256.svg |
+| Vector illustration of two clocks and two calendars. Color graphics of time and agenda tools. | freesvg_11259.svg |
+| Vector image of an analogue wall clock. Color drawing of a home clock. | freesvg_11260.svg |
+| Vector illustration of an analogue wall clock. Color drawing of a home clock. | freesvg_11261.svg |
+| Vector image of a wall calendar. Color drawing of a blue and red agenda calendar. | freesvg_11262.svg |
+| Vector illustration of a wall calendar. Color drawing of a yellow and black agenda calendar. | freesvg_11263.svg |
+| Vector illustration of a wall clock. Black and white drawing of a simple wall clock. | freesvg_11264.svg |
+| Vector illustration of a sandwatch. Color drawing of an hourglass with sand. | freesvg_11265.svg |
+| Vector clip art of an analogue clock showing one o'clock. Yellow clock with red hands. | freesvg_11267.svg |
+| Vector drawing of an analogue clock showing two o'clock. Yellow clock with red hands. | freesvg_11269.svg |
+| Vector illustration of an analogue clock showing half two. Yellow clock with red hands. | freesvg_11270.svg |
+| Vector image of an analogue clock showing three o'clock. Yellow clock with red hands. | freesvg_11271.svg |
+| Vector clip art of an analogue clock showing half three. Yellow clock with red hands. | freesvg_11272.svg |
+| Vector clip art of an analogue clock showing 6 o'clock. Yellow clock with red hands. | freesvg_11277.svg |
+| Vector graphics of an analogue clock showing half six. Yellow clock with red hands. | freesvg_11278.svg |
+| Vector image of an analogue clock showing 8 o'clock. Yellow clock with red hands. | freesvg_11281.svg |
 | Uses the OpenClipArt API to load images and display them in a frame with an aspect ratio of 16:9. Mirror computer, tablet, or phone to your TV via AppleTV, Chromecast, etc and turn the TV into a Digital Art Frame. Works full screen with Apple iphone 6 and apple tv. The SVG image accepts passed parameters to query Open... | freesvg_113257.svg |
 | Revised to allow colored backgrounds. Black background was requested - add bg=black to the url query string. Any color can be provided by name, rgb(r,g,b), or hex - hex must be preceded by %23 instead of #. Also added the ability to limit the number of images to something less than 20 by adding the amount to the query... | freesvg_113357.svg |
 | V3 - Added ability to remove frame by passing f=0 in the query string of the url. If the frame is not displayed, the credits are not displayed. Added ability to remove credits by passing c=0 in the query string of the url - not required if f=0 is passed. Can turn credits on by adding c=1 after f=0 i.e. ?f=0&c=1 Added t... | freesvg_113416.svg |

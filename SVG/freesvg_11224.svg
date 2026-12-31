@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg1115" viewBox="0 0 300 300" version="1.0">
+  <defs id="defs3">
+    <linearGradient id="linearGradient5500">
+      <stop id="stop5501" stop-color="#fff" offset="0"/>
+      <stop id="stop5502" stop-color="#fff" stop-opacity=".8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2468" y2="775.56" xlink:href="#linearGradient5500" gradientUnits="userSpaceOnUse" x2="358.55" gradientTransform="matrix(1.5104 0 0 .66208 -40.605 42.328)" y1="788.59" x1="344.41"/>
+    <linearGradient id="linearGradient2471" y2="775.56" xlink:href="#linearGradient5500" gradientUnits="userSpaceOnUse" x2="358.55" gradientTransform="matrix(1.5104 0 0 .66208 34.895 44.078)" y1="788.59" x1="344.41"/>
+    <linearGradient id="linearGradient2474" y2="506.92" gradientUnits="userSpaceOnUse" x2="634" gradientTransform="matrix(.96184 0 0 1.0397 34.895 44.078)" y1="576.32" x1="488.63">
+      <stop id="stop2385" stop-color="#f33" offset="0"/>
+      <stop id="stop2386" stop-color="#f33" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-118.75 -466.11)">
+    <g id="g2510" stroke="#000" transform="translate(-244.27 1.8366)">
+      <path id="path1363" stroke-linejoin="round" d="m623.17 695.98c0 16.02-11.76 28.92-26.37 28.92l-187.31-0.29-0.9-183.77c0-16.02 11.77-28.92 26.38-28.92h161.2c14.61 0 26.37 12.9 26.37 28.92l0.63 155.14z" stroke-dashoffset=".625" display="block" stroke-linecap="round" stroke-width="3.4524" fill="none"/>
+      <path id="path2903" stroke-linejoin="round" d="m516.49 710.15c20.04-44.15 74.48-76.03 80.33-118.97 1.66-49.57-60.5-70.88-80.72-19.29-15.63-50.95-78.97-32.57-79.21 18.07 4.78 44.24 61.82 75.46 79.6 120.19z" fill-rule="evenodd" stroke-linecap="round" stroke-width="2.5" fill="url(#linearGradient2474)"/>
+      <path id="path2874" d="m559.65 546.19c14.08 3.17 21.16 9.08 25.25 18.75-7.25-8.17-14.42-13.5-25.25-18.75z" stroke-width="1px" fill="url(#linearGradient2471)" fill-rule="evenodd"/>
+      <path id="path3642" d="m487.76 545.42c13.33 4.42 17.62 10.57 21.7 20.23-6-8.16-11.62-13.73-21.7-20.23z" stroke-width="1px" fill="url(#linearGradient2468)" fill-rule="evenodd"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Cards</dc:title>
+        <dc:date>2009-04-04T06:50:11</dc:date>
+        <dc:description>Set of four playing cards symbols by Guillaume Boitel. From old OCAL site.</dc:description>
+        <dc:source>http://openclipart.org/detail/24018/cards-by-anonymous-24018</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cards</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>game</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>play</rdf:li>
+            <rdf:li>playing</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>set</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>symbol</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

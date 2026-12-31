@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 744.09 1052.4">
+  <g id="layer1">
+    <path id="path3132" d="m372.1 593.34v-430.8" stroke="#000" stroke-linecap="square" stroke-width="12.348px" fill="none"/>
+    <use id="use4103" xlink:href="#path3132" transform="matrix(0 1 -1 0 749.99 5.837)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <use id="use5074" xlink:href="#path3132" transform="matrix(.86603 -.5 .5 .86603 -139.17 236.69)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <use id="use5076" xlink:href="#path3132" transform="matrix(.5 -.86603 .86603 .5 -141.31 511.22)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <use id="use6051" xlink:href="#path3132" transform="matrix(.5 .86603 -.86603 .5 513.3 -133.28)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <use id="use6053" xlink:href="#path3132" transform="matrix(.86603 .5 -.5 .86603 238.77 -135.42)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <path id="path2159" fill-rule="evenodd" fill="#fff" transform="matrix(1.0321 0 0 .99025 -196.34 -106.79)" d="m727.86 489.51a177.14 177.14 0 1 1 -354.29 0 177.14 177.14 0 1 1 354.29 0z"/>
+    <path id="path7024" d="m355.45 362.61l124.9 115.97" stroke="#000" stroke-linecap="square" stroke-width="10" fill="none"/>
+    <path id="path7995" stroke="#000" stroke-width=".001" fill="none" d="m316.24 377.94h111.61"/>
+    <use id="use7997" xlink:href="#path7995" transform="matrix(0 -1 1 0 -5.8937 749.99)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <path id="path8035" d="m392.64 371.05l-96.38 31.84" stroke="#000" stroke-linecap="square" stroke-width="14.838" fill="none"/>
+    <path id="path3145" fill-rule="evenodd" transform="matrix(14.176 0 0 14.176 -4902.2 -4979.8)" d="m373.08 377.94a1.0312 1.0312 0 1 1 -2.06 0 1.0312 1.0312 0 1 1 2.06 0z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>clock</dc:title>
+        <dc:date>2006-12-26T00:00:00</dc:date>
+        <dc:description>b_w, clip art, clipart, clock, time, </dc:description>
+        <dc:source>http://openclipart.org/detail/3578/-by--3578</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>kotik</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>b_w</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>clock</rdf:li>
+            <rdf:li>time</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

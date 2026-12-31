@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg1115" viewBox="0 0 300 300" version="1.0">
+  <defs id="defs3">
+    <linearGradient id="linearGradient2498" y2="493.61" gradientUnits="userSpaceOnUse" x2="460.89" gradientTransform="matrix(.80876 0 0 1.2365 -124.71 204.62)" y1="472.64" x1="500.96">
+      <stop id="stop5501" stop-color="#fff" offset="0"/>
+      <stop id="stop5502" stop-color="#fff" stop-opacity=".8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2501" y2="549.19" gradientUnits="userSpaceOnUse" x2="598.71" gradientTransform="matrix(.91258 0 0 1.0958 -124.71 204.62)" y1="630.74" x1="413.22">
+      <stop id="stop2385" stop-color="#f33" offset="0"/>
+      <stop id="stop2386" stop-color="#f33" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-118.75 -466.11)">
+    <g id="g2523" transform="translate(5.5097 -247.94)">
+      <path id="rect1074" stroke-linejoin="round" d="m158.79 789.86c0-16.02 11.76-28.92 26.37-28.92l184.19 1.54 1.51 183.14c0 16.03-11.76 28.93-26.37 28.93l-158.08-1.25c-14.61 0-26.37-12.9-26.37-28.93l-1.25-154.51z" stroke-dashoffset=".625" display="block" stroke="#000" stroke-linecap="round" stroke-width="3.4524" fill="none"/>
+      <path id="path1134" stroke-linejoin="round" d="m264.44 952.82c16.46-36.3 52.77-68.11 86.53-86.09-34.1-18.83-70.24-53.76-87.54-88.87-18.84 35.62-51.41 71.05-88.06 87.34 35.46 20.02 68.88 50.3 89.07 87.62z" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-width="2.5" fill="url(#linearGradient2501)"/>
+      <path id="path3010" d="m265.33 789.73c6.55 14.98 29.06 35.49 40.25 49.57-10.6-10.21-37.13-34.49-40.25-49.57z" fill-rule="evenodd" fill-opacity=".8" stroke="url(#linearGradient2498)" stroke-width=".25pt" fill="#fff"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Cards</dc:title>
+        <dc:date>2009-04-04T06:50:11</dc:date>
+        <dc:description>Set of four playing cards symbols by Guillaume Boitel. From old OCAL site.</dc:description>
+        <dc:source>http://openclipart.org/detail/24019/cards-by-anonymous-24019</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cards</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>game</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>play</rdf:li>
+            <rdf:li>playing</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>set</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>symbol</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
