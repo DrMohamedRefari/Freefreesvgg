@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 345.44 345.44" version="1.1">
+  <defs id="defs4">
+    <title id="title18">Alpha and Omega, and Cross Flory:</title>
+    <radialGradient id="radialGradient5812" gradientUnits="userSpaceOnUse" cy="694.36" cx="1588" gradientTransform="matrix(.71429 0 0 .64966 1529.5 433.19)" r="420">
+      <stop id="stop5808" stop-color="#ce2b37" offset="0"/>
+      <stop id="stop5810" stop-color="#b2333c" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient5818" gradientUnits="userSpaceOnUse" cy="575.91" cx="1606.6" gradientTransform="matrix(1 0 0 1.4061 0 -251.45)" r="126.02">
+      <stop id="stop5798" stop-color="#7f6d61" offset="0"/>
+      <stop id="stop5800" stop-color="#29201a" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient5820" gradientUnits="userSpaceOnUse" cy="579.35" cx="1613" gradientTransform="matrix(1.4144 0 0 2.0341 -675.16 -613.76)" r="118.27">
+      <stop id="stop5790" stop-color="#ffe500" offset="0"/>
+      <stop id="stop5792" stop-color="#c79c00" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-199.33 -353.46)">
+    <g id="g4154" transform="matrix(.57574 0 0 .63301 -1161.6 -33.581)">
+      <rect id="rect5804" height="545.71" width="600" y="611.43" x="2363.8" fill="url(#radialGradient5812)"/>
+    </g>
+    <g id="g5814" transform="matrix(.70711 .70711 -.70711 .70711 -347.73 -1058.1)">
+      <path id="rect2385" fill="url(#radialGradient5818)" d="m1596.1 441.96v77.241h-92.895v66.671h92.895v210.48h66.247v-210.48h92.895v-66.671h-92.895v-77.241h-66.247z"/>
+      <path id="path2392" fill="url(#radialGradient5820)" d="m1602.6 448.64v78.532h-91.604v51.178h92.895v210.48h50.754v-210.48h92.895v-51.178h-91.604v-78.532h-53.337z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Holy Cross Icon</dc:title>
+        <dc:date>2013-01-12T22:48:03</dc:date>
+        <dc:description>I hope you like it.</dc:description>
+        <dc:source>http://openclipart.org/detail/174201/holy-cross-icon-by-qubodup-174201</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>qubodup</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>amen</rdf:li>
+            <rdf:li>christian</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cross</rdf:li>
+            <rdf:li>heal</rdf:li>
+            <rdf:li>healing</rdf:li>
+            <rdf:li>health</rdf:li>
+            <rdf:li>katholic</rdf:li>
+            <rdf:li>mana</rdf:li>
+            <rdf:li>potion</rdf:li>
+            <rdf:li>prayer</rdf:li>
+            <rdf:li>religion</rdf:li>
+            <rdf:li>religious</rdf:li>
+            <rdf:li>revival</rdf:li>
+            <rdf:li>revive</rdf:li>
+            <rdf:li>reviving</rdf:li>
+            <rdf:li>symbol</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

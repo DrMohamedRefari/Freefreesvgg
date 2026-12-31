@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://inkscape.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" id="svg4170" sodipodi:version="0.32" viewBox="0 0 425.2 425.2" sodipodi:docname="cdcover_openclipart.svg" sodipodi:docbase="/home/cedric/Documents/OpenClipArt/CD">
+  <defs id="defs3">
+    <radialGradient id="radialGradient8545" gradientUnits="userSpaceOnUse" cy="333.59" cx="385.59" gradientTransform="scale(1.0008 .99922)" r="343.84">
+      <stop id="stop3794" stop-color="#d4dae6" offset="0"/>
+      <stop id="stop3796" stop-color="#3c5889" offset="1"/>
+    </radialGradient>
+  </defs>
+  <sodipodi:namedview id="base" bordercolor="#666666" borderopacity="1.0" guidetolerance="0.014111111cm" gridspacingy="0.10000000cm" gridspacingx="0.10000000cm" pagecolor="#ffffff" gridtolerance="0.014111111cm" showgrid="false" gridoriginy="0.0000000cm" gridoriginx="0.0000000cm" showguides="true">
+    <sodipodi:guide id="guide4180" position="0.0000000" orientation="vertical"/>
+    <sodipodi:guide id="guide4182" position="425.20954" orientation="horizontal"/>
+    <sodipodi:guide id="guide4184" position="425.21875" orientation="vertical"/>
+    <sodipodi:guide id="guide4186" position="0.0000000" orientation="horizontal"/>
+  </sodipodi:namedview>
+  <rect id="rect7779" height="424.56" width="425.22" y=".64021" x="-2.3093e-14" stroke-width="0" fill="url(#radialGradient8545)"/>
+  <g id="g2163" fill-rule="evenodd" transform="matrix(2.1337 0 0 2.1337 -357 -480.61)">
+    <path id="path6199" d="m289.14 331.4c-1.57-0.42-3.17 0.5-3.6 2.06l-13.75 50.85c-0.42 1.56 0.5 3.14 2.07 3.56l50.84 13.75c1.56 0.42 3.17-0.5 3.59-2.06l13.75-50.85c0.2-0.74 0.08-1.47-0.25-2.09v-0.03l-0.03-0.07v-0.03l-0.03-0.03-2.34-4.84-10.63 0.47-39.62-10.69z" fill-opacity=".2"/>
+    <rect id="rect6200" transform="rotate(15.118)" rx="1.3713" ry="1.3713" height="58.521" width="58.521" stroke="#ccc" y="241.33" x="358.96" stroke-width="1.25" fill="#fff"/>
+    <rect id="rect6201" transform="rotate(15.118)" rx="1.089" ry="1.089" height="46.473" width="46.473" y="247.69" x="364.64" stroke-width=".79413pt" fill="#f3e533"/>
+    <path id="path6202" d="m312.76 328.78l-10.69 3.44 0.1 0.03h-40.5c-1.62 0-2.91 1.28-2.91 2.9v52.69c0 1.62 1.29 2.91 2.91 2.91h52.69c1.62 0 2.9-1.29 2.9-2.91v-52.69c0-0.83-0.35-1.56-0.9-2.09l-3.6-4.28z" sodipodi:nodetypes="cccccccccccc" fill-opacity=".2"/>
+    <rect id="rect6203" rx="1.3713" ry="1.3713" height="58.521" width="58.521" stroke="#ccc" y="328.51" x="254.77" stroke-width="1.25" fill="#fff"/>
+    <rect id="rect6204" rx="1.089" ry="1.089" height="46.473" width="46.473" y="334.87" x="260.46" stroke-width=".79413pt" fill="#ff7f00"/>
+    <path id="path6205" d="m279.86 328.19l-9.19 6.12 2.25 0.25-40.19 14.34c-1.53 0.55-2.32 2.2-1.78 3.72l15.19 42.66-1.07-0.03-0.68 6.53 5.72 2.12h0.06c0.66 0.3 1.44 0.39 2.19 0.13l49.62-17.69c1.53-0.54 2.29-2.22 1.75-3.75l-17.66-49.59c-0.25-0.71-0.77-1.2-1.37-1.53l-4.84-3.28z" sodipodi:nodetypes="cccccccccccccccc" fill-opacity=".2"/>
+    <rect id="rect6206" transform="matrix(.942 -.33560 .33560 .942 0 0)" rx="1.3713" ry="1.3713" height="58.521" width="58.521" stroke="#ccc" y="402.82" x="95.468" stroke-width="1.25" fill="#fff"/>
+    <rect id="rect6207" transform="matrix(.942 -.33560 .33560 .942 0 0)" rx="1.089" ry="1.089" height="46.473" width="46.473" y="409.18" x="101.16" stroke-width=".79413pt" fill="#bf0000"/>
+  </g>
+  <text id="text5318" font-size="12" font-weight="bold" fill-opacity=".38693" sodipodi:linespacing="100%" fill-rule="evenodd" xml:space="preserve" y="99.913612" x="151.65596" font-family="Luxi Sans" fill="#ffffff">
+    <tspan id="tspan5320" sodipodi:role="line" x="151.65596" y="99.913612">OPENCLIPART.ORG</tspan>
+  </text>
+  <text id="text8547" font-size="24" font-weight="bold" xml:space="preserve" sodipodi:linespacing="100%" y="85.827965" x="41.181084" font-family="Luxi Sans" fill="#ffffff">
+    <tspan id="tspan8549" sodipodi:role="line" x="41.181084" y="85.827965">Open Clip Art Library</tspan>
+  </text>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>cdfrontcover openclipar 01</dc:title>
+        <dc:date>2010-04-15T14:43:51</dc:date>
+        <dc:description>public domain art uploaded anonymously from OCAL 0.18</dc:description>
+        <dc:source>http://openclipart.org/detail/47401/cdfrontcover-openclipar-01-by-anonymous</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cd</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>label</rdf:li>
+            <rdf:li>open</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
