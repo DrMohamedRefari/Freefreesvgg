@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg8633" viewBox="0 0 80 100" version="1.1">
+  <defs id="defs8635">
+    <linearGradient id="linearGradient9177" y2="998.35" gradientUnits="userSpaceOnUse" y1="975.43" x2="72.923" x1="23.335">
+      <stop id="stop9173" stop-color="#2b0000" offset="0"/>
+      <stop id="stop9175" stop-color="#910000" offset="1"/>
+    </linearGradient>
+    <filter id="filter9185">
+      <feGaussianBlur id="feGaussianBlur9187" stdDeviation="0.42290672"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(0 -952.36)">
+    <path id="path9158" stroke-linejoin="round" d="m19.761 958c-38.352 0.86942-2.1897 63.132 16.613 88.718 18.319-25.148 39.79-43.473 40.736-56.332 0.94528-12.859-8.1628-21.518-18.232-21.518-5.366 0-10.19 2.7372-13.526 7.0916-5.5091-6.3982-12.742-17.959-25.59-17.959z" stroke="#610000" stroke-linecap="round" stroke-width=".54762" fill="url(#linearGradient9177)"/>
+    <path id="path9183" opacity=".6" filter="url(#filter9185)" fill="#fff" d="m61.933 970.68a0.99542 0.99542 0 0 0 -0.40625 1.875c9.0487 5.2748 10.54 11.018 11.188 17.281a1.0011 1.0011 0 1 0 2 -0.094c0.0153-9.7133-4.7799-15.771-12.312-18.969a0.99542 0.99542 0 0 0 -0.46875 -0.0935z"/>
+    <path id="path9179" d="m62.405 971.51c7.2696 3.0865 11.683 8.6488 11.668 18.049-0.65925-6.3751-2.3769-12.633-11.668-18.049z" fill="#fff"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Another heart</dc:title>
+        <dc:date>2011-03-21T02:57:27</dc:date>
+        <dc:description>cartoon, clip art, clipart, heart, love, </dc:description>
+        <dc:source>http://openclipart.org/detail/128581/another-heart-by-maqndon</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>maqndon</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cartoon</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>heart</rdf:li>
+            <rdf:li>love</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

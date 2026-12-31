@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg9116" viewBox="0 0 669.11 675.53" version="1.1">
+  <defs id="defs9118">
+    <filter id="filter7429-9" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur7431-2" stdDeviation="6.6823034"/>
+    </filter>
+    <filter id="filter7413-9" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur7415-2" stdDeviation="2.2097775"/>
+    </filter>
+    <radialGradient id="radialGradient9075" gradientUnits="userSpaceOnUse" cy="-2568.7" cx="943.62" gradientTransform="matrix(1.4293 .37707 -.366 1.3873 -2119.5 -642.84)" r="222.04">
+      <stop id="stop3206-0" stop-color="#f00" offset="0"/>
+      <stop id="stop3208-4" stop-color="#f00" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <filter id="filter7509" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur7511" stdDeviation="4.486301"/>
+    </filter>
+    <linearGradient id="linearGradient9077" y2="-3589" xlink:href="#linearGradient7732" gradientUnits="userSpaceOnUse" x2="259.94" y1="-4123.2" x1="12.549"/>
+    <linearGradient id="linearGradient7732">
+      <stop id="stop7734" stop-color="#fff" offset="0"/>
+      <stop id="stop7736" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <filter id="filter7772" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur7774" stdDeviation="0.20925316"/>
+    </filter>
+    <filter id="filter8049" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur8051" stdDeviation="4.0864299"/>
+    </filter>
+    <linearGradient id="linearGradient9248" y2="-3911.7" xlink:href="#linearGradient7732" gradientUnits="userSpaceOnUse" x2="153.38" y1="-4290.7" x1="199.02"/>
+  </defs>
+  <g id="layer1" transform="translate(-2.4772 66.115)">
+    <g id="g9067" transform="matrix(1.3713 0 0 1.3713 107.41 5504.9)">
+      <path id="path7433" d="m286.52-4029.4c-43.952 2.1563-82.701 28.117-112.56 58.844-4.1875 3.4573-10.713 2.0516-13.168-2.7463-29.943-30.467-69.475-55.389-113.36-56.035-40.149 1.1828-76.318 28-95.094 62.469-15.626 31.954-9.7803 70.23 5.8215 101.03 28.266 61.857 78.349 109.64 126.41 156.36 34.94 34.762 67.744 73.213 86.296 119.32 25.868-63.866 74.442-114.79 124.48-160.72 42.803-43.89 82.818-94.347 97.679-155 7.5738-37.344-9.0572-77.73-40.158-99.309-18.678-14.838-42.148-24.757-66.342-24.222z" filter="url(#filter7429-9)" stroke="#000" stroke-width="1px" fill="#500"/>
+      <path id="path7435" filter="url(#filter7413-9)" fill="#800000" d="m284.26-4032.2c-43.413 2.056-81.942 27.892-111.38 58.188-4.3915 3.789-11.587 3.5668-14.578-1.7735-29.834-30.475-69.213-55.766-113.14-56.352-38.629 0.9384-73.27 26.482-92.531 58.844-16.478 30.672-12.107 68.605 2.6874 99.07 27.048 61.682 76.129 109.65 123.79 155.75 35.805 35.248 70.005 74.105 89.461 121.02 26.023-62.514 73.684-112.6 122.88-157.66 42.501-43.561 82.309-93.356 97.667-153.39 7.865-35.697-6.5943-75.256-35.964-97.019-19.109-16.208-43.476-27.262-68.9-26.69z"/>
+      <path id="path7449" filter="url(#filter7413-9)" fill="#800000" d="m284.26-4032.2c-43.413 2.056-81.942 27.892-111.38 58.188-4.3915 3.789-11.587 3.5668-14.578-1.7735-29.834-30.475-69.213-55.766-113.14-56.352-38.629 0.9384-73.27 26.482-92.531 58.844-16.478 30.672-12.107 68.605 2.6874 99.07 27.048 61.682 76.129 109.65 123.79 155.75 35.805 35.248 70.005 74.105 89.461 121.02 26.023-62.514 73.684-112.6 122.88-157.66 42.501-43.561 82.309-93.356 97.667-153.39 7.865-35.697-6.5943-75.256-35.964-97.019-19.109-16.208-43.476-27.262-68.9-26.69z"/>
+      <path id="path7501" filter="url(#filter7509)" d="m288.28-4026.7c-42.823 1.6336-79.915 28.126-108.91 57.719-11.772 9.6663-30.788 3.3415-37.875-9.0312-27.814-27.21-64.89-49.552-105.12-48.312-41.719 3.8356-80.046 36.703-87.594 78.281-5.0603 35.17 11.071 68.923 29.039 98.044 38.034 62.888 96.863 108.66 145.21 163.05 16.728 19.377 31.817 39.722 44.188 62.094 32.052-61.172 83.692-108.31 132.25-156.27 37.143-40.176 70.761-86.441 82.535-140.66 6.2387-38.466-17.823-77.404-52.183-93.804-12.661-6.9453-26.988-11.476-41.535-11.102z" fill="url(#radialGradient9075)"/>
+      <path id="path7730" filter="url(#filter7772)" d="m288.19-4018.5c-38.186 2.0402-72.118 23.782-97.969 50.719-13.176 16.838-42.594 14.321-53.875-3.4376-25.42-26.307-59.759-47.176-97.438-46.75-42.605 1.8584-82.273 38.984-82.75 82.459-0.1963 35.239 18.573 66.641 37.413 95.087 48.105 71.042 122.12 120.18 168.96 192.37 1.8983 1.2149 3.8895 9.9762 5.5856 5.2948 32.08-56 81.78-98.9 125.88-145.2 34.233-35.605 64.689-77.211 77.281-125.69 5.6631-17.296 4.075-36.425-3.7812-52.688-13.966-29.858-45.885-52.249-79.312-52.125z" fill="url(#linearGradient9077)"/>
+      <path id="path7812" filter="url(#filter8049)" d="m288.84-4004.1c-35.772 2.0493-66.554 23.73-92.007 47.162-15.142 17.59-42.919 17.605-61.43 5.6814-12.931-7.4294-18.796-22.139-31.162-30.336-28.572-22.665-71.917-29.639-103.29-8.8155-13.129 9.0322-23.057 22.4-28.208 37.464 90.014 57.636 200.15 78.652 306.03 70.94 22.665-1.3229 45.346-2.5588 67.939-4.8467 18.679-28.346 18.363-70.396-6.625-94.844-13.242-13.303-31.921-23.132-51.25-22.406z" fill="url(#linearGradient9248)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Heart Gloss 2</dc:title>
+        <dc:date>2010-08-15T01:48:52</dc:date>
+        <dc:description>Valentine hearts :-)</dc:description>
+        <dc:source>http://openclipart.org/detail/80605/heart-gloss-2-by-inky2010</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>inky2010</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Red</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>gloss</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>heart</rdf:li>
+            <rdf:li>hearts</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>in love</rdf:li>
+            <rdf:li>inky2010</rdf:li>
+            <rdf:li>love</rdf:li>
+            <rdf:li>valentine</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
