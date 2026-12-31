@@ -1,10 +1,22 @@
 | وصف الصورة | اسم الصورة |
 | --- | --- |
 | Vector illustration of a pirate flag with skull and bones. Black and white graphics of a pirates flag. | freesvg_10376.svg |
+| A drawing of flower. | freesvg_110651.svg |
+| A drawing of flower. | freesvg_110681.svg |
+| A drawing of philodendron. | freesvg_110992.svg |
+| Uses the OpenClipArt API to load images and display them in a frame with an aspect ratio of 16:9. Mirror computer, tablet, or phone to your TV via AppleTV, Chromecast, etc and turn the TV into a Digital Art Frame. Works full screen with Apple iphone 6 and apple tv. The SVG image accepts passed parameters to query Open... | freesvg_113257.svg |
+| Revised to allow colored backgrounds. Black background was requested - add bg=black to the url query string. Any color can be provided by name, rgb(r,g,b), or hex - hex must be preceded by %23 instead of #. Also added the ability to limit the number of images to something less than 20 by adding the amount to the query... | freesvg_113357.svg |
+| V3 - Added ability to remove frame by passing f=0 in the query string of the url. If the frame is not displayed, the credits are not displayed. Added ability to remove credits by passing c=0 in the query string of the url - not required if f=0 is passed. Can turn credits on by adding c=1 after f=0 i.e. ?f=0&c=1 Added t... | freesvg_113416.svg |
+| V4 - Added ability to specify an image background by appending ibg=color in the query string of the url where color can be a color name, rgb(r,g,b), or hex. If hex, # must be passed as %23 Added default queries and ids based on the time of year. Added local storage to save query string as defaults - pass ?x to delete a... | freesvg_114680.svg |
+| V4 - Added ability to specify an image background by appending ibg=color in the query string of the url where color can be a color name, rgb(r,g,b), or hex. If hex, # must be passed as %23 Added default queries and ids based on the time of year. Added local storage to save query string as defaults - pass ?x to delete a... | freesvg_114682.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
+| A drawing of plant., Clips, Fav Contributors, plant, | freesvg_134873.svg |
 | Tree top view | freesvg_135690.svg |
 | Tree top view | freesvg_135692.svg |
+| Tree top view | freesvg_135693.svg |
+| Tree top view | freesvg_135696.svg |
+| Tree top view | freesvg_135699.svg |
 | A drawing of plant. | freesvg_137520.svg |
 | Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
 | A clipart of a Arundina graminifolia. | freesvg_144766.svg |
@@ -40,6 +52,8 @@
 | Tree top view. | freesvg_177103.svg |
 | Tree top view. | freesvg_177106.svg |
 | Tree top view. | freesvg_177109.svg |
+| This grunge pattern is a cleanup of a toaster traced version of a generated thumbnail. | freesvg_178055.svg |
+| Background with a colorful vortex. | freesvg_178061.svg |
 | Tree top view. | freesvg_178331.svg |
 | Tree top view | freesvg_179510.svg |
 | A drawing of plant. | freesvg_179747.svg |
@@ -79,4 +93,5 @@
 | Vector image of red train. | freesvg_68873.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |
+| Road symbol for lady at work. | freesvg_80030.svg |
 | Barrel Fishs child Animation is made with "9va-pi / 9va-mac". | freesvg_98290.svg |
