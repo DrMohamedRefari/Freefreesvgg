@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 108 52" version="1.0">
+  <defs id="defs5">
+    <linearGradient id="linearGradient3217">
+      <stop id="stop3219" stop-color="#0a3608" offset="0"/>
+      <stop id="stop3221" stop-color="#154812" offset="1"/>
+    </linearGradient>
+    <filter id="filter3197" y="-.080172" width="1.4769" x="-.23846" height="1.1603">
+      <feGaussianBlur id="feGaussianBlur3199" stdDeviation="0.36328125"/>
+    </filter>
+    <filter id="filter3309">
+      <feGaussianBlur id="feGaussianBlur3311" stdDeviation="0.29882813"/>
+    </filter>
+    <linearGradient id="linearGradient3374" y2="36.812" gradientUnits="userSpaceOnUse" y1="36.812" x2="206" x1="202.19">
+      <stop id="stop3181" stop-color="#011600" offset="0"/>
+      <stop id="stop3183" stop-color="#0a3608" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3376" x1="243" xlink:href="#linearGradient3217" gradientUnits="userSpaceOnUse" x2="228" y1="13" y2="19"/>
+    <linearGradient id="linearGradient3378" x1="230.48" xlink:href="#linearGradient3217" gradientUnits="userSpaceOnUse" x2="226.74" y1="27.618" y2="24.337"/>
+  </defs>
+  <g id="g3333" transform="translate(-178 12.959)">
+    <path id="path3171" fill="#032c00" d="m252 21l1 3h-1l-2-3"/>
+    <g id="g3203" transform="matrix(.928 -.37258 .37258 .928 21.447 103.73)" fill="#292929">
+      <path id="path3187" filter="url(#filter3197)" d="m276-13l3-0.531 0.44 9.531 0.22 1.3437-1-0.3437-0.66-1 0.41-1-2.41-8z"/>
+      <path id="path3201" filter="url(#filter3197)" transform="matrix(-.99972 .023689 -.023689 -.99972 557.84 -13.858)" d="m276-13l3-0.531 0.44 9.531 0.22 1.3437-1-0.3437-0.66-1 0.41-1-2.41-8z"/>
+    </g>
+    <path id="path2399" fill="#154812" d="m201 30s-3.56 3.022-3 4.266c0.56 1.23 6.05 0.843 6.05 0.843l5.95-0.109v2l32-11 36-16c3-1 8-18 8-18l-4 1-10 15-28 9-10-7 0.41-0.6685c-5.21 0.6503-10.15 1.6105-14.52 3.2575 0.16 0.372 0.58 0.454 1.11 0.411l-1 4 2 2-2 4-6 3-9 5-2-1h-2z"/>
+    <path id="path3173" stroke-linejoin="round" d="m239.37 21.797l0.39 2.022" stroke="#000" stroke-linecap="round" fill="none"/>
+    <path id="path3175" fill="#0a3608" d="m204 35c0.2-0.205 4.26-0.598 6 0 0.14 0.667 0.19 1.333 0 2-1 1.248-4.63 1.714-5 1-0.43-1-0.54-1.625-1-3z"/>
+    <path id="path3177" fill="url(#linearGradient3374)" d="m205.69 35.812c-1.01 0.618-2.13 0.971-3.5 1.188l0.19 0.812c1.19-0.266 2.35-0.867 3.62-0.406"/>
+    <path id="path3207" fill="url(#linearGradient3376)" d="m228 21h2c5 0 10.38-3.062 13.38-5.594 0.27-1.24-0.16-1.955-1.04-3.031-4.34-0.375-9.34 0.625-14.34 3.625l-2 1"/>
+    <path id="path3225" stroke-linejoin="round" d="m229 16.672l1-0.36" stroke="#000" stroke-linecap="round" fill="none"/>
+    <path id="path3227" stroke-linejoin="round" d="m230 20.172l1.33-0.375" stroke="#000" stroke-linecap="round" fill="none"/>
+    <path id="path3229" stroke-linejoin="round" d="m233.59 15.406l0.22 0.594" stroke="#000" stroke-linecap="round" fill="none"/>
+    <path id="path3231" stroke-linejoin="round" d="m229.59 18l0.82-0.312 0.25 0.906-0.66 0.218-0.41-0.812z" stroke="#000" stroke-linecap="round" fill="none"/>
+    <path id="path3233" fill="#032c00" d="m261 15h6l3-1h-5l-4 1z"/>
+    <path id="path3235" stroke-linejoin="round" d="m218 34c-0.17 0.75-0.2 1.5-0.2 2.25" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3237" stroke-linejoin="round" d="m222 32c1.35 1.042 2.08 2.806 2.56 4.844" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3239" stroke-linejoin="round" d="m230 30v2.422" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3241" stroke-linejoin="round" d="m234.27 28c1.32 1.49 2.03 3.255 2.35 5.203" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3243" stroke-linejoin="round" d="m239 32.234c-0.18 0.087-0.93 0.473-2.02 0.844-4.03 1.382-12.96 4.165-16.98 5.288-0.71 0.199-2 0.315-2.56 0.196" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3245" stroke-linejoin="round" d="m210.7 37.766c1.06 0.209 1.97 0.024 2.86-0.219l16.92-5.266c0.75-0.235 1.32-0.504 1.86-0.781" stroke="#000" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3247" fill="url(#linearGradient3378)" d="m226.53 23.562c2.84-0.088 5.68-0.162 8.44 0.157 0.38 0.487 0.3 0.872 0.28 1.281 0.41-0.204 0.81-0.448 1.22-0.25 1.02 1.575 0.7 2.409 0.44 3.438l-10.72 2.374c-1.01-1.243-1.01-2.456-0.1-3.187 1.21-0.605 2.07-1.155 2.19-1.844l-2.28 0.094c-0.33-0.744-0.61-1.482 0.53-2.063z"/>
+    <path id="path3249" stroke-linejoin="round" d="m242.16 12.562c0.74 0.639 1.08 1.56 1 2.782" stroke="#383838" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3265" stroke-linejoin="round" d="m226.05 27.531c0.71-0.02 0.9 2.831 0.17 2.86-0.73 0.028-0.88-2.839-0.17-2.86z" stroke="#383838" stroke-linecap="round" stroke-width=".5" fill="#444"/>
+    <path id="path3267" stroke-linejoin="round" d="m236.2 24.859c0.75 0.639 0.86 1.607 0.77 2.829" stroke="#383838" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3279" stroke-linejoin="round" d="m227.98 27.172l9.99-1.891" stroke="#484848" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3277" stroke-linejoin="round" d="m228.11 26.812l10.01-1.984" stroke="#282828" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3269" stroke-linejoin="round" d="m228.17 26.438l9.99-1.891" stroke="#484848" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3275" stroke-linejoin="round" d="m228.25 27.469l10.13-2" stroke="#282828" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3271" stroke-linejoin="round" d="m228.39 27.094l10.11-1.922" stroke="#484848" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3273" stroke-linejoin="round" d="m238.64 25.734c-0.05 0-9.94 1.985-9.94 1.985" stroke="#484848" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3281" stroke-linejoin="round" d="m224.59 11.125l-1.21-5.1563" stroke="#282828" stroke-linecap="round" fill="none"/>
+    <path id="path3283" filter="url(#filter3309)" fill="#444" d="m223.41 6.625l-6.41 1.375-1-0.4375-38 10.438 38-7.625 1-1.375 6.53-1.4063 6.47-1.5937 3 1 1-1 37-13-2-1-34 11h-4l-1 2-6.59 1.625z"/>
+    <path id="path3329" stroke-linejoin="round" d="m207.28 23.656c-0.57 0.117-1 0.615-1 1.219 0 0.501 0.29 0.926 0.72 1.125l-1.22 1-0.15 2.487 0.37 0.943 3.56-1.997 0.22-1.058-0.19-2.719-0.81 0.25v-0.031c0-0.69-0.56-1.219-1.25-1.219-0.09 0-0.17-0.016-0.25 0z" stroke="#282828" stroke-linecap="round" stroke-width=".4" fill="#31442e"/>
+    <path id="path3331" fill="#666" d="m204.22 28.422l-2.72 0.578-0.5 1h2l2 1 1.17-0.516 2.21-1.484-4.16-0.578z"/>
+    <path id="path3327" fill="#666" d="m220 17l-1.34 0.516 0.04 2.218-1.87 1.782 0.76 2.703 2.41-1.219 2-4-2-2z"/>
+    <path id="path3321" stroke-linejoin="round" d="m215.5 19.281c-0.57 0.117-1 0.615-1 1.219 0 0.501 0.29 0.926 0.72 1.125l-1.22 1-0.5 2.719 0.5 0.656 3.54-1.776 0.46-1.224-0.19-2.719-0.81 0.25v-0.031c0-0.69-0.56-1.219-1.25-1.219-0.09 0-0.17-0.016-0.25 0z" stroke="#282828" stroke-linecap="round" stroke-width=".4" fill="#31442e"/>
+    <path id="path3315" stroke-linejoin="round" d="m220 17s-9.31 3-12.94 5c-3.62 2-6.06 8-6.06 8h2l2 1 9-5 6-3 2-4-2-2z" fill-opacity=".4" stroke="#282828" stroke-linecap="round" stroke-width=".4" fill="#666"/>
+    <path id="path3313" stroke-linejoin="round" d="m220 17s-7.75 3-11.38 5c-3.62 2-6.02 7.918-6.02 7.918" stroke="#282828" stroke-linecap="round" stroke-width=".5" fill="none"/>
+    <path id="path3317" stroke-linejoin="round" d="m207 22c2-1 5 2 7 4" stroke="#282828" stroke-linecap="round" stroke-width=".4" fill="none"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Helicopter</dc:title>
+        <dc:date>2008-07-10T16:11:44</dc:date>
+        <dc:description>little-detail for low-rez heli. made for http://happypenguin.org/show?Paratim</dc:description>
+        <dc:source>http://openclipart.org/detail/17687/helicopter-by-qubodup</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>qubodup</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>air vehicle</rdf:li>
+            <rdf:li>army</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>fly</rdf:li>
+            <rdf:li>flying</rdf:li>
+            <rdf:li>heli</rdf:li>
+            <rdf:li>helicopter</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

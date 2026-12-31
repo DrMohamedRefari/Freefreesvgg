@@ -1,0 +1,387 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2985" height="210mm" width="297mm" version="1.1">
+  <defs id="defs2987">
+    <linearGradient id="linearGradient3923" y2="465.39" gradientUnits="userSpaceOnUse" y1="601.87" x2="351.83" x1="125.53">
+      <stop id="stop3919" stop-color="#e3e2db" offset="0"/>
+      <stop id="stop3921" stop-color="#e3e2db" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4074" y2="325.47" gradientUnits="userSpaceOnUse" y1="231.61" x2="576.98" x1="542.43">
+      <stop id="stop3823" stop-color="#fff" offset="0"/>
+      <stop id="stop3825" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4082" x1="170.44" gradientUnits="userSpaceOnUse" y1="161.36" gradientTransform="translate(637.44 44.339)" x2="132.44" y2="259.25">
+      <stop id="stop3813" stop-color="#fff" offset="0"/>
+      <stop id="stop3815" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4132" y2="582.85" gradientUnits="userSpaceOnUse" y1="613.8" x2="246.75" x1="252.45">
+      <stop id="stop4128" stop-color="#fff" offset="0"/>
+      <stop id="stop4130" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4142" y2="555.17" gradientUnits="userSpaceOnUse" y1="633.34" x2="183.23" x1="69.219">
+      <stop id="stop4138" stop-color="#fff" offset="0"/>
+      <stop id="stop4140" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4152" y2="557.61" gradientUnits="userSpaceOnUse" y1="615.43" x2="456.03" x1="489.42">
+      <stop id="stop4148" offset="0"/>
+      <stop id="stop4150" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4230" x1="750.01" gradientUnits="userSpaceOnUse" y1="94.453" gradientTransform="translate(1.7275 168.14)" x2="752.25" y2="88.142">
+      <stop id="stop4226" offset="0"/>
+      <stop id="stop4228" stop-color="#784421" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4238" x1="744.31" gradientUnits="userSpaceOnUse" y1="128.86" gradientTransform="translate(-3.455 156.62)" x2="746.96" y2="121.33">
+      <stop id="stop4234" offset="0"/>
+      <stop id="stop4236" stop-color="#784421" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4246" x1="299.43" gradientUnits="userSpaceOnUse" y1="184.97" gradientTransform="translate(226.88 188.3)" x2="290.79" y2="170.57">
+      <stop id="stop4242" offset="0"/>
+      <stop id="stop4244" stop-color="#784421" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4254" x1="378.32" gradientUnits="userSpaceOnUse" y1="248.31" gradientTransform="translate(157.78 98.466)" x2="369.68" y2="234.49">
+      <stop id="stop4250" offset="0"/>
+      <stop id="stop4252" stop-color="#784421" offset="1"/>
+    </linearGradient>
+    <filter id="filter4404" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4406" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4408" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4410" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4412" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4414" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4416" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4418" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4420" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4422" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4424" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4426" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4428" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4430" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4432" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4434" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4436" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4438" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4440" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4442" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4444" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4446" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4448" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4450" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4452" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4454" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4456" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4458" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4460" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4462" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4464" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4466" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4468" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4470" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4472" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4474" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4476" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4478" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4480" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4482" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4484" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4486" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4488" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4490" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4492" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4494" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4496" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4498" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4500" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4502" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4504" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4506" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4508" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4510" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4512" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4514" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4516" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4518" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4520" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4522" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4524" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4526" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4528" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4530" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4532" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4534" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4536" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4538" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4540" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4542" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4544" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4546" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4548" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4550" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4552" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4554" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4556" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4558" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4560" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4562" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4564" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4566" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4568" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4570" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4572" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4574" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4576" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4578" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4580" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4582" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4584" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4586" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4588" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4590" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4592" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4594" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4596" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4598" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4600" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4602" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4604" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4606" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4608" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4610" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4612" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4614" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4616" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4618" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4620" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4622" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4624" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4626" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4628" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4630" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4632" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4634" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4636" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4638" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4640" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4642" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4644" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4646" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4648" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4650" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4652" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4654" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4656" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4658" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4660" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4662" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4664" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4666" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4668" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4670" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4672" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4674" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4676" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4678" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4680" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4682" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4684" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4686" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4688" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4690" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4692" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4694" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4696" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4698" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4700" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4702" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4704" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4706" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4708" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4710" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4714" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4716" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4718" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4720" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4722" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4724" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4726" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4728" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4730" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4732" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4734" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4736" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4738" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4740" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4744" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4746" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4748" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4750" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4752" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4754" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4756" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4758" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4760" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4762" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4764" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4766" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4768" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4770" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4772" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4774" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4776" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4778" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4780" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4782" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4784" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4786" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4788" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4790" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4792" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4794" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4796" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4798" operator="atop" in2="result3"/>
+    </filter>
+    <filter id="filter4800" width="1" y="0" x="0" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4802" in="SourceAlpha" stdDeviation="2.3" result="result0"/>
+      <feMorphology id="feMorphology4804" in="SourceAlpha" radius="6.6" result="result1"/>
+      <feGaussianBlur id="feGaussianBlur4806" stdDeviation="8.9" in="result1"/>
+      <feColorMatrix id="feColorMatrix4808" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0" result="result91"/>
+      <feComposite id="feComposite4810" operator="out" in="result0" in2="result91" result="result2"/>
+      <feGaussianBlur id="feGaussianBlur4812" stdDeviation="1.7" result="result4"/>
+      <feDiffuseLighting id="feDiffuseLighting4814" surfaceScale="10" result="result92">
+        <feDistantLight id="feDistantLight4816" elevation="45" azimuth="225"/>
+      </feDiffuseLighting>
+      <feBlend id="feBlend4818" mode="multiply" in2="SourceGraphic" result="result93"/>
+      <feComposite id="feComposite4820" operator="in" in2="SourceAlpha" result="result3"/>
+      <feSpecularLighting id="feSpecularLighting4822" surfaceScale="5" in="result4" specularExponent="17.9" result="result94">
+        <feDistantLight id="feDistantLight4824" elevation="45" azimuth="225"/>
+      </feSpecularLighting>
+      <feComposite id="feComposite4826" operator="atop" in2="result3"/>
+    </filter>
+    <linearGradient id="linearGradient4862" y2="540.25" gradientUnits="userSpaceOnUse" y1="650.81" x2="365.07" x1="382.35">
+      <stop id="stop4858" stop-color="#fff" offset="0"/>
+      <stop id="stop4860" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1">
+    <g id="g4864">
+      <path id="path3005" fill="#008000" d="m145.11 628.93c176.75-25.21 346.47-71.53 507.88-142.81 102.15-50.03 202.65-101.47 267.18-183.11 14.51-33.11 26.05-67.12 25.34-104.8-13.85-28.86-49.94-37.17-82.92-48.37-113.89 21.95-225.44 63.84-336.28 111.71-86.66 44.91-168.63 96.37-247.61 152.02-73.8 56.25-128.97 122.38-178.51 192.33z"/>
+      <path id="path3777" fill="#a40" d="m691.38 215.59c48.576 12.337 101.39 22.857 129.48 43.974 3.3934 7.5734 2.6546 14.32-1.6287 20.359-39.056 36.05-82.03 67.528-130.29 92.835-95.08 54.877-181.9 73.979-267.92 89.578-29.656-5.1206-67.699-0.56387-78.991-26.873l4.8861-13.029c50.928-43.411 101.49-87.295 162.87-117.27z"/>
+      <path id="path3777-4" fill="url(#linearGradient4082)" d="m691.03 215.92c48.576 12.337 101.39 22.857 129.48 43.974 3.3934 7.5734 2.6546 14.32-1.6287 20.359-39.056 36.05-82.03 67.528-130.29 92.835-95.08 54.877-181.9 73.979-267.92 89.578-29.656-5.1206-67.699-0.56387-78.991-26.873l4.8861-13.029c50.928-43.411 101.49-87.295 162.87-117.27z"/>
+      <path id="path3779" fill="#ffb380" d="m684.05 269.33c50.157-0.0181 69.615 17.918 108.23 33.766-45.851 39.407-99.319 65.485-150.93 94.808-70.55 33.855-144.64 51.188-219.76 63.699l-37.477-3.5608c52.445-51.867 92.696-86.717 155.8-120.31l113.19-60.261c11.075-6.514 21.406-9.307 30.945-8.1434z"/>
+      <path id="path3775" fill="#3e4837" d="m100.16 607.29 8.9578 16.287c12.973 10.851 23.457 15.482 33.388 18.73 182.41-7.8461 353.22-66.719 520.36-141.7 107.72-48.722 206.84-104.08 261.4-193.81l11.401-42.346-17.101 39.903c-68.68 85.49-165.84 135.38-264.65 183.22-164.24 70.2-333.17 118.98-508.15 140.06z"/>
+      <path id="path3781" fill="#0f0" d="m100.16 605.66 21.987-32.574c9.0562 15.461 25.81 19.375 43.974 21.173 176.97-17.872 329.91-72.435 478.02-134.37 104.18-47.778 197.31-103.73 266.29-177.53 15.103-27.764 26.886-56.433 25.245-88.763-3.4906-11.963-16.277-19.278-25.245-28.502 13.733 8.3344 27.799 16.502 32.574 29.316 3.9524 47.927-8.6271 79.322-22.802 109.12-65.97 81.79-164.85 134.8-267.1 184.85-159.57 69.08-328.52 115.52-506.52 140.07z"/>
+      <path id="path3783" fill="#4d4d4d" d="m738.79 360.59 88.677-61.038c16.946 14.913 38.429 27.233 45.49 47.794l-64.493 45.49c-13.39-16.89-45.35-22.18-69.68-32.24z"/>
+      <path id="path3785" fill="#4d4d4d" d="m599.44 230.46 16.123 4.6066c-32.183 12.945-62.252 28.707-89.829 47.794l-21.881-9.2132z"/>
+      <path id="path3819" fill="url(#linearGradient4074)" d="m691.03 215.92c48.576 12.337 101.39 22.857 129.48 43.974 3.3934 7.5734 2.6546 14.32-1.6287 20.359-39.056 36.05-82.03 67.528-130.29 92.835-95.08 54.877-181.9 73.979-267.92 89.578-29.656-5.1206-67.699-0.56387-78.991-26.873l4.8861-13.029c50.928-43.411 101.49-87.295 162.87-117.27z"/>
+      <path id="path3791" fill="#333" d="m532.06 311.07 48.945-36.277 158.35 58.734-53.552 39.732z"/>
+      <path id="path3787" fill="#4d4d4d" d="m557.4 263.28 211.33 76.585-6.3341 5.7583-212.48-78.312z"/>
+      <path id="path3789" fill="#4d4d4d" d="m498.86 297.26 216.88 88.323-6.5903 4.9411-215.08-88.94z"/>
+      <path id="path3829" fill="#008000" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z"/>
+      <path id="path3831" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z" fill="#7fff2a"/>
+      <path id="path3869" filter="url(#filter4772)" d="m145.11 628.93c176.75-25.21 346.47-71.53 507.88-142.81 102.15-50.03 202.65-101.47 267.18-183.11 14.51-33.11 26.05-67.12 25.34-104.8-13.85-28.86-49.94-37.17-82.92-48.37-113.89 21.95-225.44 63.84-336.28 111.71-86.66 44.91-168.63 96.37-247.61 152.02-73.8 56.25-128.97 122.38-178.51 192.33z" fill="#008000"/>
+      <path id="path3871" d="m691.38 215.59c48.576 12.337 101.39 22.857 129.48 43.974 3.3934 7.5734 2.6546 14.32-1.6287 20.359-39.056 36.05-82.03 67.528-130.29 92.835-95.08 54.877-181.9 73.979-267.92 89.578-29.656-5.1206-67.699-0.56387-78.991-26.873l4.8861-13.029c50.928-43.411 101.49-87.295 162.87-117.27z" fill="#a40"/>
+      <path id="path3873" fill="url(#linearGradient4082)" d="m691.03 215.92c48.576 12.337 101.39 22.857 129.48 43.974 3.3934 7.5734 2.6546 14.32-1.6287 20.359-39.056 36.05-82.03 67.528-130.29 92.835-95.08 54.877-181.9 73.979-267.92 89.578-29.656-5.1206-67.699-0.56387-78.991-26.873l4.8861-13.029c50.928-43.411 101.49-87.295 162.87-117.27z"/>
+      <path id="path3875" d="m684.05 269.33c50.157-0.0181 69.615 17.918 108.23 33.766-45.851 39.407-99.319 65.485-150.93 94.808-70.55 33.855-144.64 51.188-219.76 63.699l-37.477-3.5608c52.445-51.867 92.696-86.717 155.8-120.31l113.19-60.261c11.075-6.514 21.406-9.307 30.945-8.1434z" fill="#fc0"/>
+      <path id="path3877" d="m100.16 607.29 8.9578 16.287c12.973 10.851 23.457 15.482 33.388 18.73 182.41-7.8461 353.22-66.719 520.36-141.7 107.72-48.722 206.84-104.08 261.4-193.81l11.401-42.346-17.101 39.903c-68.68 85.49-165.84 135.38-264.65 183.22-164.24 70.2-333.17 118.98-508.15 140.06z" fill="#3e4837"/>
+      <path id="path3879" d="m100.16 605.66 21.987-32.574c9.0562 15.461 25.81 19.375 43.974 21.173 176.97-17.872 329.91-72.435 478.02-134.37 104.18-47.778 197.31-103.73 266.29-177.53 15.103-27.764 26.886-56.433 25.245-88.763-3.4906-11.963-16.277-19.278-25.245-28.502 13.733 8.3344 27.799 16.502 32.574 29.316 3.9524 47.927-8.6271 79.322-22.802 109.12-65.97 81.79-164.85 134.8-267.1 184.85-159.57 69.08-328.52 115.52-506.52 140.07z" fill="#0f0"/>
+      <path id="path3881" filter="url(#filter4432)" d="m738.79 360.59 88.677-61.038c16.946 14.913 38.429 27.233 45.49 47.794l-64.493 45.49c-13.39-16.89-45.35-22.18-69.68-32.24z" fill="#4d4d4d"/>
+      <path id="path3883" filter="url(#filter4544)" d="m599.44 230.46 16.123 4.6066c-32.183 12.945-62.252 28.707-89.829 47.794l-21.881-9.2132z" fill="#4d4d4d"/>
+      <path id="path4164" filter="url(#filter4572)" fill="url(#linearGradient4254)" d="m343.98 439.23c73.05-65.62 155.25-129.4 347.23-211.58l1.0077 13.532c-139.14 49.5-241.9 127.34-340.39 206.94-3.1528-2.6047-5.8434-5.5175-7.8457-8.8893z"/>
+      <path id="path4166" filter="url(#filter4656)" fill="url(#linearGradient4246)" d="m357.77 451.65c104.43-80.6 209.38-163.4 333.15-199.31l0.35989 13.388c-122.32 28.382-219.76 113.5-320.09 190.45-5.4841-1.133-9.4348-2.841-13.424-4.5346z"/>
+      <path id="path4168" filter="url(#filter4600)" fill="url(#linearGradient4230)" d="m691 227.44c44.64 8.9971 88.396 22.634 131.5 45.418-1.2109 4.0148-3.2374 7.7382-7.1259 10.797-39.06-24.794-79.609-34.458-123.23-42.539z"/>
+      <path id="path4170" filter="url(#filter4628)" fill="url(#linearGradient4238)" d="m690.7 252.48c39.723 4.8593 79.674 18.58 113.58 40.812l-8.7094 7.6297c-29.662-19.352-68.634-35.745-104.44-35.053z"/>
+      <path id="path3887" filter="url(#filter4516)" fill="#333" d="m532.06 311.07 61.16-30.577 157.54 55.477-60.881 40.546z"/>
+      <path id="path3889" filter="url(#filter4488)" d="m557.4 263.28 211.33 76.585-6.3341 5.7583-212.48-78.312z" fill="#4d4d4d"/>
+      <path id="path3891" filter="url(#filter4460)" d="m498.86 297.26 216.88 88.323-6.5903 4.9411-215.08-88.94z" fill="#4d4d4d"/>
+      <path id="path3893" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z" fill="#008000"/>
+      <path id="path3895" fill="#7fff2a" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z"/>
+      <path id="path3905" filter="url(#filter4744)" fill="#333" d="m736.57 193.19 122.15-32.574c18.767 11.635 45.419 15.386 54.561 36.645 7.3054 25.34-7.8698 45.061-16.694 66.369l-7.3291 8.1434c-52.65-55.19-101.96-55.24-152.69-78.58z"/>
+      <path id="path3915" fill="url(#linearGradient3923)" d="m306.34 397.45c-52.456 31.954-127.65 98.009-183.69 177.35 3.4949 8.0976 34.709 20.683 44.339 19.578 153.42-18.97 274.46-51.846 306.36-94.407-22.096-2.6914-24.931-28.009-71.935-28.194-14.087-5.2526-34.003-47.144-58.264-49.516-8.4409-19.962-42.027-4.8544-36.814-24.816z"/>
+      <path id="path4108" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z" fill="url(#linearGradient4132)"/>
+      <path id="path4134" fill="url(#linearGradient4142)" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z"/>
+      <path id="path4144" fill="url(#linearGradient4152)" d="m100.16 607.29 8.9578 16.287c12.973 10.851 23.457 15.482 33.388 18.73 182.41-7.8461 353.22-66.719 520.36-141.7 107.72-48.722 206.84-104.08 261.4-193.81l11.401-42.346-17.101 39.903c-68.68 85.49-165.84 135.38-264.65 183.22-164.24 70.2-333.17 118.98-508.15 140.06z"/>
+      <path id="path4356" filter="url(#filter4714)" stroke="#000" stroke-width="1px" d="m246.45 438.91c-20.244 75.94 63.542 102.36 156.91 107.68 9.1302 31.534 23.81 14.025 60.174 11.517 29.493-7.8696 55.3-15.739 72.554-23.609l6.3341 16.699c-71.682 26.672-147.91 50.1-230.33 69.099-56.598 10.106-113.48 18.805-171.6 21.306l-33.398-18.426-7.4858-18.426 22.457-31.095c37.657-46.001 76.155-91.762 124.38-134.74z"/>
+      <path id="path4358" filter="url(#filter4800)" fill="url(#linearGradient4862)" d="m123.06 616.39-22.2-10.836 10.608-15.508 10.608-15.508 3.8806 4.5336c5.5016 6.4274 17.974 12.251 30.408 14.197 8.3314 1.3044 12.085 1.3081 23.033 0.0227 108.17-12.7 208.03-36.783 324.03-78.141 117.14-41.767 195.75-77.529 268.34-122.06 9.5011-5.8297 17.932-10.976 18.735-11.435 1.6839-0.96346 8.2013 2.7957 14.146 8.1596l4.0905 3.6906 31.035-21.907c17.069-12.049 31.643-22.412 32.387-23.029 1.7572-1.4582-0.74353-7.6587-5.971-14.805l-3.7909-5.1824 6.5082-5.5788c3.5795-3.0683 14.117-12.791 23.416-21.605l16.908-16.026 7.4449-14.672c12.887-25.397 19.202-47.823 19.202-68.193 0-11.753-0.45344-13.021-7.7316-21.625-6.5253-7.7138-4.7039-7.769 3.6746-0.11148 10.867 9.9321 11.372 11.646 10.623 36.055-0.88409 28.807-4.941 46.115-17.388 74.185-6.0785 13.708-13.382 23.058-34.327 43.947-46.663 46.538-103.85 84.769-200.73 134.2-38.185 19.483-74.437 34.953-131.49 56.109-117.93 43.73-247.38 77.161-375.55 96.981-18.44 2.8517-34.465 5.1384-35.612 5.0817-1.1468-0.0567-12.075-4.9795-24.285-10.939z"/>
+      <path id="path4360" filter="url(#filter4684)" fill="url(#linearGradient4152)" d="m100.16 607.29 8.9578 16.287c12.973 10.851 23.457 15.482 33.388 18.73 182.41-7.8461 353.22-66.719 520.36-141.7 107.72-48.722 206.84-104.08 261.4-193.81l11.401-42.346-17.101 39.903c-68.68 85.49-165.84 135.38-264.65 183.22-164.24 70.2-333.17 118.98-508.15 140.06z"/>
+      <path id="path4364" filter="url(#filter4404)" transform="matrix(.47398 .41145 -.66064 .29519 583.95 295.79)" d="m198.08 481.52a72.554 38.005 0 1 1 -0.002 -0.25226"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>canoe</dc:title>
+        <dc:date>2012-04-14T18:02:22</dc:date>
+        <dc:description>A simple canoe clipart</dc:description>
+        <dc:source>http://openclipart.org/detail/169525/canoe-by-hatalar205</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>hatalar205</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>canoe</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>kayak</rdf:li>
+            <rdf:li>risky sport</rdf:li>
+            <rdf:li>river</rdf:li>
+            <rdf:li>sport</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

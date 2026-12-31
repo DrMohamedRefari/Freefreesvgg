@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg4373" viewBox="0 0 697.35 194.95" version="1.1">
+  <defs id="defs4375">
+    <filter id="filter4952" height="1.7952" width="1.1413" y="-.39759" x="-.070664" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4954" stdDeviation="17.989844"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(-51.106 -9.1726)">
+    <g id="g4956">
+      <path id="rect4920" opacity=".7" filter="url(#filter4952)" d="m159.75 52.348v108.59h23.406v-108.59h-23.406zm456.62 0v108.59h23.438v-108.59h-23.438zm-478.72 12.781v83.031h17.031v-83.031h-17.031zm50.562 0v83.031h17.031v-83.031h-17.031zm406.09 0v83.031h17.031v-83.031h-17.031zm50.562 0v83.031h17.031v-83.031h-17.031zm-550.59 31.938v19.156h38.312v-19.156h-38.312zm116.03 0v19.156h378.94v-19.156h-378.94zm456.62 0v19.156h38.344v-19.156h-38.344z"/>
+      <g id="g4907" transform="matrix(.74510 0 0 .74510 132.61 -139.93)">
+        <rect id="rect4381" y="318.08" width="508.57" height="25.714" x="104.29"/>
+        <rect id="rect4891" y="258.08" width="31.429" height="145.71" x="36.429"/>
+        <rect id="rect4893" y="275.22" width="22.857" height="111.43" x="74.643"/>
+        <rect id="rect4895" y="275.22" width="22.857" height="111.43" x="6.7857"/>
+        <rect id="rect4897" y="318.08" width="51.429" height="25.714" x="-51.429"/>
+        <rect id="rect4899" y="258.08" width="31.429" height="145.71" x="649.29"/>
+        <rect id="rect4901" y="275.22" width="22.857" height="111.43" x="687.5"/>
+        <rect id="rect4903" y="275.22" width="22.857" height="111.43" x="619.64"/>
+        <rect id="rect4905" y="318.08" width="51.429" height="25.714" x="717.14"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>barbell</dc:title>
+        <dc:date>2011-05-28T06:02:08</dc:date>
+        <dc:description>Black and white barbell</dc:description>
+        <dc:source>http://openclipart.org/detail/140947/barbell-by-gsagri04</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Barbel</rdf:li>
+            <rdf:li>black and white</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>energy</rdf:li>
+            <rdf:li>gym</rdf:li>
+            <rdf:li>lifting</rdf:li>
+            <rdf:li>muscle</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>power</rdf:li>
+            <rdf:li>sport</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>weight</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

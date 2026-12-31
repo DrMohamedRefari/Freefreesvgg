@@ -15239,10 +15239,110 @@
 | Photo-realistic vector illustration of sports balls. Drawing of balls, balls designed for the sport. | freesvg_5886.svg |
 | Vector illustration of soccer ball with reflection. Black and white drawing of a ball used to play sports. | freesvg_5888.svg |
 | Vector image of blue towel with white bubbles and red fish. | freesvg_5889.svg |
+| Silhouette vector drawing of weights. Black and white graphics of sport's gym equipment. | freesvg_5892.svg |
 | A simple vector illustration of a tennis ball. Color drawing of a green ball for playing tennis. | freesvg_5893.svg |
 | Vector illustration of a sporty vegetable comic character. Color drawing of a running veggie. | freesvg_5894.svg |
+| Vector drawing of basketball wolf. Color graphics of animal playing basketball. | freesvg_5895.svg |
+| Vector image of a soccer goal. Football game part of stadium green illustration. | freesvg_5896.svg |
 | Vector drawing of a bicycle. Red and black two-wheeler bike graphics. | freesvg_5897.svg |
+| Vector illustration of mini-golf playground. Color graphics of playground for playing sports. | freesvg_5900.svg |
+| Vector illustration of a Converse sport shoe. Photorealistic drawing of green fashion sport footwear. | freesvg_5901.svg |
+| Vector illustration of a bodybuilder, pictured on the match label. Color sticker graphics of a muscular man. | freesvg_5902.svg |
+| Vector illustration of 5 pins used in a bowling game. | freesvg_5903.svg |
+| Vector illustration of a portion of a golf club. Black and white drawing of a golf club head. | freesvg_5904.svg |
+| Basketball vector illustration. Color drawing of a basketball rim, net and ball. | freesvg_5905.svg |
+| Vector illustration of basketball.Photo-realistic graphics of a basketball ball. | freesvg_5906.svg |
+| Vector illustration of a soccer playing boy. Color drawing of a guy shooting a football. | freesvg_5907.svg |
+| Vector basketball image. Color drawing of a photorealistic sport equipment. | freesvg_5908.svg |
+| A simple canoe clip art vector image. Illustration of a small, human-powered boat. | freesvg_5909.svg |
+| Vector clip art of a bicycle. Red two-wheeler bike drawing. | freesvg_5910.svg |
+| Vector illustration of a rope as used in sports. Yellow gym equipment drawing. | freesvg_5911.svg |
+| Vector illustration of a Lamborghini vehicle. Drawing of luxury Italian sports car. | freesvg_5912.svg |
+| Vector outline illustration of a cheerful girl. Drawing of a woman in high heels and miniskirt. | freesvg_5914.svg |
+| Vector image of surfing equipment. Drawing of three blue surfboards with flower pattern. | freesvg_5915.svg |
+| Vector illustration of a pouch for sport clothes. | freesvg_5916.svg |
+| Pair of sneakers vector illustration. Blue and pink lady sport shoes image. | freesvg_5917.svg |
+| Vector illustration of a windsurfing boat. Blue and yellow wind surfing sailboat. | freesvg_5918.svg |
+| Vector illustration of male and female climbers in four positions. Black and white rock climbing images. | freesvg_5919.svg |
+| Vector illustration of a woman ice skating. Image of young female figure skater. | freesvg_5920.svg |
+| Photo-realistic vector image of Rubik's cube. | freesvg_5921.svg |
+| Silhouette vector illustration of a female doing a stretching exercise. Black and white outline drawing of a girl exercising. | freesvg_5922.svg |
+| Vector image of an eleven archer in action. Female arch and arrow thrower color drawing. | freesvg_5923.svg |
+| Vector illustration of a Vespa scooter. Silhouette image of a small motorcycle. | freesvg_5924.svg |
+| Vector drawing of a luge. Black and white image of a snow sled. | freesvg_5925.svg |
+| Vector illustration of a badminton logo. Silhouette drawing of a lion playing badminton with a racket. | freesvg_5926.svg |
+| Vector image of a badminton logo. Silhouette drawing of a lion playing badminton with a racket. | freesvg_5927.svg |
+| Vector illustration of kendo bogu. Blue graphics of Japanese martial arts sport equipment. | freesvg_5928.svg |
+| Vector illustration of a boy and a girl orienteering. Color drawing of a male and female running towards and orienteering signpost. | freesvg_5929.svg |
+| Vector image of a woman ice skating. Color drawing of a female figure skater. | freesvg_5930.svg |
+| Vector image of baseball bat and helmet. Red hard hat, baseball stick and white ball for baseball. | freesvg_5932.svg |
+| Vector illustration of a tiger squad toon character. Color drawing of a pakman-like comic character in soldier gear. | freesvg_5933.svg |
+| Outline vector image of a Swiss army knife. Black and white illustration of a multi-tool knife. | freesvg_5934.svg |
+| Outline vector drawing of a fully opened Swiss army knife. Black and white illustration of a multi-tool knife. | freesvg_5935.svg |
+| Outline vector clip art of a partly opened Swiss army knife. Black and white illustration of a multi-tool knife. | freesvg_5936.svg |
+| Vector image of a Polish private icon. Color drawing of an army soldier from Poland. | freesvg_5944.svg |
 | Blue image of font symbol. | freesvg_59448.svg |
+| Vector illustration of an army helicopter. Drawing of a green military chopper. | freesvg_5947.svg |
+| Vector illustration of cap badge of the British army light infantry. Black and white drawing of a soldier uniform sign. | freesvg_5948.svg |
+| Vector drawing of a fully opened, red Swiss army knife icon. Color illustration of a multi-tool knife. | freesvg_5949.svg |
+| Vector drawing of a fully opened Swiss army knife. Black and white illustration of a multi-tool knife. | freesvg_5950.svg |
+| Color vector image of a Swiss army knife. Illustration of a brown multi-tool knife. | freesvg_5951.svg |
+| Outline vector drawing of a fully opened brown Swiss army knife. Color illustration of a multi-tool knife. | freesvg_5952.svg |
+| Outline vector clip art of a partly opened brown Swiss army knife. Color illustration of a multi-tool knife. | freesvg_5953.svg |
+| Vector illustration of a tileable green camouflage pattern. Army uniform color pattern drawing. | freesvg_5954.svg |
+| Vector image of a tileable green camouflage pattern. Army uniform color pattern drawing. | freesvg_5955.svg |
+| Vector illustration of a man smoking marijuana and voting at a voting poll. Black and white drawing of an American putting his vote in the voting box. | freesvg_5956.svg |
+| Vector illustration signifying EU imperialism and its connection with war. Color image of a parody of European Union flag. | freesvg_5957.svg |
+| Vector image of Rameses II Returning in triumph from Syria. Color drawing of the third Egyptian ruler. | freesvg_5959.svg |
+| Vector illustration of word VOTE in USA flag pattern. Color typography with US flag pattern. | freesvg_5960.svg |
+| Vector image symbolizing love, work and knowledge. Black and white drawing of arrows. | freesvg_5961.svg |
+| Vector image of Eva Peron, wife of Juan Domingo Peron. Monochrome illustration of Evita, First Lady of Argentina from 1946 until her death in 1952. | freesvg_5963.svg |
+| Vector illustration of a musical note with a twist. Black drawing of a 3D music note in italics. | freesvg_5964.svg |
+| Vector illustration of a quaver musical note. Black image of a music note with reflections. | freesvg_5965.svg |
+| Vector illustration of a red MP3 player. Photorealistic color drawing of a pocketmusic playing device. | freesvg_5967.svg |
+| Vector image of a blue MP3 player. Photo-realistic color drawing of a pocket music playing device. | freesvg_5968.svg |
+| Vector illustration of an electric guitar. Color image of a musical instrument. | freesvg_5969.svg |
+| Vector image of bass guitar. Clip art image of electric bass instrument. | freesvg_5971.svg |
+| Acoustic guitar vector image. Color clip art of acoustic string instrument. | freesvg_5974.svg |
+| Vector illustration of electric guitar. Black and red drawing of string instrument. | freesvg_5975.svg |
+| Color drawing of acoustic guitar in vector resolution. | freesvg_5976.svg |
+| Vector illustration of a guitar. Music instrument graphics in color. | freesvg_5977.svg |
+| Bit terror downloader sticker vector image. Red and white label for bit torrent with replaced meaning. | freesvg_5978.svg |
+| Vector illustration of man holding a musical instrument. Drawing of traditional Swiss alpenhorn player. | freesvg_5980.svg |
+| Vector image of pandeiro, type of hand frame drum. Image of an instrument popular in Brazil. | freesvg_5981.svg |
+| Vector illustration of compact disc. Color drawing of DVD disc. | freesvg_5984.svg |
+| Cartoon graphics of rabbit with drum. Black and white drawing of bunny playing an instrument. | freesvg_5985.svg |
+| Vector image of a blue MP3 player. Photo-realistic color drawing of a pocket music playing device. | freesvg_5986.svg |
+| Black and white image of audio cassette with pirate sign below. Illustration of audio tape. Graphics of old audio cassette. | freesvg_5988.svg |
+| Photo-realistic vector clip art of MP3 media player. color drawing of a pocketmusic playing device. | freesvg_5991.svg |
+| Vector illustration of home entertainment system. Colorful vector graphics of home cinema player. | freesvg_5992.svg |
+| Vector illustration CD player. Color graphics of "CD Walkman", music playing device. | freesvg_5993.svg |
+| Vector illustration of boy playing balalaika. Black and white drawing of man playing Russian folk stringed musical instrument. | freesvg_5994.svg |
+| Vector clip art of soldier playing the bagpipes. Drawing of man playing traditional Scottish musical instrument. | freesvg_5995.svg |
+| Vector image of an old man playing alto horn. Drawing of hand in fingering position. | freesvg_5996.svg |
+| Vector image of young man with headphones. Color cartoon clip art of boy listening music. | freesvg_5997.svg |
+| Vector image of man and woman dancing waltzer. Black and white drawing of couple dancing to a wedding dance. | freesvg_5998.svg |
+| Vector illustration of a musical note. Black image of a music note with reflections. | freesvg_5999.svg |
+| A simple bell vector illustration. Color clip art of church bell. | freesvg_6000.svg |
+| Photo-realistic vector clip art of iPod media player. Color drawing of Apple music player. | freesvg_6001.svg |
+| Vector illustration of flying musical note. Color music note with reflections. | freesvg_6002.svg |
+| Vector image of a blank vinyl record. Grayscale and black drawing of gramophone record. | freesvg_6003.svg |
+| Vector illustration of treble clef in music notation book. | freesvg_6004.svg |
+| Harp on a branch vector drawing graphics. Black and white vector illustration. | freesvg_6005.svg |
+| Vector illustration of bombo, Argentine drum. Drawing of Argentinian traditional music instrument. | freesvg_6009.svg |
+| Vector image of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6011.svg |
+| Vector illustration of disco dancers Silhouette of dancers with starlit background. | freesvg_6012.svg |
+| Musical brain note vector illustration. | freesvg_6013.svg |
+| Vector drawing of turntable. Illustration of music player. Drawing of device for playing music. | freesvg_6014.svg |
+| Vector portrait of a punker. Image of man with headphones listening to the music. | freesvg_6017.svg |
+| Vector image of monkey orchestra. Black and white cartoon image of monkeys playing instruments. | freesvg_6018.svg |
+| Vector clip art of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6020.svg |
+| Vector illustration of mixer. Color drawing of DJ equipment. | freesvg_6021.svg |
+| Vector icon of eighth note. Black and white drawing of Quaver. | freesvg_6022.svg |
+| Black and white vector image of two sixteenth note. Drawing of simple musical symbol. | freesvg_6023.svg |
+| Uncle Sam shaking the farmer's hand vector illustration. Black and white of Uncle Sam, personification of the American government. | freesvg_6024.svg |
+| Woman carrying protester sign vector image. Black and white cartoon drawing of protesters. | freesvg_6025.svg |
+| Vector silhouette of the globe of northern hemisphere. Simple blue map of hemisphere. | freesvg_6030.svg |
 | Gold fish with big mouth. | freesvg_64779.svg |
 | Vector image of red train. | freesvg_68873.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
