@@ -7236,9 +7236,109 @@
 | Black and white image of unusual cadre shape. | freesvg_47252.svg |
 | Decorative frame in a shape of a butterfly. | freesvg_47253.svg |
 | Vector image of ornamental cadre. | freesvg_47254.svg |
+| Simple image of decorative starry frame. | freesvg_47255.svg |
+| Decorative frame with pink background. | freesvg_47256.svg |
+| Flower decorative divider. | freesvg_47257.svg |
 | Vector image of priest's head. | freesvg_47258.svg |
 | A single slot gaming video card. | freesvg_47259.svg |
+| Vector image of gaming console. | freesvg_47260.svg |
 | Silhouette of a gaming console. | freesvg_47261.svg |
+| Vector image of a pixel girl. | freesvg_47264.svg |
+| Vector image of joystick. | freesvg_47265.svg |
+| Vector image of a mustache guy from a video game. | freesvg_47266.svg |
+| Video game guy, jumping. | freesvg_47267.svg |
+| Pixel character from a video game. | freesvg_47268.svg |
+| Vector image of pixel person. | freesvg_47269.svg |
+| Simplified icon of a detective in typical brown coat, with pipe and magnifying glass. | freesvg_47270.svg |
+| Magnifying glass symbol. | freesvg_47271.svg |
+| Silhouette of a detective holding a magnifying glass. | freesvg_47272.svg |
+| Magnifying glass over the word "Results". | freesvg_47274.svg |
+| Drawing of a magnifier. | freesvg_47275.svg |
+| Vector image of simple magnifier. | freesvg_47276.svg |
+| Simple convex lens icon. | freesvg_47278.svg |
+| An icon used to zoom in. | freesvg_47279.svg |
+| A magnifying glass icon with a big minus sign in it. | freesvg_47280.svg |
+| Vector image of a couple under magnifying glass. | freesvg_47281.svg |
+| Simple image of zoom in icon. | freesvg_47282.svg |
+| Vector image of simple magnifying glass. | freesvg_47283.svg |
+| Vector image of magnifying lens. | freesvg_47284.svg |
+| Magnifying glass in color. | freesvg_47285.svg |
+| Vector image of a ball from Pokemons. | freesvg_47286.svg |
+| Vector image of traditional Japanese symbol. | freesvg_47287.svg |
+| Simplified icon of gas station attendant holding a gas pump nozzle. | freesvg_47289.svg |
+| Simplified icon of bearded fisherman with fishing rod. | freesvg_47290.svg |
+| Simplified icon of a female apothecary. | freesvg_47291.svg |
+| Simplified icon of an fast food worker serving burger. | freesvg_47292.svg |
+| Simplified icon of a baker with fresh pastry. | freesvg_47293.svg |
+| Simplified icon of female confectioner. | freesvg_47294.svg |
+| Simple icon for insecure Internet networking. | freesvg_47295.svg |
+| Silhouette of a cloud and a lock. | freesvg_47296.svg |
+| Simplified icon of sommelier. | freesvg_47297.svg |
+| Red egg and chocolate Eastern bunny. | freesvg_47298.svg |
+| Simplified icon of a barman. | freesvg_47299.svg |
+| Different types of data storage. | freesvg_47300.svg |
+| Simplified icon of a man with a long hair, moustache and two machetes. | freesvg_47301.svg |
+| Simplified icon of a red-haired man in white kimono. | freesvg_47302.svg |
+| Black and white icon of a bulb. | freesvg_47303.svg |
+| Simple images of different icons in black and white. | freesvg_47305.svg |
+| Prismatic people creating peace symbol. | freesvg_47313.svg |
+| Peace dove made of people's icons. | freesvg_47322.svg |
+| Question mark made of human icons. | freesvg_47334.svg |
+| Vector icon of jungle adventurer. | freesvg_47335.svg |
+| Simplified icon of a female teacher with a chalkboard showing some mathematical expressions. | freesvg_47336.svg |
+| Vector image of electronic shutter symbol. | freesvg_47337.svg |
+| Simplified icon of metallurgist wearing safety goggles. | freesvg_47340.svg |
+| Silhouette of photo camera lens. | freesvg_47341.svg |
+| Patriotic stars and stripes on a page corner border. | freesvg_47346.svg |
+| Green and simple paper corner. | freesvg_47347.svg |
+| Black corner of a frame. | freesvg_47349.svg |
+| Paper corner folded up. | freesvg_47350.svg |
+| Vector image of high rock with horizontal platform. | freesvg_47354.svg |
+| Colorful jelly buttons. | freesvg_47356.svg |
+| Black and white pattern on a mirror frame. | freesvg_47357.svg |
+| Vector image of a mirror circle frame. | freesvg_47358.svg |
+| Framework in a starfish frame. | freesvg_47359.svg |
+| Decorative image of triangle. | freesvg_47360.svg |
+| Simple image of star in black and white. | freesvg_47361.svg |
+| Star in black and white pattern. | freesvg_47362.svg |
+| Square frame with oval edges. | freesvg_47363.svg |
+| Peace sign with black and white pattern. | freesvg_47364.svg |
+| Dove outlined in black and white pattern. | freesvg_47365.svg |
+| Vector image of heart-shaped frame. | freesvg_47366.svg |
+| Square frame with black and white starry pattern. | freesvg_47367.svg |
+| A red, leafy border, all intertwined. | freesvg_47368.svg |
+| Floral page corner border. | freesvg_47369.svg |
+| Silhouette of Islamic framework. | freesvg_47370.svg |
+| Vector image of modern page border. | freesvg_47371.svg |
+| Vector graphics of a floral frame decoration. | freesvg_47372.svg |
+| Black image of decorative lace. | freesvg_47373.svg |
+| Abstract ornament in square shape. | freesvg_47374.svg |
+| Silhouette of a corner decoration. | freesvg_47375.svg |
+| Silhouette of a leafy corner ornament. | freesvg_47376.svg |
+| Black silhouette of flowery decoration. | freesvg_47377.svg |
+| Silhouette of square flowery frame. | freesvg_47378.svg |
+| Stylish corner border. | freesvg_47379.svg |
+| Indigo image of a swirl. | freesvg_47380.svg |
+| Simple red and blue motif. | freesvg_47383.svg |
+| Vector image of colorful pattern in a circle. | freesvg_47386.svg |
+| Vector image of colorful flower. | freesvg_47387.svg |
+| Lace in flower shape. | freesvg_47388.svg |
+| Geometrical flower ornament. | freesvg_47389.svg |
+| Abstract image of decorative flowery design. | freesvg_47390.svg |
+| Vector image of geometrically made flower. | freesvg_47391.svg |
+| Geometrically designed flower. | freesvg_47392.svg |
+| Cross with decorative pattern. | freesvg_47393.svg |
+| Vector image of black and white, decorated cross. | freesvg_47394.svg |
+| Abstract, black and white eye drawing. | freesvg_47395.svg |
+| Black and white decorative circles. | freesvg_47396.svg |
+| Vector image of a curvy clef. | freesvg_47397.svg |
+| Black and white hand with thumbs up. | freesvg_47398.svg |
+| Black and white guitar frame. | freesvg_47399.svg |
+| Vector image of a turning pointer. | freesvg_47400.svg |
+| Black and white right arrow silhouette. | freesvg_47401.svg |
+| Peace dove in etno motif. | freesvg_47402.svg |
+| Black and white peace sign image. | freesvg_47403.svg |
+| Snowflake shape and decoration. | freesvg_47405.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
