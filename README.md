@@ -15324,27 +15324,79 @@
 | Vector image of man and woman dancing waltzer. Black and white drawing of couple dancing to a wedding dance. | freesvg_5998.svg |
 | Vector illustration of a musical note. Black image of a music note with reflections. | freesvg_5999.svg |
 | A simple bell vector illustration. Color clip art of church bell. | freesvg_6000.svg |
+| Green image of house plant. | freesvg_60002.svg |
+| Silhouette of a pine tree. | freesvg_60003.svg |
+| Green image of tall tree. | freesvg_60004.svg |
+| Green icon of a tree. | freesvg_60005.svg |
+| Vector image of a tree. | freesvg_60006.svg |
+| Green image of a palm. | freesvg_60007.svg |
 | Photo-realistic vector clip art of iPod media player. Color drawing of Apple music player. | freesvg_6001.svg |
+| Black and white image of a terrier. | freesvg_60016.svg |
+| Vector illustration of British ambulance car. | freesvg_60017.svg |
+| Vector drawing of mountain goat. | freesvg_60019.svg |
 | Vector illustration of flying musical note. Color music note with reflections. | freesvg_6002.svg |
+| Vintage image of Welsh church. | freesvg_60025.svg |
+| Symbol from Welsh national flag. | freesvg_60026.svg |
+| Vector image of famous Welsh symbol. | freesvg_60028.svg |
 | Vector image of a blank vinyl record. Grayscale and black drawing of gramophone record. | freesvg_6003.svg |
+| Vector image of Buddha sleeping. | freesvg_60032.svg |
+| Happy Buddha with cup of tea. | freesvg_60033.svg |
+| Statue of Buddha in Hong Kong. | freesvg_60035.svg |
+| Buddha in redo clothes, sitting. | freesvg_60036.svg |
 | Vector illustration of treble clef in music notation book. | freesvg_6004.svg |
+| Wallpaper for spiritual revolution. | freesvg_60041.svg |
 | Harp on a branch vector drawing graphics. Black and white vector illustration. | freesvg_6005.svg |
+| Simple image of stamp wax. | freesvg_60056.svg |
+| Blue and red seal with bow. | freesvg_60059.svg |
+| Thailand stamp for one of the provinces. | freesvg_60071.svg |
+| Black and white version of Virginia's old stamp. | freesvg_60072.svg |
 | Vector image of bandoneon, essential instrument in most tango ensembles. Drawing of Argentinian traditional music instrument. | freesvg_6008.svg |
+| Silhouette of country's symbol. | freesvg_60080.svg |
 | Vector illustration of bombo, Argentine drum. Drawing of Argentinian traditional music instrument. | freesvg_6009.svg |
+| Vector image of fantasy castle. | freesvg_60092.svg |
+| Pink version of storybook castle. | freesvg_60097.svg |
+| Storybook image of church or castle. | freesvg_60098.svg |
+| Vector illustration of colorful church. | freesvg_60099.svg |
+| Simple castle with pink flags. | freesvg_60105.svg |
 | Vector image of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6011.svg |
+| Comic fish image. | freesvg_60113.svg |
+| Brown fish bone on yellow background. | freesvg_60118.svg |
 | Vector illustration of disco dancers Silhouette of dancers with starlit background. | freesvg_6012.svg |
+| Vector icon of dangerous fish. | freesvg_60121.svg |
+| Vector illustration of fish bones. | freesvg_60124.svg |
 | Musical brain note vector illustration. | freesvg_6013.svg |
+| Comic image of piranha fish. | freesvg_60135.svg |
+| Vector image of black and red fish. | freesvg_60136.svg |
+| Vector image of small tropical fish. | freesvg_60138.svg |
 | Vector drawing of turntable. Illustration of music player. Drawing of device for playing music. | freesvg_6014.svg |
+| Design with approximate rotational symmetry. | freesvg_60146.svg |
 | Vector illustration of radio receiver with an antenna. Clip art of a vintage electronic device. | freesvg_6015.svg |
+| Vector image of freshwater microscopic creature. | freesvg_60153.svg |
+| Simple microscopic animal. | freesvg_60156.svg |
+| Black and white image of microscopic life. | freesvg_60157.svg |
+| Cartoon image of whale in love. | freesvg_60160.svg |
+| Vector image of window hand cleaner. | freesvg_60161.svg |
+| Vector illustration of a spruce. | freesvg_60163.svg |
+| Vector image of blue symmetrical design. | freesvg_60169.svg |
 | Vector portrait of a punker. Image of man with headphones listening to the music. | freesvg_6017.svg |
 | Vector image of monkey orchestra. Black and white cartoon image of monkeys playing instruments. | freesvg_6018.svg |
 | Vector clip art of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6020.svg |
 | Vector illustration of mixer. Color drawing of DJ equipment. | freesvg_6021.svg |
+| Colorful image of molluscs. | freesvg_60215.svg |
 | Vector icon of eighth note. Black and white drawing of Quaver. | freesvg_6022.svg |
+| Black and white image of a seal. | freesvg_60226.svg |
 | Black and white vector image of two sixteenth note. Drawing of simple musical symbol. | freesvg_6023.svg |
 | Uncle Sam shaking the farmer's hand vector illustration. Black and white of Uncle Sam, personification of the American government. | freesvg_6024.svg |
 | Woman carrying protester sign vector image. Black and white cartoon drawing of protesters. | freesvg_6025.svg |
+| Black and white image of sea reptile. | freesvg_60252.svg |
+| Vintage image of zoo poster. | freesvg_60256.svg |
+| Geometrically shaped triangle. | freesvg_60264.svg |
+| Black and white decorative interlocking design. | freesvg_60265.svg |
+| Designed cross in black and white. | freesvg_60266.svg |
+| Interlocking design in black and white. | freesvg_60269.svg |
 | Flag of the city of Vancouver vector image. Drawing of flag of Vancouver, coastal seaport city on the mainland of British Columbia, Canada. | freesvg_6027.svg |
+| Geometric design in black and white color. | freesvg_60270.svg |
+| Black and white flowery interlocking geometric design. | freesvg_60280.svg |
 | Vector silhouette of the globe of northern hemisphere. Simple blue map of hemisphere. | freesvg_6030.svg |
 | Vector flag of Quebec,the second most populous province in east-central Canada. | freesvg_6033.svg |
 | Vector illustration of the flag of Ontario, province of Canada. | freesvg_6034.svg |
@@ -15384,12 +15436,85 @@
 | Vector illustration of a zipline toy. Clor drawing of a zip line. | freesvg_6093.svg |
 | Vector illustration of a blood bowl pitch. Fantasy football game board color drawing. | freesvg_6096.svg |
 | Vector illustration of a cute cat with green eyes and big, black eyebrows. | freesvg_6097.svg |
+| Vector image of kid ridding a broom trough the night. | freesvg_60977.svg |
 | Vector illustration of a cartoon pink pig. Color drawing of a funny piglet. | freesvg_6098.svg |
 | Vector illustration of a funny horse's face. Cartoon graphics of domestic animal. | freesvg_6099.svg |
+| Cartoon boy with his hands up. | freesvg_60991.svg |
 | Vector illustration of an Easter egg hen. Color drawing of a holiday season chicken. | freesvg_6100.svg |
+| Vector image of a shy comic character. | freesvg_61006.svg |
+| Three views of a comic character wearing a sweater vest. | freesvg_61007.svg |
+| Black and white drawing of a caricature. | freesvg_61008.svg |
+| From a drawing in a book by Thomas Hood from 1868. | freesvg_61009.svg |
 | Vector illustration of an Easter egg duck. Color drawing of a holiday season duckling. | freesvg_6101.svg |
+| From a drawing in A Lawful Crime: a story of to-day, Edward Kent, 1899. | freesvg_61010.svg |
+| Cartoon pattern with bubbles and characters. | freesvg_61011.svg |
+| Vector illustration of an anime character. Image of a sad boy crying out loud. | freesvg_61012.svg |
+| A common character in anime and manga. | freesvg_61013.svg |
+| Vector illustration of a young comics character. | freesvg_61014.svg |
+| Vector illustration of a cow, cartoon style. | freesvg_61015.svg |
+| Vector wallpaper with floral decoration. | freesvg_61016.svg |
+| Vintage decoration with floral elements. | freesvg_61017.svg |
+| Vector image of a heart shape made of floral ornaments. | freesvg_61018.svg |
+| Vector image of floral decoration in form of heart. | freesvg_61019.svg |
 | Vector illustration of an Easter egg bunny. Color drawing of a holiday season rabbit. | freesvg_6102.svg |
+| Graphic decoration with flowers. | freesvg_61020.svg |
+| Graphic element with floral decoration. | freesvg_61021.svg |
+| Star-shaped floral decoration in vector format. | freesvg_61022.svg |
+| Black and white decoration made of flowers and ornaments. | freesvg_61023.svg |
+| Vintage ornament with floral decoration. | freesvg_61024.svg |
+| Floral decoration, vector graphics. | freesvg_61025.svg |
+| Floral graphic decoration, vector image. | freesvg_61026.svg |
+| Vector graphics of a decorative floral symbol. | freesvg_61027.svg |
+| Vector illustration of decorative floral graphics. | freesvg_61028.svg |
+| Decoration with floral elements, vector image. | freesvg_61029.svg |
 | Vector illustration of a passenger vehicle. Image of a red school bus. | freesvg_6103.svg |
+| Decorative ornament with floral elements. | freesvg_61030.svg |
+| Decorative design element with floral elements. | freesvg_61031.svg |
+| Graphic decoration with flowers and floral elements. | freesvg_61032.svg |
+| Floral decorative element, vector graphics. | freesvg_61033.svg |
+| Decorative frame with floral elements. | freesvg_61034.svg |
+| Black and white decoration with floral pattern. | freesvg_61035.svg |
+| Floral decoration, vector image. | freesvg_61036.svg |
+| Floral ornament, vector graphics. | freesvg_61037.svg |
+| Graphic decoration with floral ornament. | freesvg_61038.svg |
+| Vector image of a floral decoration. | freesvg_61039.svg |
+| Graphic decoration with floral pattern. | freesvg_61040.svg |
+| Decorative element in vector format with floral pattern. | freesvg_61041.svg |
+| Vector image of decorative symbol. | freesvg_61042.svg |
+| Graphic ornament with floral decoration. | freesvg_61043.svg |
+| Graphic decoration with floral elements. | freesvg_61044.svg |
+| Graphic decoration with floral motif. | freesvg_61045.svg |
+| Round floral decoration, vector image. | freesvg_61046.svg |
+| Vector image of a decorative element for text. | freesvg_61047.svg |
+| Vector drawing of pirate's head. | freesvg_61060.svg |
+| Retro image of young people at a party. | freesvg_61061.svg |
+| A uniform for a conductor or a pilot. | freesvg_61062.svg |
+| Vector image of man without a face. | freesvg_61063.svg |
+| Vector image of Arabian man. | freesvg_61064.svg |
+| These three people are posed in the classic "three wise monkeys" poses. | freesvg_61065.svg |
+| People are coming to give gifts to an odd king. | freesvg_61066.svg |
+| Vector image of couple of retro weird people. | freesvg_61067.svg |
+| Arty image of man and woman naked in the forrest. | freesvg_61068.svg |
+| Frame hoop held by a girl. | freesvg_61069.svg |
+| Vector illustration of political message. | freesvg_61070.svg |
+| Black and white image of human and animal. | freesvg_61071.svg |
+| Vector image of man on the phone. | freesvg_61072.svg |
+| Vintage image of African lady. | freesvg_61073.svg |
+| Man working in metal. | freesvg_61074.svg |
+| Vector image of Chinese restaurant on water. | freesvg_61076.svg |
+| Vector image of couple having a good time. | freesvg_61078.svg |
+| Vector drawing of Santa in black and white. | freesvg_61083.svg |
+| Vintage image of Santa Clause going down chimney. | freesvg_61084.svg |
+| Vector illustration of a fashion model. | freesvg_61101.svg |
+| Vector drawing of three girls. | freesvg_61103.svg |
+| Vector image of retro dancer. | freesvg_61106.svg |
+| Smiling guy in black and white. | freesvg_61127.svg |
+| Simple quote relating to Nikola Tesla. | freesvg_61143.svg |
+| Monochrome vector image of a medieval man. | freesvg_61168.svg |
+| Simple image of nobleman from France. | freesvg_61177.svg |
+| Vector drawing of wild gnu. | freesvg_61208.svg |
+| Simple illustration of cow smoking a pipe. | freesvg_61217.svg |
+| Cartoon image of girl with punk style. | freesvg_61227.svg |
 | Vector silhouette of two men with sticks. Image is taken from English Fairy Tales from 1927. | freesvg_6146.svg |
 | Silhouette of group of people going fishing. Image is taken from English Fairy Tales from 1927. | freesvg_6148.svg |
 | Illustration of an old man with long, curvy tail. | freesvg_6149.svg |
@@ -15414,18 +15539,95 @@
 | Vector set of locked and unlocked floppy disks in black and white. | freesvg_6179.svg |
 | Green vector label for organic food. | freesvg_6180.svg |
 | Vector box label for fragile goods. Shipping sticker warning for fragile goods inside the package. | freesvg_6181.svg |
+| Outlined image of red apple. | freesvg_61833.svg |
+| Vector image of french fries icon. | freesvg_61837.svg |
 | Vector graphics of blank tag. Image of product label in svg format. | freesvg_6184.svg |
+| Outlined image of an ice cream cone. | freesvg_61843.svg |
 | Vector graphics of a blank product label. | freesvg_6185.svg |
+| Outlined image of salt and pepper. | freesvg_61854.svg |
 | Clip art of Soviet old-fashioned matchbox label. | freesvg_6186.svg |
+| Outlined image of blue gear. | freesvg_61860.svg |
+| Black and white drawing of tractor. | freesvg_61862.svg |
+| Outlined image of tractor. | freesvg_61864.svg |
+| Black and white image of machine engine. | freesvg_61869.svg |
 | Vector graphics of white peeling label with barcode. | freesvg_6187.svg |
+| Flowers in blue color on background. | freesvg_61875.svg |
+| Seamless pattern with blue flowers. | freesvg_61876.svg |
+| Seamless vintage and floral design. | freesvg_61877.svg |
+| Vector image of lacy pattern in green color. | freesvg_61878.svg |
+| Flourish pattern in blue color. | freesvg_61879.svg |
 | Vector label on Soviet-Estonian matchbox. | freesvg_6188.svg |
+| Blue pattern in floral style. | freesvg_61880.svg |
+| Green image of design pattern. | freesvg_61881.svg |
+| Vector image of grey derivative design. | freesvg_61882.svg |
+| Seamless cadence tangle derivative pattern. | freesvg_61883.svg |
+| Grey image of simple geometric pattern. | freesvg_61884.svg |
+| Gray image of pattern with Celtic knot. | freesvg_61885.svg |
+| Black and white repeating cross design. | freesvg_61886.svg |
+| Curvy lines on repeating pattern. | freesvg_61887.svg |
+| Vector image of black and white repeating pattern. | freesvg_61888.svg |
+| Black and white image of arty dotty background. | freesvg_61889.svg |
 | Vector graphics of Soviet-Estonian matchbox label with a drawing of Viking ship. | freesvg_6189.svg |
+| Seamless pattern in grey color. | freesvg_61890.svg |
+| Grey image of repeating pattern. | freesvg_61891.svg |
+| Set of four colorful circle patterns. | freesvg_61892.svg |
+| Pattern made of grey knots. | freesvg_61893.svg |
+| Background made of grey circles. | freesvg_61894.svg |
+| Seamless knot in black and white. | freesvg_61895.svg |
+| Black and white image of knot pattern. | freesvg_61896.svg |
+| Gray image of hypnotic pattern. | freesvg_61897.svg |
+| Black and white image of decorative flowery background. | freesvg_61898.svg |
+| Seamlesspattern with black and white flowers. | freesvg_61899.svg |
 | Black and white vector blank label with flowers and decorative elements. | freesvg_6190.svg |
+| Black and white pattern made of flowers. | freesvg_61900.svg |
+| Background made of repeating black flowers. | freesvg_61901.svg |
+| Seamless background in blue color. | freesvg_61902.svg |
+| Vec tor illustration of prismatic colorful background. | freesvg_61903.svg |
+| A seamless pattern with colorful triangular shapes. | freesvg_61904.svg |
+| Vector illustration of triangular background. | freesvg_61905.svg |
+| Background made of colored triangles. | freesvg_61906.svg |
+| Simple background made of triangles. | freesvg_61907.svg |
+| Violet and yellow triangles on background. | freesvg_61908.svg |
+| Mostly green triangles forming a pattern. | freesvg_61909.svg |
 | Illustration of simple frame with decorated borders. | freesvg_6191.svg |
+| Triangular background in two colors. | freesvg_61910.svg |
+| Seamless triangular pattern. | freesvg_61911.svg |
+| Colorful image of triangular circles in design. | freesvg_61912.svg |
+| Seamless background in pink and blue color. | freesvg_61913.svg |
+| Vector image of chromatic design. | freesvg_61914.svg |
+| Blue and red interlocked pattern. | freesvg_61915.svg |
+| Seamless Intertwined Pattern. A seamless pattern that includes the original tile (go to Objects / Pattern / Pattern To Objects in Inkscapes menu to extract it). | freesvg_61916.svg |
+| Black and white repeating retro pattern. | freesvg_61917.svg |
+| Black and white image of cross pattern. | freesvg_61918.svg |
+| Black and white cross design. | freesvg_61919.svg |
 | Simple vector frame with tribal clip art of a dragon. | freesvg_6192.svg |
+| Black and white image of decorative round pattern. | freesvg_61920.svg |
+| Vector image of honeycomp design. | freesvg_61921.svg |
+| Vector image of geometric pattern in color. | freesvg_61922.svg |
+| Vector illustration of Celtic knot design. | freesvg_61923.svg |
+| Colorful image of Celtic knot pattern. | freesvg_61924.svg |
+| Blue and orange Celtic knot. | freesvg_61925.svg |
+| Seamless Celtic knot in two colors. | freesvg_61926.svg |
+| Stylized version of Celtic knot. | freesvg_61927.svg |
+| Brown and yellow antique pattern. | freesvg_61928.svg |
+| Seamless pattern in geometric style. | freesvg_61929.svg |
 | Vector graphics of a Linux keyboard key with an image of a penguin. | freesvg_6193.svg |
+| Retro image of vintage design. | freesvg_61930.svg |
+| Simple pattern made of triangles. | freesvg_61934.svg |
+| Background made of old-style lace. | freesvg_61936.svg |
+| Background made of flowery design. | freesvg_61937.svg |
 | Vector graphics of dropper bottle with blank white label. | freesvg_6194.svg |
+| Abstract background in black and white. | freesvg_61941.svg |
+| Seamless pattern in gray color. | freesvg_61950.svg |
+| Colorful image of circle background. | freesvg_61951.svg |
+| Seamless concentric circles in design. | freesvg_61954.svg |
 | Simple vector badge with text "I love Romania". | freesvg_6196.svg |
+| Triangular red shapes in wallpaper. | freesvg_61961.svg |
+| Pattern in violet and green color. | freesvg_61963.svg |
+| Black and white image of an opened briefcase. | freesvg_61977.svg |
+| Various face expressions of a businessman. | freesvg_61982.svg |
+| A case for carrying work home instead of doing it at the office. | freesvg_61983.svg |
+| Vector illustration of a leather briefcase. | freesvg_61992.svg |
 | CD label template for printing. The top layers contain some print marks which should be removed before printing. | freesvg_6201.svg |
 | Blank vector tag. Image of an empty clothing label. | freesvg_6202.svg |
 | Transgenic cotton vector label for agricultural products. | freesvg_6204.svg |
@@ -15449,19 +15651,62 @@
 | Vector illustration of gecko. Color image of gecko, unique among lizards. | freesvg_6248.svg |
 | Vector illustration of palm tree. Drawing of one of the most well-known plants. | freesvg_6249.svg |
 | Green gecko with shadow vector illustration. Cartoon color image of gecko, unique among lizards. | freesvg_6250.svg |
+| Vector image of small passerine bird. | freesvg_62505.svg |
+| Vector image of bird standing on fruit branch. | freesvg_62506.svg |
 | Vector illustration of monkey head. Cartoon color graphics of an ape. | freesvg_6251.svg |
 | Vector illustration of green, thin, flattened leaf. Drawing of an organ of a plant. | freesvg_6252.svg |
+| Simple drawing of Tasmanian devil's head. | freesvg_62525.svg |
+| Cat living in jungle. | freesvg_62529.svg |
 | Cartoon vector illustration of palm tree. Drawing of one of the most well-known plants. | freesvg_6253.svg |
+| Head of an elk. | freesvg_62537.svg |
+| Vector image of hen kind. | freesvg_62538.svg |
 | Cartoon vector portrait image of giraffe. Color drawing of the tallest living animal. | freesvg_6254.svg |
+| Colorful image of eagle fighting with snake. | freesvg_62541.svg |
+| Chicken breed from Japan. | freesvg_62542.svg |
+| Vector image of flying chicken. | freesvg_62543.svg |
+| Vector illustration of slim rooster. | freesvg_62544.svg |
+| Vector image of bird singing. | freesvg_62545.svg |
+| Simple vintage drawing of rooster. | freesvg_62546.svg |
+| Vector drawing of American raven. | freesvg_62547.svg |
+| Nest of small bird sort. | freesvg_62553.svg |
+| Vector image of black hen. | freesvg_62554.svg |
+| Colorful image of beautiful nature. | freesvg_62555.svg |
+| Vintage drawing of rooster kind. | freesvg_62556.svg |
+| Simple illustration of blue bird. | freesvg_62558.svg |
+| Vintage drawing of hen kind. | freesvg_62559.svg |
+| Vector drawing of white cute pigeon. | freesvg_62560.svg |
+| Vintage image of fowl on branch. | freesvg_62563.svg |
+| Vector illustration of deer. | freesvg_62574.svg |
+| Vector illustration of fox's head. | freesvg_62577.svg |
+| Simple image of leopard's head. | freesvg_62578.svg |
 | Vector image of bladed weapon. Illustration of sword, used primarily for cutting or thrusting. | freesvg_6258.svg |
+| Ape in bush. | freesvg_62582.svg |
+| Chicken standing on one leg. | freesvg_62583.svg |
+| One of the "Wild Animals of the World" series of cigarette cards from Allen & Ginter, late 1800s. | freesvg_62584.svg |
+| Color vector illustration of a hen. | freesvg_62585.svg |
+| Vector image of big bovid. | freesvg_62588.svg |
+| Chick in yard. | freesvg_62589.svg |
 | Vector illustration of small tropical palm tree with separate leaves. | freesvg_6259.svg |
+| Vector drawing of roaring jaguar. | freesvg_62592.svg |
+| Vector image of roaring hypo. | freesvg_62594.svg |
 | Illustration of a shield of Zulu warrior. Drawing of fighting equipment of Zulu tribe. | freesvg_6260.svg |
+| Vector illustration of ape's face. | freesvg_62601.svg |
+| Man with wooden walking stick. | freesvg_62604.svg |
 | Vector illustration of girl ready for safari. Drawing of female dressed for hunting expedition. | freesvg_6261.svg |
 | Vector clip art of Nyai Loro Kidul, a legendary Indonesian female spirit, known as the Queen of the Southern Sea. Color illustration of lady holding a parrot in her hand. | freesvg_6262.svg |
+| Vector image of slim rooster. | freesvg_62625.svg |
 | Vector clip art of parrot with hat. Drawing of parrot holding a flower pot. | freesvg_6263.svg |
+| Vector image of hen on a farm. | freesvg_62633.svg |
 | Vector image of toucan with yellow beak. Simple drawing of a tropical bird. | freesvg_6264.svg |
+| Man holding sword with two hands. | freesvg_62644.svg |
 | Vector graphics of toucan with yellow beak. Cartoon drawing of toucan with a tablet. | freesvg_6265.svg |
+| Native man with historical weapon. | freesvg_62659.svg |
+| Native man with his weapon. | freesvg_62662.svg |
 | Vector illustration of monkeys in the desert. Cartoon drawing of animals hanging on a tree. | freesvg_6267.svg |
+| Vintage image of Japanese weapon. | freesvg_62676.svg |
+| Silhouette of a man in a kayak. | freesvg_62754.svg |
+| Image of a Tangram puzzle. | freesvg_62761.svg |
+| Black geometric object made with Tangram puzzle. | freesvg_62764.svg |
 | Dragon silhouette vector drawing. Black and white body painting graphics. | freesvg_6291.svg |
 | Black and white tribal vector image of a dragon. | freesvg_6292.svg |
 | Black and white illustration of winged globe. Clip art of Egyptian symbol of the endless cycle of emanation and reabsorption. | freesvg_6293.svg |
@@ -15511,28 +15756,48 @@
 | Black and white vector clip art of adder snake. Source: http://commons.wikimedia.org/wiki/File:Adder_(PSF).png | freesvg_6357.svg |
 | Vector image of a yellow serpent. Image is taken from "A Complete Guide to Heraldry" by Arthur Charles Fox-Davies published in 1909. | freesvg_6360.svg |
 | Black and white illustration of snake king. Image is taken from The Laughing Prince, A Book of Yugoslav Fairy Tales and Folk Tales by Parker Fillmore, published in 1921. | freesvg_6361.svg |
+| Cartoon image sitting dog | freesvg_63615.svg |
+| Green fairy sitting. | freesvg_63619.svg |
 | Black and white vector graphics with snakes and flames. From "The Laughing Prince, A Book of Yugoslav Fairy Tales and Folk Tales" by Parker Fillmore, 1921. | freesvg_6362.svg |
+| Vector image of comic mouse. | freesvg_63623.svg |
 | Vector tribal design from Mexico. Image of black snake created in tribal style. | freesvg_6363.svg |
+| Black and white image of vintage lady smiling and sitting. | freesvg_63639.svg |
 | Vector graphics of Chinese zodiacal sign. Black silhouette of a snake. | freesvg_6364.svg |
 | Simple vector illustration of a green reptile. | freesvg_6365.svg |
+| Simple illustration of silver coin. | freesvg_63659.svg |
 | Simple cartoon vector graphics of a snake. | freesvg_6366.svg |
 | Vector graphics of a snake facing forward from a pre-1920's magicians program. Source: From the Library of Congress | freesvg_6368.svg |
 | Vector graphics of a bird with colorful feather. Colored image of exotic animal. | freesvg_6369.svg |
 | Boom Box, Boombox, Cassette, Cassette Player, Colorful, Colors, Eighties, Fun, Fuschia, Mini, Music, Music Player, Old School, Pink, Pop Culture, Style, WHimsical, clip art, clipart, | freesvg_6370.svg |
 | Vector graphics of colorful portable cassette player. Image of vintage music player with funky loudspeakers. | freesvg_6371.svg |
 | Vector graphics of party mask. Image of colorful mask for carnivals. | freesvg_6372.svg |
+| Silhouette of infinity with mosque. | freesvg_63720.svg |
+| Octagonal image of black mosques. | freesvg_63723.svg |
 | Vector graphics of rainbow between two colorful clouds. | freesvg_6373.svg |
+| Vector image of Malaysian mosque. | freesvg_63734.svg |
+| Mosque silhouette on green background. | freesvg_63740.svg |
 | Vector illustration of gifts and presents on black background with reflection effect. | freesvg_6375.svg |
+| Vector image of colorful mosque. | freesvg_63760.svg |
+| Outlined image of mosque symbol. | freesvg_63764.svg |
 | Vector graphics of colorful background with radial beams and circle with flowers. | freesvg_6377.svg |
 | Illustration of colorful human eyes. | freesvg_6378.svg |
 | Vector graphics of a girl with peacock feather. | freesvg_6379.svg |
+| Simplified icon of a signal analysis worker with computer. | freesvg_63794.svg |
+| Abstract icon for a small hi-fi system. | freesvg_63801.svg |
+| Simple remote control. | freesvg_63808.svg |
+| Vector image of retro radio. | freesvg_63809.svg |
 | Vector image of a colorful human eye. | freesvg_6381.svg |
+| Vector image of liquid nitrogen icon, | freesvg_63818.svg |
 | Simple vector clip art of colorful stars. | freesvg_6382.svg |
+| Black image of radioactive board. | freesvg_63828.svg |
 | Vector graphics of 4 spheres with light and shadow effects. | freesvg_6383.svg |
 | Image of geometric shape. Colorful graphics of an octagon. | freesvg_6384.svg |
+| Silhouette of Atomic Energy Agency. | freesvg_63848.svg |
 | Vector graphics of a wreath created with colorful flowers. | freesvg_6386.svg |
 | Abstract geometric vector shape. Illustration of a red rosette. | freesvg_6387.svg |
+| Icon image for volume level. | freesvg_63876.svg |
 | Simple vector clip art of a park with playing ground. | freesvg_6389.svg |
+| Vector illustration of simple home. | freesvg_63896.svg |
 | This vector image was made long ago for http://github.com/kiba/playground-wars. | freesvg_6390.svg |
 | Colorful van that reminds of the hippie days, similar to an old Volkswagen van. | freesvg_6392.svg |
 | A set of cool looking eyes in Blue, Black, Purple, Red, Green and Brown. | freesvg_6393.svg |
@@ -15561,14 +15826,49 @@
 | Neo-pagan decorated egg color vector graphics. Clip art of egg with an inverted pentacle in center, which means winter. Egg ready for Ostara celebration. | freesvg_6446.svg |
 | Vector illustration of a singing choir boy. Black and white image of a young man singing in a choir. | freesvg_6447.svg |
 | Vector illustration of two hands gripping each other. Color drawing of a tolerance in action. | freesvg_6448.svg |
+| Bird standing on one leg in tall grass. | freesvg_64506.svg |
+| Grapes for wine making. | freesvg_64512.svg |
+| Poster of drinking prohibition. | freesvg_64516.svg |
 | Black and white illustration of a religious cross branding Iron. Vector drawing of a device used during Christianization process against pagans who refused to convert. | freesvg_6453.svg |
+| Black and white image of scalpel. | freesvg_64531.svg |
+| Cartoon image of two people laughing. | freesvg_64546.svg |
 | Vector image of an atheist symbol i a circle. color graphics of Atheism Symbol | freesvg_6455.svg |
+| Owl on a branch. | freesvg_64556.svg |
 | Vector image of Peruns cross,a pagan symbol of ancient Slavic, Finno-Ugric and Scandinavian people. | freesvg_6456.svg |
+| Vector image of laughing god Ebisu. | freesvg_64562.svg |
+| Laughing all the way to the bank. | freesvg_64567.svg |
+| Vector image of loaded guy. | freesvg_64568.svg |
+| Rolling on the floor, laughing. | freesvg_64569.svg |
 | Color vector drawing of Blessed Sacrament, used in devotional ceremony. Golden graphics of monstrance. | freesvg_6457.svg |
+| Pun based on the well known phrase. | freesvg_64572.svg |
+| Cartoon image of laughing. | freesvg_64573.svg |
+| Realistic look at the old saying. | freesvg_64575.svg |
 | The Blessed Sacrament with a monogram for Jesus in the center. | freesvg_6458.svg |
+| Logo for cannibalism. | freesvg_64582.svg |
+| Symbol for communism. | freesvg_64583.svg |
+| Sign for capitalism. | freesvg_64584.svg |
+| American quote on elections. | freesvg_64587.svg |
+| Vector drawing of hand granate in a symbol. | freesvg_64588.svg |
 | Vector image of mosque. Color illustration of religious building. | freesvg_6459.svg |
+| Vector rendition of the famous humorous sign. | freesvg_64590.svg |
+| Vector image of cute dog ad. | freesvg_64591.svg |
+| Retro illustration of Charles Darwin's head and ape's body. | freesvg_64592.svg |
+| Pistol and a mug. | freesvg_64593.svg |
+| Logo for happy life. | freesvg_64596.svg |
+| Family silhouette against natural background with motto. | freesvg_64602.svg |
+| Black family playing and laughing. | freesvg_64604.svg |
+| Silhouette of warning symbol. | freesvg_64606.svg |
+| Warning symbol in black letters. | freesvg_64607.svg |
 | Vector drawing of green electric car icon. | freesvg_6461.svg |
+| Vector image of fast food lunch. | freesvg_64615.svg |
+| Cartoon image of shop worker. | freesvg_64616.svg |
+| Couple of cartoon images of cashiers. | freesvg_64617.svg |
+| Vectorization of James Clerk Maxwell image, monochrome. | freesvg_64619.svg |
 | Vector illustration of green electric car icon. Image of ecological vehicle. | freesvg_6462.svg |
+| Ice cream with water and suns. | freesvg_64622.svg |
+| Icon for clean cream used for cleaning. | freesvg_64624.svg |
+| Blue ribbon is being used for mouth cancer in some places. | freesvg_64629.svg |
+| Burgundy and Ivory Ribbon, colors used for head and neck cancer. | freesvg_64630.svg |
 | A simple wheel vector illustration. Golden graphics of equipment for vehicles. | freesvg_6464.svg |
 | Vector image of vintage sports car. Illustration of old-fashioned vehicle with shadow effect. | freesvg_6468.svg |
 | Vector illustration of vintage sports car. Image of old-fashioned vehicle with shadow effect. | freesvg_6469.svg |

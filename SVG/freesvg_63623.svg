@@ -1,0 +1,4153 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="132.52914"
+   height="260.29077"
+   id="svg3035"
+   version="1.1"
+   inkscape:version="0.48.5 r10040"
+   sodipodi:docname="mouse2.svg">
+  <defs
+     id="defs3037">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042"
+       id="linearGradient5048"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-6"
+       id="linearGradient5048-6"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042-6">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044-8" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046-6" />
+    </linearGradient>
+    <linearGradient
+       y2="430.02176"
+       x2="342.55319"
+       y1="426.83026"
+       x1="323.40427"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient5065"
+       xlink:href="#linearGradient5042-6"
+       inkscape:collect="always" />
+    <filter
+       inkscape:label="3D marble"
+       inkscape:menu="Materials"
+       inkscape:menu-tooltip="3D warped marble texture"
+       height="1.5"
+       y="-0.25"
+       width="1.5"
+       x="-0.25"
+       color-interpolation-filters="sRGB"
+       id="filter5084">
+      <feGaussianBlur
+         stdDeviation="4"
+         result="result8"
+         id="feGaussianBlur5086" />
+      <feTurbulence
+         seed="50"
+         result="result7"
+         type="turbulence"
+         numOctaves="7"
+         baseFrequency="0.01 0.01"
+         id="feTurbulence5088" />
+      <feColorMatrix
+         result="result5"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1.4 0 "
+         id="feColorMatrix5090" />
+      <feComposite
+         result="result6"
+         in="result5"
+         operator="in"
+         in2="result8"
+         id="feComposite5092" />
+      <feDisplacementMap
+         in="result5"
+         xChannelSelector="A"
+         yChannelSelector="A"
+         scale="100"
+         result="result4"
+         in2="result6"
+         id="feDisplacementMap5094" />
+      <feFlood
+         in="result4"
+         flood-opacity="1"
+         flood-color="rgb(224,224,224)"
+         id="feFlood5096" />
+      <feComposite
+         result="result2"
+         operator="atop"
+         in2="result4"
+         id="feComposite5098" />
+      <feComposite
+         in="result2"
+         operator="atop"
+         in2="SourceGraphic"
+         result="result9"
+         id="feComposite5100" />
+      <feBlend
+         result="fbSourceGraphic"
+         mode="darken"
+         in2="result9"
+         id="feBlend5102" />
+      <feGaussianBlur
+         stdDeviation="5"
+         in="fbSourceGraphic"
+         result="result0"
+         id="feGaussianBlur5104" />
+      <feSpecularLighting
+         in="result0"
+         result="result1"
+         lighting-color="#ffffff"
+         surfaceScale="8"
+         specularConstant="0.80000001"
+         specularExponent="30"
+         id="feSpecularLighting5106">
+        <feDistantLight
+           elevation="55"
+           azimuth="235"
+           id="feDistantLight5108" />
+      </feSpecularLighting>
+      <feComposite
+         in2="fbSourceGraphic"
+         in="result1"
+         result="result2"
+         operator="in"
+         id="feComposite5110" />
+      <feComposite
+         in="fbSourceGraphic"
+         result="result4"
+         operator="arithmetic"
+         k2="1"
+         k3="1"
+         in2="result2"
+         id="feComposite5112"
+         k1="0"
+         k4="0" />
+    </filter>
+    <filter
+       inkscape:label="3D marble"
+       inkscape:menu="Materials"
+       inkscape:menu-tooltip="3D warped marble texture"
+       height="1.5"
+       y="-0.25"
+       width="1.5"
+       x="-0.25"
+       color-interpolation-filters="sRGB"
+       id="filter5142">
+      <feGaussianBlur
+         stdDeviation="4"
+         result="result8"
+         id="feGaussianBlur5144" />
+      <feTurbulence
+         seed="50"
+         result="result7"
+         type="turbulence"
+         numOctaves="7"
+         baseFrequency="0.01 0.01"
+         id="feTurbulence5146" />
+      <feColorMatrix
+         result="result5"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1.4 0 "
+         id="feColorMatrix5148" />
+      <feComposite
+         result="result6"
+         in="result5"
+         operator="in"
+         in2="result8"
+         id="feComposite5150" />
+      <feDisplacementMap
+         in="result5"
+         xChannelSelector="A"
+         yChannelSelector="A"
+         scale="100"
+         result="result4"
+         in2="result6"
+         id="feDisplacementMap5152" />
+      <feFlood
+         in="result4"
+         flood-opacity="1"
+         flood-color="rgb(224,224,224)"
+         id="feFlood5154" />
+      <feComposite
+         result="result2"
+         operator="atop"
+         in2="result4"
+         id="feComposite5156" />
+      <feComposite
+         in="result2"
+         operator="atop"
+         in2="SourceGraphic"
+         result="result9"
+         id="feComposite5158" />
+      <feBlend
+         result="fbSourceGraphic"
+         mode="darken"
+         in2="result9"
+         id="feBlend5160" />
+      <feGaussianBlur
+         stdDeviation="5"
+         in="fbSourceGraphic"
+         result="result0"
+         id="feGaussianBlur5162" />
+      <feSpecularLighting
+         in="result0"
+         result="result1"
+         lighting-color="#ffffff"
+         surfaceScale="8"
+         specularConstant="0.80000001"
+         specularExponent="30"
+         id="feSpecularLighting5164">
+        <feDistantLight
+           elevation="55"
+           azimuth="235"
+           id="feDistantLight5166" />
+      </feSpecularLighting>
+      <feComposite
+         in2="fbSourceGraphic"
+         in="result1"
+         result="result2"
+         operator="in"
+         id="feComposite5168" />
+      <feComposite
+         in="fbSourceGraphic"
+         result="result4"
+         operator="arithmetic"
+         k2="1"
+         k3="1"
+         in2="result2"
+         id="feComposite5170"
+         k1="0"
+         k4="0" />
+    </filter>
+    <radialGradient
+       id="radialGradient3932"
+       xlink:href="#linearGradient3926"
+       gradientUnits="userSpaceOnUse"
+       cy="343.95999"
+       cx="415.73001"
+       gradientTransform="matrix(0.12038,-0.22835,0.64167,0.33828,144.98,309.86)"
+       r="272.29001"
+       inkscape:collect="always" />
+    <linearGradient
+       id="linearGradient3926">
+      <stop
+         id="stop3928"
+         style="stop-color:#ececec"
+         offset="0" />
+      <stop
+         id="stop3930"
+         style="stop-color:#858585"
+         offset="1" />
+    </linearGradient>
+    <radialGradient
+       id="radialGradient3940"
+       xlink:href="#linearGradient3926"
+       gradientUnits="userSpaceOnUse"
+       cy="231.5"
+       cx="437.79999"
+       gradientTransform="matrix(1.2053,0.66839,-0.22239,0.40103,-21.466,-163.02)"
+       r="268.70999"
+       inkscape:collect="always" />
+    <linearGradient
+       id="linearGradient20069">
+      <stop
+         id="stop20071"
+         style="stop-color:#ececec"
+         offset="0" />
+      <stop
+         id="stop20073"
+         style="stop-color:#858585"
+         offset="1" />
+    </linearGradient>
+    <radialGradient
+       id="radialGradient3948"
+       xlink:href="#linearGradient3926"
+       gradientUnits="userSpaceOnUse"
+       cy="166.89999"
+       cx="365.87"
+       gradientTransform="matrix(-1.7155,0.23013,-0.076151,-0.56767,1014.6,194.19)"
+       r="128.03"
+       inkscape:collect="always" />
+    <linearGradient
+       id="linearGradient20076">
+      <stop
+         id="stop20078"
+         style="stop-color:#ececec"
+         offset="0" />
+      <stop
+         id="stop20080"
+         style="stop-color:#858585"
+         offset="1" />
+    </linearGradient>
+    <radialGradient
+       id="radialGradient3956"
+       xlink:href="#linearGradient3926"
+       gradientUnits="userSpaceOnUse"
+       cy="226.62"
+       cx="447.29999"
+       gradientTransform="matrix(1.1037,0.18172,-0.062921,0.38217,-33.135,-9.5123)"
+       r="127.82"
+       inkscape:collect="always" />
+    <linearGradient
+       id="linearGradient20083">
+      <stop
+         id="stop20085"
+         style="stop-color:#ececec"
+         offset="0" />
+      <stop
+         id="stop20087"
+         style="stop-color:#858585"
+         offset="1" />
+    </linearGradient>
+    <radialGradient
+       id="radialGradient3074"
+       gradientUnits="userSpaceOnUse"
+       cx="312.78"
+       cy="173.07001"
+       r="38.813999"
+       gradientTransform="matrix(1.1806,0.024273,-0.018458,0.89777,-54.491,-4.9071)"
+       inkscape:collect="always">
+      <stop
+         id="stop3629"
+         style="stop-color:#777777"
+         offset="0" />
+      <stop
+         id="stop3631"
+         style="stop-color:#383838"
+         offset="1" />
+    </radialGradient>
+    <radialGradient
+       r="38.813999"
+       cy="173.07001"
+       cx="312.78"
+       gradientTransform="matrix(1.1806,0.024273,-0.018458,0.89777,-54.491,-4.9071)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient20099"
+       xlink:href="#radialGradient3074"
+       inkscape:collect="always" />
+    <filter
+       inkscape:label="3D marble"
+       inkscape:menu="Materials"
+       inkscape:menu-tooltip="3D warped marble texture"
+       height="1.5"
+       y="-0.25"
+       width="1.5"
+       x="-0.25"
+       color-interpolation-filters="sRGB"
+       id="filter5142-3">
+      <feGaussianBlur
+         stdDeviation="4"
+         result="result8"
+         id="feGaussianBlur5144-5" />
+      <feTurbulence
+         seed="50"
+         result="result7"
+         type="turbulence"
+         numOctaves="7"
+         baseFrequency="0.01 0.01"
+         id="feTurbulence5146-4" />
+      <feColorMatrix
+         result="result5"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1.4 0 "
+         id="feColorMatrix5148-9" />
+      <feComposite
+         result="result6"
+         in="result5"
+         operator="in"
+         in2="result8"
+         id="feComposite5150-6" />
+      <feDisplacementMap
+         in="result5"
+         xChannelSelector="A"
+         yChannelSelector="A"
+         scale="100"
+         result="result4"
+         in2="result6"
+         id="feDisplacementMap5152-6" />
+      <feFlood
+         in="result4"
+         flood-opacity="1"
+         flood-color="rgb(224,224,224)"
+         id="feFlood5154-8" />
+      <feComposite
+         result="result2"
+         operator="atop"
+         in2="result4"
+         id="feComposite5156-3" />
+      <feComposite
+         in="result2"
+         operator="atop"
+         in2="SourceGraphic"
+         result="result9"
+         id="feComposite5158-6" />
+      <feBlend
+         result="fbSourceGraphic"
+         mode="darken"
+         in2="result9"
+         id="feBlend5160-1" />
+      <feGaussianBlur
+         stdDeviation="5"
+         in="fbSourceGraphic"
+         result="result0"
+         id="feGaussianBlur5162-9" />
+      <feSpecularLighting
+         in="result0"
+         result="result1"
+         lighting-color="#ffffff"
+         surfaceScale="8"
+         specularConstant="0.80000001"
+         specularExponent="30"
+         id="feSpecularLighting5164-1">
+        <feDistantLight
+           elevation="55"
+           azimuth="235"
+           id="feDistantLight5166-2" />
+      </feSpecularLighting>
+      <feComposite
+         in2="fbSourceGraphic"
+         in="result1"
+         result="result2"
+         operator="in"
+         id="feComposite5168-0" />
+      <feComposite
+         k4="0"
+         k1="0"
+         in="fbSourceGraphic"
+         result="result4"
+         operator="arithmetic"
+         k2="1"
+         k3="1"
+         in2="result2"
+         id="feComposite5170-4" />
+    </filter>
+    <filter
+       inkscape:label="3D marble"
+       inkscape:menu="Materials"
+       inkscape:menu-tooltip="3D warped marble texture"
+       height="1.5"
+       y="-0.25"
+       width="1.5"
+       x="-0.25"
+       color-interpolation-filters="sRGB"
+       id="filter5084-2">
+      <feGaussianBlur
+         stdDeviation="4"
+         result="result8"
+         id="feGaussianBlur5086-3" />
+      <feTurbulence
+         seed="50"
+         result="result7"
+         type="turbulence"
+         numOctaves="7"
+         baseFrequency="0.01 0.01"
+         id="feTurbulence5088-8" />
+      <feColorMatrix
+         result="result5"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1.4 0 "
+         id="feColorMatrix5090-0" />
+      <feComposite
+         result="result6"
+         in="result5"
+         operator="in"
+         in2="result8"
+         id="feComposite5092-1" />
+      <feDisplacementMap
+         in="result5"
+         xChannelSelector="A"
+         yChannelSelector="A"
+         scale="100"
+         result="result4"
+         in2="result6"
+         id="feDisplacementMap5094-2" />
+      <feFlood
+         in="result4"
+         flood-opacity="1"
+         flood-color="rgb(224,224,224)"
+         id="feFlood5096-6" />
+      <feComposite
+         result="result2"
+         operator="atop"
+         in2="result4"
+         id="feComposite5098-3" />
+      <feComposite
+         in="result2"
+         operator="atop"
+         in2="SourceGraphic"
+         result="result9"
+         id="feComposite5100-9" />
+      <feBlend
+         result="fbSourceGraphic"
+         mode="darken"
+         in2="result9"
+         id="feBlend5102-3" />
+      <feGaussianBlur
+         stdDeviation="5"
+         in="fbSourceGraphic"
+         result="result0"
+         id="feGaussianBlur5104-4" />
+      <feSpecularLighting
+         in="result0"
+         result="result1"
+         lighting-color="#ffffff"
+         surfaceScale="8"
+         specularConstant="0.80000001"
+         specularExponent="30"
+         id="feSpecularLighting5106-8">
+        <feDistantLight
+           elevation="55"
+           azimuth="235"
+           id="feDistantLight5108-1" />
+      </feSpecularLighting>
+      <feComposite
+         in2="fbSourceGraphic"
+         in="result1"
+         result="result2"
+         operator="in"
+         id="feComposite5110-4" />
+      <feComposite
+         k4="0"
+         k1="0"
+         in="fbSourceGraphic"
+         result="result4"
+         operator="arithmetic"
+         k2="1"
+         k3="1"
+         in2="result2"
+         id="feComposite5112-4" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-9"
+       id="linearGradient5048-7"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042-9">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044-1" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046-3" />
+    </linearGradient>
+    <linearGradient
+       y2="430.02176"
+       x2="342.55319"
+       y1="426.83026"
+       x1="323.40427"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient5065-9"
+       xlink:href="#linearGradient5042-6-9"
+       inkscape:collect="always" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042-6-9">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044-8-9" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046-6-9" />
+    </linearGradient>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20454">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20456"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20458" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20460" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20462" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20464" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20466" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20468" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20470">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20472" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20474" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20476"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20478" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20480" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20482">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20484"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20486" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20488" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20490" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20492" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20494" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20496" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20498">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20500" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20502" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20504"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20506" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20508" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20510">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20512"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20514" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20516" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20518" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20520" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20522" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20524" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20526">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20528" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20530" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20532"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20534" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20536" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20611">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20613"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20615" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20617" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20619" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20621" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20623" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20625" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20627">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20629" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20631" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20633"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20635" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20637" />
+    </filter>
+    <filter
+       inkscape:label="Evanescent"
+       inkscape:menu="Blurs"
+       inkscape:menu-tooltip="Blur the contents of objects, preserving the outline and adding progressive transparency at edges"
+       color-interpolation-filters="sRGB"
+       id="filter20645">
+      <feGaussianBlur
+         result="result6"
+         stdDeviation="3"
+         in="SourceGraphic"
+         id="feGaussianBlur20647" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 "
+         result="result7"
+         in="SourceGraphic"
+         id="feColorMatrix20649" />
+      <feComposite
+         operator="in"
+         in="result6"
+         in2="result7"
+         id="feComposite20651" />
+    </filter>
+    <filter
+       inkscape:label="Evanescent"
+       inkscape:menu="Blurs"
+       inkscape:menu-tooltip="Blur the contents of objects, preserving the outline and adding progressive transparency at edges"
+       color-interpolation-filters="sRGB"
+       id="filter20645-4">
+      <feGaussianBlur
+         result="result6"
+         stdDeviation="3"
+         in="SourceGraphic"
+         id="feGaussianBlur20647-5" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 "
+         result="result7"
+         in="SourceGraphic"
+         id="feColorMatrix20649-8" />
+      <feComposite
+         operator="in"
+         in="result6"
+         in2="result7"
+         id="feComposite20651-0" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20742">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20744"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20746" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20748" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20750" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20752" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20754" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20756" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20758">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20760" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20762" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20764"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20766" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20768" />
+    </filter>
+    <filter
+       inkscape:label="Metallized ridge"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Gel Ridge metallized at its top"
+       height="2"
+       y="-0.5"
+       width="2"
+       x="-0.5"
+       color-interpolation-filters="sRGB"
+       id="filter21023">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur21025" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         in="result1"
+         id="feGaussianBlur21027" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         in2="result1"
+         result="result8"
+         id="feComposite21029" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite21031" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix21033" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="2.5"
+         id="feGaussianBlur21035" />
+      <feSpecularLighting
+         specularExponent="35"
+         specularConstant="1"
+         surfaceScale="4"
+         lighting-color="#ffffff"
+         result="result1"
+         id="feSpecularLighting21037">
+        <fePointLight
+           z="20000"
+           y="-10000"
+           x="-5000"
+           id="fePointLight21039" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         in2="fbSourceGraphicAlpha"
+         id="feComposite21041" />
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         id="feComposite21043"
+         in="fbSourceGraphic"
+         in2="result2"
+         k1="0"
+         k4="0" />
+    </filter>
+    <filter
+       inkscape:label="Metallized ridge"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Gel Ridge metallized at its top"
+       height="2"
+       y="-0.5"
+       width="2"
+       x="-0.5"
+       color-interpolation-filters="sRGB"
+       id="filter21023-8">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur21025-2" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         in="result1"
+         id="feGaussianBlur21027-6" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         in2="result1"
+         result="result8"
+         id="feComposite21029-3" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite21031-2" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix21033-6" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="2.5"
+         id="feGaussianBlur21035-5" />
+      <feSpecularLighting
+         specularExponent="35"
+         specularConstant="1"
+         surfaceScale="4"
+         lighting-color="#ffffff"
+         result="result1"
+         id="feSpecularLighting21037-0">
+        <fePointLight
+           z="20000"
+           y="-10000"
+           x="-5000"
+           id="fePointLight21039-0" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         in2="fbSourceGraphicAlpha"
+         id="feComposite21041-2" />
+      <feComposite
+         k4="0"
+         k1="0"
+         in2="result2"
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         id="feComposite21043-8"
+         in="fbSourceGraphic" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20742-4">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20744-0"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20746-8" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20748-0" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20750-5" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20752-9" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20754-1" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20756-8" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20758-6">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20760-4" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20762-5" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20764-4" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20766-8" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20768-5" />
+    </filter>
+    <filter
+       inkscape:label="Evanescent"
+       inkscape:menu="Blurs"
+       inkscape:menu-tooltip="Blur the contents of objects, preserving the outline and adding progressive transparency at edges"
+       color-interpolation-filters="sRGB"
+       id="filter20645-4-1">
+      <feGaussianBlur
+         result="result6"
+         stdDeviation="3"
+         in="SourceGraphic"
+         id="feGaussianBlur20647-5-4" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 "
+         result="result7"
+         in="SourceGraphic"
+         id="feColorMatrix20649-8-9" />
+      <feComposite
+         operator="in"
+         in="result6"
+         in2="result7"
+         id="feComposite20651-0-8" />
+    </filter>
+    <filter
+       inkscape:label="Evanescent"
+       inkscape:menu="Blurs"
+       inkscape:menu-tooltip="Blur the contents of objects, preserving the outline and adding progressive transparency at edges"
+       color-interpolation-filters="sRGB"
+       id="filter21103">
+      <feGaussianBlur
+         result="result6"
+         stdDeviation="3"
+         in="SourceGraphic"
+         id="feGaussianBlur21105" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 "
+         result="result7"
+         in="SourceGraphic"
+         id="feColorMatrix21107" />
+      <feComposite
+         operator="in"
+         in="result6"
+         in2="result7"
+         id="feComposite21109" />
+    </filter>
+    <filter
+       inkscape:label="Evanescent"
+       inkscape:menu="Blurs"
+       inkscape:menu-tooltip="Blur the contents of objects, preserving the outline and adding progressive transparency at edges"
+       color-interpolation-filters="sRGB"
+       id="filter21111">
+      <feGaussianBlur
+         result="result6"
+         stdDeviation="3"
+         in="SourceGraphic"
+         id="feGaussianBlur21113" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 "
+         result="result7"
+         in="SourceGraphic"
+         id="feColorMatrix21115" />
+      <feComposite
+         operator="in"
+         in="result6"
+         in2="result7"
+         id="feComposite21117" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20611-5">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20613-9"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20615-6" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20617-0" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20619-7" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20621-0" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20623-2" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20625-3" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20627-7">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20629-2" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20631-6" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20633-0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20635-3" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20637-0" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-9-1"
+       id="linearGradient5048-7-2"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042-9-1">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044-1-2" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046-3-8" />
+    </linearGradient>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20482-1">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20484-3"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20486-8" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20488-9" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20490-0" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20492-4" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20494-3" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20496-0" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20498-9">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20500-6" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20502-5" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20504-0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20506-4" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20508-2" />
+    </filter>
+    <linearGradient
+       y2="430.02176"
+       x2="342.55319"
+       y1="426.83026"
+       x1="323.40427"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient5065-9-1"
+       xlink:href="#linearGradient5042-6-9-3"
+       inkscape:collect="always" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5042-6-9-3">
+      <stop
+         style="stop-color:#786935;stop-opacity:1;"
+         offset="0"
+         id="stop5044-8-9-2" />
+      <stop
+         style="stop-color:#786935;stop-opacity:0;"
+         offset="1"
+         id="stop5046-6-9-8" />
+    </linearGradient>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20510-3">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20512-5"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20514-3" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20516-0" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20518-7" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20520-9" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20522-2" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20524-2" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20526-1">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20528-5" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20530-4" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20532-5" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20534-5" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20536-7" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20454-1">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20456-3"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20458-8" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20460-3" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20462-9" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20464-3" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20466-3" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20468-0" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20470-2">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20472-0" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20474-0" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20476-6" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20478-3" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20480-1" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24398">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend24400"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur24402" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite24404" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur24406" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite24408" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite24410" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur24412" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting24414">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight24416" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite24418" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite24420" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite24422" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend24424" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24426">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend24428"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur24430" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite24432" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur24434" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite24436" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite24438" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur24440" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting24442">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight24444" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite24446" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite24448" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite24450" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend24452" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24398-5">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend24400-1"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur24402-2" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite24404-9" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur24406-3" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite24408-8" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite24410-0" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur24412-7" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting24414-0">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight24416-7" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite24418-4" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite24420-2" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite24422-4" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend24424-4" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24426-7">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend24428-4"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur24430-0" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite24432-7" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur24434-9" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite24436-2" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite24438-5" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur24440-8" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting24442-7">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight24444-2" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite24446-9" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite24448-1" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite24450-3" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend24452-6" />
+    </filter>
+    <filter
+       inkscape:label="Glowing bubble"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Bubble effect with refraction and glow"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24841">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur24843" />
+      <feGaussianBlur
+         stdDeviation="10"
+         result="result6"
+         id="feGaussianBlur24845"
+         in="result1" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         result="result8"
+         id="feComposite24847"
+         in2="result1" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         id="feComposite24849"
+         in2="result8"
+         in="result6" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix24851" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="1"
+         id="feGaussianBlur24853" />
+      <feSpecularLighting
+         specularExponent="29.915178571428569"
+         specularConstant="0"
+         surfaceScale="-111.1111111111112"
+         lighting-color="rgb(124,128,254)"
+         result="result1"
+         id="feSpecularLighting24855"
+         kernelUnitLength="0.01">
+        <fePointLight
+           id="fePointLight24867" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         id="feComposite24859" />
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic"
+         in2="result2"
+         id="feComposite24861" />
+      <feComposite
+         operator="atop"
+         result="result91"
+         id="feComposite24863" />
+      <feBlend
+         mode="lighten"
+         in2="result91"
+         id="feBlend24865"
+         in="result4" />
+    </filter>
+    <filter
+       inkscape:label="Glowing bubble"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Bubble effect with refraction and glow"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24945">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur24947" />
+      <feGaussianBlur
+         stdDeviation="10"
+         result="result6"
+         in="result1"
+         id="feGaussianBlur24949" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         in2="result1"
+         result="result8"
+         id="feComposite24951" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite24953" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix24955" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="1"
+         id="feGaussianBlur24957" />
+      <feSpecularLighting
+         specularExponent="35"
+         specularConstant="1.5"
+         surfaceScale="-2"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting24959">
+        <feDistantLight
+           azimuth="230"
+           elevation="60"
+           id="feDistantLight24961" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         in="result1"
+         in2="fbSourceGraphicAlpha"
+         id="feComposite24963" />
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic"
+         in2="result2"
+         id="feComposite24965" />
+      <feComposite
+         operator="atop"
+         in="result9"
+         in2="result4"
+         result="result91"
+         id="feComposite24967" />
+      <feBlend
+         mode="multiply"
+         in2="result91"
+         id="feBlend24969" />
+    </filter>
+    <filter
+       inkscape:label="Glowing bubble"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Bubble effect with refraction and glow"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter24999">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur25001" />
+      <feGaussianBlur
+         stdDeviation="10"
+         result="result6"
+         in="result1"
+         id="feGaussianBlur25003" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         in2="result1"
+         result="result8"
+         id="feComposite25005" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite25007" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix25009" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="1"
+         id="feGaussianBlur25011" />
+      <feSpecularLighting
+         specularExponent="35"
+         specularConstant="1.5"
+         surfaceScale="-2"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting25013">
+        <feDistantLight
+           azimuth="230"
+           elevation="60"
+           id="feDistantLight25015" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         in="result1"
+         in2="fbSourceGraphicAlpha"
+         id="feComposite25017" />
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic"
+         in2="result2"
+         id="feComposite25019" />
+      <feComposite
+         operator="atop"
+         in="result9"
+         in2="result4"
+         result="result91"
+         id="feComposite25021" />
+      <feBlend
+         mode="multiply"
+         in2="result91"
+         id="feBlend25023" />
+    </filter>
+    <filter
+       inkscape:label="Matte ridge"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Soft pastel ridge"
+       color-interpolation-filters="sRGB"
+       id="filter25175">
+      <feGaussianBlur
+         stdDeviation="0.5"
+         result="result1"
+         id="feGaussianBlur25177" />
+      <feBlend
+         in="SourceGraphic"
+         mode="normal"
+         result="result5"
+         in2="result1"
+         id="feBlend25179" />
+      <feGaussianBlur
+         stdDeviation="3"
+         result="result6"
+         in="result5"
+         id="feGaussianBlur25181" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="result6"
+         result="result8"
+         id="feComposite25183" />
+      <feComposite
+         operator="in"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite25185" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0 "
+         id="feColorMatrix25187" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphic"
+         stdDeviation="0.5"
+         id="feGaussianBlur25189" />
+      <feSpecularLighting
+         specularExponent="55"
+         specularConstant="2"
+         surfaceScale="2"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting25191">
+        <fePointLight
+           z="20000"
+           y="-10000"
+           x="-5000"
+           id="fePointLight25193" />
+      </feSpecularLighting>
+      <feComposite
+         operator="arithmetic"
+         result="result2"
+         in="result1"
+         in2="fbSourceGraphicAlpha"
+         k1="1"
+         id="feComposite25195" />
+      <feComposite
+         k3="1"
+         k2="0.5"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic"
+         in2="result2"
+         id="feComposite25197" />
+      <feComposite
+         operator="over"
+         in="result9"
+         in2="result4"
+         result="result91"
+         id="feComposite25199" />
+      <feBlend
+         mode="screen"
+         in2="result91"
+         id="feBlend25201" />
+    </filter>
+    <filter
+       inkscape:label="Specular light"
+       inkscape:menu="ABCs"
+       inkscape:menu-tooltip="Basic specular bevel to use for building textures"
+       color-interpolation-filters="sRGB"
+       id="filter25696"
+       height="1"
+       y="0"
+       width="1"
+       x="0">
+      <feGaussianBlur
+         stdDeviation="6"
+         in="SourceGraphic"
+         result="result0"
+         id="feGaussianBlur25698" />
+      <feDiffuseLighting
+         diffuseConstant="1"
+         surfaceScale="10"
+         result="result5"
+         id="feDiffuseLighting25700">
+        <feDistantLight
+           elevation="25"
+           azimuth="235"
+           id="feDistantLight25702" />
+      </feDiffuseLighting>
+      <feComposite
+         k1="1"
+         in2="SourceGraphic"
+         in="result5"
+         result="fbSourceGraphic"
+         operator="arithmetic"
+         k2="0"
+         k3="0.6"
+         id="feComposite25704" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25706" />
+      <feGaussianBlur
+         id="feGaussianBlur25708"
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="6" />
+      <feSpecularLighting
+         id="feSpecularLighting25710"
+         specularExponent="25"
+         specularConstant="1"
+         surfaceScale="10"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0">
+        <feDistantLight
+           id="feDistantLight25712"
+           azimuth="235"
+           elevation="45" />
+      </feSpecularLighting>
+      <feComposite
+         id="feComposite25714"
+         in2="result91"
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite25716"
+         in2="fbSourceGraphicAlpha"
+         operator="in"
+         result="fbSourceGraphic"
+         in="result4" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25858" />
+      <feGaussianBlur
+         id="feGaussianBlur25860"
+         stdDeviation="5"
+         result="result3"
+         in="fbSourceGraphic" />
+      <feComposite
+         in2="result3"
+         id="feComposite25862"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1" />
+      <feBlend
+         in2="result1"
+         id="feBlend25864"
+         result="result5"
+         mode="screen"
+         in="fbSourceGraphic" />
+      <feBlend
+         in2="result5"
+         id="feBlend25866"
+         mode="darken"
+         in="result5"
+         result="result6" />
+      <feComposite
+         in2="fbSourceGraphic"
+         id="feComposite25868"
+         operator="in"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25918" />
+      <feGaussianBlur
+         id="feGaussianBlur25920"
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="6" />
+      <feSpecularLighting
+         id="feSpecularLighting25922"
+         specularExponent="25"
+         specularConstant="1"
+         surfaceScale="10"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0">
+        <feDistantLight
+           id="feDistantLight25924"
+           azimuth="235"
+           elevation="45" />
+      </feSpecularLighting>
+      <feComposite
+         id="feComposite25926"
+         in2="result91"
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite25928"
+         in2="fbSourceGraphicAlpha"
+         operator="in"
+         result="result2"
+         in="result4" />
+    </filter>
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       color-interpolation-filters="sRGB"
+       id="filter25886"
+       height="1"
+       y="0"
+       width="1"
+       x="0">
+      <feGaussianBlur
+         result="result0"
+         in="SourceAlpha"
+         stdDeviation="6"
+         id="feGaussianBlur25888" />
+      <feSpecularLighting
+         specularExponent="25"
+         specularConstant="1"
+         surfaceScale="10"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting25890">
+        <feDistantLight
+           azimuth="235"
+           elevation="45"
+           id="feDistantLight25892" />
+      </feSpecularLighting>
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="SourceGraphic"
+         in2="result1"
+         id="feComposite25894" />
+      <feComposite
+         operator="in"
+         result="fbSourceGraphic"
+         in="result4"
+         in2="SourceAlpha"
+         id="feComposite25896" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25898" />
+      <feGaussianBlur
+         id="feGaussianBlur25900"
+         stdDeviation="5"
+         result="result3"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite25902"
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1" />
+      <feBlend
+         id="feBlend25904"
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="fbSourceGraphic" />
+      <feBlend
+         id="feBlend25906"
+         in2="result5"
+         mode="darken"
+         in="result5"
+         result="result6" />
+      <feComposite
+         id="feComposite25908"
+         in2="fbSourceGraphic"
+         operator="in" />
+    </filter>
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       color-interpolation-filters="sRGB"
+       id="filter25930"
+       height="1"
+       y="0"
+       width="1"
+       x="0">
+      <feGaussianBlur
+         result="result0"
+         in="SourceAlpha"
+         stdDeviation="6"
+         id="feGaussianBlur25932" />
+      <feSpecularLighting
+         specularExponent="25"
+         specularConstant="1"
+         surfaceScale="10"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting25934">
+        <feDistantLight
+           azimuth="235"
+           elevation="45"
+           id="feDistantLight25936" />
+      </feSpecularLighting>
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="SourceGraphic"
+         in2="result1"
+         id="feComposite25938" />
+      <feComposite
+         operator="in"
+         result="fbSourceGraphic"
+         in="result4"
+         in2="SourceAlpha"
+         id="feComposite25940" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25942" />
+      <feGaussianBlur
+         id="feGaussianBlur25944"
+         stdDeviation="5"
+         result="result3"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite25946"
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1" />
+      <feBlend
+         id="feBlend25948"
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="fbSourceGraphic" />
+      <feBlend
+         id="feBlend25950"
+         in2="result5"
+         mode="darken"
+         in="result5"
+         result="result6" />
+      <feComposite
+         id="feComposite25952"
+         in2="fbSourceGraphic"
+         operator="in" />
+    </filter>
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       color-interpolation-filters="sRGB"
+       id="filter25954"
+       height="1"
+       y="0"
+       width="1"
+       x="0">
+      <feGaussianBlur
+         result="result0"
+         in="SourceAlpha"
+         stdDeviation="6"
+         id="feGaussianBlur25956" />
+      <feSpecularLighting
+         specularExponent="25"
+         specularConstant="1"
+         surfaceScale="10"
+         lighting-color="rgb(255,255,255)"
+         result="result1"
+         in="result0"
+         id="feSpecularLighting25958">
+        <feDistantLight
+           azimuth="235"
+           elevation="45"
+           id="feDistantLight25960" />
+      </feSpecularLighting>
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         in="SourceGraphic"
+         in2="result1"
+         id="feComposite25962" />
+      <feComposite
+         operator="in"
+         result="fbSourceGraphic"
+         in="result4"
+         in2="SourceAlpha"
+         id="feComposite25964" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix25966" />
+      <feGaussianBlur
+         id="feGaussianBlur25968"
+         stdDeviation="5"
+         result="result3"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite25970"
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1" />
+      <feBlend
+         id="feBlend25972"
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="fbSourceGraphic" />
+      <feBlend
+         id="feBlend25974"
+         in2="result5"
+         mode="darken"
+         in="result5"
+         result="result6" />
+      <feComposite
+         id="feComposite25976"
+         in2="fbSourceGraphic"
+         operator="in" />
+    </filter>
+    <filter
+       inkscape:label="Metallized ridge"
+       inkscape:menu="Ridges"
+       inkscape:menu-tooltip="Gel Ridge metallized at its top"
+       height="2"
+       y="-0.5"
+       width="2"
+       x="-0.5"
+       color-interpolation-filters="sRGB"
+       id="filter21023-0">
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result1"
+         id="feGaussianBlur21025-8" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         in="result1"
+         id="feGaussianBlur21027-7" />
+      <feComposite
+         operator="atop"
+         in="result6"
+         in2="result1"
+         result="result8"
+         id="feComposite21029-38" />
+      <feComposite
+         operator="xor"
+         result="fbSourceGraphic"
+         in="result6"
+         in2="result8"
+         id="feComposite21031-7" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 2 0 "
+         id="feColorMatrix21033-2" />
+      <feGaussianBlur
+         result="result0"
+         in="fbSourceGraphicAlpha"
+         stdDeviation="2.5"
+         id="feGaussianBlur21035-1" />
+      <feSpecularLighting
+         specularExponent="35"
+         specularConstant="1"
+         surfaceScale="4"
+         lighting-color="#ffffff"
+         result="result1"
+         id="feSpecularLighting21037-7">
+        <fePointLight
+           z="20000"
+           y="-10000"
+           x="-5000"
+           id="fePointLight21039-7" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         result="result2"
+         in2="fbSourceGraphicAlpha"
+         id="feComposite21041-3" />
+      <feComposite
+         k3="1"
+         k2="1"
+         operator="arithmetic"
+         result="result4"
+         id="feComposite21043-1"
+         in="fbSourceGraphic"
+         in2="result2"
+         k1="0"
+         k4="0" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter26425">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend26427"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur26429" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite26431" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur26433" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite26435" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite26437" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur26439" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting26441">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight26443" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite26445" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite26447" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite26449" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend26451" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter26453">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend26455"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur26457" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite26459" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur26461" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite26463" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite26465" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur26467" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting26469">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight26471" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite26473" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite26475" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite26477" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend26479" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter26481">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend26483"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur26485" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite26487" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur26489" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite26491" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite26493" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur26495" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting26497">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight26499" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite26501" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite26503" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite26505" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend26507" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter26538">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend26540"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur26542" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite26544" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur26546" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite26548" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite26550" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur26552" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting26554">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight26556" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite26558" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite26560" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite26562" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend26564" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter26943">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend26945"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur26947" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite26949" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur26951" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite26953" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite26955" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur26957" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting26959">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight26961" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite26963" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite26965" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite26967" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend26969" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-6-9"
+       id="linearGradient27062"
+       gradientUnits="userSpaceOnUse"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-9"
+       id="linearGradient27064"
+       gradientUnits="userSpaceOnUse"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176" />
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter27153">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend27155"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur27157" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite27159" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur27161" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite27163" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite27165" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur27167" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting27169">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight27171" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite27173" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite27175" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite27177" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend27179" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-9"
+       id="linearGradient27239"
+       gradientUnits="userSpaceOnUse"
+       x1="323.40427"
+       y1="426.83026"
+       x2="342.55319"
+       y2="430.02176" />
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter27153-6">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend27155-7"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur27157-7" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite27159-6" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur27161-4" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite27163-9" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite27165-8" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur27167-8" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting27169-5">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight27171-6" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite27173-8" />
+      <feComposite
+         k4="0"
+         k1="0"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite27175-3" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite27177-4" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend27179-4" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5042-6-9"
+       id="linearGradient27301"
+       gradientUnits="userSpaceOnUse"
+       x1="325.50784"
+       y1="414.34198"
+       x2="338.04913"
+       y2="429.30408" />
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       height="1"
+       y="0"
+       width="1"
+       x="0"
+       color-interpolation-filters="sRGB"
+       id="filter27470">
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result3"
+         id="feGaussianBlur27472" />
+      <feComposite
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1"
+         id="feComposite27474" />
+      <feBlend
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="SourceGraphic"
+         id="feBlend27476" />
+      <feBlend
+         mode="darken"
+         in="result5"
+         result="result6"
+         in2="result5"
+         id="feBlend27478" />
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         id="feComposite27480" />
+    </filter>
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       height="1"
+       y="0"
+       width="1"
+       x="0"
+       color-interpolation-filters="sRGB"
+       id="filter27482">
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result3"
+         id="feGaussianBlur27484" />
+      <feComposite
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1"
+         id="feComposite27486" />
+      <feBlend
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="SourceGraphic"
+         id="feBlend27488" />
+      <feBlend
+         mode="darken"
+         in="result5"
+         result="result6"
+         in2="result5"
+         id="feBlend27490" />
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         id="feComposite27492" />
+    </filter>
+    <filter
+       inkscape:label="Soft focus lens"
+       inkscape:menu="Image effects"
+       inkscape:menu-tooltip="Glowing image content without blurring it"
+       height="1"
+       y="0"
+       width="1"
+       x="0"
+       color-interpolation-filters="sRGB"
+       id="filter27470-3">
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result3"
+         id="feGaussianBlur27472-1" />
+      <feComposite
+         k4="0"
+         k2="0"
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1"
+         id="feComposite27474-8" />
+      <feBlend
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="SourceGraphic"
+         id="feBlend27476-3" />
+      <feBlend
+         mode="darken"
+         in="result5"
+         result="result6"
+         in2="result5"
+         id="feBlend27478-1" />
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         id="feComposite27480-1" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter20454-0">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend20456-1"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur20458-3" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite20460-2" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur20462-8" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite20464-8" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite20466-4" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur20468-6" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting20470-6">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight20472-1" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite20474-5" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite20476-0"
+         k1="0"
+         k4="0" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite20478-1" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend20480-3" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       height="1.5"
+       y="-0.25"
+       width="1.5"
+       x="-0.25"
+       color-interpolation-filters="sRGB"
+       id="filter27678">
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result3"
+         id="feGaussianBlur27680" />
+      <feComposite
+         in2="result3"
+         operator="arithmetic"
+         in="result3"
+         k1="0.5"
+         k3="0.5"
+         result="result1"
+         id="feComposite27682" />
+      <feBlend
+         in2="result1"
+         result="result5"
+         mode="screen"
+         in="SourceGraphic"
+         id="feBlend27684" />
+      <feBlend
+         mode="darken"
+         in="result5"
+         result="result6"
+         in2="result5"
+         id="feBlend27686" />
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         id="feComposite27688"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix27690" />
+      <feBlend
+         id="feBlend27692"
+         in2="fbSourceGraphicAlpha"
+         mode="screen"
+         result="result1"
+         in="fbSourceGraphic" />
+      <feGaussianBlur
+         id="feGaussianBlur27694"
+         stdDeviation="8"
+         result="result6" />
+      <feComposite
+         id="feComposite27696"
+         in2="fbSourceGraphic"
+         operator="xor"
+         in="result6" />
+      <feGaussianBlur
+         id="feGaussianBlur27698"
+         stdDeviation="5"
+         result="result2" />
+      <feComposite
+         id="feComposite27700"
+         in2="result1"
+         operator="atop"
+         result="result92" />
+      <feComposite
+         id="feComposite27702"
+         in2="result92"
+         operator="xor"
+         in="result2"
+         result="result4" />
+      <feGaussianBlur
+         id="feGaussianBlur27704"
+         stdDeviation="1"
+         result="result3"
+         in="result4" />
+      <feSpecularLighting
+         id="feSpecularLighting27706"
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5">
+        <fePointLight
+           id="fePointLight27708"
+           x="-5000"
+           y="-8000"
+           z="20000" />
+      </feSpecularLighting>
+      <feComposite
+         id="feComposite27710"
+         in2="fbSourceGraphic"
+         operator="in"
+         result="result93" />
+      <feComposite
+         id="feComposite27712"
+         in2="result93"
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         result="result94" />
+      <feComposite
+         id="feComposite27714"
+         in2="result94"
+         operator="atop"
+         in="result5"
+         result="result95" />
+      <feBlend
+         id="feBlend27716"
+         in2="result95"
+         mode="screen" />
+    </filter>
+    <filter
+       inkscape:label="Translucent"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Illuminated translucent plastic or glass effect"
+       x="-0.25"
+       y="-0.25"
+       width="1.5"
+       height="1.5"
+       color-interpolation-filters="sRGB"
+       id="filter27784">
+      <feBlend
+         mode="screen"
+         result="result1"
+         id="feBlend27786"
+         in2="SourceGraphic" />
+      <feGaussianBlur
+         stdDeviation="8"
+         result="result6"
+         id="feGaussianBlur27788" />
+      <feComposite
+         operator="xor"
+         in="result6"
+         in2="SourceGraphic"
+         id="feComposite27790" />
+      <feGaussianBlur
+         stdDeviation="5"
+         result="result2"
+         id="feGaussianBlur27792" />
+      <feComposite
+         operator="atop"
+         in2="result1"
+         result="result92"
+         id="feComposite27794" />
+      <feComposite
+         operator="xor"
+         in="result2"
+         result="result4"
+         in2="result92"
+         id="feComposite27796" />
+      <feGaussianBlur
+         stdDeviation="1"
+         result="result3"
+         in="result4"
+         id="feGaussianBlur27798" />
+      <feSpecularLighting
+         surfaceScale="3"
+         specularConstant="1.5"
+         specularExponent="45"
+         result="result5"
+         id="feSpecularLighting27800">
+        <fePointLight
+           x="-5000"
+           y="-8000"
+           z="20000"
+           id="fePointLight27802" />
+      </feSpecularLighting>
+      <feComposite
+         operator="in"
+         in2="SourceGraphic"
+         result="result93"
+         id="feComposite27804" />
+      <feComposite
+         operator="arithmetic"
+         k2="1"
+         k3="2"
+         in="result3"
+         in2="result93"
+         result="result94"
+         id="feComposite27806" />
+      <feComposite
+         operator="atop"
+         in="result5"
+         in2="result94"
+         result="result95"
+         id="feComposite27808" />
+      <feBlend
+         mode="screen"
+         in2="result95"
+         id="feBlend27810" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1"
+     inkscape:cx="52.5"
+     inkscape:cy="151"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1091"
+     inkscape:window-height="785"
+     inkscape:window-x="396"
+     inkscape:window-y="74"
+     inkscape:window-maximized="0"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <metadata
+     id="metadata3040">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-102.99769,-259.11411)">
+    <path
+       sodipodi:type="arc"
+       style="fill:#b8b072;fill-opacity:1;stroke:none;filter:url(#filter27470-3)"
+       id="path26422-8"
+       sodipodi:cx="177.87462"
+       sodipodi:cy="112.89595"
+       sodipodi:rx="7.7336788"
+       sodipodi:ry="4.0943007"
+       d="m 185.6083,112.89595 a 7.7336788,4.0943007 0 1 1 -15.46736,0 7.7336788,4.0943007 0 1 1 15.46736,0 z"
+       transform="matrix(0.20362837,0.9775208,-1.7768921,0.17763706,375.007,184.24844)" />
+    <path
+       sodipodi:type="spiral"
+       style="fill:none;stroke:#b19c4f;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;filter:url(#filter20742)"
+       id="path20740"
+       sodipodi:cx="154.25533"
+       sodipodi:cy="495.97922"
+       sodipodi:expansion="1"
+       sodipodi:revolution="1.9"
+       sodipodi:radius="26.274658"
+       sodipodi:argument="-19.403864"
+       sodipodi:t0="0"
+       d="m 154.25533,495.97922 c 1.76859,-1.09485 2.34839,1.84387 1.81971,2.93953 -1.43272,2.96914 -5.56396,2.52859 -7.69877,0.69989 -3.81868,-3.27112 -2.95438,-9.22891 0.41992,-12.45801 4.95193,-4.73883 12.9482,-3.40555 17.21725,1.53975 5.68997,6.59129 3.86831,16.68737 -2.65956,21.97648 -8.21466,6.6558 -20.43619,4.33722 -26.73573,-3.77938 -7.62958,-9.83029 -4.80971,-24.19045 4.8992,-31.49496 6.43848,-4.844 15.02842,-6.14962 22.6828,-3.74322"
+       transform="matrix(1.1059158,0,0,1.5720418,-30.869202,-317.913)" />
+    <path
+       sodipodi:type="arc"
+       style="fill:#908a59;fill-opacity:0.3254902;stroke:#000000;filter:url(#filter27153-6)"
+       id="path27027-3"
+       sodipodi:cx="79.5"
+       sodipodi:cy="30.790771"
+       sodipodi:rx="73.5"
+       sodipodi:ry="45"
+       d="m 153,30.790771 a 73.5,45 0 1 1 -147,0 73.5,45 0 1 1 147,0 z"
+       transform="matrix(0.11719962,0.06620852,-0.17175269,0.3040296,206.91102,268.49511)" />
+    <path
+       sodipodi:type="arc"
+       style="fill:#908a59;fill-opacity:0.3254902;stroke:#000000;filter:url(#filter27153)"
+       id="path27027"
+       sodipodi:cx="79.5"
+       sodipodi:cy="30.790771"
+       sodipodi:rx="73.5"
+       sodipodi:ry="45"
+       d="m 153,30.790771 a 73.5,45 0 1 1 -147,0 73.5,45 0 1 1 147,0 z"
+       transform="matrix(0.13948514,-0.06572668,0.17050275,0.36184087,139.40871,283.48879)" />
+    <g
+       id="g26937"
+       style="filter:url(#filter27482)">
+      <path
+         transform="matrix(0.88888891,0,0,0.83783784,143.63402,274.64078)"
+         d="m 74.607257,186.36591 a 10.235751,8.4160624 0 1 1 -20.471502,0 10.235751,8.4160624 0 1 1 20.471502,0 z"
+         sodipodi:ry="8.4160624"
+         sodipodi:rx="10.235751"
+         sodipodi:cy="186.36591"
+         sodipodi:cx="64.371506"
+         id="path26516-3"
+         style="fill:#d2c883;fill-opacity:1;stroke:none;"
+         sodipodi:type="arc" />
+      <g
+         id="g26877">
+        <path
+           transform="matrix(1.2006069,-0.60259875,0.90657145,0.79804431,-211.3632,397.51949)"
+           style="fill:#b8b072;fill-opacity:1;stroke:none;"
+           d="m 181.05906,165.43948 c 0,12.68796 -3.05513,22.97358 -6.82383,22.97358 -3.7687,0 -6.82383,-10.28562 -6.82383,-22.97358 0,-12.68795 11.91889,-22.12852 15.68759,-22.12852 3.7687,0 -2.03993,9.44057 -2.03993,22.12852 z"
+           id="path26536"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="sssss" />
+        <path
+           sodipodi:type="arc"
+           style="fill:#d3c984;fill-opacity:0.96078432000000002;stroke:none;"
+           id="path26516"
+           sodipodi:cx="64.371506"
+           sodipodi:cy="186.36591"
+           sodipodi:rx="10.235751"
+           sodipodi:ry="8.4160624"
+           d="m 74.607257,186.36591 a 10.235751,8.4160624 0 1 1 -20.471502,0 10.235751,8.4160624 0 1 1 20.471502,0 z"
+           transform="matrix(1.1777778,0,0,0.83783784,87.459568,283.87654)" />
+      </g>
+    </g>
+    <path
+       sodipodi:type="arc"
+       style="fill:#918140;fill-opacity:1;stroke:none;filter:url(#filter20454)"
+       id="path5174-2"
+       sodipodi:cx="381.91489"
+       sodipodi:cy="502.8941"
+       sodipodi:rx="64.893616"
+       sodipodi:ry="53.723404"
+       d="m 446.8085,502.8941 a 64.893616,53.723404 0 1 1 -129.78723,0 64.893616,53.723404 0 1 1 129.78723,0 z"
+       transform="matrix(0.61475409,0,0,1,-60.858222,-117.85366)" />
+    <path
+       sodipodi:type="arc"
+       style="fill:url(#linearGradient27301);fill-opacity:1;stroke:none"
+       id="path5040-5-1"
+       sodipodi:cx="330.31915"
+       sodipodi:cy="430.02176"
+       sodipodi:rx="9.0425529"
+       sodipodi:ry="15.957447"
+       d="m 339.36171,430.02176 a 9.0425529,15.957447 0 1 1 -18.08511,0 9.0425529,15.957447 0 1 1 18.08511,0 z"
+       transform="matrix(0.939425,0.31439294,-0.32220858,0.81367095,39.438103,-166.64193)"
+       inkscape:transform-center-y="-13.294509" />
+    <path
+       sodipodi:type="arc"
+       style="fill:url(#linearGradient27239);fill-opacity:1;stroke:none"
+       id="path5040-1"
+       sodipodi:cx="330.31915"
+       sodipodi:cy="430.02176"
+       sodipodi:rx="9.0425529"
+       sodipodi:ry="15.957447"
+       d="m 339.36171,430.02176 a 9.0425529,15.957447 0 1 1 -18.08511,0 9.0425529,15.957447 0 1 1 18.08511,0 z"
+       transform="matrix(-0.66395843,0.68037683,0.63398836,0.98046713,103.62556,-352.38179)" />
+    <g
+       id="g20607"
+       style="fill:#918140;fill-opacity:1;filter:url(#filter27784)">
+      <path
+         sodipodi:nodetypes="sssss"
+         inkscape:connector-curvature="0"
+         id="path4942-7"
+         d="m 209.91193,337.60651 c 5.10094,10.91103 2.11682,23.08444 -6.66522,27.19008 -8.78205,4.10564 -23.22793,-13.11335 -28.32887,-24.02437 -5.10095,-10.91103 1.07466,-11.38231 9.85671,-15.48795 8.78204,-4.10564 20.03643,1.41121 25.13738,12.32224 z"
+         inkscape:transform-center-y="-168.08511"
+         inkscape:transform-center-x="28.723404"
+         style="fill:#918140;fill-opacity:1;stroke:none" />
+      <path
+         sodipodi:nodetypes="sssss"
+         inkscape:connector-curvature="0"
+         id="path4932-8"
+         d="m 217.01069,328.1256 c 0,18.80119 -12.04989,27.65958 -30.85107,27.65958 -18.80119,0 -29.78724,-13.11372 -29.78724,-31.91491 0,-18.80118 12.04988,-32.97872 30.85107,-32.97872 18.80118,0 29.78724,18.43287 29.78724,37.23405 z"
+         style="fill:#918140;fill-opacity:1;stroke:none" />
+    </g>
+    <g
+       id="g20727"
+       transform="matrix(0.99778263,-0.06655698,0.06655698,0.99778263,-269.28676,37.654103)">
+      <g
+         inkscape:transform-center-y="-10.628451"
+         inkscape:transform-center-x="-6.3829787"
+         transform="matrix(0.94451759,-0.32846085,0.32846085,0.94451759,-172.83373,-106.91323)"
+         id="g4987-8-7"
+         style="filter:url(#filter20645-4)">
+        <path
+           inkscape:connector-curvature="0"
+           id="use4950-9-2"
+           d="m 400.94715,631.19866 c 1.41462,-0.3431 4.3479,-2.4768 4.24386,-1.0293 -0.10404,1.4475 -5.65847,1.3724 -4.24386,1.0293 3.89021,-0.94353 7.78041,-1.88706 11.67061,-2.83059 0.73795,-0.17896 4.93525,-1.38987 5.30482,-1.28663 0.43089,0.12038 0.55204,0.70793 0.98293,0.8283 0.60938,0.17023 1.65858,-0.90512 2.12193,-0.51466 0.23169,0.19524 -0.30971,0.89041 -0.078,1.08563 0.46335,0.39047 1.51255,-0.68488 2.12193,-0.51466 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30468,0.0851 0.75628,-0.34244 1.06097,-0.25736 0.43089,0.12038 0.55204,0.70793 0.98293,0.8283 0.30468,0.0851 0.75628,-0.34244 1.06096,-0.25736 0.43089,0.12039 0.55204,0.70794 0.98293,0.82831 0.30469,0.0851 0.75628,-0.34244 1.06097,-0.25736 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30468,0.0851 0.75628,-0.34244 1.06096,-0.25736 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30469,0.0851 0.82929,-0.45256 1.06097,-0.25736 0.23168,0.19523 -0.21293,0.80032 -0.078,1.08561 0.19076,0.4035 0.79215,0.42482 0.98293,0.82831 0.13489,0.28532 -0.30972,0.89041 -0.078,1.08561 0.23167,0.19524 0.75627,-0.34243 1.06096,-0.25736 0.43089,0.12037 0.55204,0.70794 0.98293,0.8283 1.3626,0.38066 1.139,-1.34295 0.98293,0.82831"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4952-2-7"
+           d="m 405.29724,637.29316 c 0.84364,-0.63769 2.22551,-2.84583 2.53092,-1.91304 0.3054,0.93278 -3.37456,2.55071 -2.53092,1.91304 2.32001,-1.75363 4.64001,-3.50724 6.96002,-5.26087 0.4401,-0.33264 2.89342,-2.34482 3.16365,-2.39128 0.31506,-0.0542 0.54671,0.27549 0.86178,0.22133 0.44558,-0.0766 0.85922,-1.06086 1.26546,-0.95652 0.20313,0.0521 0.0259,0.64744 0.22905,0.69959 0.40625,0.10434 0.81988,-0.87992 1.26546,-0.95651 0.31507,-0.0542 0.54672,0.27549 0.86179,0.22132 0.22278,-0.0383 0.40994,-0.43995 0.63272,-0.47825 0.31508,-0.0542 0.54672,0.2755 0.86179,0.22133 0.22279,-0.0383 0.40994,-0.43996 0.63273,-0.47826 0.31507,-0.0542 0.54671,0.27551 0.86178,0.22134 0.22279,-0.0383 0.40994,-0.43996 0.63273,-0.47827 0.31507,-0.0541 0.54672,0.27551 0.86179,0.22134 0.22278,-0.0383 0.40994,-0.43995 0.63272,-0.47826 0.31508,-0.0541 0.54672,0.27551 0.86179,0.22134 0.22279,-0.0383 0.4296,-0.53043 0.63273,-0.47826 0.20312,0.0521 0.0665,0.5623 0.22905,0.69959 0.22997,0.19415 0.63181,0.0272 0.86178,0.22133 0.16262,0.1373 0.0259,0.64745 0.22906,0.69959 0.20312,0.0521 0.40993,-0.43994 0.63273,-0.47825 0.31507,-0.0542 0.54672,0.2755 0.86178,0.22134 0.99634,-0.17128 0.40368,-1.17786 0.86178,0.22133"
+           style="fill:none;stroke:#000000;stroke-width:0.69851589px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4954-0-8"
+           d="m 402.16064,617.79909 c 1.28422,0.19635 4.45495,-0.88554 3.85267,0.58906 -0.60227,1.47459 -5.1369,-0.7854 -3.85267,-0.58906 3.53162,0.53997 7.06324,1.07992 10.59485,1.61989 0.66993,0.10242 4.5492,0.48307 4.81585,0.7363 0.31087,0.29525 0.20058,0.95797 0.51146,1.2532 0.43965,0.41755 1.68523,-0.29623 1.92633,0.29453 0.12056,0.29538 -0.57226,0.81057 -0.4517,1.10595 0.2411,0.59077 1.48668,-0.12302 1.92633,0.29453 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29526 0.20058,0.95797 0.51146,1.25322 0.21982,0.20876 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29526 0.20058,0.95797 0.51146,1.25322 0.21982,0.20877 0.74334,-0.0615 0.96317,0.14726 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.84261,-0.14811 0.96317,0.14726 0.12055,0.2954 -0.46062,0.75427 -0.45171,1.10596 0.0126,0.49735 0.49886,0.75585 0.51146,1.25321 0.009,0.35165 -0.57227,0.81057 -0.45171,1.10595 0.12055,0.29538 0.74334,-0.0615 0.96317,0.14726 0.31088,0.29525 0.20058,0.95797 0.51146,1.2532 0.98309,0.93365 1.41488,-0.95868 0.51146,1.25322"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4956-0-1"
+           d="m 405.4593,624.25828 c 1.32426,0.0897 4.48101,-1.2159 3.97277,0.269 -0.50825,1.48492 -5.29703,-0.35866 -3.97277,-0.269 3.64171,0.24659 7.28341,0.49317 10.92512,0.73975 0.6908,0.0468 4.6757,0.11056 4.96596,0.33625 0.3384,0.26314 0.2736,0.91779 0.612,1.18093 0.47858,0.37214 1.69789,-0.42219 1.98639,0.13449 0.14425,0.27836 -0.52544,0.83534 -0.38119,1.11368 0.2885,0.55671 1.5078,-0.23763 1.98639,0.13451 0.3384,0.26314 0.27359,0.91779 0.612,1.18093 0.23929,0.18606 0.75391,-0.11881 0.99319,0.0672 0.33841,0.26315 0.2736,0.9178 0.61201,1.18094 0.23928,0.18607 0.7539,-0.11881 0.99319,0.0673 0.33841,0.26314 0.2736,0.9178 0.61201,1.18093 0.23928,0.18607 0.7539,-0.11881 0.99319,0.0672 0.3384,0.26315 0.2736,0.9178 0.61201,1.18093 0.23928,0.18608 0.7539,-0.11881 0.99319,0.0673 0.3384,0.26314 0.2736,0.91779 0.612,1.18093 0.23929,0.18606 0.84894,-0.21114 0.9932,0.0672 0.14425,0.27835 -0.4156,0.77163 -0.38119,1.11369 0.0487,0.48373 0.56334,0.69719 0.61201,1.18093 0.0344,0.34207 -0.52545,0.83534 -0.38119,1.11368 0.14424,0.27835 0.75389,-0.11882 0.99319,0.0672 0.3384,0.26315 0.2736,0.91779 0.61201,1.18092 1.07013,0.83213 1.37438,-1.04642 0.612,1.18094"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      </g>
+      <g
+         inkscape:transform-center-x="-8.5106383"
+         id="g4987-6-4-6"
+         transform="matrix(-0.90810019,0.31754583,0.00115739,0.65379139,842.77982,-201.75228)"
+         style="filter:url(#filter20645-4)">
+        <path
+           inkscape:connector-curvature="0"
+           id="use4950-2-6-8"
+           d="m 400.94715,631.19866 c 1.41462,-0.3431 4.3479,-2.4768 4.24386,-1.0293 -0.10404,1.4475 -5.65847,1.3724 -4.24386,1.0293 3.89021,-0.94353 7.78041,-1.88706 11.67061,-2.83059 0.73795,-0.17896 4.93525,-1.38987 5.30482,-1.28663 0.43089,0.12038 0.55204,0.70793 0.98293,0.8283 0.60938,0.17023 1.65858,-0.90512 2.12193,-0.51466 0.23169,0.19524 -0.30971,0.89041 -0.078,1.08563 0.46335,0.39047 1.51255,-0.68488 2.12193,-0.51466 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30468,0.0851 0.75628,-0.34244 1.06097,-0.25736 0.43089,0.12038 0.55204,0.70793 0.98293,0.8283 0.30468,0.0851 0.75628,-0.34244 1.06096,-0.25736 0.43089,0.12039 0.55204,0.70794 0.98293,0.82831 0.30469,0.0851 0.75628,-0.34244 1.06097,-0.25736 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30468,0.0851 0.75628,-0.34244 1.06096,-0.25736 0.43089,0.12038 0.55204,0.70794 0.98293,0.82831 0.30469,0.0851 0.82929,-0.45256 1.06097,-0.25736 0.23168,0.19523 -0.21293,0.80032 -0.078,1.08561 0.19076,0.4035 0.79215,0.42482 0.98293,0.82831 0.13489,0.28532 -0.30972,0.89041 -0.078,1.08561 0.23167,0.19524 0.75627,-0.34243 1.06096,-0.25736 0.43089,0.12037 0.55204,0.70794 0.98293,0.8283 1.3626,0.38066 1.139,-1.34295 0.98293,0.82831"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4952-7-5-6"
+           d="m 405.29724,637.29316 c 0.84364,-0.63769 2.22551,-2.84583 2.53092,-1.91304 0.3054,0.93278 -3.37456,2.55071 -2.53092,1.91304 2.32001,-1.75363 4.64001,-3.50724 6.96002,-5.26087 0.4401,-0.33264 2.89342,-2.34482 3.16365,-2.39128 0.31506,-0.0542 0.54671,0.27549 0.86178,0.22133 0.44558,-0.0766 0.85922,-1.06086 1.26546,-0.95652 0.20313,0.0521 0.0259,0.64744 0.22905,0.69959 0.40625,0.10434 0.81988,-0.87992 1.26546,-0.95651 0.31507,-0.0542 0.54672,0.27549 0.86179,0.22132 0.22278,-0.0383 0.40994,-0.43995 0.63272,-0.47825 0.31508,-0.0542 0.54672,0.2755 0.86179,0.22133 0.22279,-0.0383 0.40994,-0.43996 0.63273,-0.47826 0.31507,-0.0542 0.54671,0.27551 0.86178,0.22134 0.22279,-0.0383 0.40994,-0.43996 0.63273,-0.47827 0.31507,-0.0541 0.54672,0.27551 0.86179,0.22134 0.22278,-0.0383 0.40994,-0.43995 0.63272,-0.47826 0.31508,-0.0541 0.54672,0.27551 0.86179,0.22134 0.22279,-0.0383 0.4296,-0.53043 0.63273,-0.47826 0.20312,0.0521 0.0665,0.5623 0.22905,0.69959 0.22997,0.19415 0.63181,0.0272 0.86178,0.22133 0.16262,0.1373 0.0259,0.64745 0.22906,0.69959 0.20312,0.0521 0.40993,-0.43994 0.63273,-0.47825 0.31507,-0.0542 0.54672,0.2755 0.86178,0.22134 0.99634,-0.17128 0.40368,-1.17786 0.86178,0.22133"
+           style="fill:none;stroke:#000000;stroke-width:0.69851589px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4954-6-6-3"
+           d="m 402.16064,617.79909 c 1.28422,0.19635 4.45495,-0.88554 3.85267,0.58906 -0.60227,1.47459 -5.1369,-0.7854 -3.85267,-0.58906 3.53162,0.53997 7.06324,1.07992 10.59485,1.61989 0.66993,0.10242 4.5492,0.48307 4.81585,0.7363 0.31087,0.29525 0.20058,0.95797 0.51146,1.2532 0.43965,0.41755 1.68523,-0.29623 1.92633,0.29453 0.12056,0.29538 -0.57226,0.81057 -0.4517,1.10595 0.2411,0.59077 1.48668,-0.12302 1.92633,0.29453 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29526 0.20058,0.95797 0.51146,1.25322 0.21982,0.20876 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.74335,-0.0615 0.96317,0.14726 0.31088,0.29526 0.20058,0.95797 0.51146,1.25322 0.21982,0.20877 0.74334,-0.0615 0.96317,0.14726 0.31088,0.29524 0.20058,0.95797 0.51146,1.2532 0.21982,0.20878 0.84261,-0.14811 0.96317,0.14726 0.12055,0.2954 -0.46062,0.75427 -0.45171,1.10596 0.0126,0.49735 0.49886,0.75585 0.51146,1.25321 0.009,0.35165 -0.57227,0.81057 -0.45171,1.10595 0.12055,0.29538 0.74334,-0.0615 0.96317,0.14726 0.31088,0.29525 0.20058,0.95797 0.51146,1.2532 0.98309,0.93365 1.41488,-0.95868 0.51146,1.25322"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <path
+           inkscape:connector-curvature="0"
+           id="use4956-1-1-1"
+           d="m 405.4593,624.25828 c 1.32426,0.0897 4.48101,-1.2159 3.97277,0.269 -0.50825,1.48492 -5.29703,-0.35866 -3.97277,-0.269 3.64171,0.24659 7.28341,0.49317 10.92512,0.73975 0.6908,0.0468 4.6757,0.11056 4.96596,0.33625 0.3384,0.26314 0.2736,0.91779 0.612,1.18093 0.47858,0.37214 1.69789,-0.42219 1.98639,0.13449 0.14425,0.27836 -0.52544,0.83534 -0.38119,1.11368 0.2885,0.55671 1.5078,-0.23763 1.98639,0.13451 0.3384,0.26314 0.27359,0.91779 0.612,1.18093 0.23929,0.18606 0.75391,-0.11881 0.99319,0.0672 0.33841,0.26315 0.2736,0.9178 0.61201,1.18094 0.23928,0.18607 0.7539,-0.11881 0.99319,0.0673 0.33841,0.26314 0.2736,0.9178 0.61201,1.18093 0.23928,0.18607 0.7539,-0.11881 0.99319,0.0672 0.3384,0.26315 0.2736,0.9178 0.61201,1.18093 0.23928,0.18608 0.7539,-0.11881 0.99319,0.0673 0.3384,0.26314 0.2736,0.91779 0.612,1.18093 0.23929,0.18606 0.84894,-0.21114 0.9932,0.0672 0.14425,0.27835 -0.4156,0.77163 -0.38119,1.11369 0.0487,0.48373 0.56334,0.69719 0.61201,1.18093 0.0344,0.34207 -0.52545,0.83534 -0.38119,1.11368 0.14424,0.27835 0.75389,-0.11882 0.99319,0.0672 0.3384,0.26315 0.2736,0.91779 0.61201,1.18092 1.07013,0.83213 1.37438,-1.04642 0.612,1.18094"
+           style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      </g>
+      <path
+         transform="matrix(1,0,0,0.81903341,-100.05884,25.407335)"
+         inkscape:transform-center-y="0.95203523"
+         inkscape:transform-center-x="1.0638298"
+         d="m 548.09348,405.35507 -3.8645,-2.29992 -2.74437,-8.38084 3.92404,-2.1968 8.6302,1.81373 -0.0595,4.49672 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="2.2054614"
+         sodipodi:arg1="1.540292"
+         sodipodi:r2="6.1448641"
+         sodipodi:r1="7.2515678"
+         sodipodi:cy="398.10687"
+         sodipodi:cx="547.87231"
+         sodipodi:sides="3"
+         id="path5038-1-9"
+         style="fill:#000000;fill-opacity:1;stroke:none;filter:url(#filter20645-4)"
+         sodipodi:type="star" />
+    </g>
+    <g
+       id="g25882"
+       transform="translate(20,78)"
+       style="filter:url(#filter25954)">
+      <path
+         transform="matrix(0.97813407,-0.20797535,0.27730046,1.3041787,-393.4755,-316.7396)"
+         d="m 458.51065,502.36218 c 0,3.52522 -2.14331,6.38298 -4.78723,6.38298 -2.64392,0 -4.78723,-2.85776 -4.78723,-6.38298 0,-3.52522 2.14331,-6.38298 4.78723,-6.38298 2.64392,0 4.78723,2.85776 4.78723,6.38298 z"
+         sodipodi:ry="6.3829789"
+         sodipodi:rx="4.7872338"
+         sodipodi:cy="502.36218"
+         sodipodi:cx="453.72342"
+         id="path4930-3-0-8"
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000"
+         sodipodi:type="arc" />
+      <path
+         transform="translate(219.68196,169.4136)"
+         d="m -25.248186,73.317711 c 0,1.758726 -1.425729,3.184456 -3.184456,3.184456 -1.758727,0 -3.184456,-1.42573 -3.184456,-3.184456 0,-1.758727 1.425729,-3.184456 3.184456,-3.184456 1.758727,0 3.184456,1.425729 3.184456,3.184456 z"
+         sodipodi:ry="3.1844561"
+         sodipodi:rx="3.1844561"
+         sodipodi:cy="73.317711"
+         sodipodi:cx="-28.432642"
+         id="path23222"
+         style="fill:#000000;fill-opacity:1;stroke:none"
+         sodipodi:type="arc" />
+    </g>
+    <g
+       id="g25266"
+       transform="translate(20,78)"
+       style="filter:url(#filter25930)">
+      <path
+         transform="matrix(0.62741343,0.22538153,-0.33807229,0.94112014,69.258402,-318.82237)"
+         d="m 425.53192,500.23453 c 0,5.28783 -3.5722,9.57447 -7.97873,9.57447 -4.40653,0 -7.97872,-4.28664 -7.97872,-9.57447 0,-5.28783 3.57219,-9.57447 7.97872,-9.57447 4.40653,0 7.97873,4.28664 7.97873,9.57447 z"
+         sodipodi:ry="9.5744677"
+         sodipodi:rx="7.9787235"
+         sodipodi:cy="500.23453"
+         sodipodi:cx="417.55319"
+         id="path4928-5-1-8"
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000"
+         sodipodi:type="arc" />
+      <path
+         transform="matrix(1.2142857,0,0,1.2142857,198.22288,154.93194)"
+         d="m -25.248186,73.317711 c 0,1.758726 -1.425729,3.184456 -3.184456,3.184456 -1.758727,0 -3.184456,-1.42573 -3.184456,-3.184456 0,-1.758727 1.425729,-3.184456 3.184456,-3.184456 1.758727,0 3.184456,1.425729 3.184456,3.184456 z"
+         sodipodi:ry="3.1844561"
+         sodipodi:rx="3.1844561"
+         sodipodi:cy="73.317711"
+         sodipodi:cx="-28.432642"
+         id="path23222-7-6"
+         style="fill:#000000;fill-opacity:1;stroke:none"
+         sodipodi:type="arc" />
+    </g>
+    <path
+       sodipodi:type="arc"
+       style="fill:#1a4112;fill-opacity:1;stroke:#000000;filter:url(#filter21023-0)"
+       id="path4928-5-1-3"
+       sodipodi:cx="417.55319"
+       sodipodi:cy="500.23453"
+       sodipodi:rx="7.9787235"
+       sodipodi:ry="9.5744677"
+       d="m 425.53192,500.23453 a 7.9787235,9.5744677 0 1 1 -15.95745,0 7.9787235,9.5744677 0 1 1 15.95745,0 z"
+       transform="matrix(0.585061,-0.12257329,-0.06639077,0.61852503,-27.472454,64.698341)" />
+    <path
+       sodipodi:type="arc"
+       style="fill:#1a4112;fill-opacity:1;stroke:#000000;filter:url(#filter21023-0)"
+       id="path4930-3-0-2"
+       sodipodi:cx="453.72342"
+       sodipodi:cy="502.36218"
+       sodipodi:rx="4.7872338"
+       sodipodi:ry="6.3829789"
+       d="m 458.51065,502.36218 a 4.7872338,6.3829789 0 1 1 -9.57446,0 4.7872338,6.3829789 0 1 1 9.57446,0 z"
+       transform="matrix(0.72119094,-0.13852856,0.20445722,0.86868943,-218.84552,-52.618052)" />
+    <path
+       sodipodi:type="arc"
+       style="fill:#b8b072;fill-opacity:1;stroke:none"
+       id="path26402-7"
+       sodipodi:cx="184.69844"
+       sodipodi:cy="67.403725"
+       sodipodi:rx="5.0041451"
+       sodipodi:ry="22.291191"
+       d="m 189.70259,67.403725 a 5.0041451,22.291191 0 1 1 -10.00829,0 5.0041451,22.291191 0 1 1 10.00829,0 z"
+       transform="matrix(0.08209951,0.79938816,-0.73552884,0.21593071,210.43217,222.26826)" />
+    <g
+       id="g27466"
+       style="filter:url(#filter27470)">
+      <path
+         sodipodi:nodetypes="sscss"
+         inkscape:connector-curvature="0"
+         id="path26402"
+         d="m 140.70487,366.6164 c -3.16079,-12.77526 4.48596,-19.76537 7.53947,-20.10227 3.05352,-0.33689 14.34525,18.52941 17.50602,31.30467 49.16078,-1.72476 -2.46402,11.97965 -5.51754,12.31653 -3.05351,0.3369 -16.36718,-10.74367 -19.52795,-23.51893 z"
+         style="fill:#b8b072;fill-opacity:1;stroke:none" />
+      <path
+         transform="matrix(0.15123082,1.0479678,-1.3196631,0.19043883,311.8717,178.1046)"
+         d="m 185.6083,112.89595 c 0,2.26122 -3.46249,4.0943 -7.73368,4.0943 -4.27119,0 -7.73368,-1.83308 -7.73368,-4.0943 0,-2.26122 3.46249,-4.0943 7.73368,-4.0943 4.27119,0 7.73368,1.83308 7.73368,4.0943 z"
+         sodipodi:ry="4.0943007"
+         sodipodi:rx="7.7336788"
+         sodipodi:cy="112.89595"
+         sodipodi:cx="177.87462"
+         id="path26422"
+         style="fill:#b8b072;fill-opacity:1;stroke:none"
+         sodipodi:type="arc" />
+    </g>
+    <g
+       id="g20832"
+       style="fill:none;stroke:#808080"
+       transform="translate(0,-2)">
+      <path
+         transform="matrix(0.62741343,0.22538153,-0.33807229,0.94112014,88.658225,-239.01934)"
+         d="m 425.53192,500.23453 c 0,5.28783 -3.5722,9.57447 -7.97873,9.57447 -4.40653,0 -7.97872,-4.28664 -7.97872,-9.57447 0,-5.28783 3.57219,-9.57447 7.97872,-9.57447 4.40653,0 7.97873,4.28664 7.97873,9.57447 z"
+         sodipodi:ry="9.5744677"
+         sodipodi:rx="7.9787235"
+         sodipodi:cy="500.23453"
+         sodipodi:cx="417.55319"
+         id="path4928-5"
+         style="fill:none;stroke:#808080"
+         sodipodi:type="arc" />
+      <path
+         transform="matrix(0.97813407,-0.20797535,0.27730046,1.3041787,-374.07567,-236.93657)"
+         d="m 458.51065,502.36218 c 0,3.52522 -2.14331,6.38298 -4.78723,6.38298 -2.64392,0 -4.78723,-2.85776 -4.78723,-6.38298 0,-3.52522 2.14331,-6.38298 4.78723,-6.38298 2.64392,0 4.78723,2.85776 4.78723,6.38298 z"
+         sodipodi:ry="6.3829789"
+         sodipodi:rx="4.7872338"
+         sodipodi:cy="502.36218"
+         sodipodi:cx="453.72342"
+         id="path4930-3"
+         style="fill:none;stroke:#808080"
+         sodipodi:type="arc" />
+    </g>
+  </g>
+</svg>

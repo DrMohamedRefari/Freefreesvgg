@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2560 1600" enable-background="new 0 0 2560 1600" xml:space="preserve">
+<pattern  y="1600" width="80" height="80" patternUnits="userSpaceOnUse" id="New_Pattern" viewBox="0 -80 80 80" overflow="visible">
+	<g>
+		<polygon fill="none" points="0,-80 80,-80 80,0 0,0 		"/>
+		<g>
+			<g>
+				<g>
+					<path fill="#B603BF" d="M80,0"/>
+					<path fill="#285FEF" d="M80,0"/>
+				</g>
+				<g>
+					<path fill="#12EDDF" d="M80,0"/>
+					<line fill="#04A395" x1="40" y1="0" x2="80" y2="0"/>
+					<line fill="#B603BF" x1="0" y1="0" x2="40" y2="0"/>
+					<path fill="#285FEF" d="M0,0"/>
+				</g>
+			</g>
+			<g>
+				<g>
+					<path fill="#D4697F" d="M80,0"/>
+					<path fill="#B603BF" d="M80-80"/>
+					<line fill="#7C6B97" x1="80" y1="0" x2="80" y2="-40"/>
+					<line fill="#285FEF" x1="80" y1="-40" x2="80" y2="-80"/>
+				</g>
+				<g>
+					<polygon fill="#D4697F" points="40,-40 40,0 0,0 					"/>
+					<polygon fill="#EE435B" points="40,-40 80,0 40,0 					"/>
+					<polygon fill="#BE391D" points="80,-40 80,0 40,-40 					"/>
+					<polygon fill="#12EDDF" points="40,-40 80,-80 80,-40 					"/>
+					<polygon fill="#04A395" points="40,-40 40,-80 80,-80 					"/>
+					<polygon fill="#B603BF" points="40,-40 0,-80 40,-80 					"/>
+					<polygon fill="#7C6B97" points="40,-40 0,0 0,-40 					"/>
+					<polygon fill="#285FEF" points="40,-40 0,-40 0,-80 					"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</pattern>
+<rect fill="url(#New_Pattern)" width="2560" height="1600"/>
+</svg>

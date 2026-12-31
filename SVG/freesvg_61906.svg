@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2560 1600" enable-background="new 0 0 2560 1600" xml:space="preserve">
+<pattern  y="1600" width="80" height="80" patternUnits="userSpaceOnUse" id="New_Pattern" viewBox="0 -80 80 80" overflow="visible">
+	<g>
+		<polygon fill="none" points="0,-80 80,-80 80,0 0,0 		"/>
+		<g>
+			<polygon fill="#128EBA" points="40,-40 40,0 0,0 			"/>
+			<polygon fill="#7A4442" points="40,-40 80,0 40,0 			"/>
+			<polygon fill="#08DC8A" points="80,-40 80,0 40,-40 			"/>
+			<polygon fill="#32EE8E" points="40,-40 80,-80 80,-40 			"/>
+			<polygon fill="#2000CA" points="40,-40 40,-80 80,-80 			"/>
+			<polygon fill="#FCFCD0" points="40,-40 0,-80 40,-80 			"/>
+			<polygon fill="#A43668" points="40,-40 0,0 0,-40 			"/>
+			<polygon fill="#A2581A" points="40,-40 0,-40 0,-80 			"/>
+		</g>
+	</g>
+</pattern>
+<rect fill="url(#New_Pattern)" width="2560" height="1600"/>
+</svg>

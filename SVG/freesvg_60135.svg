@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    viewBox="0 0 434 402"
+  >
+  <defs
+    >
+    <linearGradient
+        id="imagebot_28"
+      >
+      <stop
+          id="imagebot_35"
+          stop-color="#00dd62"
+          offset="0"
+      />
+      <stop
+          id="imagebot_34"
+          stop-color="#b5ffff"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="imagebot_27"
+      >
+      <stop
+          id="imagebot_33"
+          stop-color="#faff00"
+          offset="0"
+      />
+      <stop
+          id="imagebot_32"
+          stop-color="#7aff00"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="imagebot_29"
+      >
+      <stop
+          id="imagebot_31"
+          stop-color="#006aff"
+          offset="0"
+      />
+      <stop
+          id="imagebot_30"
+          stop-color="#b5ffff"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="imagebot_18"
+        xlink:href="#imagebot_29"
+    />
+    <linearGradient
+        id="imagebot_22"
+        xlink:href="#imagebot_28"
+    />
+    <linearGradient
+        id="imagebot_4"
+        xlink:href="#imagebot_28"
+    />
+    <linearGradient
+        id="imagebot_26"
+        xlink:href="#imagebot_27"
+    />
+    <linearGradient
+        id="imagebot_38"
+        y2="1"
+      >
+      <stop
+          stop-color="#f6e6b3"
+          offset="0"
+      />
+      <stop
+          stop-color="#ed9016"
+          offset="1"
+      />
+    </linearGradient
+    >
+  </defs
+  >
+  <g
+    >
+    <title
+      >Layer 1</title
+    >
+    <g
+        id="imagebot_40"
+      >
+      <path
+          id="imagebot_24"
+          stroke-linejoin="bevel"
+          d="m212.46 384.38c55.09 16.82 107.29-29.06 128.98-33.94-21.71-20.21-25.12-28.13-33.16-54.47-19.66 25.28-31.74 52.05-95.82 88.41z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="url(#imagebot_26)"
+          stroke-width="7.9071"
+          fill="url(#imagebot_22)"
+      />
+      <path
+          id="imagebot_21"
+          stroke-linejoin="bevel"
+          d="m109.23 12.441c70.29-21.186 125.77 2.589 147.59 13.958-34.26 8.954-13.33 77.781-17.93 80.431-19.06-21.156-57.53-82.532-129.66-94.389z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="url(#imagebot_26)"
+          stroke-width="7.9071"
+          fill="url(#imagebot_22)"
+      />
+      <path
+          id="imagebot_20"
+          d="m4.7081 216.93c-1.8009 6.08 5.8389 41.98 16.078 42.93 12.012-0.1 5.931-37.38 8.958-36.78 2.366-0.56 13.278 38.61 22.925 37.87 6.882-0.51 5.773-52.51 8.082-53.35 4.072-1.05 17.905 31.06 23.889 27.74 11.2-7.13 11.991-54.67 12.639-51.04 2.217 2.46 23.271 21.94 26.401 24.36 1.62 0.07 5.94-21.33 1.99-33.02-25.979-25.3-113.5 31.67-120.96 41.29z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#000000"
+          stroke-width="2.777"
+          fill="#ffffff"
+      />
+      <path
+          id="imagebot_19"
+          d="m28.56 359.25c-4.763-2.87-18.034-40.3-2.388-44.45 10.731 5.49 16.043 36.35 18.623 31.68 2.385-3.57-0.818-26.86 5.219-28.61 10.488-2.52 22.244 24.73 24.046 23.77 2.652-3.57-3.892-25.65 0.134-30.78 3.89-5.24 25.26 10.26 24.963 8.16 4.103-2.11-11.962-36.39-4.895-43.22 2.635-6.52 21.098 8.14 19.408 4.92 0.04-3.73-15.992-20.9-9.34-32.36 8-9.42 26.87 10.3 31.08 22.28 2.86 59.41-99.098 85.57-106.85 88.61z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#000000"
+          stroke-width="2.777"
+          fill="#ffffff"
+      />
+      <path
+          id="imagebot_17"
+          d="m327.57 250.69c-24.41-101.22-183.85-243.63-217.36-240.4-31.343 2.351-104.14 156.02-106.26 212.16 13.29 12.85 59.721 37.79 107.31-56.15 26.24 61.11 12.25 214.84-92.635 171.88 1.525 22.31 2.035 69.59 100.68 58.43 148.72-4.63 201.45-128.6 208.27-145.92z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#000086"
+          stroke-width="7.9071"
+          fill="url(#imagebot_18)"
+      />
+      <path
+          id="imagebot_16"
+          d="m105.45 20.233c-32.925 40.539-97.2 171.92-87.319 190.92 15.252 3.3 90.989-100.5 176.92-100.87 9.69-24.455-55.21-72.743-89.6-90.047z"
+          fill-rule="evenodd"
+          fill-opacity=".5612"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          fill="#ffffff"
+      />
+      <path
+          id="imagebot_15"
+          d="m168.14 98.036c0 21.974-16.92 39.784-37.8 39.784s-37.799-17.81-37.799-39.784 16.919-39.788 37.799-39.788 37.8 17.814 37.8 39.788z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#00009e"
+          stroke-width="6.25"
+          fill="#ffffff"
+      />
+      <path
+          id="imagebot_14"
+          d="m128.74 113.16c0 8.24-6.88 14.91-15.36 14.91s-15.35-6.67-15.35-14.91 6.87-14.912 15.35-14.912 15.36 6.672 15.36 14.912z"
+          transform="translate(-1) matrix(.58747 0 0 .58747 32.199 111.87)"
+          fill-rule="evenodd"
+      />
+      <path
+          id="imagebot_12"
+          d="m424.29 46.38c-8.67 41.534-39.47 260.84 6.37 341.68-15.25 2.63-36.89-5.91-46.23-15.02-16.75-16.33-46.13-114.23-50.17-122.42 1.12-15.19 11.28-83.66 21.09-116.77 6.1-20.29 51.24-69.516 68.94-87.47z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#0000a1"
+          stroke-width="6.539"
+          fill="url(#imagebot_18)"
+      />
+      <path
+          id="imagebot_10"
+          stroke-linejoin="bevel"
+          d="m137.78 203.73c10.78 46.83-5 159.47-22.97 188.27-7.19 6.39-18.06 3.8-24.252 2.58 28.822-14.8 48.532-147.73 47.222-190.85z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#0000cd"
+          stroke-width="2.777"
+          fill="url(#imagebot_22)"
+      />
+      <path
+          id="imagebot_9"
+          d="m200.26 270.97c-2.53-0.46-2.5-6.37-0.25-9.53 8.98-4.34 6.28-9.83 7.89-17.12-0.98-8.63-3.63-16.65-6.82-25.02-0.91-8.32-0.45-12.69 6.47-19.5 5.3-5.74 7.68-9.31 6.49-16.04-2.62-5.94-0.59-90.786-2.46-96.851-0.18-2.896 25.17 22.441 25.27 24.741 3.65 9.38-13.83 65.32-11.27 71.12 1.31 8.24-1.22 12.8-7.75 19.78-5.57 5.47-0.65 31.14 0.43 41.93-1.91 9.26-4.66 20.51-15.92 26.11l-2.08 0.38z"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+      />
+      <path
+          id="imagebot_8"
+          d="m223.74 347.91c6.99 0.06 6.09-11.06 12.31-13.2 7.26-5.61 12.34-9.51 17.82-22.09 3.6-8.26-7.17-17.54-9.44-26.91-2.64-9.62 4.16-17.43 10.55-25.73 4.14-6.08-10.26-15.92-5.53-25.12 2.79-4.97 11.49-16.47 15.55-29.55s9.46-39.68 12.6-44.53c6.32 3.28 10.4 16.91 17.86 24.88-3.05 4.69-3.72 22.78-9.16 34.52-5.45 11.74-16.68 21.1-19.23 25.97-5.57 6.66 3.17 13.41-1.28 19.95-4.73 6.11-9.33 9.42-7.72 16.57 7.21 10.63 6.27 19.18 7.78 31.3 0.4 13.57-8.35 17.26-25.09 25.1-7.75 2.92-9.07 11.01-17.61 12.19l0.59-3.35z"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+      />
+      <path
+          id="imagebot_7"
+          d="m210.22 375.06c-4.78 2.22-16.85-5.02-22.35-13.85-4.09-8.45-1.15-17.93 3.37-25.23 3.14-5.64-11.12-20.22-17.19-26.83-2.03-6.23-1.13-9.92 1.32-15.95 1.93-4.53 4.31-11.39 8.37-13.2-0.1 4.53 2.55 7.85 0.43 12.79-1.82 4.46-2.97 9.04-1.68 13.71 5.41 6.33 23.84 25.07 19.6 34.84-3.77 6.01-3.98 8.16-5.33 15.12 4.58 7.97 12.18 15.11 13.46 18.6z"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+      />
+      <path
+          id="imagebot_6"
+          d="m292.5 372.84c-36.16 4.71-51.29 5.38-32.14-15.26 2.27-3.17 24.24-25.43 23.57-6.44-15.52 15.75-0.68 13.68 25.48 10.51 18.85-3.84 11.27 5.52-16.91 11.19z"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+      />
+      <path
+          id="imagebot_5"
+          d="m230.51 14.774c-12.33-4.367-23.53 1.776-40.01 2.891-12.92 2.639-15.6 10.865-7.21 23.943 5.63 9.622 35.05 24.446 28.21 9.374-7.01-10.818-14.76-13.83-15.58-22.32 13.93-1.524 30.24-12.256 34.59-13.888z"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+      />
+      <path
+          id="imagebot_2"
+          d="m353.16 213.42c17.23-30.78 61.83-110.9 53.72-125.33-12.52-2.505-27.34 17.39-35.82 35.81-7.95 18.57-16.73 55.23-17.9 89.52z"
+          fill-rule="evenodd"
+          fill-opacity=".5612"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          fill="#ffffff"
+      />
+      <rect
+          id="imagebot_37"
+          stroke-linejoin="null"
+          transform="rotate(-47.2 247.66 138.62) matrix(1 0 0 1 35.459 92.209)"
+          height="11.818"
+          width="331.81"
+          stroke="#000000"
+          stroke-linecap="null"
+          stroke-dasharray="null"
+          y="40.506"
+          x="46.293"
+          stroke-width="3"
+          fill="url(#imagebot_38)"
+      />
+      <path
+          id="imagebot_3"
+          d="m149.24 221.38c5.97 10.25 39.11 27.26 55.82 37.46 12.71-0.14 18.75-7.16 24.45-6.62 7.76-11.62-21.86-31.09-26.75-36.81-2.7-4.65-43.57-1.32-53.52 5.97z"
+          fill-rule="evenodd"
+          transform="matrix(.58747 0 0 .58747 20.199 117.87)"
+          stroke="#0000ba"
+          stroke-width="6.25"
+          fill="url(#imagebot_4)"
+      />
+      <rect
+          id="imagebot_39"
+          stroke-linejoin="null"
+          transform="rotate(-47.2 357.99 18.919) matrix(1 0 0 1 -17.682 -27.863)"
+          height="14.698"
+          width="13.484"
+          stroke="#000000"
+          stroke-linecap="null"
+          stroke-dasharray="null"
+          y="39.433"
+          x="368.93"
+          stroke-width="3"
+          fill="#ffffff"
+      />
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
