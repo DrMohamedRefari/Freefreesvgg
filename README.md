@@ -3632,26 +3632,109 @@
 | Halloween witchcraft vector illustration. Color drawing of broom hat and bat. | freesvg_14867.svg |
 | Vector image of Halloween vampire monster. Color illustration of scary Halloween face. | freesvg_14868.svg |
 | Motorcycle vector clip art. | freesvg_1487.svg |
+| Silhouette vector clip art of Halloween spooky house. Outline image of Halloween scenery. | freesvg_14870.svg |
 | Color Halloween pumpkins vector illustration. Silhouette images of colorJack-o-lanterns. | freesvg_14872.svg |
 | Halloween pumpkins black and white vector image. Silhouette images of black and white Jack-o-lanterns. | freesvg_14873.svg |
 | Vector image of smiling Halloween ghost. Color illustration of cartoon ghost. | freesvg_14875.svg |
 | Vector image of Halloween haunted house. Color illustration of Halloween scenery. | freesvg_14876.svg |
+| Vector image of Halloween haunted house. Color illustration of house, tombstone, Moon, pumpkin and trees. | freesvg_14877.svg |
+| Vector graphics of ghost character from a cartoon. Color drawing of a black toon figure | freesvg_14878.svg |
 | Vector illustration of angry Halloween tombstone. Drawing headstone placed over a grave. | freesvg_14879.svg |
 | A coal lorry vector clip art. | freesvg_1488.svg |
 | Vector image of Halloween tombstone. Drawing headstone placed over a grave. | freesvg_14880.svg |
+| Vector illustration of Halloween headstone. Graphics of tombstone placed over a grave. | freesvg_14881.svg |
 | Vector illustration of Halloween border. Black and white illustration of Halloween frame with dead tree and bats. | freesvg_14882.svg |
+| Dark Halloween landscape vector illustration. Black and white illustration of scary Halloween scenery. | freesvg_14883.svg |
 | Silhouette graphics of Halloween large dead tree. Black and white image of Halloween tree. | freesvg_14884.svg |
 | Colorful toy vehicle vector art. | freesvg_1489.svg |
 | Silhouette vector image of oak leaf.Black and white graphics of Oak tree leaf in fall. | freesvg_14899.svg |
 | Shaded Airbus 350 Aeroplane Graphic. | freesvg_1490.svg |
 | Silhouette vector image of maple leaf. Black and white illustration of autumn leaf. | freesvg_14900.svg |
+| Silhouette vector illustration of birch leaf. Black and white drawing of fallen leaf. | freesvg_14901.svg |
 | Autumn leaves with shadow vector illustration. Drawing of brown and red leaves. Color image of leaf, an organ of plant. | freesvg_14902.svg |
+| Vector illustration of faded autumn leaves. Color drawing of fall banner. | freesvg_14903.svg |
+| Vector image of bright fall leaves. Illustration of colorful maple leaves. | freesvg_14904.svg |
+| Vector drawing of brown Halloween pumpkin. Color graphics of brown Halloween symbol on blank background. | freesvg_14905.svg |
+| Vector illustration of pumpkin. Color image of vegetable. Yellow drawing of Halloween pumpkin. | freesvg_14906.svg |
+| Vector image of black cat and pumpkin. Photorealistic illustration of scary cat and Halloween pumpkin. | freesvg_14907.svg |
+| Vector illustration of smiling pumpkin. Color drawing of Halloween pumpkin. | freesvg_14908.svg |
+| Vector graphics of maple leaves on gray background. Color graphics of tree leaves. | freesvg_14909.svg |
+| Vector drawing of fall banner. Color graphics of autumn decoration. | freesvg_14910.svg |
+| Vector image of autumn tree with leaves. Color illustration of autumn scenery. | freesvg_14911.svg |
+| Silhouette vector image of fall landscape, Color illustration of autumn scenery. | freesvg_14912.svg |
+| Vector illustration of an autumn palette of colors. Drawing of a selection of fall colors. | freesvg_14913.svg |
+| Vector illustration of a pencil drawn Halloween pumpkin. Color drawing of an orange pumpkin. | freesvg_14915.svg |
+| Vector illustration of fall landscape in egg-shaped frame. Color glossy drawing of three threes, cloud and grass. | freesvg_14916.svg |
+| Vector illustration of a autumn maple leaf. Yellow color drawing of a fall leaf. | freesvg_14917.svg |
+| Vector illustration of a orange autumn leaf. Orange color drawing of a fall leaf. | freesvg_14918.svg |
+| Vector illustration of a brown glossy autumn leaf. Color drawing of a fall leaf with darker border. | freesvg_14919.svg |
+| Vector illustration of an autumn brown leaf. Brown color of a fallen fall leaf. | freesvg_14920.svg |
+| Vector illustration of a glossy autumn leaf. Brown color drawing of a fall leaf. | freesvg_14921.svg |
+| Vector illustration of autumn leaves arrangement. Brown drawing of fall leaves. | freesvg_14926.svg |
+| Vector illustration of falling green leaves. Color drawing of tree leaf. | freesvg_14927.svg |
+| Vector illustration of a fall leaf pattern. Color graphics of Acorn and Oak Leaf wallpaper. | freesvg_14928.svg |
+| Vector illustration of a harvest bouquet. Vector drawing of a sunflower and pumpkin with hay. | freesvg_14929.svg |
 | Business person with tie vector icon. | freesvg_1493.svg |
+| Ukrainian local produce sign vector illustration. Color drawing of farm produce from Ukraine. | freesvg_14930.svg |
+| Vector illustration of wild flowers. Green color drawing of a flower bush. | freesvg_14931.svg |
+| Vector illustration of wildflowers. Green color drawing of a flower bush. | freesvg_14932.svg |
+| Vector illustration of a happy child in a pile of autumn leaves. Color drawing of a fall scenery. | freesvg_14933.svg |
+| Vector illustration of a photorealistic maple leaf. Colro drawing of a yellow autumn tree leaf. | freesvg_14934.svg |
+| Vector illustration of a Thanksgiving harvest bounty. Black and white drawing of a food tree. | freesvg_14935.svg |
+| Vector illustration of an announcement board with a tree leaf in one corner. Pink color panel with fall theme. | freesvg_14936.svg |
+| Grape leaf vector illustration. Green drawing of an grape leaf in autumn. | freesvg_14937.svg |
+| Vector image of fall leaf. Brown illustration of autumn leaf with shadow. | freesvg_14938.svg |
 | Typewriter, black and white vector clip art. | freesvg_1494.svg |
+| Vector illustration of apricot. Color drawing of fruit on a branch. | freesvg_14940.svg |
+| Vector illustration of chestnut in shell. Color drawing of chestnut. | freesvg_14941.svg |
+| Vector illustration of a selection of colorful fall leaves. Color drawing of maple autumn leaves that have fallen off a tree. | freesvg_14942.svg |
+| Vector illustration of black maple leaf. Silhouette drawing of a maple leaf in autumn. | freesvg_14943.svg |
+| Background with leaves vector image. Color illustration of autumn leaves wallpaper. | freesvg_14946.svg |
+| Man blowing leaves on street vector graphics. Black and white image of person cleaning autumn leaves. | freesvg_14947.svg |
+| Witch and cat Halloween silhouette vector illustration. Black and white drawing of Halloween characters. | freesvg_14949.svg |
+| Man in Halloween party costume vector illustration. Dressed up for Halloween color drawing. | freesvg_14950.svg |
+| Outline vector drawing of scenery with bats and tree. Black and white graphics of bats flying over a tree. | freesvg_14951.svg |
+| Vector illustration of Halloween at Merryvale book cover. Book front color vector drawing. | freesvg_14952.svg |
+| Space invaders pumpkin vector clip art. Color image of digital pumpkin. | freesvg_14957.svg |
 | Millard Fillmore, 13th President of the United States. Drawn from a photographed portrait. | freesvg_1496.svg |
+| Vector drawing of scenery with bats and tree. Black and white graphics of bats flying over a tree. | freesvg_14960.svg |
+| Witches and cats Halloween sign vector illustration. Black and white drawing of Halloween symbols. | freesvg_14961.svg |
+| Vector image of angry cat. Black and white illustration of upset cat. | freesvg_14962.svg |
+| Happy Halloween poster vector drawing. Color graphics of Halloween wallpaper. | freesvg_14965.svg |
+| Vector image of Halloween promo poster. Color drawing Halloween wallpaper with bat and tree. | freesvg_14966.svg |
+| Scary eyes vector graphics. Black and white clip art of human eyes. Drawing of eye, an organ of vision. | freesvg_14967.svg |
+| Yellow and orange graphics of carved pumpkin for Halloween. Color drawing of hanging pumpkin. | freesvg_14969.svg |
 | Edited version of the handshake vector illustration by Nathan Eady. | freesvg_1497.svg |
+| Vector illustration of angry pumpkin. Color drawing of Halloween pumpkin. | freesvg_14970.svg |
+| Halloween poster vector illustration. Color drawing of poster with bats and pumpkins. | freesvg_14971.svg |
+| Halloween mask vector illustration. Color drawing of black face mask. | freesvg_14972.svg |
+| Vector clip art of Halloween basket. Color image of apumpkin basket. | freesvg_14973.svg |
+| Halloween warning sign vector graphics. Color clip art of ghosts ahead signpost. | freesvg_14974.svg |
+| Halloween warning sign vector drawing. Color graphics of witch ahead signpost. | freesvg_14975.svg |
+| Halloween warning sign vector illustration. Color drawing of death ahead signpost. | freesvg_14976.svg |
+| Halloween warning sign clip art. Color image of witches ahead signpost. | freesvg_14977.svg |
+| Halloween warning sign vector drawing. Color graphics of Halloween signpost. | freesvg_14978.svg |
+| Cartoon ghost mask for Halloween celebration vector illustration. White drawing of ghost mask. | freesvg_14979.svg |
 | Businessman silhouette vector graphics. | freesvg_1498.svg |
+| Vector image of pitchfork. Color illustration of devil's fork. | freesvg_14982.svg |
+| Vector illustration of a scythe. Color drawing of an agricultural hand tool for mowing grass or reaping crops. | freesvg_14983.svg |
+| Halloween celebration postal stamp vector illustration. Color drawing of Halloween stamp. | freesvg_14984.svg |
+| Vector illustration of a Halloween bat. Orange drawing of a flying bind bird. | freesvg_14985.svg |
+| Vector illustration of a Halloween bat. Black drawing of a flying bind bird. | freesvg_14986.svg |
+| Vector illustration of a brown Halloween bat. Color drawing of a flying bind bird. | freesvg_14987.svg |
+| Happy Halloween bat from the back vector drawing. Black and white clip art of a Halloween bat. | freesvg_14988.svg |
+| Owl on a tree branch vector image. Black and white illustration of a nocturnal bird. | freesvg_14989.svg |
 | Bill of the Black Hand, A very tall story by Wolf Durian Published in 1900, Barrows Mussey (New York). | freesvg_1499.svg |
+| Vector image of an owl. Black and white illustration of a bird. | freesvg_14990.svg |
+| Vector drawing of silhouette of a bat. Yellow graphics of the only flying mammal. | freesvg_14991.svg |
+| Vector illustration of gray silhouette of a bat. Gray drawing of the only flying mammal. | freesvg_14992.svg |
+| Vector illustration of red silhouette of a bat. Red drawing of the only flying mammal. | freesvg_14993.svg |
+| Happy Halloween bat vector graphics. Black and white clip art of Halloween bat. | freesvg_14994.svg |
+| Vector silhouette drawing of scary cat. Black and white graphics of spooky cat. | freesvg_14995.svg |
+| Vecotr illustration of cat paw. Silhouette drawing of cat footprint. | freesvg_14996.svg |
+| Vector image of cat with green eyes. Color line drawing of pet. | freesvg_14997.svg |
+| Green silhouette of cat eye vector clip art. Color image of green eye. | freesvg_14998.svg |
+| Comic cat vector drawing. Cartoon silhouette graphics of cat. | freesvg_15000.svg |
 | Cat outline vector illustration. Cat red silhouette drawing. | freesvg_15001.svg |
 | Silhouette image of Halloween landscape. Black and white illustration of scary Halloween scenery. | freesvg_15002.svg |
 | Vector illustration of three colored balloons. Green, purple and yellow balloon drawing. | freesvg_15016.svg |
@@ -14539,6 +14622,23 @@
 | Cute image of sea star. | freesvg_49999.svg |
 | Vector image of a heart pierced by an arrow. Pink image depicting love. | freesvg_5000.svg |
 | Encyclopedia image of a turtle. | freesvg_50000.svg |
+| Vector image of Valentine love heart. Red and graphics of a loving heart. | freesvg_5001.svg |
+| Vector image of simple musical note and heart. Vector representation of the power of love and music | freesvg_5002.svg |
+| Vector image of multicolored heart. Illustration of sign of love. | freesvg_5003.svg |
+| Vector illustration of tree of hearts, symbolizing love. | freesvg_5005.svg |
+| Vector drawing of tree of hearts with leaves of stars symbolizing love and the creative power of nature. | freesvg_5006.svg |
+| Vector images of heart filled. Color images of love and affection with | freesvg_5011.svg |
+| Illustration of a red heart outline with black line. Red clip art of heart, symbol of love. | freesvg_5012.svg |
+| Black and white vector image of simple small whale. Drawing of whale with a heart shaped tail. | freesvg_5013.svg |
+| Vector illustration of logo graphic Chinese character. Black and white drawing of love sign. | freesvg_5014.svg |
+| Red and pink vector graphics of love shield with heart inside. Image of love. | freesvg_5017.svg |
+| Vector illustration of three green hearts and cute '' I love you " card | freesvg_5018.svg |
+| Vector clip art of young couple kissing inside circle. Black and white symbol of love | freesvg_5019.svg |
+| Vector graphics of panda in love. Cartoon image of bear. | freesvg_5021.svg |
+| Valentine heart wallpaper vector drawing. Color image of hearts. Image of hearts with light effects. | freesvg_5022.svg |
+| Vector illustration of flower pot with lots of love. | freesvg_5025.svg |
+| Vector clip art of rose. Drawing of red rose with green leaves. Color image of flower. | freesvg_5028.svg |
+| Heart vector illustration. White clip art of a heart, symbol of love. Image of heart on pink background. | freesvg_5029.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
