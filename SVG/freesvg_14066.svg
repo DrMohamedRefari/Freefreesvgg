@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.0" width="128" height="128">
+ <defs id="defs4">
+  <linearGradient id="linearGradient3186">
+   <stop id="stop3188" stop-color="#ffffff"/>
+   <stop id="stop3190" offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3641">
+   <stop id="stop3643" stop-color="#161616"/>
+   <stop id="stop3645" offset="1" stop-color="#323232"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3602">
+   <stop id="stop3604"/>
+   <stop id="stop3606" offset="1" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3588">
+   <stop id="stop3590" stop-color="#eeeeee"/>
+   <stop id="stop3592" offset="1" stop-color="#dcdcdc"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3580">
+   <stop id="stop3582" stop-color="#cc0700"/>
+   <stop id="stop3584" offset="1" stop-color="#af0600"/>
+  </linearGradient>
+  <radialGradient cx="63.893509" cy="117.35108" r="53.910149" id="radialGradient3617" xlink:href="#linearGradient3602" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,0.08641975,0,107.20963)"/>
+  <radialGradient cx="58.40497" cy="23.324812" r="56.734097" id="radialGradient3619" xlink:href="#linearGradient3580" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1,0.98562623,-0.99999987,-0.98562638,147.08467,-25.868967)"/>
+  <radialGradient cx="26.716032" cy="90.86593" r="20.20313" id="radialGradient3597" xlink:href="#linearGradient3641" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-2.19786,1.1857652,-1.3214521,-2.4493602,242.79307,244.01592)"/>
+  <radialGradient cx="65.35938" cy="-14.605968" r="54.907307" id="radialGradient3192" xlink:href="#linearGradient3186" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,0.9849178,0,0.9746895)"/>
+  <linearGradient y1="6.758956" x2="0" y2="122.49219" id="linearGradient3187" xlink:href="#linearGradient3588" gradientUnits="userSpaceOnUse"/>
+ </defs>
+ <g id="layer1">
+  <path d="m 117.80366,117.35108 a 53.91015,4.6589018 0 1 1 -107.8202997,0 53.91015,4.6589018 0 1 1 107.8202997,0 z" inkscape:connector-curvature="0" transform="translate(1.2996963,3.4536055)" id="path3596" opacity="0.443077" fill="url(#radialGradient3617)"/>
+  <path d="m 122.08898,64.625572 a 56.734098,55.918618 0 1 1 -113.4681952,0 56.734098,55.918618 0 1 1 113.4681952,0 z" inkscape:connector-curvature="0" transform="matrix(1.0119373,0,0,1.0266947,-2.1350421,-4.4029736)" id="path2794" fill="url(#radialGradient3619)"/>
+  <path d="m 122.08898,64.625572 a 56.734098,55.918618 0 1 1 -113.4681952,0 56.734098,55.918618 0 1 1 113.4681952,0 z" inkscape:connector-curvature="0" transform="matrix(1.0119373,0,0,1.0266947,-2.1350421,-4.4029736)" id="path2796" fill="url(#linearGradient3187)" stroke="#d5d5d5" stroke-width="3.924303"/>
+  <path d="m 64,29.3125 c -9.938148,0 -18,8.280201 -18,18.34375 0,6.611138 3.576007,12.274366 8.78125,15.5 l -0.65625,2.3125 -7.15625,25.625 a 2.7435805,2.7435805 0 0 0 2.65625,3.5 L 64,94.53125 78.34375,94.46875 A 2.7435805,2.7435805 0 0 0 81,90.96875 L 73.8125,65.4375 a 2.7435805,2.7435805 0 0 0 -0.03125,0 l -0.625,-2.21875 C 78.404251,60.000845 82,54.301011 82,47.65625 82,37.592701 73.938148,29.3125 64,29.3125 z" inkscape:connector-curvature="0" id="path2823" opacity="0.51" fill="#bbbbbb"/>
+  <path d="m 63.988209,32.056553 c -8.422567,0 -15.234495,6.974248 -15.234495,15.588237 0,6.42258 3.798527,11.947517 9.220879,14.338347 L 56.795452,66.228043 49.626278,91.83897 63.988209,91.76826 78.35014,91.72109 71.157382,66.18091 69.978242,62.006754 c 5.447967,-2.379406 9.268044,-7.920434 9.268044,-14.361969 0,-8.613989 -6.83551,-15.588237 -15.258077,-15.588237 z" inkscape:connector-curvature="0" id="path3612" fill="url(#radialGradient3597)"/>
+  <path d="m 65.34375,11.625 c -29.76533,0 -53.8125,23.730231 -53.8125,53 0,29.269769 24.04717,53 53.8125,53 29.76533,0 53.84375,-23.732196 53.84375,-53 0,-29.267804 -24.07842,-53 -53.84375,-53 z" inkscape:connector-curvature="0" transform="matrix(1.0119373,0,0,1.0266947,-2.1350421,-4.4029736)" id="path3184" fill="none" stroke="url(#radialGradient3192)" stroke-width="2.158367"/>
+ </g>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.0" width="128" height="128">
+ <defs id="defs4">
+  <linearGradient id="linearGradient3602">
+   <stop id="stop3604"/>
+   <stop id="stop3606" offset="1" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3588">
+   <stop id="stop3590" stop-color="#eeeeee"/>
+   <stop id="stop3592" offset="1" stop-color="#dcdcdc"/>
+  </linearGradient>
+  <linearGradient id="linearGradient3580">
+   <stop id="stop3582" stop-color="#cc0700"/>
+   <stop id="stop3584" offset="1" stop-color="#af0600"/>
+  </linearGradient>
+  <radialGradient cx="64.69752" cy="-15.173868" r="55.27383" id="radialGradient3181" xlink:href="#linearGradient3175" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.5330966,-3.1358239e-8,2.404893e-8,1.1240308,-33.828167,2.9909361)"/>
+  <radialGradient cx="60.05332" cy="51.39256" r="15.03245" id="radialGradient3625" xlink:href="#linearGradient3588" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1.404511,1.1888571,-1,-1.1813958,199.73811,11.750541)"/>
+  <linearGradient id="linearGradient3175">
+   <stop id="stop3177" stop-color="#eeeeee"/>
+   <stop id="stop3179" offset="1" stop-color="#eeeeee" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient cx="65.35488" cy="5.943677" r="58.696247" id="radialGradient2594" xlink:href="#linearGradient3588" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1.0121832,1.0121832,-1.0121831,-1.0121831,136.16721,-57.598609)"/>
+  <radialGradient cx="58.40497" cy="23.324812" r="56.734097" id="radialGradient2597" xlink:href="#linearGradient3580" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1.0119373,1.0119372,-1.0119372,-1.0119374,146.70542,-30.962505)"/>
+  <radialGradient cx="63.893509" cy="117.35108" r="53.910149" id="radialGradient2600" xlink:href="#linearGradient3602" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,0.08641975,1.2996963,110.66324)"/>
+ </defs>
+ <path d="m 119.10336,120.80469 c 0,2.57304 -24.1364,4.6589 -53.910154,4.6589 -29.773753,0 -53.910149,-2.08586 -53.910149,-4.6589 0,-2.57304 24.136396,-4.6589 53.910149,-4.6589 29.773754,0 53.910154,2.08586 53.910154,4.6589 z" inkscape:connector-curvature="0" id="path3596" opacity="0.443077" fill="url(#radialGradient2600)"/>
+ <path d="m 121.41135,61.947759 c 0,31.707412 -25.703935,57.411351 -57.411349,57.411351 -31.707413,0 -57.4113499,-25.703939 -57.4113494,-57.411351 -5e-7,-31.707413 25.7039364,-57.4113495 57.4113494,-57.4113495 31.707414,0 57.411349,25.7039365 57.411349,57.4113495 l 0,0 z" inkscape:connector-curvature="0" id="path2794" fill="url(#radialGradient2597)"/>
+ <path d="m 121.41135,61.947759 c 0,31.707412 -25.703935,57.411351 -57.411349,57.411351 -31.707413,0 -57.4113499,-25.703939 -57.4113494,-57.411351 -5e-7,-31.707413 25.7039364,-57.4113495 57.4113494,-57.4113495 31.707414,0 57.411349,25.7039365 57.411349,57.4113495 l 0,0 z" inkscape:connector-curvature="0" id="path2796" fill="url(#radialGradient2594)" stroke="#d5d5d5" stroke-width="4"/>
+ <g transform="translate(-0.00454657,5.883625e-4)" id="g2586">
+  <path d="m 65.34375,11.21875 c -29.979853,0 -54.21875,23.915681 -54.21875,53.40625 0,29.490569 24.238897,53.40625 54.21875,53.40625 29.979853,0 54.25,-23.917374 54.25,-53.40625 0,-29.488876 -24.270147,-53.40625 -54.25,-53.40625 z" inkscape:connector-curvature="0" transform="matrix(1.0119373,0,0,1.0266947,-2.1350421,-4.4029736)" id="path3173" fill="none" stroke="url(#radialGradient3181)" stroke-width="2.078899"/>
+ </g>
+ <g transform="matrix(1.0087718,0,0,1.0087718,23.649112,23.797211)" id="layer1" fill="#323232">
+  <g transform="matrix(0.968751,0,0,0.98751,1.250108,-0.250791)" id="g3535">
+   <path d="m 54.962334,37.280594 17.137445,-10.26158 7.678476,14.834674 c 1.854703,8.105157 -8.309067,11.07953 -16.469762,10.596198 L 54.962334,37.280594 z" inkscape:connector-curvature="0" id="path2742" fill-rule="evenodd"/>
+   <path d="m 51.067463,47.876791 -9.013855,15.950064 9.013855,16.173146 0.222557,-6.469256 8.234881,0 c 3.004618,0.260249 6.899489,-1.710269 8.346159,-4.573095 L 78.442863,49.549882 c -3.486837,3.457705 -7.970419,4.350012 -13.131295,4.350012 l -13.910257,0 -0.333848,-6.023103 0,0 z" inkscape:connector-curvature="0" id="path2743" fill-rule="evenodd"/>
+   <path d="M 30.928372,28.211849 13.659051,18.174838 22.872119,4.2455192 c 6.169776,-5.5594355 13.697636,1.9035315 17.23712,9.2894908 l -9.180867,14.676839 0,0 z" inkscape:connector-curvature="0" id="path2751" fill-rule="evenodd"/>
+   <path d="M 42.061814,26.481749 60.350049,26.63881 70.082475,10.889601 64.3314,13.834655 60.334303,6.6182881 c -1.231388,-2.7593195 -4.840762,-5.216 -8.040161,-5.094167 L 30.23359,1.680123 c 4.708574,1.3772547 7.66319,4.8731813 10.168207,9.395745 l 6.751847,12.189796 -5.09183,3.216085 0,0 z" inkscape:connector-curvature="0" id="path2752" fill-rule="evenodd"/>
+   <path d="m 0.44400982,27.380869 5.35080488,4.101242 -5.03605383,9.464382 c -2.51803307,4.364131 1.80775293,8.61555 4.56391483,10.095348 2.7132807,1.456777 6.9245853,1.629975 10.8589973,1.577399 L 23.263621,41.26197 28.614426,44.101291 19.329208,27.22313 0.44400982,27.380869 z" inkscape:connector-curvature="0" id="path2753" fill-rule="evenodd"/>
+   <path d="M 1.2308874,49.306704 12.719387,70.128368 c 2.308191,2.891896 6.662288,3.575438 11.173749,3.470275 l 12.118001,0 0,-19.717481 -22.976999,-0.157739 C 9.4669308,53.933737 4.7980948,53.197619 1.2308874,49.306704 z" inkscape:connector-curvature="0" id="path2754" fill-rule="evenodd"/>
+  </g>
+ </g>
+</svg>
