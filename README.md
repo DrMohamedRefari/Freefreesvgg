@@ -3737,6 +3737,106 @@
 | Pink ribbon as a symbol of breast cancer awareness. | freesvg_40675.svg |
 | Vector image of a liver cancer ribbon. | freesvg_40676.svg |
 | Lymphoma awareness ribbon in lime-green color. | freesvg_40677.svg |
+| Vector image of kidney cancer and leukemia ribbon. | freesvg_40678.svg |
+| Head and neck cancer ribbon in red color. | freesvg_40679.svg |
+| Image of a ribbon for stomach and esophageal cancer. | freesvg_40680.svg |
+| Vector image of a yellow ribbon - symbol for awareness of children's cancer diseases. | freesvg_40681.svg |
+| Vector image of a symbol for raising cancer awareness. | freesvg_40682.svg |
+| Symbol for cancer awareness. | freesvg_40683.svg |
+| Vector image of a cancer awareness ribbon in black color. | freesvg_40684.svg |
+| A simple ribbon used for awards. | freesvg_40685.svg |
+| A simple award ribbon with blue and yellow banners. | freesvg_40686.svg |
+| Collection of red ribbons with various details. | freesvg_40687.svg |
+| Vector image of a ribbon made of colorful puzzle pieces. | freesvg_40688.svg |
+| Pink ribbon for breast cancer awareness campaigns. | freesvg_40689.svg |
+| Red ribbon used for AIDS awareness campaigns. | freesvg_40690.svg |
+| Vector image of a curly red ribbon. | freesvg_40691.svg |
+| Blue ribbon with white ink spatter. | freesvg_40692.svg |
+| Lavender ribbon - a symbol for cancer awareness. | freesvg_40693.svg |
+| Simple purple cancer ribbon. | freesvg_40694.svg |
+| Simple grey cancer ribbon. | freesvg_40695.svg |
+| Teal and white cancer ribbon. | freesvg_40696.svg |
+| Collection of several colorful ribbons. | freesvg_40697.svg |
+| Vector pack of several colored ribbons. | freesvg_40698.svg |
+| Vector pack with colorful bows and ribbons. | freesvg_40699.svg |
+| Collection of blue colored ribbons. | freesvg_40700.svg |
+| Vector image of ribbon in two colors. | freesvg_40701.svg |
+| Scissors cutting a blue ribbon. | freesvg_40702.svg |
+| Vector image of decorated gift box. | freesvg_40703.svg |
+| Vector image of decorative card. | freesvg_40704.svg |
+| Vector image of an award ribbon for the winner. | freesvg_40705.svg |
+| Grey ribbon with curvy edges. | freesvg_40706.svg |
+| Image of blue banner. | freesvg_40707.svg |
+| A red ribbon tied in a bow. | freesvg_40708.svg |
+| Vector image of shiny silver ribbon used to make decorative bows. | freesvg_40709.svg |
+| Several decorative ribbons. | freesvg_40710.svg |
+| Vector image of a symbol for St Patrick's day. | freesvg_40712.svg |
+| Vector image of Independence Day ribbon. | freesvg_40713.svg |
+| Vector image of a set of Internet ribbons. | freesvg_40716.svg |
+| Red ribbon for a celebration. | freesvg_40717.svg |
+| Image of a blue award ribbon. | freesvg_40718.svg |
+| Yellow Ribbon for supporting cancer research. | freesvg_40719.svg |
+| Ribbon in three colors for raising awareness. | freesvg_40720.svg |
+| A collection of cancer ribbons in various color combinations. | freesvg_40721.svg |
+| Black and blue ribbon with text. | freesvg_40722.svg |
+| A collection of colorful decorations. | freesvg_40723.svg |
+| Two pens that are becoming ribbons. | freesvg_40724.svg |
+| Vector image of striped ribbon. | freesvg_40727.svg |
+| Golden decorative ribbon with leaves. | freesvg_40728.svg |
+| Golden decorative ribbon with leafy motives. | freesvg_40729.svg |
+| A golden decorative ribbon. | freesvg_40730.svg |
+| A purple wavy ribbon. | freesvg_40731.svg |
+| A line drawing of a simple ribbon. | freesvg_40732.svg |
+| Basic 3rd place award ribbon. | freesvg_40733.svg |
+| Vector image of an award ribbon. | freesvg_40734.svg |
+| Twelve decorative, glossy ribbons in different colors. | freesvg_40739.svg |
+| A ribbon banner with loose ends. | freesvg_40740.svg |
+| Vector image of decorative bow. | freesvg_40741.svg |
+| 10-pin connector with corresponding 10-wire rainbow ribbon cable. | freesvg_40742.svg |
+| Five pink ribbons with different shades of pink. | freesvg_40743.svg |
+| Ribbon in colors of the American flag with three stars. | freesvg_40744.svg |
+| Red sticker with yellow ribbon. | freesvg_40745.svg |
+| Grey ribbon with loose ends. | freesvg_40746.svg |
+| Vector illustration of yellow decorative bow. | freesvg_40747.svg |
+| Silhouette of raising awareness ribbon. | freesvg_40748.svg |
+| Vector image of a kitchen dish. | freesvg_40749.svg |
+| Vector illustration of lemon in black and white. | freesvg_40750.svg |
+| Vector illustration of kitchen dishes. | freesvg_40751.svg |
+| Black and white drawing of two pots. | freesvg_40752.svg |
+| Vector image of a purple pot. | freesvg_40753.svg |
+| Vector illustration of a simple dish. | freesvg_40754.svg |
+| Illustration of colored mice. | freesvg_40755.svg |
+| Illustration of two rats. | freesvg_40756.svg |
+| Vector image of big, gray mouse. | freesvg_40757.svg |
+| Vector image of different colorful fruits. | freesvg_40758.svg |
+| Vector illustration of different sorts of fruit. | freesvg_40759.svg |
+| Black and white image of couple of bananas. | freesvg_40760.svg |
+| Vector illustration of peeled fruit. | freesvg_40761.svg |
+| Vector image of metal can. | freesvg_40762.svg |
+| Vector illustration of a can. | freesvg_40763.svg |
+| Vector image of a tooth. | freesvg_40765.svg |
+| Black and white image of natural fountain. | freesvg_40766.svg |
+| Vector image of a jellyfish in color. | freesvg_40767.svg |
+| Vector illustration of a sea creature. | freesvg_40768.svg |
+| Vector image of bunch of books. | freesvg_40769.svg |
+| Vector illustration book stack. | freesvg_40770.svg |
+| Vector image of a book with blue covers. | freesvg_40771.svg |
+| Vector drawing of black and white book. | freesvg_40772.svg |
+| Black and white illustration of a pig. | freesvg_40773.svg |
+| Vector illustration of smoking pipe. | freesvg_40774.svg |
+| Vector image of juicy fruit. | freesvg_40775.svg |
+| Black and white image of an orange. | freesvg_40776.svg |
+| Vector illustration of a couch. | freesvg_40777.svg |
+| Vector illustration of red armchair. | freesvg_40778.svg |
+| Vector image of retro armchair. | freesvg_40779.svg |
+| Vector image of a key. | freesvg_40780.svg |
+| Vector image of pine cone. | freesvg_40781.svg |
+| Vector drawing of wild animal. | freesvg_40782.svg |
+| Vector illustration of blue fruit. | freesvg_40783.svg |
+| Colorful peacock drawing. | freesvg_40784.svg |
+| Vector image of kitchen dish. | freesvg_40786.svg |
+| Vector image of school work sheets. | freesvg_40788.svg |
+| Yellow warning sign with image of school bus. | freesvg_40789.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
