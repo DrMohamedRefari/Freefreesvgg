@@ -677,8 +677,108 @@
 | Vector illustration of an NPS pictogram allowing dog walks on lead only. Black and white icon or symbol for dogs on lead in US National Park Service. | freesvg_15774.svg |
 | Vector illustration of a National Park Service pictogram for dogs on lead only. Black and white icon or symbol allowing dog walks on lead only in NPS. | freesvg_15775.svg |
 | Vector illustration of an NPS pictogram for an outdoor eating spot. Black and white icon or symbol for a picnic area in US National Park Service. | freesvg_15776.svg |
+| Vector illustration of a National Park Service pictogram for a picnic area. Black and white icon or symbol for an eating spot in NPS. | freesvg_15777.svg |
 | Vector illustration of an NPS pictogram for a postal service. Black and white icon or symbol for a post office in US National Park Service. | freesvg_15778.svg |
+| Vector illustration of a National Park Service pictogram for a post office. Black and white icon or symbol for postal service in NPS. | freesvg_15779.svg |
+| Vector illustration of an NPS pictogram for a gasoline station. Black and white icon or symbol for a gas station in US National Park Service. | freesvg_15780.svg |
+| Vector illustration of a National Park Service pictogram for open roof car tour. Black and white icon or symbol for a tour in NPS. | freesvg_15781.svg |
+| Vector illustration of an NPS pictogram for a gas station. Black and white icon or symbol for a diesel station in US National Park Service. | freesvg_15782.svg |
+| Vector illustration of a National Park Service pictogram for a petrol station. Black and white icon or symbol for a gas station in NPS. | freesvg_15783.svg |
+| Vector illustration of an NPS pictogram for a golf playing field. Black and white icon or symbol for a golf pitch in US National Park Service. | freesvg_15784.svg |
+| Vector illustration of a National Park Service pictogram for golf pitch. Black and white icon or symbol for a golf playing field in NPS. | freesvg_15785.svg |
+| Vector illustration of an NPS pictogram for a horseriding activity. Black and white icon or symbol for a horse riding field in US National Park Service. | freesvg_15786.svg |
+| Vector illustration of a National Park Service pictogram for a horse riding field. Black and white icon or symbol for a horseriding activity in NPS. | freesvg_15787.svg |
+| Vector illustration of an NPS pictogram for a medical centre. Blue and white icon or symbol for a hospital in US National Park Service. | freesvg_15788.svg |
+| Vector illustration of a National Park Service pictogram for a hospital. Blue and white icon or symbol for a medical centre in NPS. | freesvg_15789.svg |
+| Vector illustration of an NPS pictogram for an iceskating rink. Black and white icon or symbol for an ice skating ground in US National Park Service. | freesvg_15790.svg |
+| Vector illustration of a National Park Service pictogram for an ice skating ground. Black and white icon or symbol for an iceskating rink in NPS. | freesvg_15791.svg |
+| Vector illustration of an NPS pictogram for an information centre. Black and white icon or symbol for an information point in US National Park Service. | freesvg_15792.svg |
+| Vector illustration of a National Park Service pictogram for information point. Black and white icon or symbol for tourist information in NPS. | freesvg_15793.svg |
+| Vector illustration of an NPS pictogram for a rubbish bin. Black and white icon or symbol for a waste bin in US National Park Service. | freesvg_15794.svg |
+| Vector illustration of a National Park Service pictogram for a rubbish bin. Black and white icon or symbol for a trash bin in NPS. | freesvg_15795.svg |
+| Vector illustration of an NPS pictogram for a hotel. Black and white icon or symbol for accommodation in US National Park Service. | freesvg_15796.svg |
+| Vector illustration of a National Park Service pictogram for accommodation. Black and white icon or symbol for a hotel in NPS. | freesvg_15797.svg |
+| Vector illustration of an NPS pictogram for a store. Black and white icon or symbol for a shop in US National Park Service. | freesvg_15798.svg |
+| Vector illustration of a National Park Service pictogram for a port. Black and white icon or symbol for a ferry port in NPS. | freesvg_15799.svg |
+| Vector illustration of an NPS pictogram for motorbikes only traffic. Black and white icon or symbol for motor bikes only lane in US National Park Service. | freesvg_15800.svg |
+| Vector illustration of a National Park Service pictogram for motorbikes only. Black and white icon or symbol for a motor bike only traffic in NPS. | freesvg_15801.svg |
+| Vector illustration of an anti-drugs poster with a human fist smashing syringe. | freesvg_15802.svg |
+| Vector caricature about hypocrisy of the Russian government. | freesvg_15804.svg |
+| This is a Valkyrie, who collects the souls of dead warriors to fight alongside Odin. | freesvg_15807.svg |
+| These two soldiers were originally from an old tobacco advert. | freesvg_15808.svg |
+| This was originally an old publicity drawing for an actress in an old silent film. | freesvg_15809.svg |
+| These gallant fighters for their home and country face battle with stern bravery. | freesvg_15810.svg |
+| Before Uncle Sam took over the show, lady liberty had her say. | freesvg_15812.svg |
+| This vector illustration is based on an Irish-American civil war banner. | freesvg_15813.svg |
+| Famous symbol against war, used by War Resisters International and others. | freesvg_15814.svg |
+| Vector illustration of the flag of European Union with yellow circle created with barbed wire. | freesvg_15816.svg |
+| Text "Get your hands off Africa" written across map of the African continent. | freesvg_15817.svg |
+| Uncle Sam has used all his money on pointless wars and needs your help! While synthesizing this, I removed the old political cartoon message and added a simple HELP to try to make it more universal. | freesvg_15818.svg |
+| Vector illustration of a cloud that forms after an atomic bomb detonates. | freesvg_15821.svg |
+| Vector graphics of a unicorn. It is derived from Hungarian crest. | freesvg_15822.svg |
+| Traced vector image of a British tank. | freesvg_15823.svg |
+| Vector illustration of a Russian submarine on red background with symbols of Soviet Union. | freesvg_15824.svg |
+| This was originally an anti-Bolshevist political cartoon I think. But with the words removed it just becomes a strong man with a torch smashing his way through a town. | freesvg_15825.svg |
+| Vector illustration of Uncle Sam is standing behind a solider with his arms on his shoulders. | freesvg_15826.svg |
+| This image is from an old World War 1 advert for a war dictionary for young boys. | freesvg_15827.svg |
+| Vector image of blue helmet used by soldiers in the First World War. | freesvg_15829.svg |
+| Vector graphics of a black and white sign with text "Refugees welcome". | freesvg_15831.svg |
+| Vector graphics of a communist symbol with hammer and sickle inside red star. | freesvg_15833.svg |
+| Vector graphics of a hammer and sickle inside star shape. | freesvg_15834.svg |
+| Vector image of Russian revolutionary and leader, Vladimir Lenin. | freesvg_15835.svg |
+| Black and white vector image of Karl Marx and Vladimir Lenin. | freesvg_15836.svg |
+| Vector illustration for decals and stickers with image of a drone. | freesvg_15837.svg |
 | A drawing of flower. | freesvg_158376.svg |
+| This gnarly fist, with spikes on the fingers, is ready to slam down anyone who doesn't follow the way! This image is based off elements from a US Government propaganda poster, and thus it is public domain. | freesvg_15839.svg |
+| Palestinian flag inside word "Peace". Vector illustration of a decal. | freesvg_15844.svg |
+| Vector illustration of a group of people holding big banner with text "Free Palestine". | freesvg_15845.svg |
+| Image of a raised fist, symbol of resistance, revolution and fight against any kind of oppression. | freesvg_15846.svg |
+| Vector illustration of a fist smashing syringe. Poster against misuse of drugs. | freesvg_15847.svg |
+| Black and orange vector illustration of plain pumpkin. Color illustration of pumpkin for Halloween celebration. | freesvg_15854.svg |
+| Vector illustration of a pencil drawn pumpkin. Color drawing of an orange Halloween pumpkin. | freesvg_15855.svg |
+| Gallows RPG map symbol vector illustration. Color drawing of role playing games symbol for gallows. | freesvg_15856.svg |
+| Cave entrance RPG map symbol vector illustration. Role playing games symbol for cave entrance color drawing. | freesvg_15857.svg |
+| Caravan wreck RPG map symbol vector image. Role playing games symbol for caravan wreck color illustration. | freesvg_15858.svg |
+| Wooden bridge RPG map symbol vector image. Role playing games symbol for a wooden bridge color illustration. | freesvg_15859.svg |
+| Stone bridge RPG map symbol vector illustration. Role playing games symbol for a stone bridge color drawing. | freesvg_15860.svg |
+| Single arch stone bridge RPG map symbol vector graphics. Role playing games symbol for a single arch stone bridge color illustration. | freesvg_15861.svg |
+| Vector illustration of an NPS pictogram for a gasoline station. Black and white icon for a gas station in US National Park Service. | freesvg_15862.svg |
+| US National Park Maps pictogram for ranger station vector image. Illustration of an NPS pictogram for a ranger station. Black and white icon or symbol for a station in US National Park Service. | freesvg_15863.svg |
+| NPS pictogram for ranger station vector image. Color illustration of a National Park Service pictogram for a ranger station. Black and white icon or symbol for a station in NPS. | freesvg_15864.svg |
+| US National Park Maps pictogram for an RV campground vector image. Color illustration of an NPS pictogram for an RV campground. Black and white icon or symbol for an RV camp ground in US National Park Service. | freesvg_15865.svg |
+| NPS pictogram for RV camp ground vector image. Color illustration of a National Park Service pictogram for an RV camp ground. Black and white icon or symbol for a recreational vehicle campground in NPS. | freesvg_15866.svg |
+| US National Park Maps pictogram for recycling vector image. Vector illustration of an NPS pictogram for recycling. Black and white icon or symbol for reprocessing in US National Park Service. | freesvg_15867.svg |
+| Circus tent RPG map symbol vector illustration. Color drawing of role playing games symbol for a spectacle pavilion. | freesvg_15868.svg |
+| City in walls RPG map symbol vector illustration. Color drawing of role playing games symbol for a town surrounded by a wall. | freesvg_15869.svg |
+| Boat dock RPG map symbol vector illustration. Color drawing of role playing games symbol for a small boat port. | freesvg_15870.svg |
+| Farm RPG map symbol vector illustration. Color drawing of role playing games symbol for a farmhouse with ground. | freesvg_15871.svg |
+| Fishery RPG map symbol vector illustration.Color drawing of role playing games symbol for a fisherman's house on water. | freesvg_15872.svg |
+| Totem RPG map symbol vector illustration. Color drawing role playing games symbol for spirit being. | freesvg_15873.svg |
+| Sword in the stone RPG map symbol vector illustration. Color drawing of role playing games symbol for a saber in rock. | freesvg_15874.svg |
+| Pond RPG map symbol vector illustration. Color drawing of role playing games symbol for small water pool. | freesvg_15875.svg |
+| Vector illustration of outline map of Republic of Croatia. Black and white image of country of Croatia. | freesvg_15876.svg |
+| Mountain map symbol vector illustration. Black and white drawing of map icon for a high hill. | freesvg_15877.svg |
+| High hill map symbol vector illustration. Black and white drawing of map icon for a mountain. | freesvg_15878.svg |
+| Mountain map icon vector illustration. Black and white drawing of map symbol for a high hill. | freesvg_15879.svg |
+| Hill map icon vector illustration. Black and white drawing of map symbol for a hill. | freesvg_15880.svg |
+| Hillside map icon vector illustration. Black and white drawing of map symbol for a hill. | freesvg_15881.svg |
+| Vector clip art of map of Saanich Peninsula. Black and white illustration of outline map of Saanich Peninsula, located north of Victoria, British Columbia, Canada. | freesvg_15882.svg |
+| Vector illustration of a marsh RPG map symbol. Color drawing of role playing games icon for a pond. | freesvg_15883.svg |
+| Vector illustration of a simple outline of map of Poland. Gray image of Polish border. | freesvg_15886.svg |
+| Silhouette vector clip art of map of the world showing all the continents. Outline map of each continent in the world. | freesvg_15887.svg |
+| Vector image of a small RPG map. Black and white drawing of a Role Playing Game map. | freesvg_15888.svg |
+| Vector illustration of a wishing well RPG map symbol. Color drawing of role playing games icon for a water well. | freesvg_15889.svg |
+| Vector illustration of a simple outline of map of France. Black and white image of French border. Simple image of French political map. | freesvg_15890.svg |
+| Vector illustration of France map by provinces. Color image of French provinces map. | freesvg_15891.svg |
+| Vector clip art of political map of the world showing all the continents. Outline map of each continent in the world. | freesvg_15892.svg |
+| Vector illustration of yellow location pin. Color drawing of map pinpoint icon. | freesvg_15896.svg |
+| Vector illustration of red location pin. Color drawing of map pinpoint icon. | freesvg_15897.svg |
+| Vector illustration of an outline map of the Taiwan. Simple gray silhouette image of Taiwanese political map. | freesvg_15908.svg |
+| Vector illustration of the map of Spain. Spanish flag colored map of Spain. | freesvg_15909.svg |
+| A key vector illustration. Grayscale drawing of computer keyboard key. | freesvg_15913.svg |
+| Vector graphics of Japanese kid from the back. Image of boy standing in traditional clothes. | freesvg_15916.svg |
+| Scottish independence vote vector image. Color illustration of voting box at Scotland's independence election. | freesvg_15918.svg |
+| Polar bear with '' no new oil'' sign vector illustration. Color drawing of white bear against oil rigs at North Pole. | freesvg_15926.svg |
 | Cross Templar - free use of for your job | freesvg_160435.svg |
 | Cross Templar - free use of for your job | freesvg_160436.svg |
 | A drawing of flower. | freesvg_163049.svg |
