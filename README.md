@@ -8960,6 +8960,7 @@
 | Silhouette of a M15A4 machine gun. | freesvg_46957.svg |
 | Silhouette of M 15 A 4 weapon. | freesvg_46958.svg |
 | Vector image of Kalashnikov rifle. | freesvg_46959.svg |
+| Vector illustration of a tyrol cupid. Black and white drawing of a Greek God of desire, attraction, affection and erotic love. | freesvg_4696.svg |
 | Lady warrior ridding a horse. | freesvg_46960.svg |
 | Red silhouette of Soviet soldier. | freesvg_46961.svg |
 | Italian sawed-off shotgun. | freesvg_46965.svg |
@@ -8977,6 +8978,7 @@
 | Vintage soldiers and cannon in action. | freesvg_46977.svg |
 | Simple image of a cannon. | freesvg_46978.svg |
 | Simple drawing of a cannon tube. | freesvg_46979.svg |
+| Vector illustration of a riding couple. Black and white drawing of a man and a woman riding horses. | freesvg_4698.svg |
 | Vector image of war symbols. | freesvg_46980.svg |
 | Vector image of a simple cannon. | freesvg_46981.svg |
 | Drawing of a historical cannon. | freesvg_46982.svg |
@@ -8996,6 +8998,7 @@
 | Simple image of cogwheel. | freesvg_46997.svg |
 | Vector image of mechanical tooth. | freesvg_46998.svg |
 | Vector image of cogwheel. | freesvg_46999.svg |
+| Vector illustration of a riding couple. Black and white image of a man and a woman riding horses. | freesvg_4700.svg |
 | Vector illustration of standard cog. | freesvg_47000.svg |
 | Cog with radial spokes. | freesvg_47001.svg |
 | Gear with radial spokes. | freesvg_47002.svg |
@@ -9006,6 +9009,7 @@
 | Gear with rectangular spokes. | freesvg_47007.svg |
 | Simple image of woven fabric. | freesvg_47008.svg |
 | Simple illustration of a tooth. | freesvg_47009.svg |
+| Vector illustration of a woman representing love. Black and white drawing of a lady of affection. | freesvg_4701.svg |
 | Gear with circular holes. | freesvg_47010.svg |
 | Thirty-tooth gear with five holes. | freesvg_47012.svg |
 | Simple image of gear with circular holes. | freesvg_47013.svg |
@@ -9038,13 +9042,16 @@
 | Silhouette of security sign. | freesvg_47043.svg |
 | Vector image of golden key. | freesvg_47044.svg |
 | Orange and white traffic cone. | freesvg_47045.svg |
+| Heart-shaped vector drawing with word heart written inside. Red and brown graphics of a loving heart. | freesvg_4705.svg |
 | Logo for loving other people. | freesvg_47058.svg |
+| Heart-shaped vector illustration. Red and brown graphics of a loving heart. | freesvg_4706.svg |
 | Portrait of a beautiful lady. | freesvg_47060.svg |
 | A satirical campaign logo for those who support "Other". | freesvg_47062.svg |
 | Cartoon image of a small shed. | freesvg_47063.svg |
 | Vector image of feathers in flame colors. | freesvg_47065.svg |
 | Flag of Muroran, Hokkaido. | freesvg_47066.svg |
 | Two teddy bears looking around the corner at each other. | freesvg_47067.svg |
+| Vector drawing of a dove carrying a love letter. Black and white image of a flying carrier pigeon. | freesvg_4707.svg |
 | Vector image of red and green Yin-Yang. | freesvg_47089.svg |
 | Gray drawing of A Yin-Yang. | freesvg_47090.svg |
 | Black and white Chinese symbol. | freesvg_47093.svg |
@@ -9068,6 +9075,7 @@
 | Slogan of alcoholics anonymous. | freesvg_47116.svg |
 | The famous ''One Day at a Time'' slogan associated with Alcoholics Anonymous. | freesvg_47117.svg |
 | Vector image of a clock shaped as owl. | freesvg_47118.svg |
+| Vector image of a heart pierced by an arrow. Red and black image depicting love. | freesvg_4712.svg |
 | Small man inside a clock trying to push back time. | freesvg_47120.svg |
 | Vector image of USA's time map. | freesvg_47121.svg |
 | Vector illustration of an old slogan. | freesvg_47122.svg |
@@ -9087,6 +9095,7 @@
 | Victorian illustration from encyclopedia. | freesvg_47137.svg |
 | Old book engraving of nautilus. | freesvg_47138.svg |
 | Vector image of retro astrological card. | freesvg_47139.svg |
+| Vector images of heart filled with 15 different patterns. Color images of love and affection with different fill. | freesvg_4714.svg |
 | Constellation card with Pegasus. | freesvg_47140.svg |
 | Retro image of a star chart. | freesvg_47141.svg |
 | Old image of star card. | freesvg_47142.svg |
@@ -9097,6 +9106,7 @@
 | Historical image of an old star chart. | freesvg_47147.svg |
 | Vector image of an old astrological chart. | freesvg_47148.svg |
 | Vector image of retro astronomy chart. | freesvg_47149.svg |
+| Vector illustration of four red hearts with word "LOVE" written inside. Color images of heart with shadow. | freesvg_4715.svg |
 | Vector image of simple astronomy chart from the past. | freesvg_47150.svg |
 | Simple illustration of constellations card. | freesvg_47151.svg |
 | Chart of heaven. | freesvg_47152.svg |
@@ -9105,6 +9115,7 @@
 | Vector image of B letter. | freesvg_47157.svg |
 | Silver ring with engraved text. | freesvg_47158.svg |
 | Vector image of decorative framework. | freesvg_47159.svg |
+| Vector illustration of a heart shaped by words. Color graphics depicting emotion and love. | freesvg_4716.svg |
 | Silhouette of a triangular mirror framework. | freesvg_47160.svg |
 | An empty triangular frame with ornate black flourishes and scrollwork along its edges and corners. | freesvg_47161.svg |
 | Framework in oval shape. | freesvg_47162.svg |
@@ -9115,6 +9126,7 @@
 | Silhouette of a divided mirror frame. | freesvg_47167.svg |
 | Black and white cadre. | freesvg_47168.svg |
 | Silhouette of a stylish mirror frame. | freesvg_47169.svg |
+| Vector illustration of an expanding heart shape outlined by words. Color graphics depicting emotion and love. | freesvg_4717.svg |
 | Silhouette of a mirror cadre. | freesvg_47170.svg |
 | Simple illustration of a mirror frame. | freesvg_47171.svg |
 | Vector image of decorative framework with pointers. | freesvg_47172.svg |
@@ -9125,6 +9137,7 @@
 | Mirror framework in square shape. | freesvg_47177.svg |
 | Silhouette of a mirror framework. | freesvg_47178.svg |
 | Vector image of framework with ornaments. | freesvg_47179.svg |
+| Vector illustration of red shamrock, hearts and word HEART. Red and black graphics depicting luck, love and emotion. | freesvg_4718.svg |
 | Decorative cadre in black and white color. | freesvg_47180.svg |
 | Black and white kitschy frame. | freesvg_47181.svg |
 | Cadre with decoration. | freesvg_47182.svg |
@@ -9135,16 +9148,19 @@
 | Silhouette of a wooden framework. | freesvg_47187.svg |
 | A decorative frame shaped like an eight-pointed star with scrolled ornaments around its edge, drawn as a black outline with a blank center. | freesvg_47188.svg |
 | Simple lady's frame from the court. | freesvg_47189.svg |
+| Vector image of red shamrock, hearts and word HEART written in special font. Red and black graphics depicting luck, love and emotion. | freesvg_4719.svg |
 | Decorative frame from the court. | freesvg_47190.svg |
 | Vector image of round mirror frame. | freesvg_47191.svg |
 | A decorative frame with grapevine motif. | freesvg_47192.svg |
 | Decorative border made of Celtic knot. | freesvg_47193.svg |
 | Vector image of a starry cadre. | freesvg_47194.svg |
+| Red vector illustration of heart with love and peace words written inside. Color graphics depicting emotion, affection and no war. | freesvg_4720.svg |
 | Vector image of four trendy frames. | freesvg_47205.svg |
 | Geometrical frame in triangular shape. | freesvg_47206.svg |
 | Vector image of round trendy frame. | freesvg_47207.svg |
 | Framework in vintage style. | freesvg_47208.svg |
 | Silhouette of a floral frame for graphic designers. | freesvg_47209.svg |
+| Vector image of heart with word LOVE written inside. Red graphics depicting affection and emotion. | freesvg_4721.svg |
 | Vector illustration of a floral frame. | freesvg_47210.svg |
 | Decorative old frame. | freesvg_47211.svg |
 | Square framework with decorations. | freesvg_47212.svg |
@@ -9154,6 +9170,7 @@
 | Cadre in kitschy style. | freesvg_47216.svg |
 | Framework in kitschy style. | freesvg_47217.svg |
 | Decorative frame in triangle shape. | freesvg_47218.svg |
+| Vector drawing of flag of Arkansas state. Color graphics of American state flag. | freesvg_4722.svg |
 | Silhouette of four frames. | freesvg_47221.svg |
 | Vector image of outlined frame. | freesvg_47222.svg |
 | Black and white cadre image. | freesvg_47223.svg |
@@ -9163,6 +9180,7 @@
 | Silhouette of a flourish frame. | freesvg_47227.svg |
 | Silhouette of a cadre. | freesvg_47228.svg |
 | Black image of mirror cadre. | freesvg_47229.svg |
+| Vector drawing of flag of North Carolina state. Color graphics of American state flag. | freesvg_4723.svg |
 | Silhouette of a decorative framework. | freesvg_47230.svg |
 | Simple image of vintage cadre. | freesvg_47231.svg |
 | Round cadre in vintage style. | freesvg_47232.svg |
@@ -9171,6 +9189,7 @@
 | Four smaller frames decorated with flowers. | freesvg_47235.svg |
 | Vintage framework with flowers. | freesvg_47236.svg |
 | Frame in vintage style. | freesvg_47238.svg |
+| Vector drawing of flag of South Carolina state. Color graphics of American state flag. | freesvg_4724.svg |
 | Decorative triangular border. | freesvg_47242.svg |
 | Decorative frame with peacock motif. | freesvg_47243.svg |
 | Border with flower decoration. | freesvg_47244.svg |
@@ -9179,6 +9198,7 @@
 | Silhouette of an Eastern frame. | freesvg_47247.svg |
 | Oval frame in vintage style. | freesvg_47248.svg |
 | Vintage style frame. | freesvg_47249.svg |
+| Vector drawing of flag of New Mexico state. Color graphics of American state flag. | freesvg_4725.svg |
 | Frame in Eastern style. | freesvg_47250.svg |
 | Cadre in butterfly shape. | freesvg_47251.svg |
 | Black and white image of unusual cadre shape. | freesvg_47252.svg |
@@ -9189,6 +9209,7 @@
 | Flower decorative divider. | freesvg_47257.svg |
 | Vector image of priest's head. | freesvg_47258.svg |
 | A single slot gaming video card. | freesvg_47259.svg |
+| Color vector outline image of USA states. Outlined drawing of state borders in United States of America. | freesvg_4726.svg |
 | Vector image of gaming console. | freesvg_47260.svg |
 | Silhouette of a gaming console. | freesvg_47261.svg |
 | Vector image of a pixel girl. | freesvg_47264.svg |
@@ -9197,6 +9218,7 @@
 | Video game guy, jumping. | freesvg_47267.svg |
 | Pixel character from a video game. | freesvg_47268.svg |
 | Vector image of pixel person. | freesvg_47269.svg |
+| NASA research centres in USA. Simple outline map of investigation facilities run by NASA in North America. | freesvg_4727.svg |
 | Simplified icon of a detective in typical brown coat, with pipe and magnifying glass. | freesvg_47270.svg |
 | Magnifying glass symbol. | freesvg_47271.svg |
 | Silhouette of a detective holding a magnifying glass. | freesvg_47272.svg |
@@ -9205,6 +9227,7 @@
 | Vector image of simple magnifier. | freesvg_47276.svg |
 | Simple convex lens icon. | freesvg_47278.svg |
 | An icon used to zoom in. | freesvg_47279.svg |
+| Vector image of a nervous system with explanations. Step by step graphical explanation of how neurons function. | freesvg_4728.svg |
 | A magnifying glass icon with a big minus sign in it. | freesvg_47280.svg |
 | Vector image of a couple under magnifying glass. | freesvg_47281.svg |
 | Simple image of zoom in icon. | freesvg_47282.svg |
@@ -9214,6 +9237,7 @@
 | Vector image of a ball from Pokemons. | freesvg_47286.svg |
 | Vector image of traditional Japanese symbol. | freesvg_47287.svg |
 | Simplified icon of gas station attendant holding a gas pump nozzle. | freesvg_47289.svg |
+| Space shuttle vector illustration with smiling astronauts inside. NASA space vehicle cartoon drawing in black and white. | freesvg_4729.svg |
 | Simplified icon of bearded fisherman with fishing rod. | freesvg_47290.svg |
 | Simplified icon of a female apothecary. | freesvg_47291.svg |
 | Simplified icon of an fast food worker serving burger. | freesvg_47292.svg |
@@ -9224,12 +9248,15 @@
 | Simplified icon of sommelier. | freesvg_47297.svg |
 | Red egg and chocolate Eastern bunny. | freesvg_47298.svg |
 | Simplified icon of a barman. | freesvg_47299.svg |
+| Simple vector drawing of a young woman. | freesvg_4730.svg |
 | Different types of data storage. | freesvg_47300.svg |
 | Simplified icon of a man with a long hair, moustache and two machetes. | freesvg_47301.svg |
 | Simplified icon of a red-haired man in white kimono. | freesvg_47302.svg |
 | Black and white icon of a bulb. | freesvg_47303.svg |
 | Simple images of different icons in black and white. | freesvg_47305.svg |
+| Young woman floating vector image. Simple grayscale drawing of a young lady. | freesvg_4731.svg |
 | Prismatic people creating peace symbol. | freesvg_47313.svg |
+| Vector image of a woman holding hands up and smiling. Simple grayscale drawing of a young lady. | freesvg_4732.svg |
 | Peace dove made of people's icons. | freesvg_47322.svg |
 | Question mark made of human icons. | freesvg_47334.svg |
 | Vector icon of jungle adventurer. | freesvg_47335.svg |
@@ -9240,12 +9267,14 @@
 | Patriotic stars and stripes on a page corner border. | freesvg_47346.svg |
 | Green and simple paper corner. | freesvg_47347.svg |
 | Black corner of a frame. | freesvg_47349.svg |
+| Vector illustration of an astronaut. Black and white outline image of a space pilot. | freesvg_4735.svg |
 | Paper corner folded up. | freesvg_47350.svg |
 | Vector image of high rock with horizontal platform. | freesvg_47354.svg |
 | Colorful jelly buttons. | freesvg_47356.svg |
 | Black and white pattern on a mirror frame. | freesvg_47357.svg |
 | Vector image of a mirror circle frame. | freesvg_47358.svg |
 | Framework in a starfish frame. | freesvg_47359.svg |
+| Vector illustration of an astronaut. Black and white drawing of a space pilot. | freesvg_4736.svg |
 | Decorative image of triangle. | freesvg_47360.svg |
 | Simple image of star in black and white. | freesvg_47361.svg |
 | Star in black and white pattern. | freesvg_47362.svg |
@@ -9256,6 +9285,7 @@
 | Square frame with black and white starry pattern. | freesvg_47367.svg |
 | A red, leafy border, all intertwined. | freesvg_47368.svg |
 | Floral page corner border. | freesvg_47369.svg |
+| Vector illustration of space shuttle before and after space flight. Black and white drawing of astronaut and space ship. | freesvg_4737.svg |
 | Silhouette of Islamic framework. | freesvg_47370.svg |
 | Vector image of modern page border. | freesvg_47371.svg |
 | Vector graphics of a floral frame decoration. | freesvg_47372.svg |
@@ -9266,12 +9296,14 @@
 | Black silhouette of flowery decoration. | freesvg_47377.svg |
 | Silhouette of square flowery frame. | freesvg_47378.svg |
 | Stylish corner border. | freesvg_47379.svg |
+| Vector illustration of an astronaut. Black and white outline image of a space pilot. | freesvg_4738.svg |
 | Indigo image of a swirl. | freesvg_47380.svg |
 | Simple red and blue motif. | freesvg_47383.svg |
 | Vector image of colorful pattern in a circle. | freesvg_47386.svg |
 | Vector image of colorful flower. | freesvg_47387.svg |
 | Lace in flower shape. | freesvg_47388.svg |
 | Geometrical flower ornament. | freesvg_47389.svg |
+| Vector illustration of a NASA space shuttle. Grayscale image of an American spacecraft. | freesvg_4739.svg |
 | Abstract image of decorative flowery design. | freesvg_47390.svg |
 | Vector image of geometrically made flower. | freesvg_47391.svg |
 | Geometrically designed flower. | freesvg_47392.svg |
@@ -9306,8 +9338,10 @@
 | Black and white cloth ornament. | freesvg_47427.svg |
 | Black and white ornament in boho style. | freesvg_47428.svg |
 | Vector image of decoration in etno style. | freesvg_47429.svg |
+| Vector illustration of brain, most complex organ in a human body. Drawing of diagram of receptor cells. | freesvg_4743.svg |
 | Etno ornament in black color. | freesvg_47430.svg |
 | Silhouette of retro paper decoration. | freesvg_47431.svg |
+| Grayscale and white cartoon image of doctor and patient. Graphics of diagram of involuntary reflex action. | freesvg_4744.svg |
 | Simple image of a compact disc. | freesvg_47441.svg |
 | Vector image of cyborg emoji. | freesvg_47442.svg |
 | A penguin in robot's outfit. | freesvg_47443.svg |
@@ -9315,6 +9349,7 @@
 | Colorful woman dancing. | freesvg_47447.svg |
 | Colorful silhouette of a disco lady. | freesvg_47448.svg |
 | Girl disco dancing. | freesvg_47449.svg |
+| Vector image of Circle A symbol, traditional anarchist symbol of political movement. | freesvg_4745.svg |
 | Woman in mini skirt. | freesvg_47450.svg |
 | Comic image of comic couple. | freesvg_47451.svg |
 | Black and white image of test poster. | freesvg_47452.svg |
@@ -9322,6 +9357,7 @@
 | Vector image of flowery peace symbol. | freesvg_47454.svg |
 | Retro image of butterfly with flowery pattern. | freesvg_47456.svg |
 | Colorful image of a butterfly. | freesvg_47458.svg |
+| Vector color illustration of gop pig person. Symbol for member of the social or political establishment, especially one holding sexist or racist views. | freesvg_4746.svg |
 | Colorful pattern on a black background. | freesvg_47460.svg |
 | Retro lady with a cigarette. | freesvg_47461.svg |
 | Vintage image of boy's and girl's head. | freesvg_47462.svg |
@@ -9331,6 +9367,7 @@
 | Comic image of romantic couple. | freesvg_47467.svg |
 | Retro couple kissing. | freesvg_47468.svg |
 | Vintage man and woman hugging and kissing. | freesvg_47469.svg |
+| Vector image of political slogan. Graphics of political comment '' politically incorrect''. | freesvg_4747.svg |
 | Comic image of a blond lady crying. | freesvg_47470.svg |
 | Comic image of hugging couple. | freesvg_47471.svg |
 | Black and white, retro man and woman. | freesvg_47472.svg |
@@ -9340,6 +9377,7 @@
 | Woman in vintage style. | freesvg_47476.svg |
 | Animated image of vintage couple kissing. | freesvg_47477.svg |
 | Vector image of a dancing couple. | freesvg_47478.svg |
+| Grayscale illustration of American president banner. Gray poster of Barack Obama. | freesvg_4748.svg |
 | Old timer in blue color. | freesvg_47481.svg |
 | Colorful silhouette of a peace dove. | freesvg_47482.svg |
 | Background with colorful flowers. | freesvg_47483.svg |
@@ -9349,6 +9387,7 @@
 | Colorful pattern on a cupid. | freesvg_47487.svg |
 | Vector image of dove with pattern. | freesvg_47488.svg |
 | Retro image of colorful galloping horse. | freesvg_47489.svg |
+| Vector illustration of Bill Clinton, former US president. black and white drawing of an American politician. | freesvg_4749.svg |
 | Electric guitar with pattern. | freesvg_47490.svg |
 | Retro image of camera-man. | freesvg_47491.svg |
 | Vector image of a movie projector. | freesvg_47492.svg |
@@ -9356,6 +9395,7 @@
 | Black image of a butterfly. | freesvg_47495.svg |
 | Animated image of a girl standing. | freesvg_47498.svg |
 | Vector image of retro television screen. | freesvg_47499.svg |
+| vector image of Agnes Macphail, first woman elected to the Canadian House of Commons. Portrait of reformer, organizer and female politician. | freesvg_4750.svg |
 | Vector image of orange pixel border. | freesvg_47500.svg |
 | Blond woman from comics. | freesvg_47501.svg |
 | Vector illustration of vintage sport car. | freesvg_47503.svg |
@@ -9364,6 +9404,7 @@
 | Colorful circles on a poster. | freesvg_47507.svg |
 | Elephant silhouette with floral pattern. | freesvg_47508.svg |
 | Vector image of dog silhouette. | freesvg_47509.svg |
+| Vector clip art of Nellie McClung, member of the Famous Five. Image of Canadian feminist, politician, and social activist. | freesvg_4751.svg |
 | Colorful silhouette of an elephant. | freesvg_47510.svg |
 | Comic image of vintage car driver. | freesvg_47512.svg |
 | Vector image of megaphone system. | freesvg_47513.svg |
@@ -9373,6 +9414,7 @@
 | Vector image of colorful frame. | freesvg_47517.svg |
 | Vector image of orange border. | freesvg_47518.svg |
 | Simple image of green border. | freesvg_47519.svg |
+| Vector image of Andrea Horwaath, the first female leader of the Ontario New Democratic Party. Drawing of female Canadian politician. | freesvg_4752.svg |
 | Vector image of black and white etno frame. | freesvg_47520.svg |
 | Black and white image of folklore framework. | freesvg_47521.svg |
 | Famous quote by Mark Twain. | freesvg_47522.svg |
@@ -9381,6 +9423,7 @@
 | Illustration of a figure from Aztec mythology. | freesvg_47527.svg |
 | Vector illustration of a woman doing shopping. | freesvg_47528.svg |
 | Black and white illustration of people enjoying nature. | freesvg_47529.svg |
+| Pirate Party of Arizona logo vector illustration. Drawing of sign of an American political party | freesvg_4753.svg |
 | From a drawing in the book Songs for Little People, Norman Gale, 1896. | freesvg_47532.svg |
 | From a drawing in the book "Songs for Little People", Norman Gale, 1896. | freesvg_47533.svg |
 | Vector image of a beautiful girl. | freesvg_47534.svg |
@@ -9388,45 +9431,56 @@
 | Vector sketch of a woman standing near a fountain in a park. | freesvg_47536.svg |
 | Vintage illustration of a boy catching frogs and turtles. | freesvg_47537.svg |
 | Illustration of a Mexican man selling baskets. | freesvg_47538.svg |
+| Vector illustration of G8 sign. Black and white symbol for the governments of eight of the world's largest national economies. | freesvg_4754.svg |
 | Morris Human Anatomy Diagram from 1933. | freesvg_47543.svg |
 | Nice little girl - illustration in vector format. Source Pixabay. | freesvg_47544.svg |
 | Outline image of a woman with ducks. | freesvg_47545.svg |
 | Illustration of a pregnant woman praying. Source: Pixabay. | freesvg_47547.svg |
 | Woman with red lipstick. Source Pixabay. | freesvg_47548.svg |
 | Vector portrait of a woman with black hair. | freesvg_47549.svg |
+| Black and white vector graphics of megaphone, portable, usually hand-held acoustic horn. | freesvg_4755.svg |
 | Vector illustration of human head made with polygonal shapes. | freesvg_47550.svg |
 | Outline image of a young woman. | freesvg_47557.svg |
+| Black and white vector graphics of megaphone, portable, usually hand-held acoustic horn. | freesvg_4756.svg |
 | From a drawing in "Le Pays des Pharaohs", J. Belloc, 1890. | freesvg_47564.svg |
+| Vector image of Nelson Mandela,South African anti-apartheid revolutionary, politician, activist, lawyer, and philanthropist. Black and white drawing of president of South Africa. | freesvg_4757.svg |
+| Vector image of Jack Layton, former social democratic politician and leader of the official opposition in Canada. Color clip art of an Canadian politician. | freesvg_4758.svg |
 | Vector image of yellow ticket. | freesvg_47585.svg |
 | Simple paintbrush image. | freesvg_47586.svg |
 | An adjustable wrench used by plumbers. | freesvg_47587.svg |
 | Vector image of a wedding cake. | freesvg_47588.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement | freesvg_4759.svg |
 | Drawing of a grey spirit level (leveler) with three yellow bubble vials, a builder's measuring tool. | freesvg_47590.svg |
 | Simple image of a ruler. | freesvg_47591.svg |
 | Vector image of green text banner. | freesvg_47592.svg |
 | Muffin covered with chocolate chips and a red cherry on top. | freesvg_47594.svg |
 | Pink decorative framework. | freesvg_47595.svg |
 | Flower for kid's play. | freesvg_47598.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement with slogan '' STOP INTERNET CENSORSHIP'' | freesvg_4760.svg |
 | A chocolate cupcake with rainbow frosting. | freesvg_47603.svg |
 | Ice cream box with three ice cream flavors. | freesvg_47604.svg |
 | A rake for gardening. | freesvg_47605.svg |
 | Cartoon image of green frog. | freesvg_47607.svg |
 | Vector image of cupcakes wallpaper. | freesvg_47608.svg |
 | Vector image of school items and school kids in one picture. | freesvg_47609.svg |
+| Vector graphics of Stop ACTA sign. Color clip art of symbol of The Anti-Counterfeiting Trade Agreement with slogan ''STOP CENZURSE INTERNETU'' | freesvg_4761.svg |
 | Vector image of a yellow school bus. | freesvg_47610.svg |
 | Vintage drawing boy at school. | freesvg_47611.svg |
 | Old drawing of boy in school. | freesvg_47615.svg |
 | Vintage illustration of boy at school desk. | freesvg_47616.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with word ''CENSORED'' written inside. | freesvg_4762.svg |
 | Old illustration of a girl sitting at a school desk, writing. | freesvg_47622.svg |
 | Retro image of a school girl. | freesvg_47625.svg |
 | Retro lady at school. | freesvg_47626.svg |
 | School blackboard with ''Back to school'' message. | freesvg_47629.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with word ''CENSORED'' written in Polish inside. | freesvg_4763.svg |
 | Border in black and white, very simple. | freesvg_47630.svg |
 | Simple drawing of school of fish. | freesvg_47631.svg |
 | Silhouette of different science and technology symbols. | freesvg_47634.svg |
 | Black logo for community centers. | freesvg_47635.svg |
 | Smaller circuit board. | freesvg_47636.svg |
 | Vector image of assistance sign. | freesvg_47638.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with slogan ''We will never vote for the killers of democracy'' written inside. | freesvg_4764.svg |
 | Simple illustration of TV. | freesvg_47642.svg |
 | Doodle of a cartoon robot. | freesvg_47643.svg |
 | Vector image of mobile or cell phone. | freesvg_47644.svg |
@@ -9440,16 +9494,19 @@
 | Notepad with squares. | freesvg_47656.svg |
 | Black image of organic material, like grass or seaweed. | freesvg_47657.svg |
 | Icon with two pencils and notepad. | freesvg_47658.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with sentence''We will never vote for the killers of democracy'' written inside | freesvg_4766.svg |
 | Icon of notepad and paper. | freesvg_47660.svg |
 | Planning put in notepad. | freesvg_47661.svg |
 | ''Remember'' message on post-it. | freesvg_47662.svg |
 | Simple key in red color. | freesvg_47663.svg |
 | Simple green key image. | freesvg_47664.svg |
 | Vector image of pinned note. | freesvg_47665.svg |
+| Vector illustration of PIPA, SOPA, ACTA and TPP symbols. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with slogan ''STOP THE LAW TERRORISM'' written inside. | freesvg_4767.svg |
 | Vector image of biologist with bio-weapon. | freesvg_47676.svg |
 | Simple image of traditional tools and weapons from Java, Indonesia. | freesvg_47677.svg |
 | Vector image of traditional weapon. | freesvg_47678.svg |
 | Poster of tools and weapons. | freesvg_47679.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with motto ''STOP INTERNET CENSORSHIP'' written inside. | freesvg_4768.svg |
 | Front view of a revolver. | freesvg_47680.svg |
 | White silhouette of a handgun on red background. | freesvg_47681.svg |
 | Vector image of three spear. | freesvg_47682.svg |
@@ -9460,6 +9517,7 @@
 | Vector illustration of a mortar weapon. | freesvg_47687.svg |
 | Vector image of a blade. | freesvg_47688.svg |
 | Vector clip art of ninja weapon. | freesvg_47689.svg |
+| Vector drawing of Stop ACTA sign. Color illustration of symbol of The Anti-Counterfeiting Trade Agreement, with motto ''We demand democracy, not conspiracy'' written inside. | freesvg_4769.svg |
 | A seamless pattern constructed of elements associated with nuclear weapons. | freesvg_47690.svg |
 | Simple drawing of artillery drone. | freesvg_47691.svg |
 | Illustration of a machine gun from 19th century. | freesvg_47692.svg |
@@ -9469,6 +9527,7 @@
 | Sword with decorations. | freesvg_47697.svg |
 | Vector clip art of a metal weapon. | freesvg_47698.svg |
 | Illustration of a sticker against sale of firearms. | freesvg_47699.svg |
+| Vector image of STOP ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement. | freesvg_4770.svg |
 | A black and white poleaxe. | freesvg_47700.svg |
 | Simple drawing of a 9mm pistol. | freesvg_47701.svg |
 | Vector image of a revolver with text "Raging bull". | freesvg_47703.svg |
@@ -9477,6 +9536,7 @@
 | Simple illustration of shotgun. | freesvg_47707.svg |
 | Clipped from a public domain drawing of the coat of arms of Ecuador. | freesvg_47708.svg |
 | Vector illustration of axe for battle. | freesvg_47709.svg |
+| Vector illustration of Stop ACTA sign. Color graphics of symbol of The Anti-Counterfeiting Trade Agreement, with motto ''We will never vote for the killers of democracy'' written inside | freesvg_4771.svg |
 | Clipped from a public domain drawing of the flag of Ecuador. | freesvg_47710.svg |
 | From a drawing in "British Battles on Land and Sea", James Grant, 1894. | freesvg_47711.svg |
 | Old British drawing of a warrior. | freesvg_47712.svg |
@@ -9486,6 +9546,7 @@
 | Robot attacking with lasers. | freesvg_47717.svg |
 | Cartoon goblin with battle axe. | freesvg_47718.svg |
 | Drawing from a book "A Complete Guide to Heraldry" by Arthur Charles Fox-Davies 1909. | freesvg_47719.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with slogan ''All together against ACTA'' written inside. | freesvg_4772.svg |
 | Old illustration of a heraldry framework. | freesvg_47720.svg |
 | Vector image of an eagle emblem. | freesvg_47721.svg |
 | Vector image of heraldic lion from vintage books. | freesvg_47722.svg |
@@ -9496,6 +9557,7 @@
 | Republic of Venice: San Marco war insignia extract from art printing of Marco Boschini, year 1651. | freesvg_47727.svg |
 | Historical image of mythical animal. | freesvg_47728.svg |
 | Cartoon eagle standing on a branch. | freesvg_47729.svg |
+| Vector image of Stop ACTA sign. Color drawing of symbol of The Anti-Counterfeiting Trade Agreement, with sentence ''We demand democracy, not conspiracy'' written inside. | freesvg_4773.svg |
 | Vector illustration of a bear playing on a harp. | freesvg_47730.svg |
 | Historical drawing of an angel. | freesvg_47731.svg |
 | Naval version of the flag of Algeria. | freesvg_47732.svg |
@@ -9516,6 +9578,7 @@
 | A straight banner, in contemporary style. | freesvg_47747.svg |
 | An old-school ribbon. | freesvg_47748.svg |
 | Old illustration of a griffin. | freesvg_47749.svg |
+| Vector clip art of map of the world showing all the continents. Outline map of each continent in the world. | freesvg_4775.svg |
 | Various gold ribbons in vector format. | freesvg_47750.svg |
 | Simple illustration of a kid drumming. | freesvg_47751.svg |
 | Vector image of curved retro banner. | freesvg_47752.svg |
@@ -9525,10 +9588,12 @@
 | A dragon from the county flag of Somerset in England. | freesvg_47757.svg |
 | Vector image of crown heraldry. | freesvg_47758.svg |
 | Black and white emblem of Brazilian city. | freesvg_47759.svg |
+| Political map of the Czech Republic vector illustration. Graphics of map of the Czech Republic with a few cities shown. | freesvg_4776.svg |
 | Vector image of a city icon. | freesvg_47760.svg |
 | Clipped from a public domain drawing of the flag of Falkland Islands. | freesvg_47761.svg |
 | Simple drawing of an angel. | freesvg_47762.svg |
 | Wallpaper with various symbols. | freesvg_47763.svg |
+| Vector clip art of map of the world showing all the continents. | freesvg_4777.svg |
 | Vector image of left-pointing, black arrow. | freesvg_47770.svg |
 | Silhouette of down-pointing arrow. | freesvg_47771.svg |
 | Vector image of black right pointer. | freesvg_47772.svg |
@@ -9544,6 +9609,7 @@
 | An instrument that measures the rotation speed. | freesvg_47786.svg |
 | Vector image of hexagon snowflake. | freesvg_47787.svg |
 | Three arrows interlocking in a circular pattern. | freesvg_47788.svg |
+| Vector drawing of map of Europe. Outline map of each country in Europe. | freesvg_4779.svg |
 | Silhouette of left pointer. | freesvg_47790.svg |
 | Arrow silhouette turning right. | freesvg_47791.svg |
 | Rotation in one direction. | freesvg_47792.svg |
@@ -9554,6 +9620,7 @@
 | Black and white star, abstractly designed. | freesvg_47797.svg |
 | Round paper ornament in vintage style. | freesvg_47798.svg |
 | Abstract decoration in vintage style. | freesvg_47799.svg |
+| Vector illustration of flying flag of Poland. Color drawing of flag of Poland, country in Central Europe. | freesvg_4780.svg |
 | Swirly decorative design in black and white. | freesvg_47800.svg |
 | Abstract design rotating. | freesvg_47801.svg |
 | Abstract design element for decorations. | freesvg_47802.svg |
@@ -9571,6 +9638,7 @@
 | Flower with six petals. | freesvg_47817.svg |
 | Abstract design in triangle shape. | freesvg_47818.svg |
 | Flower made in abstract design. | freesvg_47819.svg |
+| Color illustration of flag of The Second Spanish Republic. Drawing of flag of government of Spain from 14 April 1931 until its dissolution in 1939 by a military rebellion. | freesvg_4782.svg |
 | Abstract black and white ten-pointed star shape (decagon) with a five-pointed star inside, decorated with floral filigree ornaments. | freesvg_47820.svg |
 | Silhouette of decorative star with pattern. | freesvg_47821.svg |
 | Abstract design as paper decoration. | freesvg_47822.svg |
@@ -9581,6 +9649,7 @@
 | Vector illustration of black and white unusual ornament. | freesvg_47827.svg |
 | Decorative star with abstract pattern. | freesvg_47828.svg |
 | Abstract flowery element. | freesvg_47829.svg |
+| Color version of earth of Australia. Black and white graphics of Commonwealth of Australia. | freesvg_4783.svg |
 | Abstractly designed drawing. | freesvg_47830.svg |
 | Star shape with floral pattern. | freesvg_47831.svg |
 | Outlined star with four pointers. | freesvg_47832.svg |
@@ -9591,6 +9660,7 @@
 | Black and white image of tribal element. | freesvg_47837.svg |
 | Black and white star with abstract design. | freesvg_47838.svg |
 | Abstractly designed star. | freesvg_47839.svg |
+| Outline version of earth of Australia. Black and white graphics of Commonwealth of Australia. | freesvg_4784.svg |
 | Vector clip art of floral ornament. | freesvg_47840.svg |
 | Decorative star with unusual design. | freesvg_47841.svg |
 | Decorative floral element in vector format. | freesvg_47842.svg |
@@ -9625,6 +9695,7 @@
 | Black floral design with approximate rotational symmetry. | freesvg_47871.svg |
 | Floral ornament with approximate rotational symmetry. | freesvg_47872.svg |
 | Simple illustration of black and white abstract ornament. | freesvg_47873.svg |
+| vector image of flag of Gijon, the largest city and municipality in the autonomous community of Asturias in Spain. | freesvg_4789.svg |
 | Vector image of celtic historical ornament. | freesvg_47902.svg |
 | Vector image of Celtic symbol. | freesvg_47903.svg |
 | Vector image of a blue spray can. | freesvg_47904.svg |
@@ -9645,6 +9716,7 @@
 | Outline image of a spray container with attachment. | freesvg_47924.svg |
 | Silhouettes of hair accessories in vector format. | freesvg_47926.svg |
 | Stencil for painting on the ground with chalk spray. | freesvg_47929.svg |
+| Vector image of flag of Bavaria, state of Germany, located in the southeast. | freesvg_4793.svg |
 | Comic character in form of spray can. | freesvg_47936.svg |
 | Vector image of spray can with human face. | freesvg_47937.svg |
 | Vector drawing of a spray can with human face. | freesvg_47938.svg |
@@ -9657,6 +9729,7 @@
 | Cartoon Santa drawing. | freesvg_47957.svg |
 | Vector image of an owl artist. | freesvg_47958.svg |
 | Illustration of a girl. | freesvg_47959.svg |
+| Vector illustration of lauburu mythological symbol. Black and white drawing of Basque cross. | freesvg_4796.svg |
 | Black image of Victorian woman. | freesvg_47960.svg |
 | British lady in Victorian style dress. | freesvg_47961.svg |
 | Victorian lady in floral pattern. | freesvg_47962.svg |
@@ -9667,6 +9740,7 @@
 | Blurred image of Victorian decoration. | freesvg_47967.svg |
 | Silhouette of Celtic-style badge. | freesvg_47968.svg |
 | Silhouette of ornamental wire. | freesvg_47969.svg |
+| Vector image of map of Scotland. Graphics of borders of Scotland. | freesvg_4797.svg |
 | Vector illustration of retro door handle. | freesvg_47972.svg |
 | Victorian wire ornament. | freesvg_47973.svg |
 | Old wire for ornamental purpose. | freesvg_47974.svg |
@@ -9675,6 +9749,7 @@
 | Silhouette of separator in retro style. | freesvg_47977.svg |
 | Silhouette of old separator. | freesvg_47978.svg |
 | Brown, repetitive ornamental border. | freesvg_47979.svg |
+| Map of Slovenia vector illustration. Outline map of Slovenia, a country in Europe. | freesvg_4798.svg |
 | Vertical repetitive Victorian ornament in black. | freesvg_47980.svg |
 | Decorative Victorian ornament in vector format. | freesvg_47984.svg |
 | Lace in black and white. | freesvg_47985.svg |
@@ -9717,10 +9792,13 @@
 | Gentleman with sideburns. | freesvg_48027.svg |
 | Black and white, decorative chair. | freesvg_48028.svg |
 | Antique cup used as decoration. | freesvg_48029.svg |
+| Vector illustration of a step ladder. Black and white graphics of painters ladder. | freesvg_4803.svg |
 | Vector drawing of antique cup. | freesvg_48030.svg |
 | Old bike drawing. | freesvg_48031.svg |
+| Vector illustration of a wooden barrel with the bunghole showing. Brown drawing of a wooden wine container. | freesvg_4804.svg |
 | A tower transmitting a signal. | freesvg_48055.svg |
 | A tower transmitting a signal, broadcasting a message. | freesvg_48056.svg |
+| Vector image of a baseball player taking at bat with catcher and umpire behind him. Black and white drawing of a scene from bat and ball game | freesvg_4806.svg |
 | Vector image of a simple satellite dish. | freesvg_48060.svg |
 | Vector graphics of global telecommunications. | freesvg_48061.svg |
 | Cartoon image of a vulture. | freesvg_48062.svg |
@@ -9728,17 +9806,21 @@
 | Vector illustration of a giant elephant. | freesvg_48064.svg |
 | Contour illustration of a big elephant. | freesvg_48065.svg |
 | Outline map of the United States filled with prismatic stars. | freesvg_48067.svg |
+| Tennis player vector image. Simple black and white drawing of a tennis player. | freesvg_4807.svg |
 | Abstract image of US geographical map. | freesvg_48070.svg |
 | Outline map of the United States of America with stars. | freesvg_48071.svg |
 | Year 2016 colored with flag of the United States. | freesvg_48078.svg |
+| Vector image of a scrub brush. Pastel color drawing of bristle brush. | freesvg_4808.svg |
 | United States constitution on a map. | freesvg_48094.svg |
 | Vector image of travel driving sign. | freesvg_48095.svg |
 | US map coverd in tiles. | freesvg_48096.svg |
+| Vector illustration of a small collapsible pocket refracting telescope. Black and white drawing of a monocular. | freesvg_4810.svg |
 | Circulating coins of the United States. | freesvg_48106.svg |
 | Illustration of the map of the United States with colorful prismatic stars. | freesvg_48113.svg |
 | Vector illustration of the map of United States of America. | freesvg_48114.svg |
 | Illustration of a wall safe. | freesvg_48117.svg |
 | Image of a decorative frame filled with a star-like patterns. | freesvg_48118.svg |
+| Vector illustration of a fish leaping out of the water. Black and white drawing of fish plunging into water. | freesvg_4812.svg |
 | Silhouette of a cat and a dog sitting together. | freesvg_48120.svg |
 | Vector illustration of an animal tamer. | freesvg_48122.svg |
 | Illustration of a donkey with speech bubble. | freesvg_48124.svg |
@@ -9748,12 +9830,14 @@
 | Vector image of a symbol in Japanese zodiac. | freesvg_48134.svg |
 | Black and white elephant silhouette. | freesvg_48135.svg |
 | This cartoon is made only with squares. | freesvg_48138.svg |
+| Man with camera vector clipart. Drawing of a man taking a photo with camera. | freesvg_4814.svg |
 | Simple drawing of heads of various animals. | freesvg_48142.svg |
 | Collection of heads of various animals, cartoon style. | freesvg_48143.svg |
 | Drawing of a domestic animal. Illustration of a cow. | freesvg_48144.svg |
 | Vector drawing of a bull with long horns. | freesvg_48145.svg |
 | Simple drawing of a horse. | freesvg_48146.svg |
 | Vector illustration of a horse skeleton. | freesvg_48147.svg |
+| Vector illustration of blue canister. Color drawing of rectangular liquid container. | freesvg_4815.svg |
 | Black and white drawings of various animals. | freesvg_48154.svg |
 | Vector drawings of various African animals. | freesvg_48155.svg |
 | From a drawing in Eclectic Physical Geography, Russell Hinman, 1889. | freesvg_48156.svg |
@@ -9773,6 +9857,9 @@
 | Outline vector image of a bunny. | freesvg_48176.svg |
 | Vector drawing of a Capuchin monkey. | freesvg_48177.svg |
 | Vector graphics of a lion, cartoon style. | freesvg_48178.svg |
+| Vector image of air mail stamp with blue wings. | freesvg_4818.svg |
+| Vector image of Luftpost air mail stamp with blue wings. | freesvg_4819.svg |
+| Vector image of an old car. Photo-realistic illustration of a vehicle, created in cartoon style. | freesvg_4820.svg |
 | Comic image of cheetah's behind. | freesvg_48200.svg |
 | Cartoon image of smiling cheetah. | freesvg_48201.svg |
 | Cartoon image of ape's back. | freesvg_48202.svg |
@@ -9790,17 +9877,21 @@
 | Simple impressionistic bird image. | freesvg_48220.svg |
 | Bird made of psychedelic circles. | freesvg_48221.svg |
 | Colorful image of birds, butterfly and flowers. | freesvg_48222.svg |
+| Vector image of an old locomotive. Black and white image of locomotive, transportation vehicle. | freesvg_4823.svg |
 | Black and white image of two birds. | freesvg_48236.svg |
 | Black and white image of bird drawing. | freesvg_48237.svg |
+| Vector image of The State Quality Mark of the USSR. Graphics of the official Soviet mark for the certification of quality. | freesvg_4824.svg |
 | Silhouette of a bird cage. | freesvg_48240.svg |
 | Black image of a small bird. | freesvg_48242.svg |
 | Black silhouette of flying bird or kite. | freesvg_48244.svg |
 | Floral bird on branch. | freesvg_48245.svg |
 | Love birds in frame. | freesvg_48246.svg |
 | Floral silhouette of bird with long tail. | freesvg_48248.svg |
+| Black and white vector illustration of wrestler with shadow. Image of traditional wrestling stance. | freesvg_4825.svg |
 | Vintage image of birds in forest. | freesvg_48254.svg |
 | Vintage birds in a tree. | freesvg_48255.svg |
 | Stylized bird logo. | freesvg_48256.svg |
+| Vector image of wrestling guys. Black and white drawing of two men wrestling. | freesvg_4826.svg |
 | Yellow bird with roses on blue background. | freesvg_48261.svg |
 | New Zealand bird silhouette. | freesvg_48262.svg |
 | Old illustration of wild birds. | freesvg_48264.svg |
@@ -9809,9 +9900,11 @@
 | Silhouette of frigate bird in the air. | freesvg_48267.svg |
 | Toucan bird drawn with triangles. | freesvg_48268.svg |
 | Vector drawing of preying bird. | freesvg_48269.svg |
+| Cartoon vector image of blue car. Simple drawing a passenger vehicle. | freesvg_4827.svg |
 | Black image of bird and bird house. | freesvg_48270.svg |
 | Old drawing of a bird sort. | freesvg_48271.svg |
 | Funny boy standing behind an I.E.P. diploma | freesvg_48278.svg |
+| Dark red vector graphics of heart in heart. Color illustration depicting emotion and love. | freesvg_4828.svg |
 | Comical funny face. | freesvg_48280.svg |
 | Funny road sign. | freesvg_48281.svg |
 | Yellow road sign for slowing down. | freesvg_48282.svg |
@@ -9822,17 +9915,20 @@
 | A sheep with white wool. | freesvg_48287.svg |
 | Vector drawing of a man smoking. | freesvg_48288.svg |
 | Cartoon icon of a bus. | freesvg_48289.svg |
+| Light red vector graphics of heart in heart. Color graphics depicting emotion and love. | freesvg_4829.svg |
 | Funny warning image. | freesvg_48290.svg |
 | Unusual illustration of a man. | freesvg_48293.svg |
 | Cartoon creature holding a computer. | freesvg_48294.svg |
 | Vector illustration of pink panther. | freesvg_48295.svg |
 | Man's head with read hair. | freesvg_48297.svg |
+| Vector image of a heart pierced by an arrow. Red drawing of depicting love. Illustration of hearts, symbols of love. | freesvg_4830.svg |
 | Outline vector image of a big airplane. | freesvg_48303.svg |
 | Vector image of an aircraft placed in the public domain by Pearson Scott Foresman | freesvg_48304.svg |
 | Vector graphics of an aircraft placed in the public domain by Pearson Scott Foresman. | freesvg_48305.svg |
 | Vector image of a landing airplane. | freesvg_48307.svg |
 | Vector image of a simple blue airplane. | freesvg_48308.svg |
 | A blue and yellow propeller. | freesvg_48309.svg |
+| Vector illustration of heart. Color illustration of heart, sign of love. | freesvg_4831.svg |
 | Vector drawing of vintage airship. | freesvg_48310.svg |
 | Vector graphics of a sign - fasten your seat belt. | freesvg_48311.svg |
 | Vector sketch drawing of an airplane. | freesvg_48312.svg |
@@ -9840,12 +9936,14 @@
 | Vector drawing of astronauts and a rocket in space. | freesvg_48316.svg |
 | Colored illustration of a girl in space suit. | freesvg_48317.svg |
 | Vector image of space suit for astronauts. | freesvg_48318.svg |
+| Vector image of two hearts on white background. Red graphics depicting affection and emotion. | freesvg_4832.svg |
 | Vector image of a toy in space suit. | freesvg_48320.svg |
 | Illustration of an astronaut from the ISS activity sheet. | freesvg_48343.svg |
 | Comic image of blond girl. | freesvg_48356.svg |
 | Cartoon illustration of a girl with red hair. | freesvg_48357.svg |
 | Curly girl from a cartoon. | freesvg_48358.svg |
 | Animated image of a boy with yellow hair. | freesvg_48359.svg |
+| A very simple heart illustration. Vector representation of the power of love. | freesvg_4836.svg |
 | Comic image of a cute boy drawing. | freesvg_48360.svg |
 | Cartoon boy with brown and curly hair. | freesvg_48361.svg |
 | Cartoon image of a boy with a tan. | freesvg_48362.svg |
@@ -9951,6 +10049,7 @@
 | Hand drawn ant. | freesvg_48495.svg |
 | Vector image of scarab beetle. | freesvg_48496.svg |
 | Comic image of a grasshopper. | freesvg_48498.svg |
+| Vector illustration of a heart with outlined with black stroke. Red drawing of heart, symbol of love. | freesvg_4850.svg |
 | Black and white butterfly. | freesvg_48501.svg |
 | Vector illustration of an insect. | freesvg_48503.svg |
 | Vector drawing of a butterfly. | freesvg_48504.svg |
@@ -9986,6 +10085,7 @@
 | Vector illustration of pine beetle. | freesvg_48541.svg |
 | Ant from animated movie. | freesvg_48542.svg |
 | Comic image of an ant. | freesvg_48543.svg |
+| Two glossy valentines hearts vector illustration. Image of hearts with light effects. | freesvg_4855.svg |
 | Woman in camouflage. | freesvg_48562.svg |
 | Historical image of a woman picking oranges. | freesvg_48563.svg |
 | Vector image of an orange with dark leaf. | freesvg_48565.svg |
