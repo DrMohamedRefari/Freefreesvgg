@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 111.04 148.58" version="1.1">
+  <defs id="defs4">
+    <filter id="filter3875" height="1.1856" width="3.1261" y="-.092807" x="-1.0631" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3877" stdDeviation="27.8422"/>
+    </filter>
+    <filter id="filter3935" height="1.914" width="1.3111" y="-.457" x="-.15557" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3937" stdDeviation="60.933359"/>
+    </filter>
+    <linearGradient id="linearGradient3052" y2="400.93" gradientUnits="userSpaceOnUse" x2="197.14" gradientTransform="matrix(.61829 0 0 .77745 -685.76 -491.68)" y1="406.65" x1="591.43">
+      <stop id="stop3905" stop-color="#f00" offset="0"/>
+      <stop id="stop3907" stop-color="#1a1a1a" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3054" y2="752.36" gradientUnits="userSpaceOnUse" x2="1068.6" gradientTransform="matrix(.72038 0 0 .77745 -1205 -660.49)" y1="760.93" x1="488.57">
+      <stop id="stop3851" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop3859" stop-color="#f00" stop-opacity=".74902" offset=".25"/>
+      <stop id="stop3857" stop-color="#f00" stop-opacity=".49804" offset=".82998"/>
+      <stop id="stop3853" stop-color="#b3b3b3" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-81.762 -67.772)">
+    <g id="g3041" transform="matrix(.16104 0 0 .16104 237.74 160.07)">
+      <path id="path3895" d="m-437-384.84c88.43 34.067 131.43 143.55 104.36 237.74-26.99 93.921-117.66 151.79-205.96 118.22l-17.571 61.64c105.83 40.231 225.54-28.115 264.6-164.04 39.167-136.29-21.752-274.32-127.73-315.15l-17.7 61.591z" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="#f00"/>
+      <path id="path3901" d="m-437-384.84c88.43 34.067 131.43 143.55 104.36 237.74-26.99 93.921-117.66 151.79-205.96 118.22l-17.571 61.64c105.83 40.231 225.54-28.115 264.6-164.04 39.167-136.29-21.752-274.32-127.73-315.15l-17.7 61.591z" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="url(#linearGradient3052)"/>
+      <path id="path3925" filter="url(#filter3935)" d="m562.86 1006.6c0 88.366-210.43 160-470 160s-470-71.634-470-160 210.43-160 470-160 470 71.634 470 160z" fill="#808080" transform="matrix(.55945 0 0 .42691 -675.75 -211)"/>
+      <path id="rect3838" d="m-917.1-483.61 535.14-7.3392-82.329 724.14c-115.95 37.321-231.89 45.439-347.84 0z" fill="#f00"/>
+      <path id="path3847" opacity=".41702" d="m-916.82-485.83 535.14-7.3392-82.329 724.14h-347.84z" fill="url(#linearGradient3054)"/>
+      <path id="path3833" d="m314.29 450.93c0 221.7-179.73 401.43-401.43 401.43s-401.43-179.73-401.43-401.43 179.73-401.43 401.43-401.43 401.43 179.73 401.43 401.43z" fill="#f55" transform="matrix(.66655 0 0 .22134 -591.44 -584.1)"/>
+      <path id="path3835" d="m314.29 450.93c0 221.7-179.73 401.43-401.43 401.43s-401.43-179.73-401.43-401.43 179.73-401.43 401.43-401.43 401.43 179.73 401.43 401.43z" fill="#fff" transform="matrix(.56218 0 0 .18668 -601.49 -568.15)"/>
+      <path id="path3861" opacity=".33191" d="m845.71 755.22c0 198.82-14.071 360-31.429 360s-31.429-161.18-31.429-360 14.071-360 31.429-360 31.429 161.18 31.429 360z" transform="matrix(.72038 0 0 .77745 -1217.6 -684.93)" filter="url(#filter3875)" fill="#fff"/>
+      <path id="path3953" opacity=".88085" d="m314.29 450.93c0 221.7-179.73 401.43-401.43 401.43s-401.43-179.73-401.43-401.43 179.73-401.43 401.43-401.43 401.43 179.73 401.43 401.43z" fill="#520" transform="matrix(.50297 0 0 .14087 -607.99 -529.1)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Red Coffee Cup </dc:title>
+        <dc:date>2012-03-15T09:57:41</dc:date>
+        <dc:description>Simple Red color coffee cup</dc:description>
+        <dc:source>http://openclipart.org/detail/168829/red-coffee-cup--by-gsagri04</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Coffee</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clip-art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cup</rdf:li>
+            <rdf:li>drink</rdf:li>
+            <rdf:li>hot</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>tea</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3087" viewBox="0 0 393.61 673.45" version="1.1">
+  <defs id="defs3091">
+    <linearGradient id="linearGradient3957">
+      <stop id="stop3959" stop-color="#c9c9c9" offset="0"/>
+      <stop id="stop3961" stop-color="#848484" offset=".63624"/>
+      <stop id="stop3963" stop-color="#b8b8b8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3941">
+      <stop id="stop3943" stop-color="#c4c4c4" offset="0"/>
+      <stop id="stop3945" stop-color="#616563" offset=".47974"/>
+      <stop id="stop3947" stop-color="#b4b4b4" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3881" x1="105.64" gradientUnits="userSpaceOnUse" y1="-103.2" gradientTransform="translate(-95.438 341.41)" x2="117.98" y2="-92.082">
+      <stop id="stop3935" stop-color="#fff" offset="0"/>
+      <stop id="stop3937" stop-color="#b8b8b8" offset=".47974"/>
+      <stop id="stop3939" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3887" x1="104.37" gradientUnits="userSpaceOnUse" y1="-103.52" gradientTransform="translate(48.206 352.86)" x2="115.86" y2="-91.87">
+      <stop id="stop3911" stop-color="#c9c9c9" offset="0"/>
+      <stop id="stop3913" stop-color="#848484" offset=".40721"/>
+      <stop id="stop3915" stop-color="#b8b8b8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3891" x1="105.64" xlink:href="#linearGradient3941" gradientUnits="userSpaceOnUse" y1="-103.2" gradientTransform="translate(7.5281 743.53)" x2="117.98" y2="-92.082"/>
+    <linearGradient id="linearGradient3931" x1="186.02" gradientUnits="userSpaceOnUse" y1="-87.141" gradientTransform="translate(-95.438 341.41)" x2="457.7" y2="-58.377">
+      <stop id="stop3927" stop-color="#fff" offset="0"/>
+      <stop id="stop3929" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3955" x1="130.56" xlink:href="#linearGradient3957" gradientUnits="userSpaceOnUse" y1="-143.24" gradientTransform="translate(-95.438 341.41)" x2="478.27" y2="-118.07"/>
+    <linearGradient id="linearGradient3975" x1="245.86" xlink:href="#linearGradient3957" gradientUnits="userSpaceOnUse" y1="-177.73" gradientTransform="translate(-55.666 350.11)" x2="353.23" y2="-177.73"/>
+    <linearGradient id="linearGradient3983" x1="245.36" xlink:href="#linearGradient3941" gradientUnits="userSpaceOnUse" y1="-177.73" gradientTransform="translate(-55.666 350.11)" x2="353.73" y2="-177.73"/>
+    <linearGradient id="linearGradient3989" x1="254.52" xlink:href="#linearGradient3941" gradientUnits="userSpaceOnUse" y1="-181.98" gradientTransform="translate(-53.262 351.34)" x2="374.78" y2="-175.64"/>
+    <linearGradient id="linearGradient3991" x1="246.44" gradientUnits="userSpaceOnUse" y1="-173.63" gradientTransform="translate(-53.262 351.34)" x2="374.78" y2="-175.64">
+      <stop id="stop4003" stop-color="#c9c9c9" offset="0"/>
+      <stop id="stop4005" stop-color="#848484" offset=".55205"/>
+      <stop id="stop4007" stop-color="#b8b8b8" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path id="path3101" fill="url(#linearGradient3931)" d="m11.342 163.45c5.9536-8.3173 19.903-26.391 26.101-26.047 31.942 1.775 98.717 44.267 102.71 37.911 5.0367-8.012 15.976-141.35 22.034-149.15 7.1368-9.1922 18.111-26.086 25.081-25.668 24.496 1.4703 60.458 34.695 63.054 42.617 4.2436 12.948-16.107 135.62-5.0848 147.46 7.4987 8.0547 111.46 9.6692 120.34 16.949 6.5958 5.408 24.251 33.239 20.948 56.668-1.5139 10.737-17.508 21.948-24.337 28.078-8.6709 7.7826-107.51-20.287-115.25-10.169-7.6412 9.9771 19.114 284.19 13.503 362.69-17.588 20.441-15.194 16.687-23.672 25.441-10.393 9.1795-115.53-3.47-128.81-10.169-14.996-7.5617 50.15-377.81 40.678-394.92-6.8536-12.374-136.7-0.46638-145.76-6.7797-7.3209-5.1024 0.79879-84.192 8.4746-94.915z"/>
+  <path id="path3873" fill="url(#linearGradient3881)" d="m0.11281 249.04 24.788-29.661 10.805 15.042-24.1 25.371c-8.358-1.06-9.8726 1.53-11.493-10.75z"/>
+  <path id="path3885" fill="url(#linearGradient3887)" d="m138.14 260.91 30.403-30.085 10.805 15.042-29.714 25.794c-0.94321-8.6902-1.9282-8.4268-11.494-10.752z"/>
+  <path id="path3889" fill="url(#linearGradient3891)" d="m105.7 648.39 23.665-28.987 9.307 17.14-24.249 25.446c-6.2006-1.573-8.6954 0.30031-8.7221-13.599z"/>
+  <path id="path3099" fill="url(#linearGradient3955)" d="m35.07 138.03c9.9022-6.9317 124.04 19.453 128.81 11.864 5.0367-8.012 13.061-145.02 22.034-149.15 7.8713-3.6244 84.801 6.7731 88.136 16.949 4.2436 12.948-16.107 135.62-5.0848 147.46 7.4987 8.0547 111.46 9.6692 120.34 16.949 9.6185 7.8865 0.70249 78.112-3.3898 84.746-6.1176 9.9161-107.51-20.287-115.25-10.17-8.7731 11.455 1.0369 378.24-10.169 388.14-10.393 9.1795-115.53-3.47-128.81-10.169-14.996-7.5617 50.15-377.81 40.678-394.92-6.8536-12.374-136.7-0.46638-145.76-6.7797-7.3209-5.1024-2.3288-87.353 8.4746-94.915z"/>
+  <text id="text3985" style="word-spacing:0px;letter-spacing:0px" xml:space="preserve" transform="rotate(6.5834)" stroke="url(#linearGradient3991)" font-size="40px" y="196.87711" x="191.40425" font-family="Sans" line-height="125%" fill="url(#linearGradient3989)">
+    <tspan id="tspan3987" font-size="72px" stroke="url(#linearGradient3991)" y="196.87711" x="191.40425" font-family="Rekha" fill="url(#linearGradient3989)">RIP</tspan>
+  </text>
+  <text id="text3965" style="word-spacing:0px;letter-spacing:0px" xml:space="preserve" transform="rotate(6.5834)" line-height="125%" stroke="url(#linearGradient3975)" font-size="40px" y="195.64651" x="189.00015" font-family="Sans" fill="url(#linearGradient3983)">
+    <tspan id="tspan3967" font-size="72px" stroke="url(#linearGradient3975)" y="195.64651" x="189.00015" font-family="Rekha" fill="url(#linearGradient3983)">RIP</tspan>
+  </text>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>RIP</dc:title>
+        <dc:date>2012-07-31T14:33:35</dc:date>
+        <dc:description>Tombstone RIP - Pierre tombale RIP</dc:description>
+        <dc:source>http://openclipart.org/detail/171367/rip-by-cyberscooty-171367</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>cyberscooty</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>RIP</rdf:li>
+            <rdf:li>Rest in Peace</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>dead</rdf:li>
+            <rdf:li>death</rdf:li>
+            <rdf:li>funeral</rdf:li>
+            <rdf:li>fun&#xC3;&#xA9;raire</rdf:li>
+            <rdf:li>halloween</rdf:li>
+            <rdf:li>mort</rdf:li>
+            <rdf:li>pierre</rdf:li>
+            <rdf:li>pierre tombale</rdf:li>
+            <rdf:li>religion</rdf:li>
+            <rdf:li>tombal</rdf:li>
+            <rdf:li>tombstone</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

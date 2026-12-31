@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 160 160" version="1.1">
+  <defs id="defs4">
+    <radialGradient id="radialGradient3799" gradientUnits="userSpaceOnUse" cy="536" cx="328" r="80">
+      <stop id="stop3795" stop-color="#787860" offset="0"/>
+      <stop id="stop3797" stop-color="#2b271b" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient3803" gradientUnits="userSpaceOnUse" cy="536" cx="328" r="80">
+      <stop id="stop3807" stop-color="#c1c117" offset="0"/>
+      <stop id="stop3811" stop-color="#a89813" offset=".5"/>
+      <stop id="stop3809" stop-color="#90700f" stop-opacity=".352" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient3825" cx="328" gradientUnits="userSpaceOnUse" cy="536" r="80">
+      <stop id="stop3829" stop-color="#67433c" offset="0"/>
+      <stop id="stop3837" stop-color="#97746e" offset=".1705"/>
+      <stop id="stop3833" stop-color="#624039" offset=".67254"/>
+      <stop id="stop3835" stop-color="#9d7872" offset=".78323"/>
+      <stop id="stop3831" stop-color="#744b44" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-253.66 -485.42)">
+    <path id="path3791" transform="translate(5.6569 29.423)" fill="url(#radialGradient3799)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3801" transform="matrix(.80555 0 0 .80555 69.438 133.65)" fill="url(#radialGradient3803)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3813" transform="matrix(.065927 .20290 -.20290 .065927 420.73 463.49)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3817" transform="matrix(.21334 0 0 .21334 263.68 487.13)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3847" transform="matrix(.065927 .20290 -.20290 .065927 386.43 474.64)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3855" transform="matrix(-.17260 .12540 -.12540 -.17260 436.25 587.52)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3863" transform="matrix(-.17260 -.12540 .12540 -.17260 344.29 669.78)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+    <path id="path3871" transform="matrix(.065927 -.20290 .20290 .065927 237.63 607.74)" fill="url(#radialGradient3825)" d="m408 536c0 44.183-35.817 80-80 80s-80-35.817-80-80 35.817-80 80-80 80 35.817 80 80z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Golden Car Wheel</dc:title>
+        <dc:date>2012-04-22T13:04:51</dc:date>
+        <dc:description>Made while experimenting with texture replacements for Trigger Rally - http://trigger-rally.sourceforge.net/</dc:description>
+        <dc:source>http://openclipart.org/detail/169647/golden-car-wheel-by-qubodup</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>qubodup</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>car</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>golden</rdf:li>
+            <rdf:li>tire</rdf:li>
+            <rdf:li>wheel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
