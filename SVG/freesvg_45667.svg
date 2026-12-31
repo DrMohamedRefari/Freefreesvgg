@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ns1="http://sozi.baierouge.fr" xmlns:cc="http://creativecommons.org/ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg2" xml:space="preserve" viewBox="0 0 48.8 30.3" version="1.1" inkscape:version="0.91 r13725">
+  <defs id="defs6">
+    <linearGradient id="linearGradient24" y2="2.8252" gradientUnits="userSpaceOnUse" x2="49.35" gradientTransform="matrix(.8 0 0 -.8 -.44 24.24)" y1="2.8252" x1=".85010">
+      <stop id="stop26" style="stop-color:#e6baff" offset="0"/>
+      <stop id="stop28" style="stop-color:#f9edff" offset="1"/>
+    </linearGradient>
+    <clipPath id="clipPath52">
+      <path id="path54" d="m37.039 21.638-35.277-1.918l-0.043 0.161-1.481 3.16 32.481 1.199 6.32-1.039-2-1.563z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath60">
+      <path id="path62" d="m0.44312-29.935h43.991v34.646h-43.991v-34.646z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <linearGradient id="linearGradient64" y2="-12.627" gradientUnits="userSpaceOnUse" x2="29.959" y1="-12.627" x1="-10.653">
+      <stop id="stop66" style="stop-color:#ffffff;stop-opacity:.61961" offset="0"/>
+      <stop id="stop68" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <mask id="mask70">
+      <g id="g72">
+        <g id="g74" clip-path="url(#clipPath60)">
+          <path id="path76" style="fill:url(#linearGradient64)" d="m0.44312-29.935h43.991v34.646h-43.991v-34.646z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <linearGradient id="linearGradient80" y2="-12.627" gradientUnits="userSpaceOnUse" x2="29.959" y1="-12.627" x1="-10.653">
+      <stop id="stop82" style="stop-color:#000000" offset="0"/>
+      <stop id="stop84" style="stop-color:#000000" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient104" y2="15.9" gradientUnits="userSpaceOnUse" x2="5.8625" gradientTransform="matrix(.8 0 0 -.8 -.44 24.24)" y1="15.9" x1=".9375">
+      <stop id="stop106" style="stop-color:#e6baff" offset="0"/>
+      <stop id="stop108" style="stop-color:#ffffff" offset=".54510"/>
+      <stop id="stop110" style="stop-color:#ffffff" offset="1"/>
+    </linearGradient>
+    <clipPath id="clipPath138">
+      <path id="path140" d="m0 2.681 0.238 20.36 3.403-1.442 1.199-0.757 2-15.204-3.199-5.636-3.641 2.679z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath146">
+      <path id="path148" d="m-23.455 1.2288h28.526v26.095h-28.526v-26.095z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <linearGradient id="linearGradient150" y2="12.564" gradientUnits="userSpaceOnUse" x2="3.8672" y1="12.564" x1="-27.401">
+      <stop id="stop152" style="stop-color:#ffffff;stop-opacity:.61961" offset="0"/>
+      <stop id="stop154" style="stop-color:#ffffff;stop-opacity:.36860" offset="1"/>
+    </linearGradient>
+    <mask id="mask158">
+      <g id="g160">
+        <g id="g162" clip-path="url(#clipPath146)">
+          <path id="path164" style="fill:url(#linearGradient150)" d="m-23.455 1.2288h28.526v26.095h-28.526v-26.095z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <linearGradient id="linearGradient168" y2="12.564" gradientUnits="userSpaceOnUse" x2="3.8672" y1="12.564" x1="-27.401">
+      <stop id="stop170" style="stop-color:#000000" offset="0"/>
+      <stop id="stop172" style="stop-color:#000000" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient186" y2="-26.898" gradientUnits="userSpaceOnUse" x2="34.189" gradientTransform="matrix(.01624 -.79984 -.79984 -.01624 -.44019 24.24)" y1="-26.898" x1="4.6084">
+      <stop id="stop188" style="stop-color:#8865a3" offset="0"/>
+      <stop id="stop190" style="stop-color:#edd6f6" offset="1"/>
+    </linearGradient>
+    <clipPath id="clipPath200">
+      <path id="path202" d="m3 23.24h37v-24h-37v24z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath206">
+      <path id="path208" d="m39.039 23.201-35.398-1.602v-21.597l35.16 2.117 0.238 21.082z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath214">
+      <path id="path216" d="m0 0h40v22h-40v-22z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath218">
+      <path id="path220" d="m36.078 16.238c4.16-4.078 6.242-9.199 6.242-15.359l-1.398-0.117c0 5.758-1.949 10.543-5.844 14.359-3.89 3.813-8.598 5.547-14.117 5.199-5.496-0.375-10.199-2.707-14.121-7-3.895-4.32-5.84-9.359-5.84-15.121l-1.359-0.078c0 6.16 2.078 11.547 6.238 16.16 4.16 4.614 9.187 7.106 15.082 7.481 5.918 0.371 10.961-1.469 15.117-5.524z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath222">
+      <path id="path224" d="m-16.475 501.06h50.105v29.503h-50.105v-29.503z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient226" gradientUnits="userSpaceOnUse" cy="503.16" cx="10.031" r="32.267">
+      <stop id="stop228" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop230" style="stop-color:#ffffff;stop-opacity:0.8" offset=".44710"/>
+      <stop id="stop232" style="stop-color:#ffffff;stop-opacity:.18819" offset=".898"/>
+      <stop id="stop234" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask236">
+      <g id="g238">
+        <g id="g240" clip-path="url(#clipPath222)">
+          <path id="path242" style="fill:url(#radialGradient226)" d="m-16.475 501.06h50.105v29.503h-50.105v-29.503z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient244" gradientUnits="userSpaceOnUse" cy="503.16" cx="10.031" r="32.267">
+      <stop id="stop246" style="stop-color:#982e1b" offset="0"/>
+      <stop id="stop248" style="stop-color:#b4351d" offset=".44710"/>
+      <stop id="stop250" style="stop-color:#b63113" offset=".898"/>
+      <stop id="stop252" style="stop-color:#d23813" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath254">
+      <path id="path256" d="m35.078 15.121c3.895-3.816 5.844-8.601 5.844-14.359l-1.32-0.082c0 5.414-1.829 9.894-5.481 13.441-3.629 3.52-8.016 5.117-13.16 4.801-5.149-0.348-9.535-2.524-13.16-6.524-3.629-4-5.442-8.703-5.442-14.117l-1.359-0.082c0 5.762 1.945 10.801 5.84 15.121 3.922 4.293 8.625 6.625 14.121 7 5.519 0.348 10.227-1.386 14.117-5.199z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath258">
+      <path id="path260" d="m-15.219 502.49h48.853v28.223h-48.853v-28.223z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient262" gradientUnits="userSpaceOnUse" cy="503.22" cx="9.8838" r="34.797">
+      <stop id="stop264" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop266" style="stop-color:#ffffff;stop-opacity:.85490" offset=".31370"/>
+      <stop id="stop268" style="stop-color:#ffffff;stop-opacity:.44710" offset="0.702"/>
+      <stop id="stop270" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask272">
+      <g id="g274">
+        <g id="g276" clip-path="url(#clipPath258)">
+          <path id="path278" style="fill:url(#radialGradient262)" d="m-15.219 502.49h48.853v28.223h-48.853v-28.223z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient280" gradientUnits="userSpaceOnUse" cy="503.22" cx="9.8838" r="34.797">
+      <stop id="stop282" style="stop-color:#e8a42d" offset="0"/>
+      <stop id="stop284" style="stop-color:#e69f2a" offset=".31370"/>
+      <stop id="stop286" style="stop-color:#e09021" offset="0.702"/>
+      <stop id="stop288" style="stop-color:#da7f18" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath290">
+      <path id="path292" d="m34.121 14.121c3.652-3.547 5.481-8.027 5.481-13.441l-1.364-0.078c0 4.984-1.679 9.132-5.039 12.437-3.387 3.281-7.465 4.773-12.238 4.481-4.773-0.293-8.84-2.305-12.199-6.04-3.387-3.734-5.082-8.105-5.082-13.121l-1.321-0.078c0 5.414 1.813 10.117 5.442 14.117 3.625 4 8.011 6.176 13.16 6.524 5.144 0.316 9.531-1.281 13.16-4.801z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath294">
+      <path id="path296" d="m-13.879 496.55h47.6v25.743h-47.6v-25.743z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient298" gradientUnits="userSpaceOnUse" cy="498.31" cx="10.071" r="29.235">
+      <stop id="stop300" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop302" style="stop-color:#ffffff;stop-opacity:.40780" offset=".67450"/>
+      <stop id="stop304" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask306">
+      <g id="g308">
+        <g id="g310" clip-path="url(#clipPath294)">
+          <path id="path312" style="fill:url(#radialGradient298)" d="m-13.879 496.55h47.6v25.743h-47.6v-25.743z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient314" gradientUnits="userSpaceOnUse" cy="498.31" cx="10.071" r="29.235">
+      <stop id="stop316" style="stop-color:#fef935" offset="0"/>
+      <stop id="stop318" style="stop-color:#f7f02c" offset=".67450"/>
+      <stop id="stop320" style="stop-color:#f2e926" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath322">
+      <path id="path324" d="m33.199 13.039c3.36-3.305 5.039-7.453 5.039-12.437l-1.16-0.082c0 4.668-1.57 8.535-4.719 11.601-3.144 3.067-6.945 4.465-11.398 4.199-4.453-0.293-8.254-2.187-11.402-5.679-3.145-3.493-4.719-7.559-4.719-12.2l-1.16-0.082c0 5.016 1.695 9.387 5.082 13.121 3.359 3.735 7.426 5.747 12.199 6.04 4.773 0.292 8.851-1.2 12.238-4.481z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath326">
+      <path id="path328" d="m-12.71 495.71h45.095v24.39h-45.095v-24.39z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient330" gradientUnits="userSpaceOnUse" cy="497.83" cx="9.9878" r="27.607">
+      <stop id="stop332" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop334" style="stop-color:#ffffff;stop-opacity:.85490" offset=".2902"/>
+      <stop id="stop336" style="stop-color:#ffffff;stop-opacity:0.451" offset=".68240"/>
+      <stop id="stop338" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask340">
+      <g id="g342">
+        <g id="g344" clip-path="url(#clipPath326)">
+          <path id="path346" style="fill:url(#radialGradient330)" d="m-12.71 495.71h45.095v24.39h-45.095v-24.39z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient348" gradientUnits="userSpaceOnUse" cy="497.83" cx="9.9878" r="27.607">
+      <stop id="stop350" style="stop-color:#bdfa31" offset="0"/>
+      <stop id="stop352" style="stop-color:#b7f42e" offset=".2902"/>
+      <stop id="stop354" style="stop-color:#a8e325" offset=".68240"/>
+      <stop id="stop356" style="stop-color:#96d01c" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath358">
+      <path id="path360" d="m32.359 12.121c3.149-3.066 4.719-6.933 4.719-11.601l-1.117-0.079c0 4.344-1.469 7.946-4.402 10.797-2.934 2.883-6.465 4.188-10.598 3.922-4.133-0.293-7.668-2.055-10.602-5.281-2.933-3.25-4.398-7.039-4.398-11.359l-1.121-0.079c0 4.641 1.574 8.707 4.719 12.2 3.148 3.492 6.949 5.386 11.402 5.679 4.453 0.266 8.254-1.132 11.398-4.199z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath362">
+      <path id="path364" d="m-11.355 492.55h42.589v23.018h-42.589v-23.018z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient366" gradientUnits="userSpaceOnUse" cy="494.86" cx="10.089" r="27.106">
+      <stop id="stop368" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop370" style="stop-color:#ffffff;stop-opacity:.71760" offset=".4235"/>
+      <stop id="stop374" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask376">
+      <g id="g378">
+        <g id="g380" clip-path="url(#clipPath362)">
+          <path id="path382" style="fill:url(#radialGradient366)" d="m-11.355 492.55h42.589v23.018h-42.589v-23.018z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient384" gradientUnits="userSpaceOnUse" cy="494.86" cx="10.089" r="27.106">
+      <stop id="stop386" style="stop-color:#77c4fd" offset="0"/>
+      <stop id="stop388" style="stop-color:#6fb8f2" offset=".4235"/>
+      <stop id="stop392" style="stop-color:#5a9ad4" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath394">
+      <path id="path396" d="m33.359 0.719-0.718-0.078c0.187 3.441-0.813 6.332-3 8.679-2.243 2.399-5.055 3.465-8.442 3.2-3.574-0.266-6.558-1.895-8.961-4.879-2.371-2.961-3.371-6.282-3-9.961l-0.879-0.121c-0.425 4 0.641 7.589 3.2 10.761 2.535 3.2 5.75 4.934 9.64 5.2 3.629 0.265 6.629-0.895 9-3.481 2.321-2.504 3.375-5.613 3.16-9.32z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath398">
+      <path id="path400" d="m113.71 534.18h32.796v17.392h-32.796v-17.392z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient402" gradientUnits="userSpaceOnUse" cy="535.86" cx="129.89" r="19.473">
+      <stop id="stop404" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop406" style="stop-color:#ffffff;stop-opacity:0.8" offset=".44710"/>
+      <stop id="stop408" style="stop-color:#ffffff;stop-opacity:.18819" offset=".898"/>
+      <stop id="stop410" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask412">
+      <g id="g414">
+        <g id="g416" clip-path="url(#clipPath398)">
+          <path id="path418" style="fill:url(#radialGradient402)" d="m113.71 534.18h32.796v17.392h-32.796v-17.392z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient420" gradientUnits="userSpaceOnUse" cy="535.86" cx="129.89" r="19.473">
+      <stop id="stop422" style="stop-color:#b83720" offset="0"/>
+      <stop id="stop424" style="stop-color:#d03d21" offset=".44710"/>
+      <stop id="stop426" style="stop-color:#cd3715" offset=".898"/>
+      <stop id="stop428" style="stop-color:#d23813" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath430">
+      <path id="path432" d="m21.199 12.52c3.387 0.265 6.199-0.801 8.442-3.2 2.187-2.347 3.187-5.238 3-8.679l-0.719-0.121c0.156 3.226-0.789 5.921-2.844 8.082-2.078 2.21-4.691 3.199-7.84 2.957-3.332-0.266-6.105-1.774-8.316-4.52-2.215-2.746-3.149-5.824-2.801-9.238l-0.883-0.121c-0.371 3.679 0.629 7 3 9.961 2.403 2.984 5.387 4.613 8.961 4.879z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath434">
+      <path id="path436" d="m110.61 538.34h30.268v16.154h-30.268v-16.154z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient438" gradientUnits="userSpaceOnUse" cy="538.83" cx="125.61" r="20.964">
+      <stop id="stop440" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop442" style="stop-color:#ffffff;stop-opacity:.85490" offset=".31370"/>
+      <stop id="stop444" style="stop-color:#ffffff;stop-opacity:.44710" offset="0.702"/>
+      <stop id="stop446" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask448">
+      <g id="g450">
+        <g id="g452" clip-path="url(#clipPath434)">
+          <path id="path454" style="fill:url(#radialGradient438)" d="m110.61 538.34h30.268v16.154h-30.268v-16.154z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient456" gradientUnits="userSpaceOnUse" cy="538.83" cx="125.61" r="20.964">
+      <stop id="stop458" style="stop-color:#e8a42d" offset="0"/>
+      <stop id="stop460" style="stop-color:#e69f2a" offset=".31370"/>
+      <stop id="stop462" style="stop-color:#e09021" offset="0.702"/>
+      <stop id="stop464" style="stop-color:#da7f18" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath466">
+      <path id="path468" d="m21.238 11.559c3.149 0.242 5.762-0.747 7.84-2.957 2.055-2.161 3-4.856 2.844-8.082l-0.723-0.079c0.133 2.985-0.758 5.481-2.679 7.481-1.946 2.023-4.375 2.918-7.282 2.68-3.066-0.27-5.613-1.668-7.636-4.204-2.055-2.503-2.934-5.332-2.641-8.476l-0.84-0.121c-0.348 3.414 0.586 6.492 2.801 9.238 2.211 2.746 4.984 4.254 8.316 4.52z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath470">
+      <path id="path472" d="m113.46 531.59h27.747v14.877h-27.747v-14.877z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient474" gradientUnits="userSpaceOnUse" cy="533.09" cx="127.34" r="17.518">
+      <stop id="stop476" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop478" style="stop-color:#ffffff;stop-opacity:.40780" offset=".67450"/>
+      <stop id="stop480" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask482">
+      <g id="g484">
+        <g id="g486" clip-path="url(#clipPath470)">
+          <path id="path488" style="fill:url(#radialGradient474)" d="m113.46 531.59h27.747v14.877h-27.747v-14.877z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient490" gradientUnits="userSpaceOnUse" cy="533.09" cx="127.34" r="17.518">
+      <stop id="stop492" style="stop-color:#fef935" offset="0"/>
+      <stop id="stop494" style="stop-color:#f7f02c" offset=".67450"/>
+      <stop id="stop496" style="stop-color:#f2e926" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath498">
+      <path id="path500" d="m21.238 10.602c2.907 0.238 5.336-0.653 7.282-2.68 1.921-2 2.812-4.496 2.679-7.481l-0.64-0.082c0.136 2.774-0.704 5.082-2.52 6.922-1.812 1.891-4.078 2.719-6.801 2.481-2.824-0.242-5.183-1.535-7.078-3.883-1.894-2.344-2.719-4.973-2.48-7.879l-0.719-0.078c-0.293 3.144 0.586 5.973 2.641 8.476 2.023 2.536 4.57 3.934 7.636 4.204z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath502">
+      <path id="path504" d="m114.89 534.38h27.734v13.798h-27.734v-13.798z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient506" gradientUnits="userSpaceOnUse" cy="535.8" cx="128.84" r="16.504">
+      <stop id="stop508" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop510" style="stop-color:#ffffff;stop-opacity:.85490" offset=".2902"/>
+      <stop id="stop512" style="stop-color:#ffffff;stop-opacity:0.451" offset=".68240"/>
+      <stop id="stop514" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask516">
+      <g id="g518">
+        <g id="g520" clip-path="url(#clipPath502)">
+          <path id="path522" style="fill:url(#radialGradient506)" d="m114.89 534.38h27.734v13.798h-27.734v-13.798z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient524" gradientUnits="userSpaceOnUse" cy="535.8" cx="128.84" r="16.504">
+      <stop id="stop526" style="stop-color:#bdfa31" offset="0"/>
+      <stop id="stop528" style="stop-color:#b7f42e" offset=".2902"/>
+      <stop id="stop530" style="stop-color:#a8e325" offset=".68240"/>
+      <stop id="stop532" style="stop-color:#96d01c" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath534">
+      <path id="path536" d="m21.238 9.762c2.723 0.238 4.989-0.59 6.801-2.481 1.816-1.84 2.656-4.148 2.52-6.922l-0.598-0.078c0.078 2.586-0.707 4.735-2.359 6.438-1.707 1.734-3.817 2.496-6.321 2.281-2.64-0.238-4.84-1.441-6.601-3.602-1.735-2.16-2.492-4.597-2.282-7.316l-0.718-0.082c-0.239 2.906 0.586 5.535 2.48 7.879 1.895 2.348 4.254 3.641 7.078 3.883z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath538">
+      <path id="path540" d="m112.86 533.55h25.209v12.545h-25.209v-12.545z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <radialGradient id="radialGradient542" gradientUnits="userSpaceOnUse" cy="534.67" cx="125.6" r="16.153">
+      <stop id="stop544" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop546" style="stop-color:#ffffff;stop-opacity:.71760" offset=".4235"/>
+      <stop id="stop550" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <mask id="mask552">
+      <g id="g554">
+        <g id="g556" clip-path="url(#clipPath538)">
+          <path id="path558" style="fill:url(#radialGradient542)" d="m112.86 533.55h25.209v12.545h-25.209v-12.545z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <radialGradient id="radialGradient560" gradientUnits="userSpaceOnUse" cy="534.67" cx="125.6" r="16.153">
+      <stop id="stop562" style="stop-color:#77c4fd" offset="0"/>
+      <stop id="stop564" style="stop-color:#6fb8f2" offset=".4235"/>
+      <stop id="stop568" style="stop-color:#5a9ad4" offset="1"/>
+    </radialGradient>
+    <clipPath id="clipPath728">
+      <path id="path730" d="m3.641 0.002v21.597l35.398 1.602-0.238-21.082-35.16-2.117z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <clipPath id="clipPath736">
+      <path id="path738" d="m-27.178-59.389h50.709v55.123h-50.709v-55.123z" inkscape:connector-curvature="0"/>
+    </clipPath>
+    <linearGradient id="linearGradient740" y2="-31.103" gradientUnits="userSpaceOnUse" x2="15.302" y1="-31.103" x1="-18.112">
+      <stop id="stop742" style="stop-color:#ffffff;stop-opacity:.31760" offset="0"/>
+      <stop id="stop744" style="stop-color:#ffffff;stop-opacity:.047089" offset="1"/>
+    </linearGradient>
+    <mask id="mask746">
+      <g id="g748">
+        <g id="g750" clip-path="url(#clipPath736)">
+          <path id="path752" style="fill:url(#linearGradient740)" d="m-27.178-59.389h50.709v55.123h-50.709v-55.123z" inkscape:connector-curvature="0"/>
+        </g>
+      </g>
+    </mask>
+    <linearGradient id="linearGradient756" y2="-31.103" gradientUnits="userSpaceOnUse" x2="15.302" y1="-31.103" x1="-18.112">
+      <stop id="stop758" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop760" style="stop-color:#ababab" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="g10" transform="matrix(1.25,0,0,-1.25,0,30.3)">
+    <g id="g12">
+      <g id="g14">
+        <g id="g16">
+          <g id="g22">
+            <path id="path30" style="fill-rule:evenodd;fill:url(#linearGradient24)" d="m37.039 21.638-35.277-1.918l-0.043 0.161-1.481 3.16 32.481 1.199 6.32-1.039-2-1.563z" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+      <path id="path32" style="fill-rule:evenodd;fill:#fffbeb" d="m28.199 23.361-0.078-0.043 0.078-0.039 0.16-0.039 0.282-0.039h0.359l0.32-0.039h0.719l0.32 0.039-1.078 0.199h-0.801l-0.281-0.039zm-1.238 0.039 0.398 0.039c0.133 0.028 0.414 0.039 0.84 0.039l0.641 0.043-1.16 0.278 1.242 0.043 0.957-0.243h0.043l1.598-0.359h0.281l0.48-0.078-0.84-0.043c-0.296 0-0.519-0.012-0.679-0.039h-2.481l-0.883 0.121-0.476 0.117c-0.027 0-0.027 0.016 0 0.043l0.039 0.039z" inkscape:connector-curvature="0"/>
+      <path id="path34" style="fill-rule:evenodd;fill:#fffbeb" d="m24.68 23.24h-0.481l-0.359-0.039h-0.039l0.16-0.039h0.199l0.918-0.121-0.398 0.199zm1.679-0.281-1.199-0.078-5.082 0.597 1 0.043 1.641-0.203 1.679 0.082-0.679 0.238 1.203 0.043 1.437-0.722z" inkscape:connector-curvature="0"/>
+      <path id="path36" style="fill-rule:evenodd;fill:#fffbeb" d="m19.559 22.799h0.722-0.722l-1.879 0.043-0.442 0.117c-0.027 0-0.039 0.015-0.039 0.043l0.039 0.039 0.403 0.039-2.321 0.238 1.641 0.043 1.641-0.199h0.476l-1.156 0.238 1.238 0.078 0.918-0.238h0.082l1.52-0.359h0.281l0.48-0.082h-2.16l0.278 0.043-1.039 0.199h-0.758l-0.321-0.039-0.082-0.043 0.082-0.039 0.438-0.078h0.359l0.321-0.043z" inkscape:connector-curvature="0"/>
+      <path id="path38" style="fill-rule:evenodd;fill:#fffbeb" d="m16.762 22.72 0.597-0.121-2.718-0.078-0.161-0.043-0.199 0.043h-0.082l-0.519 0.078 0.879 0.039-2.598 0.524-0.082 0.039 1.519 0.039 2.481-0.52h0.883z" inkscape:connector-curvature="0"/>
+      <path id="path40" style="fill-rule:evenodd;fill:#fffbeb" d="m9.879 22.76 0.082-0.079h0.199l1.039-0.082c0.266 0 0.481-0.011 0.641-0.039l1.719-0.082-1.039-0.039-0.282-0.039-0.117 0.039-2.242 0.121-0.117-0.242c-0.375 0-0.641-0.012-0.801-0.039h-0.801l-0.039 0.039 0.039 0.082 0.078 0.121 0.082 0.16 0.078 0.118 0.122 0.121 0.082 0.121 0.078 0.039h0.761c0.133 0.027 0.371 0.039 0.719 0.039l-0.199-0.199-0.082-0.16z" inkscape:connector-curvature="0"/>
+      <path id="path42" style="fill-rule:evenodd;fill:#5a717d" d="m24.48 23.201h-0.281l0.16-0.039h0.243l-0.122 0.039zm0.68-0.32 1.199 0.078-1.437 0.722-1.203-0.043 0.679-0.238-1.679-0.082-1.641 0.203-1-0.043 5.082-0.597zm-0.121 0.839 0.16-0.039 1.481-0.722c0-0.024-0.055-0.039-0.16-0.039l-1.36-0.039h-0.199l-5.121 0.597h-0.078l0.16 0.043 1.359 0.039 1.52-0.199 1.238 0.039-0.598 0.238c0.024 0 0.079 0.016 0.161 0.043l1.437 0.039zm-0.359-0.48 0.398-0.199-0.918 0.121h-0.199l-0.16 0.039h0.16l0.238 0.039h0.481z" inkscape:connector-curvature="0"/>
+      <path id="path44" style="fill-rule:evenodd;fill:#5a717d" d="m16.961 23.361-1.641-0.043 2.321-0.238-0.403-0.039-0.039-0.039c0-0.028 0.016-0.043 0.039-0.043l0.442-0.117 3.16-0.122 0.121 0.04 1.48 0.039-0.48 0.082h-0.281l-1.52 0.359h-0.082l-0.918 0.238h0.281l0.918-0.238h0.039l1.442-0.32h0.398l0.442-0.121h0.039l-0.16-0.039c-0.371 0-0.637-0.012-0.797-0.04h-0.801l-0.359-0.039h-1.524c-0.293 0-0.531 0.012-0.719 0.039l-0.918 0.122-0.48 0.117-0.039 0.043 0.039 0.039h0.039l0.199 0.039-2.078 0.199-0.082 0.039 0.16 0.043 1.442 0.039 0.32-0.039zm1.18-0.141 0.539-0.058h-0.078l-0.461 0.058z" inkscape:connector-curvature="0"/>
+      <path id="path46" style="fill-rule:evenodd;fill:#5a717d" d="m10.039 23.162 0.281-0.043h0.121l-0.16-0.199-0.082-0.078v-0.122h0.082l3.399-0.242h0.16c0-0.023-0.055-0.039-0.16-0.039l-1.442-0.039h-0.558l-0.801 0.078c-0.293 0-0.531 0.016-0.719 0.043l-0.121-0.203-0.16-0.039h-0.758l-0.242-0.039h-0.957l-0.082 0.078 0.039 0.082 0.082 0.121 0.078 0.16 0.199 0.278 0.082 0.082 0.16 0.039 0.321 0.039h0.519c0.293 0 0.535 0.016 0.719 0.043zm-0.16-0.402 0.082 0.16 0.199 0.199c-0.348 0-0.586-0.012-0.719-0.039h-0.761l-0.078-0.039-0.082-0.121-0.122-0.121-0.078-0.118-0.082-0.16-0.078-0.121-0.039-0.082 0.039-0.039h0.801c0.16 0.027 0.426 0.039 0.801 0.039l0.117 0.242 2.242-0.121 0.117-0.039 0.282 0.039 1.039 0.039-1.719 0.082c-0.16 0.028-0.375 0.039-0.641 0.039l-1.039 0.082h-0.199l-0.082 0.079z" inkscape:connector-curvature="0"/>
+      <g id="g48">
+        <g id="g50" clip-path="url(#clipPath52)">
+          <g id="g56" transform="matrix(.64464 -.47376 -.47376 -.64464 -.43986 24.24)">
+            <g id="g78" mask="url(#mask70)">
+              <path id="path86" style="fill-rule:evenodd;fill:url(#linearGradient80)" d="m37.039 21.638-35.277-1.918l-0.043 0.161-1.481 3.16 32.481 1.199 6.32-1.039-2-1.563z" inkscape:connector-curvature="0"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path id="path88" style="fill-rule:evenodd;fill:#73726a" d="m3.641 21.599-3.403 1.442 0.602-0.039c0.48-0.028 0.867-0.094 1.16-0.203 0.453-0.161 0.988-0.52 1.602-1.079 0.105-0.027 0.117-0.066 0.039-0.121z" inkscape:connector-curvature="0"/>
+      <path id="path90" style="fill-rule:evenodd;fill:#fffbeb" d="m3.84 21.76-0.281-0.04c-0.852 0.586-1.664 0.985-2.438 1.2l-0.883 0.121 0.602 0.039c0.426 0 0.785-0.051 1.082-0.16 0.449-0.16 1.105-0.453 1.957-0.879 0.082-0.028 0.066-0.121-0.039-0.281z" inkscape:connector-curvature="0"/>
+      <path id="path92" style="fill-rule:evenodd;fill:#fffbeb" d="m3.238 22.002c0.11-0.028 0.227-0.121 0.364-0.282 0.05-13.039 0.066-19.8 0.039-20.281-0.008-0.16-0.016-0.32-0.02-0.48l-0.383 21.043z" inkscape:connector-curvature="0"/>
+      <g id="g94">
+        <g id="g96">
+          <g id="g102">
+            <path id="path112" style="fill-rule:evenodd;fill:url(#linearGradient104)" d="m0 2.681 0.238 20.36 3.403-1.442 1.199-0.757 2-15.204-3.199-5.636-3.641 2.679z" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+      <path id="path114" style="fill-rule:evenodd;fill:#fffbeb" d="m2.48 18.959-0.039 0.242-0.722 0.199v-0.601l0.043-0.321 0.078-0.16 0.121-0.078 0.117-0.039c0.082-0.027 0.137-0.027 0.16 0l0.121 0.117 0.082 0.121 0.039 0.121v0.399zm0.239 1.32 0.043-1.84l-0.082-0.64-0.16-0.278c-0.161-0.109-0.282-0.16-0.36-0.16l-0.359 0.16c-0.055 0.024-0.106 0.094-0.16 0.199l-0.082 0.161-0.118 0.437-0.043 1.242-0.839 0.239v1l0.601-0.239 0.16-0.082 1.078-0.359v0.242l0.321-0.082z" inkscape:connector-curvature="0"/>
+      <path id="path116" style="fill-rule:evenodd;fill:#fffbeb" d="m0.602 16.76-0.043 0.921 2.203-1.961v-0.921l-2.121-0.918-0.039 0.8 0.718 0.278v1.281l-0.718 0.52zm1.359-1.598 0.398 0.156-0.597 0.524v-0.762h0.039l0.16 0.082z" inkscape:connector-curvature="0"/>
+      <path id="path118" style="fill-rule:evenodd;fill:#fffbeb" d="m1.398 12.92 1.082-0.36v0.2l0.282-0.079 0.039-1.8-0.082-0.641-0.16-0.238c-0.106-0.11-0.227-0.16-0.36-0.16l-0.32 0.16-0.16 0.199-0.078 0.16-0.121 0.399-0.84-0.52-0.039 1.078 0.078 0.082 0.242 0.039 0.519 0.16v0.403l-0.839 0.238v0.961l0.359-0.121 0.121-0.078 0.117-0.043 0.082-0.039h0.078zm0.403-1.68 0.039-0.281 0.082-0.16 0.238-0.161 0.121 0.043 0.117 0.079 0.082 0.16 0.04 0.121v0.359l-0.04 0.238-0.679 0.204v-0.602z" inkscape:connector-curvature="0"/>
+      <path id="path120" style="fill-rule:evenodd;fill:#fffbeb" d="m2.801 6.361-0.36 0.117v0.684l-1.16 0.199-0.48 0.117-0.121 0.043-0.039 1.239 1.757-0.559 0.043 0.641 0.36-0.082 0.039-2.282-0.039-0.078v-0.039z" inkscape:connector-curvature="0"/>
+      <path id="path122" style="fill-rule:evenodd;fill:#fffbeb" d="m2.641 4.478-0.403-0.597 0.641-1.039v-1.204l-0.117 0.122-1.922 3.082-0.078 0.199-0.043 0.238v0.883l0.562-0.922 0.239-0.32 0.16-0.282 0.16-0.199 0.039-0.039 0.16 0.281 0.801 1.118v-0.481l0.039-0.359c0-0.106-0.012-0.16-0.039-0.16v-0.079l-0.078-0.121-0.121-0.121z" inkscape:connector-curvature="0"/>
+      <path id="path124" style="fill-rule:evenodd;fill:#5a717d" d="m2.398 18.76-0.039 0.199v0.082l-0.558 0.121v-0.082l0.039-0.281v-0.2l0.039-0.078 0.082-0.082 0.117-0.039h0.121l0.082 0.078 0.078 0.121 0.039 0.082v0.079zm0.082-0.2-0.039-0.121-0.082-0.121-0.121-0.117c-0.027-0.027-0.078-0.027-0.16 0l-0.117 0.039-0.121 0.078-0.078 0.16-0.043 0.321v0.601l0.722-0.199 0.039-0.242v-0.399zm-0.082 1.801v-0.242l-1.078 0.359-0.16 0.082-0.238 0.078-0.363 0.161v-1l0.839-0.239 0.043-1.242 0.118-0.437 0.082-0.161c0.054-0.105 0.105-0.175 0.16-0.199l0.359-0.16c0.078 0 0.199 0.051 0.36 0.16l0.16 0.278 0.082 0.601-0.043 1.879-0.321 0.082zm-1.918 0.598 0.079 0.043 0.601-0.242 0.16-0.079 1-0.32v0.039l0.078 0.16 0.321-0.039 0.043-0.082 0.039-0.16 0.039-2.277-0.078-0.364-0.203-0.32c-0.133-0.105-0.266-0.156-0.399-0.156-0.055 0-0.187 0.051-0.398 0.156l-0.282 0.402v0.04l-0.121 0.519-0.039 0.801-0.039 0.281-0.722 0.238-0.079 0.243-0.039 0.957 0.039 0.16z" inkscape:connector-curvature="0"/>
+      <path id="path126" style="fill-rule:evenodd;fill:#5a717d" d="m1.84 15.318 0.16 0.082l-0.16 0.121v-0.203zm0.121-0.156-0.16-0.082h-0.039v0.762l0.597-0.524-0.398-0.156zm-1.359 1.598 0.718-0.52v-1.281l-0.718-0.278 0.039-0.8 2.121 0.918v0.921l-2.203 1.961 0.043-0.921zm0.636-0.641-0.679 0.441-0.079 0.239v0.921l0.04 0.161h0.082l2.16-1.961 0.078-0.239v-0.921c0-0.106-0.012-0.161-0.039-0.161l-2.121-0.918c-0.051-0.054-0.078-0.043-0.078 0.039l-0.043 0.161-0.039 0.839 0.082 0.161 0.636 0.238v1z" inkscape:connector-curvature="0"/>
+      <path id="path128" style="fill-rule:evenodd;fill:#5a717d" d="m1.879 11.24 0.043-0.199 0.039-0.082 0.078-0.039 0.121-0.078 0.078 0.039 0.121 0.078 0.082 0.16v0.32l-0.562 0.16v-0.359zm-0.078 0v0.602l0.679-0.204 0.04-0.238v-0.359l-0.04-0.121-0.082-0.16-0.117-0.079-0.121-0.043-0.238 0.161-0.082 0.16-0.039 0.281zm-0.403 1.68h-0.078l-0.082 0.039-0.117 0.043-0.121 0.078-0.359 0.121v-0.961l0.839-0.238v-0.403l-0.519-0.16-0.242-0.039-0.078-0.082 0.039-1.078 0.84 0.52 0.121-0.399 0.078-0.16 0.16-0.199 0.32-0.16c0.133 0 0.254 0.05 0.36 0.16l0.16 0.238 0.082 0.602-0.039 1.839-0.282 0.079v-0.2l-1.082 0.36zm-0.078 0.199h0.078l1-0.32c0 0.136 0.028 0.187 0.082 0.16l0.282-0.039 0.078-0.078 0.039-2.364-0.078-0.359-0.199-0.32c-0.11-0.106-0.227-0.161-0.364-0.161l-0.398 0.161c-0.055 0.027-0.106 0.109-0.16 0.242l-0.121 0.16v0.039l-0.079 0.281-0.761-0.48c-0.051-0.055-0.094-0.039-0.117 0.039l-0.043 0.16v1.121c0 0.106 0.054 0.184 0.16 0.238l0.64 0.161v0.039l-0.718 0.242-0.082 0.238-0.039 0.961 0.039 0.121 0.082 0.039 0.359-0.121 0.121-0.078 0.117-0.039 0.082-0.043z" inkscape:connector-curvature="0"/>
+      <path id="path130" style="fill-rule:evenodd;fill:#5a717d" d="m2.801 8.76-0.36 0.082-0.043-0.641-1.757 0.559 0.039-1.239 0.121-0.043l0.48-0.117 1.16-0.199v-0.684l0.36-0.117v0.039l0.039 0.078-0.039 2.282zm-0.481 0.16 0.078 0.16 0.403-0.078 0.078-0.082 0.043-2.481-0.043-0.238-0.078-0.039-0.36 0.117-0.082 0.242v0.438l-1.078 0.203-0.48 0.117-0.121 0.082-0.078 0.199-0.043 1.239 0.043 0.16 0.039 0.043 1.679-0.563v0.481z" inkscape:connector-curvature="0"/>
+      <path id="path132" style="fill-rule:evenodd;fill:#5a717d" d="m2.879 4.959-0.039 0.359v0.481l-0.801-1.118-0.16-0.281-0.039 0.039-0.16 0.199-0.16 0.282-0.239 0.32-0.562 0.922v-0.883l0.043-0.238 0.078-0.199 1.922-3.082 0.117-0.122v1.204l-0.641 1.039 0.403 0.597 0.121 0.121 0.078 0.121v0.079c0.027 0 0.039 0.054 0.039 0.16zm-2.238 1.242c0 0.105 0.011 0.16 0.039 0.16 0.054 0.051 0.082 0.039 0.082-0.043l0.558-0.918 0.239-0.32 0.16-0.281 0.121-0.161 0.039 0.043 0.242 0.36 0.039 0.039 0.641 0.922 0.078-0.043 0.043-0.16 0.039-0.84-0.039-0.321-0.043-0.078-0.078-0.121-0.082-0.16-0.321-0.437 0.524-0.84 0.039-0.16 0.039-1.082c0-0.243-0.039-0.36-0.121-0.36l-0.16 0.199-2.078 3.403v1.199z" inkscape:connector-curvature="0"/>
+      <g id="g134">
+        <g id="g136" clip-path="url(#clipPath138)">
+          <g id="g142" transform="matrix(.51808 .6096 .6096 -.51808 -.44024 24.24)">
+            <g id="g166" mask="url(#mask158)">
+              <path id="path174" style="fill-rule:evenodd;fill:url(#linearGradient168)" d="m0 2.681 0.238 20.36 3.403-1.442 1.199-0.757 2-15.204-3.199-5.636-3.641 2.679z" inkscape:connector-curvature="0"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g id="g176">
+        <g id="g178">
+          <g id="g184">
+            <path id="path192" style="fill-rule:evenodd;fill:url(#linearGradient186)" d="m39.039 23.201-0.238-21.082-35.16-2.117v21.597l35.398 1.602z" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+      <path id="path194" style="fill-rule:evenodd;fill:#ffffff" d="m16.16 8.72c-0.055 0.293 0 0.52 0.16 0.68 0.426 0.32 0.84 0.32 1.239 0 0.136-0.055 0.214-0.105 0.242-0.16-0.082 0.348-0.094 0.641-0.039 0.879l0.597-0.039c-0.054 0.426 0.161 0.734 0.641 0.922 0.508 0.183 0.934 0.144 1.281-0.121 0.321-0.293 0.453-0.719 0.399-1.282 0.242 0 0.425 0.055 0.558 0.161 0.481 0 0.668-0.293 0.563-0.879 0.398 0.105 0.664 0.16 0.801 0.16 0.132 0 0.425-0.016 0.878-0.039 0.028-0.535-0.121-1.028-0.441-1.485l0.883 0.121c0.238-0.05 0.41-0.132 0.519-0.238 0.133-0.16 0.266-0.265 0.399-0.32-0.078 0.508 0.039 0.707 0.359 0.597 0.16-0.05 0.442-0.226 0.84-0.515l0.043 0.039-0.203 0.48c-0.024 0.797 0.32 1.184 1.043 1.161 0.664-0.11 1.211-0.254 1.64-0.442 0.239-0.238 0.333-0.492 0.278-0.762h0.043c0.133 0.215 0.344 0.387 0.64 0.524 0.289 0.133 0.559 0.156 0.797 0.078 0.188-0.055 0.336-0.16 0.442-0.32 0.078 0.242 0.304 0.359 0.679 0.359 0.375-0.105 0.813-0.133 1.321-0.078-0.508 0.371-0.719 0.851-0.641 1.437 0.801 0.082 1.52-0.117 2.16-0.597l0.16-0.121c0.161 0.215 0.387 0.332 0.68 0.359 0.535 0.027 0.934-0.305 1.199-1 0.16 0.242 0.442 0.348 0.84 0.32-0.133 0.133-0.226 0.387-0.277 0.762-0.055 0.399-0.028 0.652 0.078 0.758l1-0.16c0 0.242 0.121 0.429 0.359 0.562l0.563-0.082-0.082-8.32-35.16-2.117v8.558c0.187-0.027 0.281-0.254 0.281-0.679 0-0.403 0.117-0.575 0.359-0.52 0.078-0.109 0.094-0.281 0.039-0.519-0.027-0.215-0.015-0.364 0.039-0.442 0.375 0.106 0.629 0.149 0.762 0.117 0.211-0.023 0.332-0.211 0.359-0.558l0.239 0.48c0.269 0.16 0.519 0.055 0.761-0.32 0 0.269 0.067 0.469 0.2 0.601 0.265 0.133 0.601-0.093 1-0.679 0.16 0.426 0.453 0.426 0.879 0l0.839-0.801 0.68 0.32c0.16 0.239 0.203 0.508 0.121 0.801 0.028 0.238 0.149 0.332 0.36 0.277 0.136-0.05 0.336-0.144 0.601-0.277 0.508 0.664 1.012 0.84 1.52 0.52-0.215 0.636 0.015 0.89 0.679 0.757 0.055 0 0.52-0.171 1.403-0.519 0.078 0.109 0.093 0.254 0.039 0.441-0.028 0.215-0.016 0.375 0.039 0.481 0.187 0.293 0.601 0.32 1.238 0.078 0.11 0.109 0.133 0.308 0.082 0.601z" inkscape:connector-curvature="0"/>
+    </g>
+    <g id="g196">
+      <g id="g198" clip-path="url(#clipPath200)">
+        <g id="g204" clip-path="url(#clipPath206)">
+          <g id="g210" transform="translate(0 -.76)">
+            <g id="g570">
+              <g id="g572" clip-path="url(#clipPath214)">
+                <g id="g574">
+                  <g id="g576">
+                    <g id="g578" clip-path="url(#clipPath218)">
+                      <g id="g580" transform="matrix(.79832 .05144 0 -.83304 13.152 440.25)">
+                        <g id="g584" mask="url(#mask236)">
+                          <path id="path586" style="fill-rule:evenodd;fill:url(#radialGradient244)" d="m36.078 16.238c4.16-4.078 6.242-9.199 6.242-15.359l-1.398-0.117c0 5.758-1.949 10.543-5.844 14.359-3.89 3.813-8.598 5.547-14.117 5.199-5.496-0.375-10.199-2.707-14.121-7-3.895-4.32-5.84-9.359-5.84-15.121l-1.359-0.078c0 6.16 2.078 11.547 6.238 16.16 4.16 4.614 9.187 7.106 15.082 7.481 5.918 0.371 10.961-1.469 15.117-5.524z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g588">
+                    <g id="g590" clip-path="url(#clipPath254)">
+                      <g id="g592" transform="matrix(.79832 .05144 0 -.83312 13.15 440.42)">
+                        <g id="g596" mask="url(#mask272)">
+                          <path id="path598" style="fill-rule:evenodd;fill:url(#radialGradient280)" d="m35.078 15.121c3.895-3.816 5.844-8.601 5.844-14.359l-1.32-0.082c0 5.414-1.829 9.894-5.481 13.441-3.629 3.52-8.016 5.117-13.16 4.801-5.149-0.348-9.535-2.524-13.16-6.524-3.629-4-5.442-8.703-5.442-14.117l-1.359-0.082c0 5.762 1.945 10.801 5.84 15.121 3.922 4.293 8.625 6.625 14.121 7 5.519 0.348 10.227-1.386 14.117-5.199z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g600">
+                    <g id="g602" clip-path="url(#clipPath290)">
+                      <g id="g604" transform="matrix(.79832 .05128 0 -.83288 13.08 433.28)">
+                        <g id="g608" mask="url(#mask306)">
+                          <path id="path610" style="fill-rule:evenodd;fill:url(#radialGradient314)" d="m34.121 14.121c3.652-3.547 5.481-8.027 5.481-13.441l-1.364-0.078c0 4.984-1.679 9.132-5.039 12.437-3.387 3.281-7.465 4.773-12.238 4.481-4.773-0.293-8.84-2.305-12.199-6.04-3.387-3.734-5.082-8.105-5.082-13.121l-1.321-0.078c0 5.414 1.813 10.117 5.442 14.117 3.625 4 8.011 6.176 13.16 6.524 5.144 0.316 9.531-1.281 13.16-4.801z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g612">
+                    <g id="g614" clip-path="url(#clipPath322)">
+                      <g id="g616" transform="matrix(.79832 .05144 0 -.83312 13.146 431.64)">
+                        <g id="g620" mask="url(#mask340)">
+                          <path id="path622" style="fill-rule:evenodd;fill:url(#radialGradient348)" d="m33.199 13.039c3.36-3.305 5.039-7.453 5.039-12.437l-1.16-0.082c0 4.668-1.57 8.535-4.719 11.601-3.144 3.067-6.945 4.465-11.398 4.199-4.453-0.293-8.254-2.187-11.402-5.679-3.145-3.493-4.719-7.559-4.719-12.2l-1.16-0.082c0 5.016 1.695 9.387 5.082 13.121 3.359 3.735 7.426 5.747 12.199 6.04 4.773 0.292 8.851-1.2 12.238-4.481z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g624">
+                    <g id="g626" clip-path="url(#clipPath358)">
+                      <g id="g628" transform="matrix(.79832 .05128 0 -.83344 13.065 428.1)">
+                        <g id="g632" mask="url(#mask376)">
+                          <path id="path634" style="fill-rule:evenodd;fill:url(#radialGradient384)" d="m32.359 12.121c3.149-3.066 4.719-6.933 4.719-11.601l-1.117-0.079c0 4.344-1.469 7.946-4.402 10.797-2.934 2.883-6.465 4.188-10.598 3.922-4.133-0.293-7.668-2.055-10.602-5.281-2.933-3.25-4.398-7.039-4.398-11.359l-1.121-0.079c0 4.641 1.574 8.707 4.719 12.2 3.148 3.492 6.949 5.386 11.402 5.679 4.453 0.266 8.254-1.132 11.398-4.199z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g636">
+                    <g id="g638" clip-path="url(#clipPath394)">
+                      <g id="g640" transform="matrix(.798 .056 .0128 -.90896 -89.776 493.17)">
+                        <g id="g644" mask="url(#mask412)">
+                          <path id="path646" style="fill-rule:evenodd;fill:url(#radialGradient420)" d="m33.359 0.719-0.718-0.078c0.187 3.441-0.813 6.332-3 8.679-2.243 2.399-5.055 3.465-8.442 3.2-3.574-0.266-6.558-1.895-8.961-4.879-2.371-2.961-3.371-6.282-3-9.961l-0.879-0.121c-0.425 4 0.641 7.589 3.2 10.761 2.535 3.2 5.75 4.934 9.64 5.2 3.629 0.265 6.629-0.895 9-3.481 2.321-2.504 3.375-5.613 3.16-9.32z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g648">
+                    <g id="g650" clip-path="url(#clipPath430)">
+                      <g id="g652" transform="matrix(.798 .05632 .0124 -.90872 -86.12 495.96)">
+                        <g id="g656" mask="url(#mask448)">
+                          <path id="path658" style="fill-rule:evenodd;fill:url(#radialGradient456)" d="m21.199 12.52c3.387 0.265 6.199-0.801 8.442-3.2 2.187-2.347 3.187-5.238 3-8.679l-0.719-0.121c0.156 3.226-0.789 5.921-2.844 8.082-2.078 2.21-4.691 3.199-7.84 2.957-3.332-0.266-6.105-1.774-8.316-4.52-2.215-2.746-3.149-5.824-2.801-9.238l-0.883-0.121c-0.371 3.679 0.629 7 3 9.961 2.403 2.984 5.387 4.613 8.961 4.879z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g660">
+                    <g id="g662" clip-path="url(#clipPath466)">
+                      <g id="g664" transform="matrix(.79808 .05592 .01256 -.90936 -87.392 489.05)">
+                        <g id="g668" mask="url(#mask482)">
+                          <path id="path670" style="fill-rule:evenodd;fill:url(#radialGradient490)" d="m21.238 11.559c3.149 0.242 5.762-0.747 7.84-2.957 2.055-2.161 3-4.856 2.844-8.082l-0.723-0.079c0.133 2.985-0.758 5.481-2.679 7.481-1.946 2.023-4.375 2.918-7.282 2.68-3.066-0.27-5.613-1.668-7.636-4.204-2.055-2.503-2.934-5.332-2.641-8.476l-0.84-0.121c-0.348 3.414 0.586 6.492 2.801 9.238 2.211 2.746 4.984 4.254 8.316 4.52z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g672">
+                    <g id="g674" clip-path="url(#clipPath498)">
+                      <g id="g676" transform="matrix(.798 .05632 .01272 -.90888 -88.632 490.21)">
+                        <g id="g680" mask="url(#mask516)">
+                          <path id="path682" style="fill-rule:evenodd;fill:url(#radialGradient524)" d="m21.238 10.602c2.907 0.238 5.336-0.653 7.282-2.68 1.921-2 2.812-4.496 2.679-7.481l-0.64-0.082c0.136 2.774-0.704 5.082-2.52 6.922-1.812 1.891-4.078 2.719-6.801 2.481-2.824-0.242-5.183-1.535-7.078-3.883-1.894-2.344-2.719-4.973-2.48-7.879l-0.719-0.078c-0.293 3.144 0.586 5.973 2.641 8.476 2.023 2.536 4.57 3.934 7.636 4.204z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="g684">
+                    <g id="g686" clip-path="url(#clipPath534)">
+                      <g id="g688" transform="matrix(.798 .05632 .0124 -.9088 -85.816 488.53)">
+                        <g id="g692" mask="url(#mask552)">
+                          <path id="path694" style="fill-rule:evenodd;fill:url(#radialGradient560)" d="m21.238 9.762c2.723 0.238 4.989-0.59 6.801-2.481 1.816-1.84 2.656-4.148 2.52-6.922l-0.598-0.078c0.078 2.586-0.707 4.735-2.359 6.438-1.707 1.734-3.817 2.496-6.321 2.281-2.64-0.238-4.84-1.441-6.601-3.602-1.735-2.16-2.492-4.597-2.282-7.316l-0.718-0.082c-0.239 2.906 0.586 5.535 2.48 7.879 1.895 2.348 4.254 3.641 7.078 3.883z" inkscape:connector-curvature="0"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g696">
+      <path id="path698" style="fill-rule:evenodd;fill:#c5e7ed" d="m21.16 6.24 0.36-0.199-0.161-0.403-0.199 0.602z" inkscape:connector-curvature="0"/>
+      <path id="path700" style="fill-rule:evenodd;fill:#7d9929" d="m9.762 1.92c0.238-0.028 0.57-0.012 1 0.043l1.238 0.199-1.961-0.52-0.277 0.278z" inkscape:connector-curvature="0"/>
+      <path id="path702" style="fill-rule:evenodd;fill:#7d9929" d="m12.961 2.4-1.68 0.801-0.203 0.32c1.043 1.145 2.856 1.758 5.442 1.84h0.359c0.242 0 1.109-0.094 2.601-0.281v-0.121l-1.242-0.879 1.442 0.121-6.719-1.801z" inkscape:connector-curvature="0"/>
+      <path id="path704" style="fill-rule:evenodd;fill:#7d9929" d="m26.641 4.478h1.16c0.453 0 0.758 0.043 0.918 0.121l-0.078 0.282-0.321 0.718c0.692 0.161 1.442 0.227 2.242 0.2 0.719-0.024 1.399-0.227 2.04-0.598 0.531-0.32 0.839-0.629 0.918-0.922l0.082-0.316-0.403-0.442-7.679 0.321 0.082 0.078 0.878 0.718 0.161-0.16z" inkscape:connector-curvature="0"/>
+      <path id="path706" style="fill-rule:evenodd;fill:#7d9929" d="m20.801 6.4 0.039 0.117c0 0.321 0.027 0.535 0.082 0.645l0.238-0.801v-0.121l0.199-0.602 0.161 0.403 0.039 0.238 0.16 0.441 0.84-1.64c0.027-0.051 0.043-0.172 0.043-0.36-0.028-0.187-0.016-0.308 0.039-0.359-0.321-0.082-0.614-0.109-0.879-0.082l-3.524-0.199 1.242 0.879v0.121c0 0.265 0.04 0.547 0.122 0.84 0.05-0.051 0.105-0.172 0.16-0.36 0.023-0.16 0.078-0.265 0.16-0.32 0.133 0.242 0.199 0.586 0.199 1.039 0.133-0.184 0.305-0.465 0.52-0.84l0.16 0.961z" inkscape:connector-curvature="0"/>
+      <path id="path708" style="fill-rule:evenodd;fill:#7d9929" d="m27.398 6.041 0.321 0.597c0.32-0.503 0.519-0.851 0.601-1.039l0.321-0.718 0.078-0.282c-0.16-0.082-0.465-0.121-0.918-0.121h-1.16l-0.161 0.16-0.441 0.282 0.121 0.043-0.16 0.476 0.199 0.481 0.121-0.317c0.078 0.051 0.266 0.266 0.559 0.637 0.109-0.105 0.176-0.32 0.199-0.637l0.32 0.438z" inkscape:connector-curvature="0"/>
+      <path id="path710" style="fill-rule:evenodd;fill:#7d9929" d="m26 5.439 0.16-0.48-0.121-0.039-1.641-0.399c0.161 0.051 0.282 0.117 0.364 0.199 0.105 0.082 0.359 0.36 0.758 0.84 0.054 0.16 0.132 0.242 0.242 0.242l0.238-0.363z" inkscape:connector-curvature="0"/>
+      <path id="path712" style="fill-rule:evenodd;fill:#7d9929" d="m9.922 3.842c0.078 0 0.133-0.043 0.156-0.122 0.055-0.054 0.215-0.265 0.481-0.64 0.027 0.187 0.054 0.32 0.082 0.398 0.05 0.457 0.121 0.75 0.199 0.883 0.055-0.16 0.133-0.441 0.238-0.84l0.203-0.32 1.68-0.801c-0.32-0.133-0.641-0.215-0.961-0.238l-1.238-0.203c-0.43-0.051-0.762-0.067-1-0.039l-0.282 0.242 0.04 0.117c0 0.398 0.027 0.695 0.082 0.883 0 0.078 0.027 0.199 0.078 0.355 0.082 0.243 0.16 0.348 0.242 0.325z" inkscape:connector-curvature="0"/>
+      <path id="path714" style="fill-rule:evenodd;fill:#7d9929" d="m10.078 1.599h-0.238v-0.039l-4.078-0.121 0.039 0.52c-0.055 0.293-0.067 0.48-0.039 0.558 0.133 0 0.41-0.105 0.84-0.316-0.082 0.32-0.067 0.492 0.039 0.519 0.32-0.347 0.519-0.48 0.597-0.402 0.028 0.027 0.043 0.231 0.043 0.602 0 0.132 0.051 0.187 0.16 0.16 0.133-0.028 0.25-0.094 0.36-0.199 0.105-0.082 0.238-0.2 0.398-0.36v0.68c0 0.266 0.016 0.426 0.039 0.48 0.215-0.132 0.481-0.496 0.801-1.082l1.039-1z" inkscape:connector-curvature="0"/>
+      <path id="path716" style="fill-rule:evenodd;fill:#7d9929" d="m36.32 3.681c0.028 0 0.106 0.039 0.239 0.118 0.082 0.082 0.148 0.109 0.203 0.082l0.117-0.321c0.027-0.105 0.094-0.133 0.199-0.082 0.082 0.055 0.203 0.176 0.36 0.364 0.054-0.243 0.054-0.481 0-0.723l0.281 0.281c0.082-0.105 0.109-0.281 0.082-0.519l0.558 0.281c0-0.082-0.011-0.199-0.039-0.36-0.054-0.16-0.066-0.281-0.039-0.363-0.187-0.105-0.347-0.117-0.48-0.039l-5.403 0.121 1.442 1.719 0.121 0.238c0.32 0.403 0.504 0.617 0.559 0.641 0.054-0.133 0.105-0.383 0.16-0.758 0.347 0.348 0.613 0.586 0.8 0.719 0.028-0.106 0.012-0.293-0.042-0.559v-0.359c0.054 0 0.16 0.078 0.32 0.238 0.054-0.055 0.082-0.281 0.082-0.68 0.215-0.082 0.371-0.093 0.48-0.039z" inkscape:connector-curvature="0"/>
+      <path id="path718" style="fill-rule:evenodd;fill:#94b530" d="m3.641 0.002v0.636c1.894 0.961 4.504 1.895 7.839 2.801 3.68 1.016 7 1.613 9.961 1.801 4.586 0.266 8.598 0.012 12.039-0.762 2.239-0.504 4.012-1.172 5.321-2v-0.359l-35.16-2.117z" inkscape:connector-curvature="0"/>
+      <path id="path720" style="fill-rule:evenodd;fill:#403454" d="m10.238 17.279-0.078 0.32-0.16 0.321-0.199 0.242-0.082 0.078h-0.078l-0.282-0.078 0.039-1.883 0.481 0.039 0.242 0.082 0.039 0.039 0.078 0.84zm0.563 0.641 0.121-0.641v-0.559l-0.121-0.519c-0.082-0.215-0.172-0.348-0.281-0.402-0.188-0.106-0.375-0.172-0.559-0.2l-1.121-0.039-0.078 0.039-0.082 3.161 0.922 0.242h0.16l0.199-0.043 0.598-0.559 0.242-0.48zm-2.801 2.441c0.188 0.024 0.465 0.039 0.84 0.039l1.16 0.039 0.121 0.039 0.559-0.078c0.242-0.055 0.465-0.16 0.679-0.32 0.243-0.16 0.481-0.426 0.719-0.801 0.297-0.586 0.457-1.144 0.481-1.68 0.082-0.558 0.066-1.093-0.039-1.597-0.028-0.215-0.122-0.496-0.282-0.84l-0.316-0.442v-0.039c-0.16-0.16-0.442-0.347-0.844-0.562-0.453-0.184-0.906-0.277-1.359-0.277l-0.36-0.043v-2.879c0-0.266-0.078-0.442-0.238-0.52-0.109-0.027-0.199-0.055-0.281-0.082l-1.68-0.078c-0.082 0-0.187 0.039-0.32 0.121v0.039l-0.16 0.36 0.121 7.199c-0.215 0.027-0.348 0.187-0.403 0.48l-0.039 1.242c0 0.161 0.055 0.305 0.161 0.438 0.105 0.109 0.226 0.16 0.359 0.16l1.121 0.082zm0.879-0.68c-0.399 0-0.691-0.015-0.879-0.043l-0.961-0.078 0.039-0.879h0.402l-0.082-7.722 1.282 0.082v3.437l1.039 0.082c0.453 0 0.816 0.094 1.082 0.282 0.32 0.105 0.547 0.226 0.679 0.359l0.2 0.359 0.199 0.559c0.055 0.641 0.066 1.109 0.043 1.402-0.11 0.531-0.254 1.012-0.442 1.438l-0.441 0.48c-0.105 0.106-0.277 0.188-0.519 0.242l-0.399 0.039h-0.082l-0.039 0.161v-0.161l-1.121-0.039zm8.601-8.043 0.961 0.122-2.562 8.16-1.277-0.039-1.961-8.563 1.199 0.082 0.398 2.961 2.403 0.117 0.839-2.84zm4.879 6.883-0.16 0.199-0.078 0.04-0.043 0.039v-0.039l-0.277-0.04 0.039-1.8h0.082l0.359 0.039c0.133 0 0.199 0.027 0.199 0.082l0.04 0.039 0.082 0.238v0.524l-0.082 0.32-0.161 0.359zm-6.078-2.359c0-0.188-0.121-0.281-0.359-0.281h-1.281l0.718 3.16 0.922-2.879zm-0.281 4.519c0.238 0 0.398-0.121 0.48-0.363l2.68-8.519c0.055-0.184 0.039-0.348-0.039-0.481l-0.402-0.277-1.36-0.16c-0.265 0-0.425 0.121-0.48 0.359l-0.68 2.52-1.398-0.079-0.321-2.562c-0.054-0.32-0.226-0.481-0.519-0.481l-1.563-0.078c-0.16 0-0.277 0.067-0.359 0.2-0.105 0.132-0.144 0.281-0.117 0.441l2.078 9c0.055 0.211 0.215 0.344 0.48 0.398l1.52 0.082zm5.121-1.363 0.438 0.082 0.121 0.039 0.359 0.082h0.281l0.321-0.242 0.281-0.32 0.199-0.481c0.106-0.183 0.16-0.383 0.16-0.597l-0.16-1.039c-0.027-0.161-0.109-0.297-0.242-0.403-0.16-0.105-0.332-0.172-0.52-0.199l-0.359-0.039h-0.801l-0.078 3.117zm2.84-3.117 0.199 0.559c0.055 0.425 0.055 0.867 0 1.32-0.027 0.426-0.16 0.879-0.398 1.359-0.16 0.242-0.297 0.403-0.403 0.481l-0.48 0.281-0.399 0.039-2.878-0.16 0.078-0.84h0.32l-0.039-7.48 1.199 0.121v3.281l0.918 0.078 0.801-3.238 1.48 0.078-1.359 3.32 0.121 0.078c0.293 0.11 0.504 0.242 0.641 0.403h0.039l0.16 0.32zm0.801 0.437c-0.055-0.371-0.149-0.652-0.282-0.839l-0.242-0.321-0.039-0.078-0.32-0.32 1.16-2.918c0.082-0.16 0.066-0.336-0.039-0.524-0.105-0.132-0.238-0.226-0.398-0.277l-1.801-0.121c-0.266 0-0.469 0.238-0.602 0.719l-0.398 1.519v-1.758c0-0.347-0.16-0.546-0.481-0.601l-1.558-0.078c-0.137 0-0.242 0.039-0.321 0.121-0.109 0.133-0.16 0.277-0.16 0.437l0.078 6.922c-0.187 0.024-0.32 0.184-0.398 0.481l-0.039 1.199c0 0.16 0.051 0.277 0.156 0.359 0.082 0.133 0.188 0.2 0.32 0.2l1.082 0.121c0.375 0 0.641 0.011 0.801 0.039l1.199 0.039 0.52-0.078c0.188-0.028 0.414-0.133 0.68-0.321 0.187-0.105 0.414-0.359 0.679-0.761 0.266-0.586 0.414-1.133 0.442-1.637 0.054-0.535 0.039-1.043-0.039-1.524zm4.636 2.68v1.203l-0.039 0.039-3.437-0.199 0.039-1.199 1.078-0.082 0.039-6.918 1.641 0.156-0.36 6.961 1.039 0.039zm7.321 1.641h-0.438l-1.121-0.117-1.32-2.762-1.879 2.64-1.16-0.121 2.48-3.398c0.078-0.082 0.078-0.227 0-0.441l-2-4.161 1.117 0.039 0.321 0.043 0.16 0.278 3.84 8zm-0.039 0.679c0.453 0 0.691-0.171 0.718-0.519 0.028-0.078-0.027-0.305-0.16-0.68l-3.8-7.84c-0.184-0.347-0.36-0.547-0.516-0.597l-0.481-0.082-1.441-0.039c-0.215 0-0.359 0.078-0.441 0.238-0.079 0.187-0.079 0.359 0 0.519l2.082 4.243v0.039l-2.602 3.48 0.043-1.238c0-0.32-0.176-0.508-0.52-0.563h-0.48l0.277-6.039-0.039-0.519c-0.05-0.266-0.199-0.403-0.441-0.403l-2-0.199c-0.106 0-0.211 0.039-0.32 0.121-0.106 0.106-0.161 0.239-0.161 0.399v6.48l-0.597 0.039c-0.266 0-0.426 0.16-0.481 0.481l-0.082 1.519 0.121 0.403c0.11 0.105 0.227 0.16 0.36 0.16l3.441 0.277h0.238c0.215 0 0.387-0.117 0.524-0.359l0.039-0.078 0.039 0.078c0.082 0.187 0.215 0.308 0.398 0.359l1.321 0.121c0.269 0 0.441-0.027 0.519-0.078l0.121-0.082 1.403-1.879 0.879 1.879c0.027 0.133 0.148 0.227 0.359 0.281l1.68 0.078z" inkscape:connector-curvature="0"/>
+      <path id="path722" style="fill-rule:evenodd;fill:#ffffff" d="m33.801 18.478 1.238 2.563 1.602 0.121 0.281-0.043-0.121-0.399-4-8.16-1-0.121c-0.348 0-0.613-0.012-0.801-0.039l2.078 4.442c0.11 0.16 0.133 0.238 0.082 0.238l-2.719 3.719 1.598 0.121 0.121-0.121 1.641-2.321zm-4.242 2.082v-1.359l-1-0.039 0.32-6.563c0-0.238-0.012-0.359-0.039-0.359l-1.918-0.238-0.043 6.957-1.039 0.082-0.078 1.519 3.398 0.239 0.199 0.043c0.082 0 0.133-0.043 0.161-0.122l0.039-0.16zm-5.68-4.8-0.641-0.442 1.364-3.359-1.801-0.16-0.879 3.281-0.641-0.039 0.039-3.321-1.519-0.082 0.039 2.84 0.039 0.203-0.039 4.438-0.36-0.039-0.039 1.199 1.84 0.121c0.321 0.027 0.531 0.027 0.641 0l0.437 0.039 0.52-0.039 0.562-0.238c0.133-0.137 0.293-0.32 0.481-0.563 0.238-0.613 0.383-1.105 0.437-1.48 0.055-0.481 0.028-0.934-0.078-1.359l-0.203-0.598-0.199-0.402zm-2.199 3.558-0.399-0.117 0.039-2.801 1 0.039c0.239 0.028 0.387 0.094 0.442 0.199 0.133 0.082 0.211 0.176 0.238 0.282l0.078 0.441v0.559l-0.078 0.519-0.199 0.403-0.321 0.359-0.199 0.16h-0.242l-0.359-0.043zm-5.602-3.117-0.719 2.277-0.519-2.359h1.039l0.199 0.082zm1.281-4.723-0.839 2.883-2.122-0.16-0.437-2.961-1.563-0.078 2.082 8.957 1.52 0.043 2.68-8.524-1.321-0.16zm-8.48 8.403 1.121 0.039c0.133 0.027 0.32 0.015 0.559-0.039 0.136 0 0.32-0.067 0.562-0.2 0.16-0.16 0.32-0.363 0.481-0.601 0.238-0.481 0.398-0.985 0.476-1.52 0.055-0.48 0.055-0.945 0-1.398l-0.277-0.641-0.242-0.402c-0.161-0.16-0.387-0.305-0.68-0.438-0.266-0.136-0.652-0.226-1.16-0.281l-0.879-0.039v-3.441l-1.641-0.078 0.082 7.718-0.32-0.039-0.082 1.239 1.121 0.082c0.188 0.023 0.48 0.039 0.879 0.039zm1.562-1.52-0.519 0.438c-0.082 0.027-0.188 0.027-0.32 0l-0.762-0.118 0.039-2.921 1.082 0.039 0.48 0.16 0.2 0.359 0.078 0.442v0.558c0 0.242-0.028 0.43-0.078 0.563l-0.2 0.48z" inkscape:connector-curvature="0"/>
+      <g id="g724">
+        <g id="g726" clip-path="url(#clipPath728)">
+          <g id="g732" transform="matrix(-.44648 -.66376 -.66376 .44648 -.43960 24.24)">
+            <g id="g754" mask="url(#mask746)">
+              <path id="path762" style="fill-rule:evenodd;fill:url(#linearGradient756)" d="m3.641 0.002v21.597l35.398 1.602-0.238-21.082-35.16-2.117z" inkscape:connector-curvature="0"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path id="path764" style="fill-rule:evenodd;fill:#fffbeb" d="m3.559 21.799c0.16-0.028 0.281 0 0.363 0.082-0.11-1.493-0.16-4.161-0.16-8l-0.121-13.879-0.121 6.957v14.32l0.039 0.52z" inkscape:connector-curvature="0"/>
+      <path id="path766" style="fill-rule:evenodd;fill:#6f6072" d="m37.84 23.162c0.668 0 0.988-0.027 0.961-0.082l-34.922-1.559v0.278l1.48 0.043c20.989 0.878 31.813 1.32 32.481 1.32z" inkscape:connector-curvature="0"/>
+      <path id="path768" style="fill-rule:evenodd;fill:#fffbeb" d="m38.602 23.279-35-1.559c-0.11-0.027-0.176 0.028-0.204 0.161v0.16c0.137-0.028 0.723-0.028 1.762 0 20.985 0.906 31.813 1.359 32.481 1.359s0.984-0.039 0.961-0.121z" inkscape:connector-curvature="0"/>
+    </g>
+  </g>
+<metadata><rdf:RDF><cc:Work><dc:format>image/svg+xml</dc:format><dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/><cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/><dc:publisher><cc:Agent rdf:about="http://openclipart.org/"><dc:title>Openclipart</dc:title></cc:Agent></dc:publisher></cc:Work><cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/"><cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/><cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/><cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/></cc:License></rdf:RDF></metadata></svg>

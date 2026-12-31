@@ -6232,13 +6232,113 @@
 | Fried bacon image. | freesvg_45518.svg |
 | Cartoon image of a hamburger telling you to eat it. | freesvg_45519.svg |
 | Vector image of barbecue meat. | freesvg_45520.svg |
+| Fried egg with sausages - A new version of the same work I had done for one of my projects. | freesvg_45522.svg |
 | Sausage and egg in simple wok. | freesvg_45523.svg |
 | Salami sliced on a wooden board. | freesvg_45525.svg |
 | Sausage sliced on a plate. | freesvg_45526.svg |
 | Owl cooking a sausage. | freesvg_45527.svg |
 | A round slice of mortadella, the typical Italian sausage from Bologna, pink with white fat spots. | freesvg_45528.svg |
 | Vector image of sausage in bagel. | freesvg_45529.svg |
+| Vector image of pizza slice. | freesvg_45530.svg |
 | Hot dog with a pickle. | freesvg_45531.svg |
+| Outdoor charcoal barbecue with some sausages and burgers cooking on it. | freesvg_45532.svg |
+| Slice of watermelon to cool down in the hot summer. | freesvg_45534.svg |
+| Slice of cake with chocolate frosting. | freesvg_45535.svg |
+| Slice of green lemon. | freesvg_45537.svg |
+| Slice of delicious lemon meringue pie. | freesvg_45538.svg |
+| A lime slice with various line styles. | freesvg_45539.svg |
+| Slice of pepperoni pizza with extra cheese. | freesvg_45540.svg |
+| Slice of cherry pie. | freesvg_45541.svg |
+| Circle made of different rainbow colors. | freesvg_45542.svg |
+| Piece of sliced orange. | freesvg_45543.svg |
+| Simple image of pumpkin pie. | freesvg_45544.svg |
+| Orange or tangerine and a slice. | freesvg_45545.svg |
+| Vector image of furnace slice bar. | freesvg_45548.svg |
+| Vector image of watermelon slice. | freesvg_45549.svg |
+| Papaya sliced in half. | freesvg_45551.svg |
+| Black and white image of sliced champignons. | freesvg_45552.svg |
+| A delicious slice of mincemeat pie. | freesvg_45553.svg |
+| A slice of watermelon. | freesvg_45554.svg |
+| Slice of green cucumber. | freesvg_45555.svg |
+| Icon of lemon slices. | freesvg_45556.svg |
+| Vector image of one lemon and another half. | freesvg_45558.svg |
+| A lemon slice. | freesvg_45561.svg |
+| Vector image of papaya fruit. | freesvg_45562.svg |
+| An orange or tangerine with a leaf. | freesvg_45563.svg |
+| Two zucchini, one sliced. | freesvg_45564.svg |
+| Vector image of two carrot halves. | freesvg_45566.svg |
+| Smiling man made out of watermelon slice. | freesvg_45568.svg |
+| Watermelon slice with ''I love summer'' sentence. | freesvg_45569.svg |
+| Vector image of watermelon popsicle. | freesvg_45571.svg |
+| Simple watermelon image. | freesvg_45575.svg |
+| Juice, cake, cupcake, soup made of carrot. | freesvg_45576.svg |
+| Block of tasty cheese. | freesvg_45577.svg |
+| Icon of a simple, old knife. | freesvg_45578.svg |
+| Simple image of Japanese knife. | freesvg_45579.svg |
+| Vector image of a cold weapon. | freesvg_45580.svg |
+| Cartoon image of a back sword. | freesvg_45581.svg |
+| White bread slice. | freesvg_45584.svg |
+| Big glass filled with cocktail. | freesvg_45587.svg |
+| Simple image of a kitchen knife. | freesvg_45588.svg |
+| Black silhouette of a running person. | freesvg_45589.svg |
+| Running business man with briefcase. | freesvg_45590.svg |
+| Black and white border with running man on it. | freesvg_45591.svg |
+| Vector image of colorful running man formed in one big arrow. | freesvg_45592.svg |
+| Abstract colorful arrow. | freesvg_45593.svg |
+| Men running in the shape of an arrow. | freesvg_45594.svg |
+| Black silhouette of running man. | freesvg_45595.svg |
+| Black silhouette of man running. | freesvg_45596.svg |
+| Man tired from running. | freesvg_45597.svg |
+| Simple image of runner. | freesvg_45598.svg |
+| Blue silhouette of a running man. | freesvg_45599.svg |
+| Running chicken with a man on his back. | freesvg_45600.svg |
+| Cartoon man looking behind in anger. | freesvg_45602.svg |
+| Stick man walking fast to the right. | freesvg_45603.svg |
+| Simple running image. | freesvg_45604.svg |
+| Poster with running symbols. | freesvg_45605.svg |
+| Man running through field. | freesvg_45608.svg |
+| Man trying to catch the rat. | freesvg_45609.svg |
+| Comic image of an old death angel. | freesvg_45610.svg |
+| A man running with a cup of coffee. | freesvg_45611.svg |
+| Comic image of three hotel workers. | freesvg_45613.svg |
+| A black and white cartoon sketch of a young man in a T-shirt and shorts running with arms outstretched. By bujung. | freesvg_45614.svg |
+| Cartoon image of man running. | freesvg_45615.svg |
+| A blue stick man running. | freesvg_45616.svg |
+| Blue stick man running to the right. | freesvg_45617.svg |
+| Blue stick man running left. | freesvg_45618.svg |
+| Blue stick man figure illustrating running. | freesvg_45619.svg |
+| Frame with abstract design. | freesvg_45642.svg |
+| Flourish ornamental design in black and white. | freesvg_45643.svg |
+| Floral design in black and white color. | freesvg_45644.svg |
+| Drawing of an abstract floral design. | freesvg_45645.svg |
+| Seamless party pattern. | freesvg_45646.svg |
+| Simple illustration of party food. | freesvg_45647.svg |
+| Retro image of Thanksgiving party. | freesvg_45648.svg |
+| Colorful poster with lines. | freesvg_45649.svg |
+| Cartoon penguin celebrating birthday. | freesvg_45650.svg |
+| Vector image of party hat. | freesvg_45651.svg |
+| Simple green and yellow party hat. | freesvg_45652.svg |
+| Cartoon party hat. | freesvg_45653.svg |
+| Partying with confetti and stars. | freesvg_45654.svg |
+| Vector image of party confetti. | freesvg_45655.svg |
+| Vector image of four versions of the same dress for party. | freesvg_45657.svg |
+| Retro illustration of piano party. | freesvg_45661.svg |
+| Border with party symbols. | freesvg_45664.svg |
+| Gray image of two party hats. | freesvg_45665.svg |
+| Box with items for water party. | freesvg_45666.svg |
+| Vector image of double party pack. | freesvg_45667.svg |
+| Party pack made for children's party. | freesvg_45668.svg |
+| Party box for monster's bash. | freesvg_45669.svg |
+| Official permission for mountaineering. | freesvg_45670.svg |
+| Vector image of nylon pool package. | freesvg_45671.svg |
+| Simple image of a party box. | freesvg_45672.svg |
+| Rainbow party box. | freesvg_45674.svg |
+| Vector image of themed party box. | freesvg_45675.svg |
+| Party box for countryside or nature. | freesvg_45677.svg |
+| Simple image of party pack. | freesvg_45682.svg |
+| Box with winter entertainment. | freesvg_45683.svg |
+| Vector image of party pack. | freesvg_45685.svg |
+| Simple image of party poster. | freesvg_45687.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
