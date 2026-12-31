@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg1878" viewBox="0 0 283.23 36.514" version="1.0">
+  <defs id="defs3">
+    <linearGradient id="linearGradient9478" x1="-451.31" xlink:href="#linearGradient11462" gradientUnits="userSpaceOnUse" y1="-228.7" gradientTransform="matrix(-1.6732 0 0 -1.1476 -296.47 -123.48)" x2="-434.34" y2="-246.58"/>
+    <linearGradient id="linearGradient9375" x1="155.51" xlink:href="#linearGradient11462" gradientUnits="userSpaceOnUse" y1="-459.75" gradientTransform="matrix(0 1.6732 -1.1476 0 -237.29 -125.73)" x2="173.43" y2="-440.71"/>
+    <linearGradient id="linearGradient9351" x1="248.07" xlink:href="#linearGradient11462" gradientUnits="userSpaceOnUse" y1="224.94" gradientTransform="matrix(1.6732 0 0 1.1476 -203.14 -119.82)" x2="230.58" y2="244.74"/>
+    <linearGradient id="linearGradient11462">
+      <stop id="stop11464" stop-color="#80ff26" offset="0"/>
+      <stop id="stop11466" stop-color="#2c9600" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient9447" x1="-155.74" xlink:href="#linearGradient11462" gradientUnits="userSpaceOnUse" y1="558.8" gradientTransform="matrix(0 -1.6732 1.1476 0 -269.01 -124.96)" x2="-171.94" y2="541.27"/>
+  </defs>
+  <g id="layer1" stroke-linejoin="round" stroke="#116b1c" stroke-width="1.75" transform="translate(-179.04 -131.64)">
+    <path id="path10079" style="color:#000000" fill="url(#linearGradient9478)" d="m440.51 162.91v-5.35h20.89v-15.29h-20.89v-5.38l-13.87 13.03 13.87 12.99z"/>
+    <path id="path10081" style="color:#000000" fill="url(#linearGradient9375)" d="m292.55 153.41h-5.35v-20.89h-15.29v20.89h-5.38l13.03 13.87 12.99-13.87z"/>
+    <path id="path10083" style="color:#000000" fill="url(#linearGradient9351)" d="m200.81 136.89v5.34h-20.89v15.3h20.89v5.38l13.87-13.03-13.87-12.99z"/>
+    <path id="path10085" style="color:#000000" fill="url(#linearGradient9447)" d="m348.77 146.39h5.34v20.89h15.3v-20.89h5.38l-13.03-13.87-12.99 13.87z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>green arrows set</dc:title>
+        <dc:date>2008-01-29T13:03:25</dc:date>
+        <dc:description>Kuba's green arrows set, put into separate files.</dc:description>
+        <dc:source>http://openclipart.org/detail/12136/green-arrows-set-by-pitr-12136</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>pitr</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>arrow</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>collection</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>remix</rdf:li>
+            <rdf:li>set</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
