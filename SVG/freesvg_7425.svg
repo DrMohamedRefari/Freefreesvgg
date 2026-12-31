@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 427.5 427.5" version="1.0">
+  <g id="layer1" transform="translate(-.000015547 .000012418)">
+    <path id="path2162" d="m249 213.1a25.506 25.506 0 1 1 -51.01 0 25.506 25.506 0 1 1 51.01 0z" transform="matrix(.86186 0 0 .86186 21.128 30.092)" stroke="#db0c49" stroke-width="1.1226" fill="none"/>
+    <path id="path2182" d="m257.14 218.93a56.429 56.429 0 1 1 -112.85 0 56.429 56.429 0 1 1 112.85 0z" transform="matrix(1.3596 0 0 1.3596 -59.133 -83.896)" stroke="#db0c49" stroke-width=".81741" fill="none"/>
+    <g id="g3301" transform="translate(.000015547 -.000012418)">
+      <path id="path3403" stroke="#999" stroke-width=".125" fill="none" d="m213.75 0.40625c-117.76 0-213.34 95.581-213.34 213.34-0.00375 117.76 95.577 213.34 213.34 213.34s213.34-95.58 213.34-213.34-95.58-213.34-213.34-213.34z"/>
+      <path id="path2171" transform="matrix(1.5052 0 0 1.5052 -88.367 -115.78)" fill="#999" d="m257.14 218.93a56.429 56.429 0 1 1 -112.85 0 56.429 56.429 0 1 1 112.85 0z"/>
+    </g>
+    <text id="text3305" style="text-anchor:middle;text-align:center" xml:space="preserve" font-size="19.225px" y="187.633" x="213.64502" font-family="MS Reference Sans Serif" fill="#000000">
+      <tspan id="tspan3307" y="187.633" x="213.64502">Lighscribe</tspan>
+      <tspan id="tspan3309" y="211.66407" x="213.64502">Template</tspan>
+      <tspan id="tspan3311" y="227.46166" x="213.64502" style="text-anchor:middle;text-align:center" font-size="10px">All outside the grey area</tspan>
+      <tspan id="tspan3313" y="239.96166" x="213.64502" style="text-anchor:middle;text-align:center" font-size="10px">will be scribben by the light</tspan>
+      <tspan id="tspan3315" y="252.46166" x="213.64502" style="text-anchor:middle;text-align:center" font-size="10px">:)</tspan>
+    </text>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>LightScribe CD DVD Template</dc:title>
+        <dc:date>2008-12-19T17:30:32</dc:date>
+        <dc:description>I am labeling discs through LightScribe. I found one other template, but I wanted a clear and simple to use one, so I created this. All outside the grey and inside the circle gets light-scribben. Should work with labelflash as well.</dc:description>
+        <dc:source>http://openclipart.org/detail/20766/lightscribe-cd-dvd-template-by-trink</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>trink</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>dvd</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>labelflash</rdf:li>
+            <rdf:li>lightscribe</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>technology</rdf:li>
+            <rdf:li>template</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

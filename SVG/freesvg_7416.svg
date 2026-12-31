@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg6441" viewBox="0 0 165.58 579.7" version="1.0">
+  <defs id="defs6443">
+    <radialGradient id="radialGradient9400" gradientUnits="userSpaceOnUse" cy="1529.2" cx="665.22" gradientTransform="matrix(.70204 -.0000032764 .0000046321 .99255 201.68 11.336)" r="18.343">
+      <stop id="stop17412" stop-color="#949494" offset="0"/>
+      <stop id="stop17414" stop-color="#cecece" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient9398" gradientUnits="userSpaceOnUse" cy="1666.4" cx="788.94" gradientTransform="matrix(1.6614 -.000033673 .000025044 1.0642 -521.86 -106.99)" r="77.112">
+      <stop id="stop8475" stop-color="#fff" offset="0"/>
+      <stop id="stop8476" stop-color="#a2a2a2" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient9396" y2="1746.5" gradientUnits="userSpaceOnUse" y1="1746.5" gradientTransform="translate(279.08 237.63)" x2="600.51" x1="435.31">
+      <stop id="stop6658" stop-color="#616161" offset="0"/>
+      <stop id="stop6664" stop-color="#fff" offset="0"/>
+      <stop id="stop6660" stop-color="#6d6d6d" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-356.78 -273.94)">
+    <g id="g9386" stroke-linejoin="round" stroke="#000" transform="matrix(1.3521 0 0 1.3521 -650.96 -1918.6)">
+      <path id="rect5747" d="m784.37 1832.7h45c6.38 0 11.51 5.1 11.51 11.5l25.5 177.1c0 6.3-5.14 11.5-11.52 11.5 0 0-7.42 16.1-46.65 16.1s-49.98-14.6-49.98-14.6c-6.38 0-11.52-5.1-11.52-11.5l26.14-178.6c0-6.4 5.14-11.5 11.52-11.5z" stroke-width="2.8" fill="url(#linearGradient9396)" fill-rule="evenodd"/>
+      <path id="path5750" d="m864.65 1666.4a75.712 37.584 0 1 1 -151.42 0 75.712 37.584 0 1 1 151.42 0z" fill-rule="evenodd" transform="matrix(.43960 0 0 .43960 460.73 1109.3)" stroke-width="2.8" fill="url(#radialGradient9398)"/>
+      <rect id="rect6676" fill-rule="evenodd" rx="4.0576" ry="2.2232" height="189.19" width="10.973" y="1653.1" x="802.2" stroke-width="2.564" fill="#fff"/>
+      <path id="path7566" d="m693.84 1521.5a16.943 16.806 0 1 1 -33.89 0 16.943 16.806 0 1 1 33.89 0z" fill-rule="evenodd" transform="translate(130.67 131.48)" stroke-width="2.8" fill="url(#radialGradient9400)"/>
+      <path id="path8464" d="m773.41 1636.5s-4.24 6.3-4.65 13.6c-0.41 7.4 3.01 15.9 3.01 15.9" stroke-width="2.412" stroke-linecap="round" fill="none"/>
+      <path id="path9354" d="m764.01 1623.7s-7.5 11.2-8.23 24.2c-0.72 13.1 5.32 28.1 5.32 28.1" stroke-width="4.2701" stroke-linecap="round" fill="none"/>
+      <path id="path9356" d="m838.79 1636.5s4.24 6.3 4.65 13.6c0.41 7.4-3.01 15.9-3.01 15.9" stroke-width="2.412" stroke-linecap="round" fill="none"/>
+      <path id="path9358" d="m848.19 1623.7s7.5 11.2 8.23 24.2c0.72 13.1-5.32 28.1-5.32 28.1" stroke-width="4.2701" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Wireless Transmitter</dc:title>
+        <dc:date>2009-05-01T09:35:20</dc:date>
+        <dc:description>A wireless Transmitter by Bradley Whittington</dc:description>
+        <dc:source>http://openclipart.org/detail/25677/wireless-transmitter-by-anonymous-25677</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>technology</rdf:li>
+            <rdf:li>transmitter</rdf:li>
+            <rdf:li>wireless</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3222" viewBox="0 0 127.73 83.603" version="1.0">
+  <defs id="defs3224">
+    <radialGradient id="radialGradient6164" gradientUnits="userSpaceOnUse" cy="467.6" cx="112.72" gradientTransform="matrix(1.5621 .72964 -1.1776 1.8831 524.61 -330.86)" r="6.5103">
+      <stop id="stop3264" stop-color="#b8d9e6" offset="0"/>
+      <stop id="stop3266" stop-color="#2669a9" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient6167" x1="105.1" xlink:href="#linearGradient5997" gradientUnits="userSpaceOnUse" y1="468.52" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="125.33" y2="468.52"/>
+    <linearGradient id="linearGradient6170" x1="103.06" xlink:href="#linearGradient6013" gradientUnits="userSpaceOnUse" y1="460.76" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="124.96" y2="460.76"/>
+    <linearGradient id="linearGradient6173" x1="102.51" xlink:href="#linearGradient6013" gradientUnits="userSpaceOnUse" y1="470.19" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="106.1" y2="470.19"/>
+    <linearGradient id="linearGradient5997">
+      <stop id="stop5999" stop-color="#706985" offset="0"/>
+      <stop id="stop6001" stop-color="#c8bfef" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6176" x1="106.02" xlink:href="#linearGradient5997" gradientUnits="userSpaceOnUse" y1="480.36" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="139.01" y2="480.36"/>
+    <linearGradient id="linearGradient6179" x1="119.89" xlink:href="#linearGradient6013" gradientUnits="userSpaceOnUse" y1="485.91" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="139.01" y2="485.91"/>
+    <linearGradient id="linearGradient6013">
+      <stop id="stop6015" stop-color="#260c72" offset="0"/>
+      <stop id="stop6017" stop-color="#c8bfef" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6182" x1="105.47" xlink:href="#linearGradient6013" gradientUnits="userSpaceOnUse" y1="483.69" gradientTransform="matrix(2.4767 0 0 2.1405 -129.1 -368.98)" x2="121.45" y2="483.69"/>
+    <filter id="filter5494" y="-.17674" width="1.1934" x="-.096695" height="1.3535">
+      <feGaussianBlur id="feGaussianBlur5496" stdDeviation="2.698568"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(-47.248 -56.532)">
+    <g id="g6184" transform="matrix(1 0 0 1.1185 -39.589 -626.86)">
+      <path id="path6158" opacity=".51064" d="m289.26 483.45l66.47-12.67-58.57-28.84-57.49 14.86 49.59 26.65z" fill-rule="evenodd" transform="matrix(1.0747 0 0 1.1778 -170.74 116.33)" filter="url(#filter5494)" fill="#252c4a"/>
+      <path id="path5594" d="m133.34 662.2l1.38-8.32 20.61 10.69 15.11 11.48-1.83 3.96-35.27-17.81z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6182)"/>
+      <path id="path5596" d="m169.53 680.01l0.46-4.36 43.96-12.66-0.45 4.75-43.97 12.27z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6179)"/>
+      <path id="path5598" d="m213.95 662.2l-15.57-10.3-21.98-8.7-41.68 9.89 19.69 10.69 14.66 11.48 44.88-13.06z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6176)"/>
+      <path id="path5602" d="m131.97 653.88l-5.95-1.58v-31.27l6.41 2.37-0.46 30.48z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6173)"/>
+      <path id="path5604" d="m127.39 620.24l46.26-8.71 5.5 2.77-47.18 8.71-4.58-2.77z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6170)"/>
+      <path id="path5606" d="m179.15 614.69l0.91 27.71-47.63 10.69v-30.08l46.72-8.32z" fill-rule="evenodd" stroke="#000" stroke-width="1.1512" fill="url(#linearGradient6167)"/>
+      <path id="path5600" d="m141.13 646.76l32.52-7.92v-19l-33.89 6.33 1.37 20.59z" fill-rule="evenodd" stroke="#3ca3ba" stroke-width="1.1512" fill="url(#radialGradient6164)"/>
+      <path id="path6059" stroke="#000" stroke-width="1.1512" fill="none" d="m140.67 645.97l-0.91-20.19 33.89-5.94"/>
+      <path id="path6061" stroke="#f7b6f7" stroke-width="1.842" fill="none" d="m168.15 674.47l-12.82-10.69-20.15-10.29-2.29-1.19 0.91-28.9 43.51-8.71"/>
+      <path id="path6063" stroke="#000" stroke-width="1.1512" fill="none" d="m160.37 662.2l34.35-8.71-0.46-0.4"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>net_laptop</dc:title>
+        <dc:date>2008-07-08T17:36:08</dc:date>
+        <dc:description>stylized network diagram symbol for laptop</dc:description>
+        <dc:source>http://openclipart.org/detail/17663/net_laptop-by-rgtaylor_csc</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>rgtaylor_csc</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>network</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>technology</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
