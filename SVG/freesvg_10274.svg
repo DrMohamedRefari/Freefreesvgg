@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 400 400" version="1.2">
+  <title id="title7312">RTTY</title>
+  <defs id="defs4">
+    <pattern id="pattern6350" xlink:href="#pattern5642" patternTransform="matrix(.9 0 0 .9 191.54 402.85)"/>
+    <pattern id="pattern6347" xlink:href="#pattern5523" patternTransform="matrix(.9 0 0 .9 204.71 402.85)"/>
+    <pattern id="pattern6344" xlink:href="#pattern5555" patternTransform="matrix(.9 0 0 .9 217.89 402.85)"/>
+    <pattern id="pattern6341" xlink:href="#pattern5523-1" patternTransform="matrix(.9 0 0 .9 231.06 402.85)"/>
+    <pattern id="pattern6338" xlink:href="#pattern5603" patternTransform="matrix(.9 0 0 .9 138.85 402.85)"/>
+    <pattern id="pattern6335" xlink:href="#pattern5523-6" patternTransform="matrix(.9 0 0 .9 152.02 402.85)"/>
+    <pattern id="pattern6332" xlink:href="#pattern5555-4" patternTransform="matrix(.9 0 0 .9 165.2 402.85)"/>
+    <pattern id="pattern6329" xlink:href="#pattern5523-1-2" patternTransform="matrix(.9 0 0 .9 178.37 402.85)"/>
+    <pattern id="pattern6326" xlink:href="#pattern5686" patternTransform="matrix(.9 0 0 .9 296.92 402.85)"/>
+    <pattern id="pattern6323" xlink:href="#pattern5523-62" patternTransform="matrix(.9 0 0 .9 310.09 402.85)"/>
+    <pattern id="pattern6320" xlink:href="#pattern5555-9" patternTransform="matrix(.9 0 0 .9 323.26 402.85)"/>
+    <pattern id="pattern6317" xlink:href="#pattern5523-1-3" patternTransform="matrix(.9 0 0 .9 336.44 402.85)"/>
+    <pattern id="pattern6314" xlink:href="#pattern5603-9" patternTransform="matrix(.9 0 0 .9 244.23 402.85)"/>
+    <pattern id="pattern6311" xlink:href="#pattern5523-6-4" patternTransform="matrix(.9 0 0 .9 257.4 402.85)"/>
+    <pattern id="pattern6308" xlink:href="#pattern5555-4-9" patternTransform="matrix(.9 0 0 .9 270.58 402.85)"/>
+    <pattern id="pattern6305" xlink:href="#pattern5523-1-2-2" patternTransform="matrix(.9 0 0 .9 283.75 402.85)"/>
+    <pattern id="pattern6290" xlink:href="#pattern5603-8" patternTransform="matrix(.9 0 0 .9 349.61 402.85)"/>
+    <pattern id="pattern6287" xlink:href="#pattern5523-6-6" patternTransform="matrix(.9 0 0 .9 362.78 402.85)"/>
+    <pattern id="pattern6284" xlink:href="#pattern5555-4-1" patternTransform="matrix(.9 0 0 .9 375.95 402.85)"/>
+    <pattern id="pattern6281" xlink:href="#pattern5523-1-2-25" patternTransform="matrix(.9 0 0 .9 389.13 402.85)"/>
+    <pattern id="pattern5642" xlink:href="#pattern2993" patternTransform="translate(181.8 615.21)"/>
+    <pattern id="pattern2993" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523" xlink:href="#pattern2993-5" patternTransform="translate(196.43 615.21)"/>
+    <pattern id="pattern2993-5" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5555" xlink:href="#pattern2993-8" patternTransform="translate(211.07 615.21)"/>
+    <pattern id="pattern5523-1" xlink:href="#pattern2993-5-6" patternTransform="translate(225.71 615.21)"/>
+    <pattern id="pattern2993-5-6" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-8" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern2993-8" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-27" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5603" xlink:href="#pattern2993-6" patternTransform="translate(123.25 615.21)"/>
+    <pattern id="pattern5523-1-2" xlink:href="#pattern2993-5-6-6" patternTransform="translate(167.16 615.21)"/>
+    <pattern id="pattern2993-5-6-6" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-8-0" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5555-4" xlink:href="#pattern2993-8-9" patternTransform="translate(152.53 615.21)"/>
+    <pattern id="pattern2993-8-9" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-27-4" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-6" xlink:href="#pattern2993-5-0" patternTransform="translate(137.89 615.21)"/>
+    <pattern id="pattern2993-5-0" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-3" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern2993-6" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-24" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5686" xlink:href="#pattern5642-6" patternTransform="translate(298.88 615.21)"/>
+    <pattern id="pattern5523-1-2-2" xlink:href="#pattern2993-5-6-6-1" patternTransform="translate(284.25 615.21)"/>
+    <pattern id="pattern2993-5-6-6-1" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-8-0-4" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5555-4-9" xlink:href="#pattern2993-8-9-8" patternTransform="translate(269.61 615.21)"/>
+    <pattern id="pattern2993-8-9-8" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-27-4-2" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-6-4" xlink:href="#pattern2993-5-0-5" patternTransform="translate(254.98 615.21)"/>
+    <pattern id="pattern2993-5-0-5" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-3-2" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5603-9" xlink:href="#pattern2993-6-9" patternTransform="translate(240.34 615.21)"/>
+    <pattern id="pattern2993-6-9" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-24-8" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-1-3" xlink:href="#pattern2993-5-6-8" patternTransform="translate(342.79 615.21)"/>
+    <pattern id="pattern2993-5-6-8" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-8-6" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5555-9" xlink:href="#pattern2993-8-8" patternTransform="translate(328.16 615.21)"/>
+    <pattern id="pattern2993-8-8" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-27-6" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-62" xlink:href="#pattern2993-5-3" patternTransform="translate(313.52 615.21)"/>
+    <pattern id="pattern2993-5-3" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-82" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5642-6" xlink:href="#pattern2993-2" patternTransform="translate(181.77 615.05)"/>
+    <pattern id="pattern2993-2" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-7" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-1-2-25" xlink:href="#pattern2993-5-6-6-5" patternTransform="translate(401.34 615.21)"/>
+    <pattern id="pattern2993-5-6-6-5" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-8-0-2" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5555-4-1" xlink:href="#pattern2993-8-9-4" patternTransform="translate(386.7 615.21)"/>
+    <pattern id="pattern2993-8-9-4" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-27-4-8" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5523-6-6" xlink:href="#pattern2993-5-0-4" patternTransform="translate(372.06 615.21)"/>
+    <pattern id="pattern2993-5-0-4" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-2-3-6" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+    <pattern id="pattern5603-8" xlink:href="#pattern2993-6-98" patternTransform="translate(357.43 615.21)"/>
+    <pattern id="pattern2993-6-98" width="14" patternUnits="userSpaceOnUse" patternTransform="translate(181.89 615.03)" height="14">
+      <path id="path2991-24-3" d="m204.52 624.87a11.362 11.362 0 1 1 -22.724 0 11.362 11.362 0 1 1 22.724 0z" transform="matrix(.61609 0 0 .61609 -112 -377.97)"/>
+    </pattern>
+  </defs>
+  <g id="layer1" transform="translate(-105.94 -264.38)">
+    <flowRoot id="flowRoot6431" style="word-spacing:0px;letter-spacing:0px" xml:space="preserve" font-size="40px" line-height="125%" font-family="Times New Roman" fill="#000000">
+      <flowRegion id="flowRegion6433">
+        <rect id="rect6435" y="705.83" width="276.38" height="125.43" x="136.06"/>
+      </flowRegion>
+      <flowPara id="flowPara6437"/>
+    </flowRoot>
+    <g id="g8390">
+      <path id="rect6814" d="m150.94 269.36h310l40 40v310l-40 40h-310l-40-40v-310z" stroke="#000" stroke-width="10" fill="#828282"/>
+      <g id="g7184" transform="translate(4.6358 7.0571)">
+        <rect id="rect6502" ry="46.732" height="325" width="325" y="294.8" x="138.8"/>
+        <g id="g6443" transform="matrix(.99915 0 0 .99915 26.817 -222.37)">
+          <rect id="rect2985" rx="2.1798" ry="1.1699" height="146.29" width="280.95" y="554.76" x="134.24" fill="#c3c300"/>
+          <g id="g6374" transform="translate(3.3955 208.28)">
+            <g id="g6352">
+              <rect id="rect2996" height="12.6" width="12.6" y="402.85" x="191.54" fill="url(#pattern6350)"/>
+              <rect id="rect2996-3" height="12.6" width="12.6" y="402.85" x="204.71" fill="url(#pattern6347)"/>
+              <rect id="rect2996-7" height="12.6" width="12.6" y="402.85" x="217.89" fill="url(#pattern6344)"/>
+              <rect id="rect2996-3-1" height="12.6" width="12.6" y="402.85" x="231.06" fill="url(#pattern6341)"/>
+              <rect id="rect2996-5" height="12.6" width="12.6" y="402.85" x="138.85" fill="url(#pattern6338)"/>
+              <rect id="rect2996-3-8" height="12.6" width="12.6" y="402.85" x="152.02" fill="url(#pattern6335)"/>
+              <rect id="rect2996-7-8" height="12.6" width="12.6" y="402.85" x="165.2" fill="url(#pattern6332)"/>
+              <rect id="rect2996-3-1-1" height="12.6" width="12.6" y="402.85" x="178.37" fill="url(#pattern6329)"/>
+              <rect id="rect2996-57" height="12.6" width="12.6" y="402.85" x="296.92" fill="url(#pattern6326)"/>
+              <rect id="rect2996-3-82" height="12.6" width="12.6" y="402.85" x="310.09" fill="url(#pattern6323)"/>
+              <rect id="rect2996-7-7" height="12.6" width="12.6" y="402.85" x="323.26" fill="url(#pattern6320)"/>
+              <rect id="rect2996-3-1-8" height="12.6" width="12.6" y="402.85" x="336.44" fill="url(#pattern6317)"/>
+              <rect id="rect2996-5-0" height="12.6" width="12.6" y="402.85" x="244.23" fill="url(#pattern6314)"/>
+              <rect id="rect2996-3-8-2" height="12.6" width="12.6" y="402.85" x="257.4" fill="url(#pattern6311)"/>
+              <rect id="rect2996-7-8-0" height="12.6" width="12.6" y="402.85" x="270.58" fill="url(#pattern6308)"/>
+              <rect id="rect2996-3-1-1-8" height="12.6" width="12.6" y="402.85" x="283.75" fill="url(#pattern6305)"/>
+              <rect id="rect2996-5-03" height="12.6" width="12.6" y="402.85" x="349.61" fill="url(#pattern6290)"/>
+              <rect id="rect2996-3-8-5" height="12.6" width="12.6" y="402.85" x="362.78" fill="url(#pattern6287)"/>
+              <rect id="rect2996-7-8-07" height="12.6" width="12.6" y="402.85" x="375.95" fill="url(#pattern6284)"/>
+              <rect id="rect2996-3-1-1-6" height="12.6" width="12.6" y="402.85" x="389.13" fill="url(#pattern6281)"/>
+            </g>
+            <g id="g6159">
+              <path id="path6007" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 67.471 -159.63)"/>
+              <path id="path6007-5" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 67.471 -137.02)"/>
+              <path id="path6007-57" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 67.471 -97.326)"/>
+              <path id="path6007-5-4" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 67.471 -74.719)"/>
+            </g>
+            <g id="g6165">
+              <path id="path6007-7" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 88.731 -51.022)"/>
+              <path id="path6007-3" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 88.731 -75.022)"/>
+            </g>
+            <path id="path6007-8" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 163.23 -160.33)"/>
+            <path id="path6007-5-8" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 163.23 -135.72)"/>
+            <g id="g6176">
+              <path id="path6007-1" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 136.73 -75.326)"/>
+              <path id="path6007-5-5" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 136.73 -158.72)"/>
+            </g>
+            <g id="g6169">
+              <path id="path6007-4" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 111.23 -159.33)"/>
+              <path id="path6007-5-0" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 111.23 -136.72)"/>
+              <path id="path6007-8-2" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 111.23 -97.022)"/>
+              <path id="path6007-5-8-3" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 111.23 -74.416)"/>
+              <path id="path6007-1-2" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 111.23 -51.022)"/>
+            </g>
+            <g id="g6180">
+              <path id="path6007-8-4" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 183.23 -96.022)"/>
+              <path id="path6007-5-8-6" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 183.23 -73.416)"/>
+              <path id="path6007-1-6" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 183.23 -50.022)"/>
+            </g>
+            <g id="g6196">
+              <path id="path6007-8-6" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 208.23 -96.022)"/>
+              <path id="path6007-5-8-2" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 208.23 -73.416)"/>
+            </g>
+            <g id="g6211">
+              <path id="path6007-1-9" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 232.73 -96.022)"/>
+              <path id="path6007-8-0" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 232.73 -159.02)"/>
+              <path id="path6007-5-8-4" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 232.73 -136.42)"/>
+            </g>
+            <path id="path6007-1-93" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 257.73 -160.02)"/>
+            <path id="path6007-1-93-1" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 257.73 -51.022)"/>
+            <path id="path6007-1-93-19" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 281.23 -160.02)"/>
+            <path id="path6007-1-93-9" d="m153.07 726.02a13.819 13.819 0 1 1 -27.638 0 13.819 13.819 0 1 1 27.638 0z" transform="matrix(.72365 0 0 .72365 281.23 -96.022)"/>
+          </g>
+        </g>
+        <text id="text6439" style="word-spacing:0px;letter-spacing:0px" xml:space="preserve" font-size="39.966px" line-height="125%" y="582.68353" x="175.87431" font-family="Sans" fill="#828282">
+          <tspan id="tspan6441" font-size="95.919px" y="582.68353" x="175.87431" font-family="Times New Roman" fill="#828282">RTTY</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>RTTY</dc:title>
+        <dc:date>2013-10-09T00:10:16</dc:date>
+        <dc:description>Radio-Teletype (RTTY) symbol/icon</dc:description>
+        <dc:source>http://openclipart.org/detail/184705/rtty-by-arvin61r58-184705</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Arvin61r58</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>RadioTeletype</rdf:li>
+            <rdf:li>communication</rdf:li>
+            <rdf:li>electronics</rdf:li>
+            <rdf:li>punch tape</rdf:li>
+            <rdf:li>punched tape</rdf:li>
+            <rdf:li>radio</rdf:li>
+            <rdf:li>radio teletype</rdf:li>
+            <rdf:li>retro</rdf:li>
+            <rdf:li>teletype</rdf:li>
+            <rdf:li>text</rdf:li>
+            <rdf:li>wire</rdf:li>
+            <rdf:li>ham</rdf:li>
+            <rdf:li>ham radio</rdf:li>
+            <rdf:li>amateur radio</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>symbols</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>icons</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

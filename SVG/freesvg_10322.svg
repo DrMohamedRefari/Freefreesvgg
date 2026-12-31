@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 473.23 703.23" version="1.0">
+  <defs id="defs12994">
+    <linearGradient id="linearGradient2835">
+      <stop id="stop2837" stop-color="#99c7c7" offset="0"/>
+      <stop id="stop2839" stop-color="#99c7c7" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient2841" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="584.31" cx="-544.55" gradientTransform="matrix(1 0 0 7.5533 0 -3829.2)" r="17.538"/>
+    <radialGradient id="radialGradient2843" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="462.77" cx="-570.64" gradientTransform="matrix(1 0 0 .20921 0 365.96)" r="45.33"/>
+    <radialGradient id="radialGradient2845" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="775.52" cx="196.4" gradientTransform="matrix(1 0 0 1.5059 0 -392.35)" r="29.301"/>
+    <radialGradient id="radialGradient2847" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="754.62" cx="160.37" gradientTransform="matrix(1 0 0 1.5034 0 -379.86)" r="29.457"/>
+    <radialGradient id="radialGradient2849" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="629.66" cx="-570.33" gradientTransform="matrix(1 0 0 .21191 0 496.23)" r="44.752"/>
+    <radialGradient id="radialGradient2851" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="583.92" cx="-570.59" gradientTransform="matrix(1 0 0 .21038 0 461.07)" r="45.077"/>
+    <radialGradient id="radialGradient2853" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="671.27" cx="-570.9" gradientTransform="matrix(1 0 0 .20960 0 530.57)" r="45.244"/>
+    <radialGradient id="radialGradient2855" xlink:href="#linearGradient2835" gradientUnits="userSpaceOnUse" cy="708.72" cx="-571.13" gradientTransform="matrix(1 0 0 .20888 0 560.68)" r="45.402"/>
+    <linearGradient id="linearGradient2865" y2="209.92" gradientUnits="userSpaceOnUse" x2="611.2" y1="209.92" x1="565.14">
+      <stop id="stop2861" stop-color="#efdacb" offset="0"/>
+      <stop id="stop2863" stop-color="#efdacb" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-98.21 -201.05)">
+    <g id="g2885" stroke="#000">
+      <rect id="rect13000" transform="matrix(.85586 .51721 -.46897 .88321 0 0)" height="625.39" width="44.064" y="-102.77" x="566.14" stroke-width="1.994" fill="#520"/>
+      <rect id="rect2857" opacity=".54673" transform="matrix(.85586 .51721 -.46897 .88321 0 0)" height="625.39" width="44.064" y="-102.77" x="566.14" stroke-width="1.994" fill="url(#linearGradient2865)"/>
+      <g id="g2867">
+        <rect id="rect13002" transform="matrix(.47307 -.88103 .86520 .50142 0 0)" height="262.94" width="33.076" y="452.84" x="-561.09" stroke-width="2.0005" fill="#4d4d4d"/>
+        <rect id="rect13004" transform="matrix(.47635 -.87926 .86322 .50484 0 0)" height="16.966" width="88.659" y="454.29" x="-614.97" stroke-width="2.0005" fill="#4d4d4d"/>
+        <path id="rect13016" d="m168.1 809.84l41.95-77.44 14.65 8.55-41.66 77.7-14.94-8.81z" stroke-width="2" fill="#4d4d4d"/>
+        <path id="rect13018" d="m131.92 789.35l42.26-78.01 14.65 8.55-42.26 78.01-14.65-8.55z" stroke-width="2" fill="#4d4d4d"/>
+        <rect id="rect13020" transform="matrix(.47630 -.87928 .86320 .50486 0 0)" height="16.966" width="87.504" y="621.17" x="-614.08" stroke-width="2.0006" fill="#4d4d4d"/>
+        <rect id="rect13022" transform="matrix(.47633 -.87927 .86321 .50484 0 0)" height="16.966" width="88.153" y="575.43" x="-614.66" stroke-width="2.0006" fill="#4d4d4d"/>
+        <rect id="rect13024" transform="matrix(.47634 -.87926 .86321 .50484 0 0)" height="16.966" width="88.488" y="662.79" x="-615.15" stroke-width="2.0006" fill="#4d4d4d"/>
+        <rect id="rect13026" transform="matrix(.47635 -.87926 .86322 .50484 0 0)" height="16.966" width="88.803" y="700.23" x="-615.53" stroke-width="2.0006" fill="#4d4d4d"/>
+        <rect id="rect1932" transform="matrix(.47307 -.88103 .86520 .50142 0 0)" height="262.94" width="33.076" y="452.84" x="-561.09" stroke-width="2.0005" fill="url(#radialGradient2841)"/>
+        <rect id="rect1934" transform="matrix(.47635 -.87926 .86322 .50484 0 0)" height="16.966" width="88.659" y="454.29" x="-614.97" stroke-width="2.0005" fill="url(#radialGradient2843)"/>
+        <path id="path1936" d="m168.1 809.84l41.95-77.44 14.65 8.55-41.66 77.7-14.94-8.81z" stroke-width="2" fill="url(#radialGradient2845)"/>
+        <path id="path1938" d="m131.92 789.35l42.26-78.01 14.65 8.55-42.26 78.01-14.65-8.55z" stroke-width="2" fill="url(#radialGradient2847)"/>
+        <rect id="rect1940" transform="matrix(.47630 -.87928 .86320 .50486 0 0)" height="16.966" width="87.504" y="621.17" x="-614.08" stroke-width="2.0006" fill="url(#radialGradient2849)"/>
+        <rect id="rect1942" transform="matrix(.47633 -.87927 .86321 .50484 0 0)" height="16.966" width="88.153" y="575.43" x="-614.66" stroke-width="2.0006" fill="url(#radialGradient2851)"/>
+        <rect id="rect1944" transform="matrix(.47634 -.87926 .86321 .50484 0 0)" height="16.966" width="88.488" y="662.79" x="-615.15" stroke-width="2.0006" fill="url(#radialGradient2853)"/>
+        <rect id="rect1946" transform="matrix(.47635 -.87926 .86322 .50484 0 0)" height="16.966" width="88.803" y="700.23" x="-615.53" stroke-width="2.0006" fill="url(#radialGradient2855)"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Rake</dc:title>
+        <dc:date>2006-12-30T14:51:23</dc:date>
+        <dc:description>clip art, clipart, gardening, image, media, png, public domain, rake, svg, tool, work, </dc:description>
+        <dc:source>http://openclipart.org/detail/2513/rake-by-machovka</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Machovka</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>gardening</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>rake</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>tool</rdf:li>
+            <rdf:li>work</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

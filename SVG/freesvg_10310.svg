@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2192" viewBox="0 0 625.5 809.27" version="1.0">
+  <defs id="defs2195">
+    <linearGradient id="linearGradient2995">
+      <stop id="stop2997" stop-color="#877878" offset="0"/>
+      <stop id="stop2999" stop-color="#877878" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient5318" xlink:href="#linearGradient2995" gradientUnits="userSpaceOnUse" cy="587.62" cx="311.66" gradientTransform="matrix(.63052 0 0 1.586 -8.7213 -.0000046821)" r="47.868"/>
+    <radialGradient id="radialGradient5320" xlink:href="#linearGradient2995" gradientUnits="userSpaceOnUse" cy="587.62" cx="311.66" gradientTransform="matrix(.0087757 -.63046 1.5858 .022073 -841.18 968.5)" r="47.868"/>
+  </defs>
+  <g id="g5293" stroke="#000" fill-rule="evenodd" transform="matrix(.65921 -.37331 .37984 .67073 106.25 -449.52)">
+    <path id="path2215" stroke-width="1px" d="m186.05 805.26l-43.6 34.89-23.26-5.82-31.978-20.35-14.535 5.82-2.907 17.44 20.349 55.23 17.441 23.26 23.26 14.53 20.35-8.72-2.91-49.42 58.14-34.88 26.17 49.42-8.73 66.86-2.9 29.07-40.7 23.21-49.42-2.9s-17.44-23.21-34.886-17.4c-17.443 5.81-14.536 49.4-14.536 49.4l-168.61 122.1-46.518-61 110.47-81.4 5.818-55.26-46.514-40.7-72.674 8.72-81.4 26.16-34.89-63.95 183.15-69.77 61.049 31.97 11.628-37.79 17.443-61.05 43.606-20.35 52.324 2.91 69.77 69.77z"/>
+    <path id="path2993" d="m185.43 888.81l14.72-32.27 17.32 38.18-7.72 85.17-29.11 27.51-22.54-33.06 16.02-30.75 11.31-54.78z" stroke-width="1px" fill="url(#radialGradient5318)"/>
+    <path id="path3003" d="m50.238 786.74l-32.063-15.17 38.42-16.79 85.055 8.91 27.07 29.49-33.33 22.07-30.53-16.44-54.622-12.07z" stroke-width="1px" fill="url(#radialGradient5320)"/>
+    <path id="path3773" d="m-252.92 889.45l31.98 63.57-578.51 212.88-20.35-5.6 8.73-27.6 558.15-243.25z" stroke-width="4.7536" fill="#862323"/>
+    <path id="path4533" d="m-130.82 1096l37.794 58.1-215.12 145.4-229.66 148.2-101.75 52.4-26.16 2.9 2.91-29.1 531.99-377.9z" stroke-width="5.75" fill="#833232"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Pliers</dc:title>
+        <dc:date>2006-12-31T01:29:42</dc:date>
+        <dc:description>clip art, clipart, image, media, pliers, png, public domain, svg, tool, work, </dc:description>
+        <dc:source>http://openclipart.org/detail/2560/pliers-by-machovka-2560</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Machovka</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>pliers</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>tool</rdf:li>
+            <rdf:li>work</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

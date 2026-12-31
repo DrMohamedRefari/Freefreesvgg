@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 232.68981 174.21902" version="1.1">
+  <defs id="defs4">
+    <radialGradient id="radialGradient3040" gradientUnits="userSpaceOnUse" cy="454.62" cx="153.57" gradientTransform="matrix(1.2049 -6.4 4.7957 .61335 -2120.7 1174)" r="6.25">
+      <stop id="stop2991-0" stop-color="#333" offset="0"/>
+      <stop id="stop2993-4" stop-color="#333" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient3046" gradientUnits="userSpaceOnUse" cy="454.62" cx="153.57" gradientTransform="matrix(1.2049 -6.4 4.7957 .61335 -2212.3 1177)" r="6.25">
+      <stop id="stop2991" stop-color="#333" offset="0"/>
+      <stop id="stop2993" stop-color="#333" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3080" y2="387.36" gradientUnits="userSpaceOnUse" x2="245" y1="447.36" x1="150">
+      <stop id="stop3076" stop-color="#333" offset="0"/>
+      <stop id="stop3078" stop-color="#333" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3858" y2="447.36" gradientUnits="userSpaceOnUse" x2="260" y1="407.36" x1="260">
+      <stop id="stop3854" stop-color="#808080" offset="0"/>
+      <stop id="stop3856" stop-color="#333" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3932" gradientUnits="userSpaceOnUse" cy="434.22" cx="105.56" gradientTransform="matrix(-2.25 -2.25 .88388 -.88388 78.7 1058.7)" r="20">
+      <stop id="stop3928" stop-color="#4d4d4d" offset="0"/>
+      <stop id="stop3930" stop-color="#4d4d4d" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4400" y2="367.36" gradientUnits="userSpaceOnUse" x2="4" y1="392.36" x1="9">
+      <stop id="stop4396" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop4398" stop-color="#b3b3b3" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3045" gradientUnits="userSpaceOnUse" cy="382.36" cx="10" gradientTransform="matrix(.66667 -1 1 .66667 -384.03 132.45)" r="15">
+      <stop id="stop3899" stop-color="#fff" offset="0"/>
+      <stop id="stop3901" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-202 -304.36)">
+    <rect id="rect3862" rx="4.25" ry="4.375" height="140" width="170" stroke="#000" y="307.36" x="205" stroke-width="6" fill="#4d4d4d"/>
+    <path id="rect3862-3" d="m370.86 311.34s2 87.095 2 128.64c-0.42996 5.7891-6.9007 4.1373-10.857 4.375h-154.89z" fill="#333"/>
+    <path id="path3924" d="m210 402.36v40h40v-5h-35v-45l-5 5z" fill="url(#radialGradient3932)"/>
+    <path id="path3875" d="m35 367.36a30 30 0 1 1 -60 0 30 30 0 1 1 60 0z" transform="translate(241,-20)" stroke="#000" stroke-width="4" fill="#fff"/>
+    <g id="g3976" transform="translate(82.383,51.733)">
+      <g id="g3911" stroke-width="4" transform="translate(150,-15)">
+        <g id="g3905" stroke-width="4.4992" transform="matrix(-.79726 .40912 -.42056 -.77558 164.79 651.87)">
+          <path id="path3877" stroke="#000" stroke-width="4.4992" d="m20 367.36c0 8.2843-6.7157 15-15 15s-15-6.7157-15-15 6.7157-15 15-15 15 6.7157 15 15z"/>
+          <path id="path3877-1" d="m20 367.36c0 8.2843-6.7157 15-15 15s-15-6.7157-15-15 6.7157-15 15-15 15 6.7157 15 15z" fill="url(#radialGradient3045)"/>
+        </g>
+      </g>
+    </g>
+    <path id="path4013" d="m324.29 316.81c-2.2093 0.19635-4.3552 0.57005-6.4286 1.1478v67.049c2.0734 0.57778 4.2192 0.95148 6.4286 1.1478v-69.345zm6.4286 0v69.345c2.2089-0.19488 4.3574-0.57168 6.4286-1.1478v-62.814c0-1.5595 0.36677-2.953 0.96428-3.958-2.3616-0.72998-4.8465-1.2008-7.3928-1.4249zm12.656 3.5622c0.11327 0.56757 0.20089 1.1852 0.20089 1.8207v60.281c2.2917-1.1551 4.4615-2.5171 6.4286-4.1164v-53.75c-2.0266-1.6476-4.2594-3.06-6.6295-4.2351zm-31.942 0.0792c-2.3075 1.1617-4.4488 2.5823-6.4286 4.1955v53.671c1.9798 1.6132 4.1211 3.0338 6.4286 4.1955v-62.062zm-12.857 11.003c-4.053 5.6672-6.4286 12.571-6.4286 20.028 0 7.4571 2.3756 14.36 6.4286 20.028v-40.055zm57.857 0v40.055c4.0525-5.6668 6.4286-12.569 6.4286-20.028 0-7.4541-2.3806-14.363-6.4286-20.028z"/>
+    <g id="g3976-5" transform="translate(120,50)">
+      <g id="g3911-6" stroke-width="4" transform="translate(150,-15)">
+        <g id="g3905-2" stroke-width="4.4992" transform="matrix(-.79726 .40912 -.42056 -.77558 164.79 651.87)">
+          <path id="path3877-0" stroke="#000" stroke-width="4.4992" d="m20 367.36c0 8.2843-6.7157 15-15 15s-15-6.7157-15-15 6.7157-15 15-15 15 6.7157 15 15z"/>
+          <path id="path3877-1-2" d="m20 367.36c0 8.2843-6.7157 15-15 15s-15-6.7157-15-15 6.7157-15 15-15 15 6.7157 15 15z" fill="url(#radialGradient3045)"/>
+        </g>
+      </g>
+    </g>
+    <g id="g3864-0" stroke-width="3" transform="translate(164.62,2.6172e-6)">
+      <g id="g3042-7" stroke-width="3" transform="translate(-3.7857,1.9286)">
+        <rect id="rect2985-9" rx="17.091" ry="3.9742" height="56.429" width="17.143" y="420.22" x="147.86"/>
+        <rect id="rect2987-7" opacity=".668" rx="23.358" ry="4.1521" height="50" width="14.643" y="425.43" x="148.79"/>
+      </g>
+      <g id="g3036-7" stroke-width="3" transform="translate(4.6429,5)">
+        <rect id="rect2985-2-1" rx="17.091" ry="3.9742" height="56.429" width="17.143" y="417.15" x="239.43"/>
+        <rect id="rect2987-6-7" opacity=".668" rx="23.358" ry="4.1521" height="50" width="14.643" y="422.36" x="240.36"/>
+      </g>
+      <path id="path3001-19" stroke="#000" stroke-width="3" d="m151.92 452.36v-45l18.462-15h64.615l18.462 15v45h9.2308v-50l-23.077-20h-69.231l-27.692 20v50z"/>
+      <path id="path3001-1-5" stroke="#000" stroke-width="4" d="m151.92 452.36v-45l18.462-15h64.615l18.462 15v45h9.2308v-50l-23.077-20h-69.231l-27.692 20v50z"/>
+      <path id="path3082-6" d="m260 402.36v45h-5v-40.5z"/>
+    </g>
+    <g id="g3864" stroke-width="3" transform="translate(170,2.6172e-6)">
+      <g id="g3042" stroke-width="3" transform="translate(-3.7857,1.9286)">
+        <rect id="rect2985" rx="17.091" ry="3.9742" height="56.429" width="17.143" y="420.22" x="147.86"/>
+        <rect id="rect2987" opacity=".668" rx="23.358" ry="4.1521" height="50" width="14.643" y="425.43" x="148.79" fill="url(#radialGradient3046)"/>
+      </g>
+      <g id="g3036" stroke-width="3" transform="translate(4.6429,5)">
+        <rect id="rect2985-2" rx="17.091" ry="3.9742" height="56.429" width="17.143" y="417.15" x="239.43"/>
+        <rect id="rect2987-6" opacity=".668" rx="23.358" ry="4.1521" height="50" width="14.643" y="422.36" x="240.36" fill="url(#radialGradient3040)"/>
+      </g>
+      <path id="path3001" stroke="#000" stroke-width="3" fill="#b3b3b3" d="m151.92 452.36v-45l18.462-15h64.615l18.462 15v45h9.2308v-50l-23.077-20h-69.231l-27.692 20v50z"/>
+      <path id="path3001-1" stroke="#000" stroke-width="4" fill="url(#linearGradient3080)" d="m151.92 452.36v-45l18.462-15h64.615l18.462 15v45h9.2308v-50l-23.077-20h-69.231l-27.692 20v50z"/>
+      <path id="path3082" d="m260 402.36v45h-5v-40.5z" fill="url(#linearGradient3858)"/>
+    </g>
+    <path id="path3875-0" d="m35 367.36a30 30 0 1 1 -60 0 30 30 0 1 1 60 0z" transform="translate(241,-20)" stroke="#000" stroke-width="4" fill="url(#linearGradient4400)"/>
+    <g id="g4371" stroke="#000" transform="translate(-2,5)">
+      <path id="path3967" d="m245 342.36v5h5l15-20z" stroke-width="3" fill="#f00"/>
+      <path id="path4304" d="m245 322.36v10" stroke-width="4" fill="none"/>
+      <path id="path4304-8-5-2" d="m270 347.36-9.9968 0.25108" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>World War Military Radio</dc:title>
+        <dc:date>2011-06-01T12:38:29</dc:date>
+        <dc:description>A cartoon style radio found in tanks and other 21st Century military scenarios</dc:description>
+        <dc:source>http://openclipart.org/detail/141763/world-war-military-radio-by-wildchief</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>wildchief</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>War</rdf:li>
+            <rdf:li>air</rdf:li>
+            <rdf:li>battle</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>historic</rdf:li>
+            <rdf:li>intercomm</rdf:li>
+            <rdf:li>radio</rdf:li>
+            <rdf:li>tank</rdf:li>
+            <rdf:li>transmitter</rdf:li>
+            <rdf:li>waves</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
