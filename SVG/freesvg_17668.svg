@@ -1,0 +1,175 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    style="shape-rendering:geometricPrecision;text-rendering:geometricPrecision;image-rendering:optimizeQuality"
+    fill-rule="evenodd"
+    xml:space="preserve"
+    version="1.1"
+    clip-rule="evenodd"
+    viewBox="0 0 4515 4515"
+  >
+ <defs
+    >
+  <style
+        type="text/css"
+      >
+    .fil2 {fill:#00AFDB}
+    .fil1 {fill:#00CCFF}
+    .fil4 {fill:#963818}
+    .fil3 {fill:#CC3300}
+    .fil5 {fill:#CF4517}
+    .fil0 {fill:#E6E6E6}
+    .fil6 {fill:#FFCC00}
+    .fil9 {fill:#17346E;fill-rule:nonzero}
+    .fil7 {fill:#B38730;fill-rule:nonzero}
+    .fil11 {fill:#BA8C2F;fill-rule:nonzero}
+    .fil8 {fill:#BF9A07;fill-rule:nonzero}
+    .fil10 {fill:#CC9933;fill-rule:nonzero}
+  </style
+    >
+ </defs
+  >
+ <g
+      id="Layer_x0020_1"
+    >
+  <rect
+        width="4515"
+        class="fil0"
+        height="4515"
+    />
+  <rect
+        rx="751"
+        ry="751"
+        height="3640"
+        width="3640"
+        y="437"
+        x="437"
+        class="fil1"
+    />
+  <path
+        class="fil2"
+        d="m3530 1069l-1272 2714 628 294h441c413 0 751-338 751-751v-2e3l-548-257z"
+    />
+  <path
+        class="fil3"
+        d="m1552 732h1411l214 159 122 132c2 16 4 32 4 49 0 187-153 340-340 340h-1411c-187 0-340-153-340-340 0-24 2-47 7-69l90-76 243-195z"
+    />
+  <path
+        class="fil4"
+        d="m2970 1411h153v-635l-160-44h-30c51 245 60 468 37 679z"
+    />
+  <path
+        class="fil4"
+        d="m1545 1411h-153v-635l160-44h30c-51 245-60 468-37 679z"
+    />
+  <path
+        class="fil5"
+        d="m1510 2852l460-137c-324-676-577-1220-418-1984-265 38-454 150-567 338-86 680 224 1398 525 1783z"
+    />
+  <path
+        class="fil5"
+        d="m3005 2852l-460-137c324-676 577-1220 418-1984 265 38 454 150 567 338 86 680-224 1398-525 1783z"
+    />
+  <circle
+        cy="2889"
+        cx="2257"
+        r="824"
+        class="fil6"
+    />
+  <path
+        class="fil7"
+        d="m2259 2031c247 0 470 100 632 262 153 154 250 364 258 596h-137c-9-194-92-368-221-497-136-136-325-221-532-221-208 0-396 84-532 221-130 128-214 303-224 497h-137c9-233 107-442 261-596 162-162 385-262 632-262z"
+    />
+  <path
+        class="fil8"
+        d="m2015 3081h46c13 0 15-3 15-16v-42c0-13-2-15-15-15h-39l14-127h46c13 0 15-2 15-16v-41c0-14-2-16-15-16h-39l12-122c0-2 1-5 1-7 0-9-10-9-15-9h-36c-11 0-16 2-17 14l-13 124h-75l12-122c0-2 1-4 1-6 0-10-9-10-16-10h-34c-11 0-17 2-18 14l-13 124h-37c-14 0-16 2-16 16v41c0 14 2 16 16 16h30l-13 127h-37c-14 0-16 2-16 15v42c0 14 2 16 16 16h30l-13 132c0 2-1 5-1 7 0 10 8 10 16 10h34c11 0 17-2 19-14l13-135h76l-14 132c0 2-1 5-1 7 0 10 8 10 15 10h36c11 0 17-2 18-14l14-135zm-62-73h-75l13-127h76l-14 127zm679 199c0-15-3-19-19-19h-110v-770c0-22-3-28-28-28h-97l-262 189c-10 7-17 14-17 22 0 7 1 12 6 18l36 62c6 10 11 18 19 18 7 0 12-4 19-8l147-92v588h-140c-17 0-19 4-19 19v90c0 15 3 19 19 19h426c17 0 19-4 19-19v-90z"
+    />
+  <path
+        class="fil9"
+        d="m2015 3052h46c13 0 15-3 15-16v-42c0-13-2-15-15-15h-39l14-127h46c13 0 15-2 15-16v-41c0-14-2-16-15-16h-39l12-122c0-2 1-5 1-7 0-9-10-9-15-9h-36c-11 0-16 2-17 14l-13 124h-75l12-122c0-2 1-4 1-6 0-10-9-10-16-10h-34c-11 0-17 2-18 14l-13 124h-37c-14 0-16 2-16 16v41c0 14 2 16 16 16h30l-13 127h-37c-14 0-16 2-16 15v42c0 14 2 16 16 16h30l-13 132c0 2-1 5-1 7 0 10 8 10 16 10h34c11 0 17-2 19-14l13-135h76l-14 132c0 2-1 5-1 7 0 10 8 10 15 10h36c11 0 17-2 18-14l14-135zm-62-73h-75l13-127h76l-14 127zm679 199c0-15-3-19-19-19h-110v-770c0-22-3-28-28-28h-97l-262 189c-10 7-17 14-17 22 0 7 1 12 6 18l36 62c6 10 11 18 19 18 7 0 12-4 19-8l147-92v588h-140c-17 0-19 4-19 19v90c0 15 3 19 19 19h426c17 0 19-4 19-19v-90z"
+    />
+  <g
+        id="_664248832"
+      >
+   <path
+          class="fil10"
+          d="m2257 1995c247 0 470 100 632 262s262 385 262 632-100 470-262 632-385 262-632 262-470-100-632-262-262-385-262-632 100-470 262-632 385-262 632-262zm532 362c-136-136-325-221-532-221-208 0-396 84-532 221-136 136-221 325-221 532 0 208 84 396 221 532 136 136 324 221 532 221s396-84 532-221c136-136 221-324 221-532s-84-396-221-532z"
+      />
+   <path
+          class="fil11"
+          d="m3152 2889c0 247-100 470-262 632s-385 262-632 262-470-100-632-262-262-385-262-632h141c0 208 84 396 221 532 136 136 324 221 532 221s396-84 532-221c136-136 221-324 221-532h141z"
+      />
+  </g
+    >
+ </g
+  >
+<metadata
+    ><rdf:RDF
+      ><cc:Work
+        ><dc:format
+          >image/svg+xml</dc:format
+        ><dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        /><cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        /><dc:publisher
+          ><cc:Agent
+              rdf:about="http://openclipart.org/"
+            ><dc:title
+              >Openclipart</dc:title
+            ></cc:Agent
+          ></dc:publisher
+        ><dc:title
+          >#1 Medal Award</dc:title
+        ><dc:date
+          >2013-07-24T19:58:40</dc:date
+        ><dc:description
+          >A gold medal for being #1. You go you, you're awesome!</dc:description
+        ><dc:source
+          >https://openclipart.org/detail/181131/1-medal-award-by-barrettward-181131</dc:source
+        ><dc:creator
+          ><cc:Agent
+            ><dc:title
+              >barrettward</dc:title
+            ></cc:Agent
+          ></dc:creator
+        ><dc:subject
+          ><rdf:Bag
+            ><rdf:li
+              >#</rdf:li
+            ><rdf:li
+              >#1</rdf:li
+            ><rdf:li
+              >1</rdf:li
+            ><rdf:li
+              >award</rdf:li
+            ><rdf:li
+              >icon</rdf:li
+            ><rdf:li
+              >medal</rdf:li
+            ><rdf:li
+              >ribbon</rdf:li
+            ></rdf:Bag
+          ></dc:subject
+        ></cc:Work
+      ><cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        ><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        /></cc:License
+      ></rdf:RDF
+    ></metadata
+  ></svg
+>
