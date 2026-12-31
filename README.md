@@ -7428,6 +7428,7 @@
 | Vector image of black and white etno frame. | freesvg_47520.svg |
 | Black and white image of folklore framework. | freesvg_47521.svg |
 | Famous quote by Mark Twain. | freesvg_47522.svg |
+| Portrait Of An African Man By Jan Mostaert. Considered the first European painting of an African person. | freesvg_47524.svg |
 | Two girls in traditional dresses. | freesvg_47525.svg |
 | Illustration of a figure from Aztec mythology. | freesvg_47527.svg |
 | Vector illustration of a woman doing shopping. | freesvg_47528.svg |
@@ -7439,6 +7440,105 @@
 | Vector sketch of a woman standing near a fountain in a park. | freesvg_47536.svg |
 | Vintage illustration of a boy catching frogs and turtles. | freesvg_47537.svg |
 | Illustration of a Mexican man selling baskets. | freesvg_47538.svg |
+| Morris Human Anatomy Diagram from 1933. | freesvg_47543.svg |
+| Nice little girl - illustration in vector format. Source Pixabay. | freesvg_47544.svg |
+| Outline image of a woman with ducks. | freesvg_47545.svg |
+| Illustration of a pregnant woman praying. Source: Pixabay. | freesvg_47547.svg |
+| Woman with red lipstick. Source Pixabay. | freesvg_47548.svg |
+| Vector portrait of a woman with black hair. | freesvg_47549.svg |
+| Vector illustration of human head made with polygonal shapes. | freesvg_47550.svg |
+| Outline image of a young woman. | freesvg_47557.svg |
+| From a drawing in "Le Pays des Pharaohs", J. Belloc, 1890. | freesvg_47564.svg |
+| Vector image of yellow ticket. | freesvg_47585.svg |
+| Simple paintbrush image. | freesvg_47586.svg |
+| An adjustable wrench used by plumbers. | freesvg_47587.svg |
+| Vector image of a wedding cake. | freesvg_47588.svg |
+| Drawing of a grey spirit level (leveler) with three yellow bubble vials, a builder's measuring tool. | freesvg_47590.svg |
+| Simple image of a ruler. | freesvg_47591.svg |
+| Vector image of green text banner. | freesvg_47592.svg |
+| Muffin covered with chocolate chips and a red cherry on top. | freesvg_47594.svg |
+| Pink decorative framework. | freesvg_47595.svg |
+| Flower for kid's play. | freesvg_47598.svg |
+| A chocolate cupcake with rainbow frosting. | freesvg_47603.svg |
+| Ice cream box with three ice cream flavors. | freesvg_47604.svg |
+| A rake for gardening. | freesvg_47605.svg |
+| Cartoon image of green frog. | freesvg_47607.svg |
+| Vector image of cupcakes wallpaper. | freesvg_47608.svg |
+| Vector image of school items and school kids in one picture. | freesvg_47609.svg |
+| Vector image of a yellow school bus. | freesvg_47610.svg |
+| Vintage drawing boy at school. | freesvg_47611.svg |
+| Old drawing of boy in school. | freesvg_47615.svg |
+| Vintage illustration of boy at school desk. | freesvg_47616.svg |
+| Old illustration of a girl sitting at a school desk, writing. | freesvg_47622.svg |
+| Retro image of a school girl. | freesvg_47625.svg |
+| Retro lady at school. | freesvg_47626.svg |
+| School blackboard with ''Back to school'' message. | freesvg_47629.svg |
+| Border in black and white, very simple. | freesvg_47630.svg |
+| Simple drawing of school of fish. | freesvg_47631.svg |
+| Silhouette of different science and technology symbols. | freesvg_47634.svg |
+| Black logo for community centers. | freesvg_47635.svg |
+| Smaller circuit board. | freesvg_47636.svg |
+| Vector image of assistance sign. | freesvg_47638.svg |
+| Simple illustration of TV. | freesvg_47642.svg |
+| Doodle of a cartoon robot. | freesvg_47643.svg |
+| Vector image of mobile or cell phone. | freesvg_47644.svg |
+| Nokia mobile phone. | freesvg_47645.svg |
+| Green battery icon. | freesvg_47647.svg |
+| Vector image of robot's face, smiling. | freesvg_47649.svg |
+| Vector image of a note pad signs. | freesvg_47650.svg |
+| Vector image of an open notepad image. | freesvg_47651.svg |
+| Green image of notepad title. | freesvg_47652.svg |
+| Vector image of editing icon. | freesvg_47655.svg |
+| Notepad with squares. | freesvg_47656.svg |
+| Black image of organic material, like grass or seaweed. | freesvg_47657.svg |
+| Icon with two pencils and notepad. | freesvg_47658.svg |
+| Icon of notepad and paper. | freesvg_47660.svg |
+| Planning put in notepad. | freesvg_47661.svg |
+| ''Remember'' message on post-it. | freesvg_47662.svg |
+| Simple key in red color. | freesvg_47663.svg |
+| Simple green key image. | freesvg_47664.svg |
+| Vector image of pinned note. | freesvg_47665.svg |
+| Vector image of biologist with bio-weapon. | freesvg_47676.svg |
+| Simple image of traditional tools and weapons from Java, Indonesia. | freesvg_47677.svg |
+| Vector image of traditional weapon. | freesvg_47678.svg |
+| Poster of tools and weapons. | freesvg_47679.svg |
+| Front view of a revolver. | freesvg_47680.svg |
+| White silhouette of a handgun on red background. | freesvg_47681.svg |
+| Vector image of three spear. | freesvg_47682.svg |
+| Vector graphics of weapon used by ninjas. | freesvg_47683.svg |
+| Comic image of two axes. | freesvg_47684.svg |
+| Vector image of a simple sword. | freesvg_47685.svg |
+| Magical weapon from a movie. | freesvg_47686.svg |
+| Vector illustration of a mortar weapon. | freesvg_47687.svg |
+| Vector image of a blade. | freesvg_47688.svg |
+| Vector clip art of ninja weapon. | freesvg_47689.svg |
+| A seamless pattern constructed of elements associated with nuclear weapons. | freesvg_47690.svg |
+| Simple drawing of artillery drone. | freesvg_47691.svg |
+| Illustration of a machine gun from 19th century. | freesvg_47692.svg |
+| Black and white image of historical weapon. | freesvg_47693.svg |
+| A weapon of war, a spear. | freesvg_47694.svg |
+| Vector image of prehistoric weapons and tools. | freesvg_47695.svg |
+| Sword with decorations. | freesvg_47697.svg |
+| Vector clip art of a metal weapon. | freesvg_47698.svg |
+| Illustration of a sticker against sale of firearms. | freesvg_47699.svg |
+| A black and white poleaxe. | freesvg_47700.svg |
+| Simple drawing of a 9mm pistol. | freesvg_47701.svg |
+| Vector image of a revolver with text "Raging bull". | freesvg_47703.svg |
+| Vector image of dark-bladed sword. | freesvg_47704.svg |
+| Vector image of long sword. | freesvg_47705.svg |
+| Simple illustration of shotgun. | freesvg_47707.svg |
+| Clipped from a public domain drawing of the coat of arms of Ecuador. | freesvg_47708.svg |
+| Vector illustration of axe for battle. | freesvg_47709.svg |
+| Clipped from a public domain drawing of the flag of Ecuador. | freesvg_47710.svg |
+| From a drawing in "British Battles on Land and Sea", James Grant, 1894. | freesvg_47711.svg |
+| Old British drawing of a warrior. | freesvg_47712.svg |
+| Soldiers engaged in battle. | freesvg_47713.svg |
+| Robot attacking with lasers. | freesvg_47717.svg |
+| Cartoon goblin with battle axe. | freesvg_47718.svg |
+| Drawing from a book "A Complete Guide to Heraldry" by Arthur Charles Fox-Davies 1909. | freesvg_47719.svg |
+| Vector image of an eagle emblem. | freesvg_47721.svg |
+| A stylised flower from the county flag of Yorkshire in England. | freesvg_47723.svg |
+| Curved old banner in vector format. | freesvg_47724.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
