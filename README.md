@@ -2972,22 +2972,122 @@
 | Vector illustration of the emblem of the St Petersburg Admiralty. Black and white silhouette drawing of coat of arms of a Russian Admiralty. | freesvg_14052.svg |
 | Vector illustration of the Armed Forces of Ukraine emblem. Color drawing of a sign for the Ukrainian Army. | freesvg_14053.svg |
 | Vector illustration of a recent icon for web design. Red color drawing of a time measure sign. | freesvg_14054.svg |
+| Vector illustration of a no tick icon. | freesvg_14055.svg |
 | Vector illustration of user symbol.Red drawing of sign for exit. | freesvg_14057.svg |
+| Vector illustration of marijuana symbol. Color icon for drug in circle. | freesvg_14058.svg |
 | Vector illustration of a black recycling sign. Black environmentally friendly icon. | freesvg_14059.svg |
 | Four red apples vector graphics. | freesvg_1406.svg |
+| Vector illustration of a green cross. Color graphics of an icon for a green plus sign. | freesvg_14061.svg |
+| Vector image of photos symbol. Color icon for gallery. | freesvg_14062.svg |
+| Photorealistic vector image of color button - PAUSE. Gray illustration of pause symbol. | freesvg_14063.svg |
 | Vector illustration of a favorites icon. Grey symbol with yellow star inside it. | freesvg_14064.svg |
+| Vector illustration of a minus icon. Blue symbol for a line bullet point. | freesvg_14065.svg |
 | Vector illustration of a keyhole icon. Grayscale symbol for a locked file or area. | freesvg_14066.svg |
+| Vector image of a reflective heart. Red drawing of a love symbol. | freesvg_14067.svg |
+| Vector illustration of a download icon. Green symbol for an arrow down symbol. | freesvg_14068.svg |
+| Decorative border vector illustration. Black and white drawing of rope frame. | freesvg_14069.svg |
+| Decorated shield vector image . Color drawing of shield with star. | freesvg_14070.svg |
+| Vector illustration of pins used in a bowling game. Color clip art bowling pins emblem. | freesvg_14072.svg |
+| Vector illustration of a download icon. Gray symbol for an arrow down symbol. | freesvg_14075.svg |
+| Vector image of a secure icon for web design. Color drawing of a sign for a locked file or link. Gray-scale image of read-only icon. | freesvg_14076.svg |
+| Vector clip art of exclamation mark in orange circle. Color image of tango operating desktop icons. | freesvg_14077.svg |
 | a basket full of food vector clip art. | freesvg_1408.svg |
+| Vector illustration of emblem of the Anishinaabe people. Black and white clip art of flag of Odawa, Ojibwe, and Algonquin peoples. | freesvg_14081.svg |
+| Vector image of emblem with three dolphins. Color graphics of dolphins symbol in in circle. | freesvg_14082.svg |
+| Vector illustration of Emblem of the Commonwealth of Independent States. Color drawing of seal of CIS | freesvg_14083.svg |
+| Vector image of an official symbol of Aristasia. Color drawing of coat of arms of Aristasia, a fictional world of all females. | freesvg_14084.svg |
+| Vector illustration of the swastika encircled rotating left. Black and white drawing of a ventilator fan. | freesvg_14085.svg |
+| Vector illustration of a sign for Klub 801 in cyrillic alphabet. Color drawing of a sticker for Club 801. | freesvg_14086.svg |
+| Vector illustration of the electric power emblem. Color drawing of a red and black sign for electricity. | freesvg_14087.svg |
+| Vector illustration of Chinese new year emblem with year number. Brown color drawing of the sign for the Chinese year of rabbit. | freesvg_14088.svg |
+| Vector illustration of an old-style photo camera film roll. Color drawing of a photo shooting film icon. | freesvg_14089.svg |
 | A slice of pie on a plate with a fork. | freesvg_1409.svg |
+| Vector illustration of a cartoon icon for a doctor in white coat with red cross emblem and medical kit. Color drawing of a doc avatar. | freesvg_14090.svg |
+| Vector illustration of the shield with laurel leaves. Brown color drawing of a bordered emblem with leaves of laurel. | freesvg_14091.svg |
+| Vector illustration of the Ashok Chakra sign. Black and white drawing of the sign on the national flag of the Republic of India. | freesvg_14092.svg |
+| Vector illustration of the sickle and hammer. Black and white line image of the emblem from Soviet coat of arms. | freesvg_14094.svg |
+| Vector illustration of a golden star with border. Color drawing of a yellow star with a black outline. | freesvg_14095.svg |
+| Vector illustration of primitive war weapons. Color drawing of an emblem with axe, arrows, helm and sword. | freesvg_14096.svg |
 | Two pies and a cake vector art. | freesvg_1410.svg |
+| A Red Canadian Maple Leaf in the form of a pattern, with shadow. | freesvg_14108.svg |
+| Vector image of Maple leaf with the word Canada and the Canadian Flag. | freesvg_14109.svg |
 | A stack of pancakes with a syrup dispenser. | freesvg_1411.svg |
+| Vector graphics of a red Canadian maple leaf with the word Canada and Canadian Flag. | freesvg_14110.svg |
+| Vector illustration of red Canadian maple leaf with gold trim and word Canada and Canadian Flag in center. | freesvg_14111.svg |
+| Vector graphics of a red Canadian maple leaf with the word Canada in the center and a Canadian Flag. | freesvg_14112.svg |
+| Vector illustration of the Canadian maple leaf with the word, Canada. | freesvg_14113.svg |
+| Vector illustration of the Canadian Maple Leaf. Created with Inkscape software. | freesvg_14114.svg |
+| Three-dimensional vector illustration of a gear wheel. | freesvg_14115.svg |
+| Vector graphics of a protection helmet and axes under fire. | freesvg_14116.svg |
+| Vector illustration of a protection helmet and ax for firefighters. | freesvg_14117.svg |
+| Vector illustration of a firefighter. Image of a fireman. | freesvg_14118.svg |
+| Vector graphics of waving flag of Canada. | freesvg_14119.svg |
 | A very simple vector drawing of a carrot from a NASA activity book. | freesvg_1412.svg |
+| Vector illustration of a modified labor logo. Yellow color drawing of a round emblem with cogwheel and hammer on it. | freesvg_14121.svg |
+| Vector illustration of the labor logo. Color drawing of a coat of arms symbolizing hard working socialist workforce. | freesvg_14122.svg |
+| Vector illustration of Scottish tartan texture. Color drawing of red pattern used for Scottish quilts. | freesvg_14123.svg |
+| Vector illustration of a stylized biohazard sign. Color drawing of a circular symbol. | freesvg_14124.svg |
+| Vector illustration of a Hieroglyph symbolizing the Lunar Month, square triangle over half cycle. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14125.svg |
+| Vector illustration of a dodecahedron geometrical figure. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14126.svg |
+| Vector illustration of a sign symbolizing the three dimensional "hammer" of Thor. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14127.svg |
+| Vector illustration of a hexahedron sign symbolizing symbol of universal creation and perfect cube forming itself within (and from) an infinite circle. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14128.svg |
+| Vector illustration of the astronomical cross formed by the two equinoxes and two solstices placed with the figure of the Earth's path. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14129.svg |
 | Vector graphics of an open microwave oven. Image of home appliance used for cooking. | freesvg_1413.svg |
+| Vector illustration of a cube unfolded as Tau symbolizing the Egyptian form. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14130.svg |
+| Vector illustration of the mundane cross encircled, symbolizing the horizontal diameter (Matter) crossed completely by vertical diameter (Spirit). Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14131.svg |
+| Vector illustration of a Tau cross in circle. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14132.svg |
+| Vector illustration of a circle with horizontal diameter symbolizing a divine, immaculate Mother Nature within the all-embracing absolute infinitude. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14133.svg |
+| Vector illustration of circle with central point or dot in the middle. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14134.svg |
+| Vector illustration of Ankh or Tau cross , symbol of love, life and blood in Egypt. Black and white symbol from the Theosophical Symbols Philaleteians TrueType font. | freesvg_14135.svg |
+| Vector illustration of the Scottish thistle over flag. Color drawing of the two national symbols of Scotland: the thistle in front of the national flag: St Andrews cross. | freesvg_14139.svg |
 | A box of chocolates with one enlarged piece. | freesvg_1414.svg |
+| Vector illustration of a decorative header. Black and white line drawing of a footer or page rule. | freesvg_14140.svg |
+| Vector illustration of a round rope border. Color clip art of a decorative frame. | freesvg_14141.svg |
+| Vector illustration of a waving Canadian Flag. Color drawing of the flag of Canada in wind. | freesvg_14143.svg |
+| Vector illustration of a waving Chilean flag. Color drawing of the flag of Chile in wind. | freesvg_14144.svg |
+| Vector illustration of a decorative footer. Black and white line drawing of a header or page rule. | freesvg_14145.svg |
+| Vector illustration of a decorative winding footer. Black and white line drawing of a header or page rule. | freesvg_14146.svg |
+| Vector illustration of the Romany flag, international flag of the Romany people. | freesvg_14147.svg |
+| Vector clip art of Berber flag, a flag that has been proposed for the Berber people. | freesvg_14148.svg |
+| Vector illustration of a ship anchor. Blue color drawing of a sea ballast. Drawing of an anchor for ship anchoring. | freesvg_14149.svg |
+| Vector illustration of set of badges for maps of harbor areas. Color drawing of information icons for sailors. | freesvg_14151.svg |
+| Vector illustration of marine life forms forming the lettering "Moin!" meaning "hello" or "good day" in northern Germany. Color drawing of fish and other marine life under water. | freesvg_14152.svg |
+| Vector illustration of a revenue cutter ship. Black and white drawing of an old US coast guard vessel. | freesvg_14154.svg |
+| Vector illustration of steamboat sailor. Black and white drawing of rivership sailor. | freesvg_14155.svg |
+| Vector image of selection of marine seizings. Black and white drawing of different types of hitches, splices, bends and knots. | freesvg_14156.svg |
+| Vector illustration of throat seizing marine knot. Black and white drawing of sailing rope hitch. | freesvg_14157.svg |
+| Vector clip art of half a crown marine knot. Black and white image of sailing rope hitch. | freesvg_14158.svg |
+| Vector graphics of fork and lashing eyes marine knot. Black and white clip art of sailing rope hitch. | freesvg_14159.svg |
 | Candy Pudding or Pudim in Brazil. | freesvg_1416.svg |
+| Vector drawing of racking marine knot. Black and white graphics of sailing rope hitch. | freesvg_14160.svg |
+| Vector illustration of horse shoe splice marine knot. Black and white drawing of sailing rope hitch. | freesvg_14161.svg |
+| Vector image of cut splice marine knot. Black and white illustration of sailing rope hitch. | freesvg_14162.svg |
+| Vector clip art of reef marine knot. Black and white image of sailing rope hitch. | freesvg_14163.svg |
+| Vector graphics of sheep shank marine knot. Black and white clip art of sailing rope hitch. | freesvg_14164.svg |
+| Vector drawing of figure of eight knot. Black and white graphics of sailing rope hitch. | freesvg_14165.svg |
+| Vector illustration of single bend marine knot. Black and white drawing of sailing rope hitch. | freesvg_14166.svg |
+| Vector image of single becket marine knot. Black and white illustration of sailing rope hitch. | freesvg_14167.svg |
+| Vector clip art of bowline marine hitch. Black and white image of sailing rope hitch. | freesvg_14168.svg |
 | A colored vector drawing of two mushrooms. | freesvg_1417.svg |
+| Vector drawing of black wall hitch. Black and white graphics of metal crook tied with rope. | freesvg_14170.svg |
+| Vector image of mousing marine hook. Black and white illustration of metal ship hook with string. | freesvg_14172.svg |
+| Red starfish vector clip art. Color image of of sea star. | freesvg_14173.svg |
+| Vector graphics of sailboat in storm. Black and white clip art of sailing boat at sea. | freesvg_14175.svg |
+| Vector drawing of steamboat loaded with cotton. Black and white graphics of river ferry transporting load. | freesvg_14176.svg |
+| Steam ship vector image. Black and white illustration of steam ferry. | freesvg_14178.svg |
+| Vector illustration of a sailing boat. Black and white image of an old style sailboat at sea. | freesvg_14179.svg |
 | This is a Angus Beef Cutting Chart taken from http://www.heartlandsteaks.com/beef-chart.php and converted to the SVG-Format with site permission. | freesvg_1418.svg |
+| Vector illustration of an old warship sailing scene. Black and white image of WW1 navy soldiers boarding a ship. | freesvg_14180.svg |
+| Vector illustration of a WW1 maritime captain standing at deck with a spyglass in his hand. Black and white drawing of a navy ship captain in uniform. | freesvg_14182.svg |
+| Vector illustration of a maritime war scene with dead and wounded soldiers. Black and white image of dead people on a ship deck. | freesvg_14183.svg |
+| Vector illustration of a WW1 navy soldier shouting orders from the ship's foremast. Black and white image of an army sailor giving orders from the warship mast. | freesvg_14184.svg |
+| Vector illustration of a moldering ship wreck. Black and white image of an old abandoned ship docked at port. | freesvg_14185.svg |
+| Vector image of a whale attacking whalers in their boat at sea. Blakc and white drawing of whale hunters' boat being attacked by whales. | freesvg_14186.svg |
+| Vector image of two sailboats at sea. Black and white drawing of a WW1 warship chasing a slaveship at ocean. | freesvg_14187.svg |
+| Vector illustration of a large old sailing ship. | freesvg_14188.svg |
 | Simple graphic of a green olive stuffed with a pimiento. | freesvg_1419.svg |
+| Vector illustration of an armed cutter boat. Black and white drawing of a small sailboat. | freesvg_14190.svg |
+| Vector illustration of a boat known as a pink, at unruly sea. Black and white drawing of a sailboat on the ocean waves. | freesvg_14192.svg |
 | A simple vector graphic of a pitted black olive. | freesvg_1420.svg |
 | A simple vector graphic of a green olive stuffed with a pimiento on a toothpick. | freesvg_1421.svg |
 | Sushi vector graphics. | freesvg_1422.svg |
