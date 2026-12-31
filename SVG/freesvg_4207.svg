@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 295.71 429.29" version="1.0">
+  <defs id="defs4">
+    <filter id="filter3253">
+      <feGaussianBlur id="feGaussianBlur3255" stdDeviation="7.2330081"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(-179.29 -263.79)">
+    <g id="g3257" stroke="#000" stroke-width="2.5742" transform="matrix(.64804 0 0 .64804 69.351 99.258)">
+      <path id="rect2383" filter="url(#filter3253)" fill="#030303" d="m338.79 284.14v136.5h-139.82v23.78h139.82v24.76h-140.01v23.81h140.01v25.04h-140.46v23.78h140.46v352.46h23.81v-352.46h24.74v352.66h23.81v-352.66h25.04v353.13h23.78v-353.13h138.51v-23.78h-138.51v-25.04h138.98v-23.81h-138.98v-24.76h139.18v-23.78h-139.18v-135.85h-23.78v135.85h-25.04v-136.3h-23.81v136.3h-24.74v-136.5h-23.81zm23.81 160.28h24.74v24.76h-24.74v-24.76zm48.55 0h25.04v24.76h-25.04v-24.76zm-48.55 48.57h24.74v25.04h-24.74v-25.04zm48.55 0h25.04v25.04h-25.04v-25.04z"/>
+      <path id="path3191" fill="#0147be" d="m339.07 283.31v136.49h-139.83v23.78h139.83v24.76h-140.02v23.81h140.02v25.04h-140.47v23.78h140.47v352.46h23.8v-352.46h24.74v352.66h23.81v-352.66h25.04v353.13h23.78v-353.13h138.51v-23.78h-138.51v-25.04h138.98v-23.81h-138.98v-24.76h139.18v-23.78h-139.18v-135.85h-23.78v135.85h-25.04v-136.3h-23.81v136.3h-24.74v-136.49h-23.8zm23.8 160.27h24.74v24.76h-24.74v-24.76zm48.55 0h25.04v24.76h-25.04v-24.76zm-48.55 48.57h24.74v25.04h-24.74v-25.04zm48.55 0h25.04v25.04h-25.04v-25.04z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Cross V</dc:title>
+        <dc:date>2010-05-25T13:36:13</dc:date>
+        <dc:description>A cross made by me!!   ....Enjoy!!  :-)</dc:description>
+        <dc:source>http://openclipart.org/detail/62749/cross-v-by-mystica</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>mystica</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Anglican</rdf:li>
+            <rdf:li>Catholic</rdf:li>
+            <rdf:li>Christ</rdf:li>
+            <rdf:li>Christian</rdf:li>
+            <rdf:li>Jesus</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cross</rdf:li>
+            <rdf:li>crucify</rdf:li>
+            <rdf:li>religion</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

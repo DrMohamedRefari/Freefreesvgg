@@ -5558,6 +5558,7 @@
 | Vector image of a boy with irritated look on his face. | freesvg_41111.svg |
 | Vector image of small bunch of coins. Grafics of small heap of golden coins. | freesvg_4112.svg |
 | Colorful vector illustration of casino chips. Graphics of various chips values. | freesvg_4115.svg |
+| Black and white vector image of Yoani Sanchez in a Mickey Mouse silhouette. Funny illustration of Cuban critic. | freesvg_4116.svg |
 | Vector image of California flag and outline map of the state. | freesvg_41162.svg |
 | Vector image of a business bag. | freesvg_41163.svg |
 | Vector image of an outlined comic sound. | freesvg_41164.svg |
@@ -5573,6 +5574,7 @@
 | Flower-shaped design silhouettes. | freesvg_41187.svg |
 | Contour image of oleander flower. | freesvg_41188.svg |
 | Black and white decorative element with floral design. | freesvg_41189.svg |
+| Vector illustration of wallet with some money inside. Colorful image of purse. | freesvg_4119.svg |
 | Shiny, round element for decoration. | freesvg_41191.svg |
 | Colorful abstract flower shape in bright colors. | freesvg_41193.svg |
 | Colorful geometric design element. | freesvg_41194.svg |
@@ -5603,6 +5605,7 @@
 | Colourful abstract, ornamental element. | freesvg_41227.svg |
 | Vector image of decorative floral design. | freesvg_41228.svg |
 | Poison ivy leaves used as decorative border. | freesvg_41229.svg |
+| Vector graphics of coin with thumb up. Golden drawing of a coin. | freesvg_4123.svg |
 | Black and white floral element. | freesvg_41230.svg |
 | Black image of decorative plant. | freesvg_41231.svg |
 | Silhouette of a flower decoration used as frame or border. | freesvg_41232.svg |
@@ -5613,17 +5616,23 @@
 | Vector silhouette of ornamental, floral frame. | freesvg_41237.svg |
 | Vector image of a molecular structure. | freesvg_41238.svg |
 | Vector image of a symbol for molecular structure. | freesvg_41239.svg |
+| Vector graphics of coin with thumb down. Golden drawing of a coin. | freesvg_4124.svg |
 | Vector image of a simple molecular structure. | freesvg_41240.svg |
 | Decorative ornament in blue color. | freesvg_41245.svg |
+| Blue credit card vector drawing with account number on the front. | freesvg_4125.svg |
 | Vector image of a beautiful landscape. | freesvg_41251.svg |
+| Vector image of back of credit card with signature | freesvg_4126.svg |
 | Vector image of a cool emoji wearing sunglasses. | freesvg_41260.svg |
 | Caricature image of an older man wearing sunglasses. | freesvg_41263.svg |
 | Vector image of standard water cooler. | freesvg_41264.svg |
 | Glossy graphic effects on the word "cool". | freesvg_41265.svg |
 | Portrait of a man with beard and sunglasses. | freesvg_41268.svg |
 | Image of a shield icon with shiny star on it. | freesvg_41269.svg |
+| Vector illustration of wealthy people. Black and white drawing of rich people. | freesvg_4127.svg |
 | Illustration of a water cooler. | freesvg_41273.svg |
 | Monochrome image of vintage cooling fan. | freesvg_41277.svg |
+| Vector Image of two euro coin. Gold and silver drawing of coin. | freesvg_4128.svg |
+| Vector image of fifty euro cent. Gold drawing of coin. | freesvg_4129.svg |
 | Silhouette of women and men in business suits. | freesvg_41292.svg |
 | Blue silhouette of female body. | freesvg_41294.svg |
 | Colorful silhouette of a woman. | freesvg_41295.svg |
@@ -5631,29 +5640,39 @@
 | Retro woman talking on a phone. | freesvg_41297.svg |
 | Profile image of a woman with red purse. | freesvg_41298.svg |
 | Vector image of a woman wearing black shoes. | freesvg_41299.svg |
+| Vector illustration of 10 Euro cent. Gold drawing of coin. | freesvg_4130.svg |
 | Silhouette of a lady working out. | freesvg_41300.svg |
 | Image of a woman wearing blue dress. | freesvg_41301.svg |
 | Blond girl with bags. | freesvg_41302.svg |
 | Profile of a woman walking in green dress and heels. | freesvg_41303.svg |
 | Vector illustration of a woman with read hair, wearing pearls. | freesvg_41304.svg |
 | Clenched female fist - girl power symbol. | freesvg_41305.svg |
+| Vector image of 20 Euro cent. Gold drawing of coin. | freesvg_4131.svg |
 | Vintage illustration of a lady on the phone. | freesvg_41314.svg |
 | Three different woman discussing business. | freesvg_41316.svg |
 | Ladies in different clothes. | freesvg_41317.svg |
+| Vector image of one Euro cent coin. Color illustration of coin. | freesvg_4132.svg |
 | Illustration of a man having lunch. | freesvg_41320.svg |
+| Vector illustration of 2 Euro cent coin. Color drawing of coin. | freesvg_4133.svg |
+| Vector graphics of five Euro cent coin. Color drawing of coin. | freesvg_4134.svg |
 | Illustration of various types of transport vehicles. | freesvg_41340.svg |
 | A custom button for transportation reservation. | freesvg_41341.svg |
 | Vector drawing of vintage Italian motorcycle. | freesvg_41342.svg |
 | Warning sign with text "No hook please". | freesvg_41343.svg |
 | Symbol of various types of transportation. | freesvg_41344.svg |
 | A KTM Class 29 diesel-powered locomotive. | freesvg_41345.svg |
+| Vector drawing of a 50 Euro note. Color illustration of fifty EUR banknote. | freesvg_4135.svg |
 | A diesel locomotive of KTM, Malaysia's national rail company. | freesvg_41350.svg |
 | Photo-realistic illustration of big recreational vehicle. | freesvg_41351.svg |
 | Vector image of a yellow container. | freesvg_41354.svg |
 | Contour image of two recreational vehicles. | freesvg_41356.svg |
 | Vector drawing of big recreational vehicle. | freesvg_41357.svg |
 | Silhouette of vintage diesel locomotive. | freesvg_41358.svg |
+| Vector image of money coins running from one man to another. Black and white drawing of Dollars running from person to person. | freesvg_4136.svg |
+| Vector drawing of a 5 Euro note. Color illustration of five EUR banknote. | freesvg_4138.svg |
+| Vector drawing of a 20 Euro note. Color illustration of twenty EUR banknote. | freesvg_4139.svg |
 | A silhouette of a student in a blue circle. | freesvg_41398.svg |
+| Vector drawing of a 50 Euro note. Color illustration of fifty EUR banknote. | freesvg_4140.svg |
 | Silhouette of square academic cap. | freesvg_41400.svg |
 | Young man in blue student uniform. | freesvg_41401.svg |
 | Red flower on a green background. | freesvg_41404.svg |
@@ -5669,6 +5688,7 @@
 | Image of square academic cap in blue color. | freesvg_41416.svg |
 | Vector image of a clock. | freesvg_41417.svg |
 | Graduate cap in vector format. | freesvg_41418.svg |
+| Vector illustration of treasure chest with lots of twinkling gold coins. | freesvg_4142.svg |
 | The image of sun shining through leaves. | freesvg_41420.svg |
 | Abstract image of waterfall. | freesvg_41421.svg |
 | Vector image of a academic cap. | freesvg_41423.svg |
@@ -5725,6 +5745,7 @@
 | Silhouette of a bodybuilder. | freesvg_41525.svg |
 | Vector image of a guy working out with weights. | freesvg_41526.svg |
 | A boy running on a treadmill. | freesvg_41527.svg |
+| Colorful vector image of red and yellow flower. Simple color drawing of blossom. | freesvg_4153.svg |
 | Farm animals in a balloon basket. | freesvg_41530.svg |
 | Black and white illustration of a big farm. | freesvg_41532.svg |
 | Truck transports chickens to industrial farm. | freesvg_41535.svg |
@@ -5747,6 +5768,7 @@
 | Drawing of a farm tool. | freesvg_41555.svg |
 | Tux working on a farm. | freesvg_41557.svg |
 | Modern combine with attached grain platform. | freesvg_41559.svg |
+| Blue and white vector drawing of rounded star. Simple flower pattern illustration. | freesvg_4156.svg |
 | Vector image of crops in a field. | freesvg_41561.svg |
 | Illustration of a small garden. | freesvg_41562.svg |
 | Vector illustration of a pony running. | freesvg_41563.svg |
@@ -5756,6 +5778,7 @@
 | Profile image of a bunny. | freesvg_41567.svg |
 | Silhouette of pig's head. | freesvg_41568.svg |
 | Cartoon image of sheep's head. | freesvg_41569.svg |
+| Blue and white vector drawing of rounded flower. | freesvg_4157.svg |
 | Cartoon image of a yellow corn. | freesvg_41570.svg |
 | Cartoon image of a pink pig. | freesvg_41571.svg |
 | Barn such as can be seen throughout the central part of the United States. | freesvg_41572.svg |
@@ -5763,11 +5786,13 @@
 | Vector image of a decorative spring flower. | freesvg_41574.svg |
 | Vector drawing of a pig smelling a flower. | freesvg_41578.svg |
 | A flat rooster with three chickens. | freesvg_41579.svg |
+| Blue and white simple vector illustration of clover. Single color drawing of wealth flower. | freesvg_4158.svg |
 | Illustration of green countryside. | freesvg_41580.svg |
 | Vector image of countryside. | freesvg_41581.svg |
 | Cartoon vector image of a farmer. | freesvg_41582.svg |
 | Vector image of a rooster. | freesvg_41588.svg |
 | Vector graphics of a lemon tree. | freesvg_41589.svg |
+| Blue and white vector drawing of rounded pattern. Simple flower pattern image. | freesvg_4159.svg |
 | Caricature of American bison. | freesvg_41591.svg |
 | Retro image of an old rooster. | freesvg_41592.svg |
 | Cartoon image of a sheep. | freesvg_41593.svg |
@@ -5776,6 +5801,7 @@
 | Sheep with battery cap on the head. | freesvg_41596.svg |
 | Illustration of an old farm wagon. | freesvg_41597.svg |
 | Silhouette of male chicken. | freesvg_41598.svg |
+| Vector drawing of round and square shaped star. Simple yellow pattern illustration with outline. | freesvg_4160.svg |
 | Drawing of a sheep grazing. | freesvg_41600.svg |
 | Black silhouette of a tractor. | freesvg_41601.svg |
 | Colorful image of a chick. | freesvg_41602.svg |
@@ -5819,6 +5845,7 @@
 | Vector illustration of pig with blue eyes on a black background. | freesvg_41647.svg |
 | Drawing of vintage agricultural machine. | freesvg_41648.svg |
 | Drawing of a domestic animal. | freesvg_41649.svg |
+| Vector icon of a person. Abstract drawing of a blue human figure.. | freesvg_4165.svg |
 | Vector doodle of a cow. | freesvg_41650.svg |
 | Vector image of a barn. | freesvg_41651.svg |
 | Vector illustration of a big pig. | freesvg_41652.svg |
@@ -5829,12 +5856,14 @@
 | Image of a farm animal. | freesvg_41657.svg |
 | Vector illustration of sheep resting in the grass. | freesvg_41658.svg |
 | Colored illustration of lambs resting in the field. | freesvg_41659.svg |
+| Vector icon of a group of people. Abstract color drawing of a blue, purple, green and orange persons. | freesvg_4166.svg |
 | Black and white drawing of a sheep looking back. | freesvg_41660.svg |
 | Vector image of a hen and chicks | freesvg_41661.svg |
 | Colorful drawing of sheep in nature. | freesvg_41662.svg |
 | Image of yellow hay. | freesvg_41663.svg |
 | Illustration of a farm with animals, farmer and tractor. | freesvg_41665.svg |
 | Black and white illustration of a picture frame. | freesvg_41667.svg |
+| Vector icon illustration of a group of people with face drawings. Abstract color drawing of people. | freesvg_4167.svg |
 | It's a rainy day in Paris. | freesvg_41687.svg |
 | Vector image of a snail on a green background. | freesvg_41688.svg |
 | Vector image of a black umbrella in the rain. | freesvg_41689.svg |
@@ -5857,11 +5886,15 @@
 | Image of a Capuchin monkey. | freesvg_41714.svg |
 | Caricature of a superhero. | freesvg_41718.svg |
 | Vector image of stuffed toy in a frame. | freesvg_41719.svg |
+| Color vector image of abstract art portrait. Yellow, blue and green painting illustration of woman's face. | freesvg_4172.svg |
 | Monkey holding a sheet of paper. | freesvg_41721.svg |
 | Caricature image of a monkey. | freesvg_41722.svg |
 | Wallpaper of a monkey character with colorful background. | freesvg_41723.svg |
 | Image of brown chimp. | freesvg_41726.svg |
+| Color vector drawing of extreme climber. Yellow, purple and orange illustration of man climbing a hill. | freesvg_4173.svg |
+| Abstract color vector drawing of climbers on summit. Yellow, blue and orange illustration of people climbing a hill with cross. | freesvg_4174.svg |
 | Vector image of colorful cupcakes. | freesvg_41759.svg |
+| Color vector image of abstract art portrait. Red,yellow and white painting of a female face. | freesvg_4176.svg |
 | Vector illustration of healthy vegetable. | freesvg_41760.svg |
 | Bald man holding green apple. | freesvg_41761.svg |
 | Cartoon image of a juicy steak on a grill. | freesvg_41762.svg |
@@ -5872,6 +5905,7 @@
 | Image of grapes in gray color. | freesvg_41767.svg |
 | Images of different ice cream flavors. | freesvg_41768.svg |
 | Vector image of tropical fruit. | freesvg_41769.svg |
+| Color vector image of abstract art portrait. Red,yellow and blue painting of woman's face. | freesvg_4177.svg |
 | Slices of pineapple. | freesvg_41772.svg |
 | Cartoon image of slices of watermelon. | freesvg_41773.svg |
 | Vector image of three carrots. | freesvg_41775.svg |
@@ -5904,11 +5938,13 @@
 | Apple in dark red color. | freesvg_41807.svg |
 | Vector image of strawberry wallpaper. | freesvg_41808.svg |
 | Cartoon image of a big, glossy strawberry. | freesvg_41809.svg |
+| Vector graphics of Hades, Greek God of underworld and his wife Persephone,goddess of spring growth. Black and white drawing of religious figure from ancient Greek mythology. | freesvg_4181.svg |
 | Stylized apple with leaves on top. | freesvg_41810.svg |
 | Vector image of apple outline. | freesvg_41811.svg |
 | Sort of purple grapes. | freesvg_41817.svg |
 | Vector image of grapes in blue color. | freesvg_41818.svg |
 | Simple image of grapes in red color. | freesvg_41819.svg |
+| Vector graphics of Demeter, Goddess of the harvest. Black and white drawing of the Ancient Greek mythology figure. | freesvg_4182.svg |
 | Simple image of grapes in pink color. | freesvg_41820.svg |
 | Simple image of grapes in orange color. | freesvg_41821.svg |
 | Clip art of green grapes. | freesvg_41822.svg |
@@ -5919,12 +5955,14 @@
 | A slice of kiwi fruit. | freesvg_41827.svg |
 | Slices of juicy summer fruit. | freesvg_41828.svg |
 | Vector image of cupcakes, cookies and ice creams. | freesvg_41829.svg |
+| Vector graphics of Zeus,the Greek God of the sky, and king of the gods and his wife and sister Hera,Goddess of marriage and childbirth. Black and white drawing of the Ancient Greek mythology figure. | freesvg_4183.svg |
 | Half of an apple with seed in the middle. | freesvg_41830.svg |
 | Vector image of apple half. | freesvg_41831.svg |
 | A pair of red cherries. | freesvg_41832.svg |
 | Vector image of big red tomato. | freesvg_41837.svg |
 | Yellow image of mango. | freesvg_41838.svg |
 | Simple illustration of mustard greens. | freesvg_41839.svg |
+| Vector illustration of closed bible. Black and white graphics of the religious book. | freesvg_4184.svg |
 | Colored illustration of mustard plant. | freesvg_41840.svg |
 | Vector image of green vegetable. | freesvg_41841.svg |
 | Vector image of walnut half. | freesvg_41842.svg |
@@ -5933,10 +5971,13 @@
 | Two candy canes in heart shape. | freesvg_41847.svg |
 | Double candy cane on white background. | freesvg_41848.svg |
 | Candy in shape of a heart. | freesvg_41849.svg |
+| An empty tomb vector illustration. Black and white drawing of empty tomb of Jesus Christ. | freesvg_4185.svg |
 | Vector illustration of grapes sort. | freesvg_41850.svg |
+| Vector illustration of open book. Black and white image of the book. | freesvg_4186.svg |
 | Silhouette of tropical park. | freesvg_41867.svg |
 | Silhouette of palm tree in the sunset. | freesvg_41868.svg |
 | Retro illustration of vegetation in jungle. | freesvg_41869.svg |
+| Simple black and white illustration of the cross. Image of Christian religious symbol. | freesvg_4187.svg |
 | Vector image of a tropical plant. | freesvg_41870.svg |
 | Simple image of two palm trees. | freesvg_41871.svg |
 | Simple image of coconut plam. | freesvg_41872.svg |
@@ -5946,7 +5987,9 @@
 | Wallpaper in green color with flourish pattern. | freesvg_41877.svg |
 | Greeting card with blue flowers in vector format. | freesvg_41878.svg |
 | Vector image of a card with golden flowers. | freesvg_41879.svg |
+| Vector image of gold plates. | freesvg_4188.svg |
 | Vector illustration of an evergreen plant. | freesvg_41880.svg |
+| Vector illustration of coat of arms of Anglican diocese of Trinidad. Colorful graphics of Trinidad flag with Christian symbols of cross, Alpha and Omega, and shield of Trinity. | freesvg_4189.svg |
 | Vector graphics of brown tree. | freesvg_41890.svg |
 | Image of holly branch on red background. | freesvg_41903.svg |
 | Holly branch with berries. | freesvg_41904.svg |
@@ -5955,16 +5998,21 @@
 | Graphic illustration of a tree and yellow flowers. | freesvg_41907.svg |
 | Tree in blossom on a greeting card. | freesvg_41908.svg |
 | Tree in blossom. | freesvg_41909.svg |
+| Vector illustration of Passiontide Mandala. Black and white drawing of oriental ornament. | freesvg_4191.svg |
+| Vector image of a dove. | freesvg_4192.svg |
 | Colorful image of black tree with shiny hearts. | freesvg_41932.svg |
 | Vector image of a tree decorated with colored hearts. | freesvg_41938.svg |
 | Vector illustration of Valentine's tree. | freesvg_41939.svg |
+| Vector illustration of open Holly Bible. Black and white graphics of the religious book. | freesvg_4194.svg |
 | Girls having fun in the park. | freesvg_41941.svg |
 | Black silhouette of a tree. | freesvg_41947.svg |
 | Contour image of a tree. | freesvg_41948.svg |
 | Silhouette of palms in the desert. | freesvg_41949.svg |
+| Vector illustration of Om (also spelled Aum), a Hindu sacred sound that is considered the greatest of all mantras. | freesvg_4195.svg |
 | Abstract image of colorful clover tree. | freesvg_41954.svg |
 | Silhouette of girls playing in nature. | freesvg_41957.svg |
 | Vector clip art of spring flowers. | freesvg_41959.svg |
+| Vector illustration of Holy Spirit, the third person of the Holy Trinity. Blue and white drawing of religious symbol. | freesvg_4196.svg |
 | Silhouette of grass-like plants. | freesvg_41960.svg |
 | Vector illustration of a red tree with hearts on white background. | freesvg_41967.svg |
 | Vector image of red tree with hearts on black background. | freesvg_41968.svg |
@@ -5977,6 +6025,7 @@
 | Black and white image of a medieval knight. | freesvg_41977.svg |
 | Simple illustration of a knight in armor. | freesvg_41978.svg |
 | Vector image of medieval swordsman. | freesvg_41979.svg |
+| Vector illustration of Buddha, the world's largest solid gold statue. Drawing of religious figure in Hinduism. | freesvg_4198.svg |
 | Vector illustration of vintage war plane. | freesvg_41980.svg |
 | Vector illustration of a military aircraft from World War Two. | freesvg_41981.svg |
 | Vector image of a skeleton with spear. | freesvg_41982.svg |
@@ -5985,6 +6034,7 @@
 | Vector image of Roman soldier. | freesvg_41985.svg |
 | Illustration of a woman wearing Ninja costume. | freesvg_41987.svg |
 | Vector image of a British military aircraft. | freesvg_41989.svg |
+| Vector image of the great Buddha of Kamamkura. Bronze drawing of Buddha which is one of the most famous icons of Japan. | freesvg_4199.svg |
 | Vector image of an American fighter jet from World War II. | freesvg_41990.svg |
 | Silhouette of a female warrior with spear. | freesvg_41991.svg |
 | Comic image of Amazon warrior. | freesvg_41992.svg |
@@ -6002,6 +6052,7 @@
 | A clip art of a bird reading a book. | freesvg_42007.svg |
 | Vintage vector image of a household. | freesvg_42008.svg |
 | Cartoon image of a guy reading a book. | freesvg_42009.svg |
+| Vector illustration of the Eris apple. Black and white drawing of "apple of discord". Graphics of religious icon in Greek mythology. | freesvg_4201.svg |
 | Illustration of a man reading a book. | freesvg_42011.svg |
 | Japanese guy reading a book on a red background. | freesvg_42012.svg |
 | Cartoon drawing of a kid reading a blue book. | freesvg_42013.svg |
@@ -6009,6 +6060,7 @@
 | This is an old German chart for palm-readers. | freesvg_42016.svg |
 | Vector illustration of wizard cooking magic potion. | freesvg_42018.svg |
 | Vector illustration of an e-book reader. | freesvg_42019.svg |
+| Vector illustration of the Elder Sign. Black and white drawing of powerful weapon against the servants of Cthulhu and the Outer Gods, and can be used to drive them off. | freesvg_4202.svg |
 | Vector image of fingerprint reader. | freesvg_42020.svg |
 | Caricature image of a girl reading a book. | freesvg_42021.svg |
 | Illustration of a blue person reading newspaper. | freesvg_42022.svg |
@@ -6023,11 +6075,18 @@
 | Animated image of a guy standing and reading newspapers. | freesvg_42034.svg |
 | Silhouette of a retro lady reading a book. | freesvg_42035.svg |
 | Person hidden behind the book. | freesvg_42036.svg |
+| Vector image of kallisti-grenade sign. Black and white drawing of bomb, symbol of "apple of discord". | freesvg_4204.svg |
 | Ghost reading a scary book. | freesvg_42040.svg |
 | Image of an angel reading a book. | freesvg_42041.svg |
 | Vector image of unusual graphic pattern. | freesvg_42049.svg |
+| Black and white image of Amalfi cross. | freesvg_4205.svg |
 | Vector image of saint Nicholas on blue background. | freesvg_42057.svg |
 | A smiley wearing reading glasses. | freesvg_42058.svg |
+| Vector illustration of a cross. | freesvg_4206.svg |
+| Vector illustration of a cross. Blue drawing of a Christian symbol. | freesvg_4207.svg |
+| Vector image of a cross. | freesvg_4208.svg |
+| Vector drawing of a Christian symbol with blue outline. | freesvg_4209.svg |
+| Vector drawing of a Christian symbol with blue line and shade. | freesvg_4210.svg |
 | Vector illustration of a red toadstool. | freesvg_42116.svg |
 | Black and white toadstool from coloring book. | freesvg_42117.svg |
 | Vector image of domestic animal. | freesvg_42118.svg |
@@ -6042,6 +6101,7 @@
 | Black and white image of a goose. | freesvg_42127.svg |
 | Colored illustration of a duck. | freesvg_42128.svg |
 | Simple illustration of a duck from coloring book. | freesvg_42129.svg |
+| OfÃ¡, Bow and arrow vector illustration of one of the symbols of Oxossi. Orisha of the forest drawing. | freesvg_4213.svg |
 | Brown snail from a coloring book. | freesvg_42130.svg |
 | Colored image of an umbrella. | freesvg_42131.svg |
 | Vector image of clover in green and red color. | freesvg_42132.svg |
@@ -6052,6 +6112,7 @@
 | Contour image of tap water for coloring book. | freesvg_42137.svg |
 | Coloring book illustration of a worm. | freesvg_42138.svg |
 | Vector image of red wool. | freesvg_42139.svg |
+| Vector image of wooden Afro Brazilian hand drum. Brown illustration of musical instrument. | freesvg_4214.svg |
 | Vector image of blue whale. | freesvg_42140.svg |
 | Vector image of sea gull. | freesvg_42141.svg |
 | Vector image of pink sausage. | freesvg_42142.svg |
@@ -6062,6 +6123,7 @@
 | Animated image of yellow tiger. | freesvg_42147.svg |
 | Vector image of a gray mouse. | freesvg_42148.svg |
 | Simple drawing of a glass. | freesvg_42149.svg |
+| A vector silhouette drawing of Jesus Christ on the cross. Black and white illustration of crucifixion. | freesvg_4215.svg |
 | Cartoon image of green insect. | freesvg_42150.svg |
 | Simple illustration of a female brown eye. | freesvg_42151.svg |
 | Colored image of retro suitcase. | freesvg_42152.svg |
@@ -6072,6 +6134,7 @@
 | Vector image of cooking pot in blue color. | freesvg_42157.svg |
 | Vector image of a kitchen pot. | freesvg_42158.svg |
 | Colored image of a cartoon horse. | freesvg_42159.svg |
+| Vector illustration of confucianism symbol. Black and white drawing of ideogram. | freesvg_4216.svg |
 | Black and white illustration of a small horse. | freesvg_42160.svg |
 | Vector image of a wild animal with striped skin. | freesvg_42161.svg |
 | Image of a letter written in German language. | freesvg_42162.svg |
@@ -6082,6 +6145,7 @@
 | Boots made of brown leather. | freesvg_42167.svg |
 | Green framed mirror with reflection of a woman. | freesvg_42168.svg |
 | Vector image of kitchen strainer. | freesvg_42169.svg |
+| Vector image of red glowing cross. Wallpaper design illustration of Christian symbol. | freesvg_4217.svg |
 | Vector graphics of a goat. | freesvg_42170.svg |
 | Vector image of a big spider. | freesvg_42171.svg |
 | Vector illustration of a spider from a coloring book. | freesvg_42172.svg |
@@ -6099,6 +6163,7 @@
 | Historical image of ladies wearing laundry. | freesvg_42184.svg |
 | Two pipe openings in green and grey color. | freesvg_42187.svg |
 | A man preparing a smoking pipe | freesvg_42188.svg |
+| Vector image of a church. Red and white illustration of religious building. | freesvg_4219.svg |
 | An old man with a smoking pipe. | freesvg_42191.svg |
 | Vector image of wooden pipe. | freesvg_42192.svg |
 | A metal pipe used for filters. | freesvg_42193.svg |
@@ -6108,6 +6173,7 @@
 | A simple smoking pipe. | freesvg_42197.svg |
 | Retro smoking pipe made from wood. | freesvg_42198.svg |
 | Smoking pipe on brown background. | freesvg_42199.svg |
+| Simplified vector image of Last Supper by Leonardo da Vinci. Color drawing of famous painting depicting scene from Bible. | freesvg_4220.svg |
 | Image of a smoking pipe on an orange background. | freesvg_42200.svg |
 | Clip art image of a pipe wrench. | freesvg_42201.svg |
 | Black and white image of a smoking pipe. | freesvg_42202.svg |
@@ -6116,9 +6182,15 @@
 | Vector illustration of famous writer. | freesvg_42207.svg |
 | Black and white drawing of a man with a smoking pipe. | freesvg_42208.svg |
 | A grandpa with a tobacco pipe. | freesvg_42209.svg |
+| Vector drawing of John Calvin. Black and white illustration of famous theologian and reformist. | freesvg_4221.svg |
 | Lion wearing a deerstalker hat and smoking a pipe. | freesvg_42213.svg |
 | Black and white illustration of a guy smoking a pipe. | freesvg_42215.svg |
 | Vector image of a green pipe. | freesvg_42217.svg |
+| Color vector image of sitting Buddha. Gold coloured figure from Buddhism. | freesvg_4222.svg |
+| Vector illustration of halloween gift bag. Color trick or treat sackgraphics. | freesvg_4224.svg |
+| Vector image of Goddess Durga. Orange color graphics of Hindu incarnation of Devi. | freesvg_4226.svg |
+| Color vector image of traditional Hanukkah candles. Graphics of religious icon in Judaism. | freesvg_4227.svg |
+| Vector image of Hannukah dreidel. Brown and green graphics of spinning top with Hebrew letters. | freesvg_4228.svg |
 | Simple illustration of people icons on measuring scale. | freesvg_42285.svg |
 | Vector image of a kid doing math on a computer. | freesvg_42286.svg |
 | Vector image of green symbol for education and learning. | freesvg_42288.svg |
@@ -6130,6 +6202,7 @@
 | A notepad page with holes on the side. | freesvg_42307.svg |
 | A flask with purple liquid in it. | freesvg_42308.svg |
 | Simple image of letter M for monkey in alphabet learning. | freesvg_42309.svg |
+| Vector illustration of Menorah with Shamash. Color drawing of candles for Hanukkah. | freesvg_4231.svg |
 | Vector image of letter "L" for lion. | freesvg_42310.svg |
 | Letter K for kangaroo in alphabet learning. | freesvg_42311.svg |
 | Vector image of letter J for juice. | freesvg_42312.svg |
@@ -6148,6 +6221,7 @@
 | Illustration of a hen, a rooster and chicks. | freesvg_42327.svg |
 | Vector image of animal family. | freesvg_42328.svg |
 | Vector image of a small chicken. | freesvg_42329.svg |
+| Vector illustration of a yin-yang sign. Black and white drawing of a traditional Chinese symbol. | freesvg_4233.svg |
 | Colorless chicken from a coloring book. | freesvg_42330.svg |
 | Colored chick from a coloring book. | freesvg_42331.svg |
 | Vector image of a colorless chicken. | freesvg_42332.svg |
@@ -6158,18 +6232,21 @@
 | Vector image of two male chickens. | freesvg_42337.svg |
 | Illustration of two chickens from a coloring book. | freesvg_42338.svg |
 | Drawing of a colorful cock from a coloring book. | freesvg_42339.svg |
+| Vector illustration of candles for Hanukkah. Color drawing of candles for Jewish religious celebration. | freesvg_4234.svg |
 | Simple drawing of a chicken from a coloring book. | freesvg_42340.svg |
 | Pattern with a watermelons and pineapples. | freesvg_42341.svg |
 | Pattern with lemons and cherries. | freesvg_42342.svg |
 | Vector illustration of rose hip fruit. | freesvg_42343.svg |
 | Vector illustration of tropical fruit. | freesvg_42346.svg |
 | Vector illustration of a fig and a half. | freesvg_42347.svg |
+| Dharma sign vector illustration. Black and white drawing of religious sign from Indian religions. | freesvg_4235.svg |
 | Image of a bird looking at a sliced kiwi fruit. | freesvg_42351.svg |
 | Black and white decorative ornament. | freesvg_42352.svg |
 | Illustration of a lemon butterfly. | freesvg_42353.svg |
 | Butterfly drawn with a fruit theme. | freesvg_42354.svg |
 | Decorative garland hung in a curve. | freesvg_42356.svg |
 | Green watermelon on a white background. | freesvg_42358.svg |
+| Vector image of Krishna Yantra sign. Color graphics of a sign from Hindu mythology and astrology. | freesvg_4236.svg |
 | Photo-realistic image of orange and lemon. | freesvg_42360.svg |
 | Trophy made of fruit and croissant. | freesvg_42361.svg |
 | Cherries on a tree. | freesvg_42363.svg |
@@ -6177,16 +6254,19 @@
 | Bowl with diverse fruit in it. | freesvg_42366.svg |
 | Image of a tool for separating juice from fruits. | freesvg_42367.svg |
 | Simple image of a red tomato. | freesvg_42368.svg |
+| Vector image of Martin Luther, history's the most important reformer. Black and white graphics of great hero of Christians. | freesvg_4237.svg |
 | A whole orange fruit and another half. | freesvg_42370.svg |
 | Cartoon image of a juicy strawberry. | freesvg_42373.svg |
 | Vector illustration of a big pineapple. | freesvg_42374.svg |
 | Drawing of a fruit platter. | freesvg_42375.svg |
 | Vintage illustration of a strawberry. | freesvg_42376.svg |
 | Decorative fragment with fruit plate in oval frame. | freesvg_42378.svg |
+| Vector illustration of a Chinese symbol. Black and white drawing of yin-yang sign. | freesvg_4238.svg |
 | Plum fruit in blue purple color. | freesvg_42384.svg |
 | Vector image of wild fruit. | freesvg_42385.svg |
 | Black and white image of fruit on a branch. | freesvg_42386.svg |
 | Photo-realistic image of a lemon fruit. | freesvg_42389.svg |
+| Photorealistic vector illustration of iPod media player. Color drawing of Apple music player with shadows. | freesvg_4239.svg |
 | Photo-realistic image of an orange. | freesvg_42390.svg |
 | Vector image of pineapple. | freesvg_42391.svg |
 | Vector illustration of pears, strawberries, cherries and grapes. | freesvg_42392.svg |
@@ -6194,16 +6274,19 @@
 | Half of an orange fruit. | freesvg_42394.svg |
 | Colorful tree with fresh fruits. | freesvg_42398.svg |
 | Red and yellow chili pepper. | freesvg_42399.svg |
+| Color drawing of lute in vector resolution. Illustration of string instrument | freesvg_4240.svg |
 | Lemon with human face. | freesvg_42402.svg |
 | Image of sliced of kiwi fruit. | freesvg_42404.svg |
 | Papaya sliced in two pieces. | freesvg_42406.svg |
 | Vector graphics of red, yellow and green chili peppers. | freesvg_42409.svg |
+| Drawing of lute in vector resolution. Illustration of string instrument in black and white. | freesvg_4241.svg |
 | Green tile with floral decoration. | freesvg_42411.svg |
 | Green hand holding a flower, representing green power. | freesvg_42412.svg |
 | Glass bottle in green color. | freesvg_42413.svg |
 | Green icon for "undo" button. | freesvg_42416.svg |
 | Vector image of a redo command. | freesvg_42417.svg |
 | Green arrow pointing downwards. | freesvg_42418.svg |
+| Line art vector illustration of a violin. Drawing of a musical instrument. | freesvg_4242.svg |
 | Image of green soda can. | freesvg_42420.svg |
 | Green turtle hoof. | freesvg_42424.svg |
 | Drawing of turtle's hoof. | freesvg_42425.svg |
@@ -6217,6 +6300,7 @@
 | A bunch of little green aliens. | freesvg_42435.svg |
 | Glossy button in green color. | freesvg_42437.svg |
 | 3D image of glossy tick symbol. | freesvg_42439.svg |
+| Vector illustration of a cello. Black and white image of a music instrument. | freesvg_4244.svg |
 | Pencil leaving a trace on paper. | freesvg_42440.svg |
 | Vector graphics of a green cube in three dimensions. | freesvg_42443.svg |
 | Vector image of abstract traditional sign. | freesvg_42444.svg |
@@ -6227,6 +6311,7 @@
 | A green LED button with black border. | freesvg_42450.svg |
 | Vector illustration of two green eyes. | freesvg_42451.svg |
 | A green pencil icon with a shadow. | freesvg_42453.svg |
+| Vector illustration of a guitar. Image of acoustic string instrument. | freesvg_4247.svg |
 | Black and white image of scrub brush. | freesvg_42470.svg |
 | Vector silhouette of a person. | freesvg_42473.svg |
 | Vector illustration of an abstract Asian art. | freesvg_42474.svg |
@@ -6234,6 +6319,7 @@
 | Vector image of an ice cream cone. | freesvg_42477.svg |
 | Black and white flower leaves. | freesvg_42478.svg |
 | Black and white outline of flowers. | freesvg_42479.svg |
+| Vector illustration of a guitar. Image of a musical instrument with strings. | freesvg_4248.svg |
 | A black and white outline of violets. | freesvg_42480.svg |
 | Drawing of a princess in a beautiful dress. | freesvg_42484.svg |
 | Silhouette of an insect. | freesvg_42485.svg |
@@ -6241,6 +6327,7 @@
 | Icon of an unread e-mail. | freesvg_42487.svg |
 | A logo with white and black circles. | freesvg_42488.svg |
 | Paper sheet with lines. | freesvg_42489.svg |
+| Vector image of string instrument. Illustration of black and white harp. | freesvg_4249.svg |
 | Vector image of a bus. | freesvg_42490.svg |
 | Drawing of a cat's head. | freesvg_42491.svg |
 | Black and white drawing of a cat. | freesvg_42492.svg |
@@ -6265,6 +6352,7 @@
 | Silhouette of a small pitcher. | freesvg_42526.svg |
 | Black and white sailboat icon. | freesvg_42527.svg |
 | Nuclear weapon sign. | freesvg_42528.svg |
+| Vector graphics of microphone. Simple illustration in grey and red. | freesvg_4253.svg |
 | Simple image of an old telephone. | freesvg_42530.svg |
 | Illustration of a Moon phases in 2015. | freesvg_42531.svg |
 | Vector image of a calendar with Moon phases in 2016. | freesvg_42532.svg |
@@ -6273,7 +6361,9 @@
 | Black and white image of a hookah. | freesvg_42535.svg |
 | A black and white human eye with eyebrow. | freesvg_42536.svg |
 | Lower and upper case of G letter. | freesvg_42539.svg |
+| Black and white vector image of two sixteenth note. | freesvg_4254.svg |
 | Vector illustration of fish skeleton. | freesvg_42548.svg |
+| Black and white vector illustration of treble clef. Drawing of musical symbol. | freesvg_4255.svg |
 | Vector illustration of a package. | freesvg_42550.svg |
 | Vector image of storehouse silhouette. | freesvg_42551.svg |
 | Briefcase silhouette in black color. | freesvg_42552.svg |
@@ -6283,7 +6373,13 @@
 | Symbol of a regional parliament. | freesvg_42556.svg |
 | Poster with black ink spatter. | freesvg_42558.svg |
 | Black and white splatter on a piece of paper. | freesvg_42559.svg |
+| Vector image of hollow bass clef. Black and white sign of diatonic scale C in music. | freesvg_4256.svg |
 | Vector image of a playground symbol. | freesvg_42561.svg |
+| Vector icon image of eighth note. Black and white drawing of Quaver. | freesvg_4257.svg |
+| Vector drawing of funny music note. Illustration of winking musical note. | freesvg_4259.svg |
+| Photorealistic vector image of headphones. Color illustration of DJ head phones. | freesvg_4260.svg |
+| Vector drawing of mountain dulcimer. Basic outline drawing of musical instrument. | freesvg_4261.svg |
+| Vector color illustration of a piano. Orange image of musical instrument. | freesvg_4262.svg |
 | Abstract image of an animal face. | freesvg_42624.svg |
 | Cartoon image of a dog hugging a cat. | freesvg_42626.svg |
 | Abstract image of colorful mandala. | freesvg_42639.svg |
@@ -6292,11 +6388,13 @@
 | Contour image of flames in red and yellow color. | freesvg_42645.svg |
 | Superhero who with hair in flames. | freesvg_42646.svg |
 | Colorful image of fire ring. | freesvg_42649.svg |
+| Vector illustration of hand holding a violin bow. Black and white drawing of stick used to play string musical instruments. | freesvg_4265.svg |
 | Silhouette of a horse with golden flames. | freesvg_42650.svg |
 | Vector image of four flames on blue background. | freesvg_42662.svg |
 | Black and white image of burning candle and fairies. | freesvg_42665.svg |
 | Orange candle burning. | freesvg_42668.svg |
 | Desert landscape with silhouettes of cactus trees. | freesvg_42669.svg |
+| Vector illustration of hand in fingering position. Image of hand playing strings on string instrument. | freesvg_4267.svg |
 | Vector pack with various trees. | freesvg_42670.svg |
 | Vector image of orange flower. | freesvg_42671.svg |
 | Drawing of a crying mouse. | freesvg_42672.svg |
@@ -6312,12 +6410,14 @@
 | Illustration of a plant with green leaves. | freesvg_42686.svg |
 | Botanical drawing of a bromeliad plant with long green leaves and two red flower spikes. | freesvg_42687.svg |
 | Tree leaves in green and yellow color. | freesvg_42689.svg |
+| Illustration of green tennis ball. | freesvg_4269.svg |
 | Vector image of tree leaves. | freesvg_42690.svg |
 | Vector image of agave plant. | freesvg_42694.svg |
 | Image of green foliage. | freesvg_42695.svg |
 | Top view of a tree with green leaves. | freesvg_42698.svg |
 | A palm tree grown indoors. | freesvg_42699.svg |
 | Tree with various icons instead of branches. | freesvg_42700.svg |
+| Color vector image of soccer cartoon character. Color toon drawing of child holding a soccer ball. | freesvg_4271.svg |
 | Black silhouette of a graduate. | freesvg_42725.svg |
 | Cartoon ninja in attack. | freesvg_42726.svg |
 | Ninja carrying a hammer, ready to attack. | freesvg_42729.svg |

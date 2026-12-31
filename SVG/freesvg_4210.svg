@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 319.34 408.83" version="1.0">
+  <defs id="defs4">
+    <filter id="filter3206">
+      <feGaussianBlur id="feGaussianBlur3208" stdDeviation="11.547266"/>
+    </filter>
+    <radialGradient id="radialGradient3288" gradientUnits="userSpaceOnUse" cy="528.57" cx="355" gradientTransform="matrix(.64553 0 0 .92254 -53.117 -116.76)" r="187.08">
+      <stop id="stop3174" stop-color="#4e4e4e" offset="0"/>
+      <stop id="stop3176" stop-color="#4e4e4e" stop-opacity="0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-16.343 -233.4)">
+    <path id="path3180" d="m304.26 328.34v119.66h-143.91v103.28h143.91v326.06h102.63v-326.06h143.9v-103.28h-143.9v-119.66h-102.63z" transform="matrix(.64553 0 0 .64553 -53.117 50.026)" filter="url(#filter3206)" stroke="#000" stroke-width="3.7192"/>
+    <path id="rect2385" stroke="#000" stroke-width="2.4008" fill="#cecece" d="m142.92 261.9v77.24h-92.894v66.67h92.894v210.48h66.25v-210.48h92.89v-66.67h-92.89v-77.24h-66.25z"/>
+    <path id="path2392" stroke="#001b7a" stroke-width="2.4008" fill="url(#radialGradient3288)" d="m149.38 268.59v78.53h-91.608v51.18h92.898v210.48h50.75v-210.48h92.9v-51.18h-91.61v-78.53h-53.33z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Cross II</dc:title>
+        <dc:date>2010-05-25T13:38:40</dc:date>
+        <dc:description>A cross made by me!!   ...enjoy! :-)</dc:description>
+        <dc:source>http://openclipart.org/detail/62767/cross-ii-by-mystica</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>mystica</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Anglican</rdf:li>
+            <rdf:li>Catholic</rdf:li>
+            <rdf:li>Christ</rdf:li>
+            <rdf:li>Christian</rdf:li>
+            <rdf:li>Jesus</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cross</rdf:li>
+            <rdf:li>crucify</rdf:li>
+            <rdf:li>religion</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
