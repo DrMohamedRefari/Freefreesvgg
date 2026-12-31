@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg6020" viewBox="0 0 415.9 279.99" version="1.0">
+ <defs id="defs6022">
+  <filter id="filter6605">
+   <feGaussianBlur id="feGaussianBlur6607" stdDeviation="1.1311197"/>
+  </filter>
+  <filter id="filter6658">
+   <feGaussianBlur id="feGaussianBlur6660" stdDeviation="0.89266169"/>
+  </filter>
+  <radialGradient id="radialGradient6688" gradientUnits="userSpaceOnUse" cy="529.97" cx="110.02" gradientTransform="matrix(1.3059 -.34091 .18571 .71143 -132.82 176.52)" r="75.975">
+   <stop id="stop6559" stop-color="#2e3436" offset="0"/>
+   <stop id="stop6561" stop-color="#2e3436" stop-opacity="0" offset="1"/>
+  </radialGradient>
+ </defs>
+ <g id="layer1" transform="translate(-39.488 -262.07)">
+  <g id="g6682" transform="matrix(2.2864 0 0 2.2864 -50.798 -697.32)">
+   <path id="path6609" d="m221.39 513.58c-26.03 3.35-69.65 15-98.27 22.7-31.062 7.18-69.515 4.28-82.78-9.91-0.157-0.17-0.387-1.64-0.495-1.79-0.574 0.66-0.489 2.74 0.495 3.79 13.265 14.19 51.718 17.09 82.78 9.91 18.4-6.49 69.75-19.07 96.84-23.47 1.15-0.63 0.39-0.37 1.43-1.23z" fill="#555753"/>
+   <path id="path6043" d="m200.22 489.06c0 13.13 7.42 18.89 21.01 24.55-34.18 5.56-68.47 14.72-98.04 22.67-31.062 7.19-69.53 4.29-82.794-9.89-4.001-4.28 8.553-3.53 7.792-12.33-5.364-62.31 25.201-93.93 71.972-94.45 42.75-0.48 80.06 30.56 80.06 69.45z" fill="#888a85"/>
+   <path id="path6046" d="m201.51 503.19c-25.9 15.11-38.07 13.64-81.59 27.39-30.91-0.01-45.488 5.74-69.744-14.24-5.29-61.46 24.854-92.64 70.984-93.15 42.16-0.47 81.39 33.97 80.35 80z" filter="url(#filter6605)" fill="url(#radialGradient6688)"/>
+   <path id="path6620" d="m220.14 513.33c-26.03 3.35-67.65 14.75-96.27 22.45-31.062 7.18-69.515 3.53-82.78-10.66-0.157-0.17-0.387-1.64-0.495-1.79-0.574 0.66-0.489 2.74 0.495 3.79 13.265 14.19 51.718 17.09 82.78 9.91 18.4-6.49 67-18.57 94.09-22.97 2.15-0.63 1.14 0.13 2.18-0.73z" filter="url(#filter6658)" fill="#fff"/>
+  </g>
+ </g>
+ <metadata>
+  <rdf:RDF>
+   <cc:Work>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+    <dc:publisher>
+     <cc:Agent rdf:about="http://openclipart.org/">
+      <dc:title>Openclipart</dc:title>
+     </cc:Agent>
+    </dc:publisher>
+   </cc:Work>
+   <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+   </cc:License>
+  </rdf:RDF>
+ </metadata>
+</svg>
