@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    id="svg2984"
+    sodipodi:docname="sydney-skyline.svg"
+    inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\sydney-skyline.png"
+    height="210mm"
+    width="297mm"
+    inkscape:export-xdpi="140.00999"
+    version="1.1"
+    inkscape:export-ydpi="140.00999"
+    inkscape:version="0.47 r22583"
+  >
+ <title
+      id="title2894"
+    >sydney skyline</title
+  >
+ <defs
+      id="defs2986"
+    >
+  <linearGradient
+        id="linearGradient3911"
+        y2="219.09"
+        gradientUnits="userSpaceOnUse"
+        x2="600"
+        y1="219.83"
+        x1="675.01"
+        inkscape:collect="always"
+      >
+   <stop
+          id="stop3907"
+          style="stop-color:#b4c0ac"
+          offset="0"
+      />
+   <stop
+          id="stop3909"
+          style="stop-color:#b4c0ac;stop-opacity:0"
+          offset="1"
+      />
+  </linearGradient
+    >
+  <linearGradient
+        id="linearGradient3919"
+        y2="264.09"
+        gradientUnits="userSpaceOnUse"
+        x2="760"
+        y1="287.63"
+        x1="552.11"
+        inkscape:collect="always"
+      >
+   <stop
+          id="stop3915"
+          style="stop-color:#dccc90"
+          offset="0"
+      />
+   <stop
+          id="stop3917"
+          style="stop-color:#dccc90;stop-opacity:0"
+          offset="1"
+      />
+  </linearGradient
+    >
+  <linearGradient
+        id="linearGradient3927"
+        y2="229.09"
+        gradientUnits="userSpaceOnUse"
+        x2="500"
+        y1="234.09"
+        x1="470"
+        inkscape:collect="always"
+      >
+   <stop
+          id="stop3923"
+          style="stop-color:#909890"
+          offset="0"
+      />
+   <stop
+          id="stop3925"
+          style="stop-color:#90b4bc"
+          offset="1"
+      />
+  </linearGradient
+    >
+  <linearGradient
+        id="linearGradient3941"
+        y2="-203.86"
+        gradientUnits="userSpaceOnUse"
+        x2="537.4"
+        gradientTransform="translate(-173.95 -39.598)"
+        y1="-18.603"
+        x1="535.99"
+        inkscape:collect="always"
+      >
+   <stop
+          id="stop3937"
+          style="stop-color:#909894"
+          offset="0"
+      />
+   <stop
+          id="stop3939"
+          style="stop-color:#90b8c0"
+          offset="1"
+      />
+  </linearGradient
+    >
+  <linearGradient
+        id="linearGradient3949"
+        y2="338.22"
+        gradientUnits="userSpaceOnUse"
+        x2="541.64"
+        gradientTransform="translate(-176.78 -7.0711)"
+        y1="503.68"
+        x1="544.47"
+        inkscape:collect="always"
+      >
+   <stop
+          id="stop3945"
+          style="stop-color:#90b4c0"
+          offset="0"
+      />
+   <stop
+          id="stop3947"
+          style="stop-color:#989454"
+          offset="1"
+      />
+  </linearGradient
+    >
+ </defs
+  >
+ <sodipodi:namedview
+      id="namedview2988"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="-4"
+      pagecolor="#ffffff"
+      inkscape:window-height="712"
+      inkscape:window-maximized="1"
+      inkscape:zoom="1"
+      inkscape:window-x="-4"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="523.53729"
+      inkscape:cy="459.71627"
+      inkscape:window-width="1280"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="mm"
+    >
+  <inkscape:grid
+        id="grid3009"
+        type="xygrid"
+    />
+ </sodipodi:namedview
+  >
+ <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+    >
+  <rect
+        id="rect3933"
+        style="stroke-width:0;fill:url(#linearGradient3941)"
+        inkscape:export-ydpi="68.78447"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\header.png"
+        transform="scale(1,-1)"
+        height="287.09"
+        width="982.88"
+        inkscape:export-xdpi="68.78447"
+        y="-331.14"
+        x="28.284"
+    />
+  <path
+        id="path3903"
+        style="stroke:#000000;stroke-width:1px;fill:#908474"
+        d="m795 234.09-5-40c-21.679 19.326-30.476 46.381-45 70l5 5c14.903-12.006 27.211-33.095 45-35z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3011"
+        style="stroke:#000000;stroke-width:1px;fill:#908878"
+        d="m40 284.09v-60h5v64.188l-5-4.1879z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3013"
+        style="stroke:#000000;stroke-width:1px;fill:#909c94"
+        d="m45 224.09h20l0.83757 70.025-20.838-5.03"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3015"
+        style="stroke:#000000;stroke-width:1px;fill:none"
+        d="m65 294.09v-65l5-5v70h-5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3017"
+        style="stroke:#000000;stroke-width:1px;fill:#908474"
+        d="m70 294.09v-70h40v80l-40-10z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3019"
+        style="stroke:#000000;stroke-width:1px;fill:#908878"
+        d="m115 304.09-5-85 5-5v90z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3021"
+        style="stroke:#000000;stroke-width:1px;fill:#909890"
+        d="m115 304.09v-90h35v90h-35z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3023"
+        style="stroke:#000000;stroke-width:1px;fill:#b4c0a8"
+        d="m155 304.09v-85-5h5v-5l5-5h10l5 5v95h-25z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3025"
+        style="stroke:#000000;stroke-width:1px;fill:#b4a864"
+        d="m180 304.09v-100l10-5 10 5v45c0 5-15 15-15 15v40h-5z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccscccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3027"
+        style="stroke:#000000;stroke-width:1px;fill:#90a098"
+        d="m185 204.09v-25l5-10h-10-5l5 10v25h5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3029"
+        style="stroke:#000000;stroke-width:1px;fill:none"
+        d="m175 169.09v-10h15v10h-15z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3031"
+        style="stroke:#000000;stroke-width:1px;fill:#909890"
+        d="m180 159.09v-10h5v10h-5z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3033"
+        style="stroke:#000000;stroke-width:1px;fill:#b0a864"
+        d="m200 249.09v-100l20-5v150l-18.325 5.0254-1.68-50.03z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3035"
+        style="stroke:#000000;stroke-width:1px;fill:#747c40"
+        d="m205.23 147.18 4.77-8.09h10v-10h5v-10h5v15h5v10h5v150h-20v-150l-14.774 3.0888z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3037"
+        style="stroke:#000000;stroke-width:1px;fill:#a4a05c"
+        d="m230 294.09v-120s15-15 20-15h15l-6.68 18.38-28.32 1.62 25-5v115l-25 5z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccscccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3039"
+        style="stroke:#000000;stroke-width:1px;fill:#b4a864"
+        d="m265 159.09-5 15-30 5 25-3.3249v113.32h10l-5-115 5-15z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3041"
+        style="stroke:#000000;stroke-width:1px;fill:none"
+        d="m265 289.09z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3043"
+        style="stroke:#000000;stroke-width:1px;fill:#a0bcb8"
+        d="m260 289.09v-115l5-15v-15l10-5v150h-15z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3045"
+        style="stroke:#000000;stroke-width:1px;fill:#dcc890"
+        d="m280.29 287.63-0.29-103.54h10v105l-9.706-1.4615z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3047"
+        style="stroke:#000000;stroke-width:1px;fill:#90b0b8"
+        d="m290 184.09h15v105h-15v-105z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3051"
+        style="stroke:#000000;stroke-width:1px;fill:#908874"
+        d="m300.27 288.84-0.27-94.75l15-5 5 100-19.728-0.25076z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3053"
+        style="stroke:#000000;stroke-width:1px;fill:#909890"
+        d="m313.3 283.26 1.7-149.17l25-5v160h-20l-6.7006-5.8376z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3055"
+        style="stroke:#000000;stroke-width:1px;fill:#909894"
+        d="m340 129.09 25 5 5 150-30 5v-160z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3057"
+        style="stroke:#000000;stroke-width:1px;fill:#908474"
+        d="m320 134.09v-15h5v-5l35-5v10h5v15l-25-5-20 5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3059"
+        style="stroke:#000000;stroke-width:1px;fill:#aca460"
+        d="m370 289.09-5-150 20-5v155h-15z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3061"
+        style="stroke:#000000;stroke-width:1px;fill:#d4bc78"
+        d="m385 134.09 30 5v150h-25l-5-155z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3063"
+        style="stroke:#000000;stroke-width:1px;fill:#909890"
+        d="m395 289.09v-35h25v30l-25 5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3065"
+        style="stroke:#000000;stroke-width:1px;fill:#b0a464"
+        d="m405 254.09v-25s15-5 15 0v25h-15z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3067"
+        style="stroke:#000000;stroke-width:1px;fill:#b0a460"
+        d="m405 229.09h30l-15-5-15 5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3069"
+        style="stroke:#000000;stroke-width:1px;fill:none"
+        d="m420 229.09v60h15v-60h-15z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3071"
+        style="stroke:#000000;stroke-width:1px;fill:#90a0a0"
+        d="m420 289.09v-70h20v70h-20z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3073"
+        style="stroke:#000000;stroke-width:1px;fill:#909c98"
+        d="m440.12 219.83 39.88-0.74v65l-40 5 0.1161-69.265z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3075"
+        style="stroke:#000000;stroke-width:1px;fill:#908474"
+        d="m435 219.09 5-10h20v5l15 5h-40z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3077"
+        style="stroke:#000000;stroke-width:1px;fill:url(#linearGradient3927)"
+        d="m470 284.09v-95h35v95h-35z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3079"
+        style="stroke:#000000;stroke-width:1px;fill:#909894"
+        d="m505 284.09v-55l35-5v60h-35z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3081"
+        style="stroke:#000000;stroke-width:1px;fill:#90a098"
+        d="m540 284.09v-110l25-5v110l-25 5z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3083"
+        style="stroke:#000000;stroke-width:1px;fill:#90b0b4"
+        d="m565 169.09h35v110h-35v-110z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3085"
+        style="stroke:#000000;stroke-width:1px;fill:url(#linearGradient3919)"
+        d="m540 314.09 5-45h50 30v40h-35l-50 10 85-10v-130s-5-10 25-5 30 5 30 5v130l-55 5v-5"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccccccscccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3087"
+        style="stroke:#000000;stroke-width:1px;fill:url(#linearGradient3911)"
+        d="m630 314.09v-125l55-5-5 130-50 5v-5z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3089"
+        style="stroke:#000000;stroke-width:1px;fill:#dcc890"
+        d="m656.84 308.22c8.16-44.13 19.48-79.94 48.16-104.13l15 25c-30.251 17.174-45.13 49.721-63.155 79.122z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3091"
+        style="stroke:#000000;stroke-width:.73461px;fill:#000000"
+        d="m664.05 296.33c5.9331-32.729 14.172-59.294 35.033-77.236l10.92 18.55c-22.008 12.74-32.832 36.883-45.946 58.691z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3093"
+        style="stroke:#000000;stroke-width:1px;fill:#dccc8c"
+        d="m660 309.09c13.461-35.386 32.039-63.948 60-80l15 20c-26.176 3.5404-50.337 35.288-75 60z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3095"
+        style="stroke:#000000;stroke-width:.75478px;fill:#000000"
+        d="m670 301.24c9.8711-27.49 23.496-49.678 44-62.148l11 15c-19.195 2.7504-36.914 27.951-55 47.148z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3097"
+        style="stroke:#000000;stroke-width:1px;fill:#d8bc78"
+        d="m660 314.09c22.351-33.176 47.986-57.592 80-65-1.7793 11.667 11.338 23.333 20 35l-65 5-35 25z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3099"
+        style="stroke:#000000;stroke-width:1px;fill:#000000"
+        d="m695 289.09c10.801-17.997 26.293-24.268 40-35 8.297 10 19.273 25.657 21.414 35.657l-61.41-0.66z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3101"
+        style="stroke:#000000;stroke-width:1px;fill:#dccc90"
+        d="m730 244.09c13.627-25.771 35.114-40.313 60-50-20.32 21.2-35.973 45.734-45 75l-15-25z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3103"
+        style="stroke:#000000;stroke-width:.80740px;fill:#000000"
+        d="m746.44 268.39c7.343-21.377 15.046-42.293 29.706-54.294l3.85 21.15c-12.639 7.6799-18.968 19.793-26.965 33.846l-6.5935-0.70562z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="ccccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3105"
+        style="stroke:#000000;stroke-width:1px;fill:#c0c4a0"
+        d="m751.89 271.89c30.29-46.66 46.55-39.58 68.11-52.8-20.296 21.075-40.968 41.397-55 75l-13.11-22.202z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3107"
+        style="stroke:#000000;stroke-width:1px;fill:#f0e68c"
+        d="m765 299.09c9.8398-37.587 34.751-55.796 55-80l5 25c-29.555 10.902-44.588 33.098-60 55z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3109"
+        style="stroke:#000000;stroke-width:.91287px;fill:#000000"
+        d="m765 299.09c9.0199-34.17 31.855-50.724 50.417-72.727l4.58 17.73c-27.092 9.9105-40.873 35.089-55 55z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3111"
+        style="stroke:#000000;stroke-width:1px;fill:#eccc84"
+        d="m770 304.09c13.56-51.026 54.747-59.798 95-70-6.8561 22.22-15.772 43.204-15 70h-80z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3113"
+        style="stroke:#000000;stroke-width:1px;fill:#000000"
+        d="m791.24 305.79c19.9-30.66 45.83-50.47 73.76-66.7-5.4687 20.12-16.958 28.639-15 65l-58.76 1.7001z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3115"
+        style="stroke:#000000;stroke-width:1px;fill:#908470"
+        d="m180 149.09v-15h5v15h-5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="rect3120"
+        style="stroke-width:0;fill:#50682c"
+        d="m30 284.09 44.417 10 44.417 10 74.85-1.6852 13.984-8.3148c25.581-2.4044 53.337-3.3412 78.963-5 21.002-1.3595 38.225 0.94471 59.223 0 9.0285-0.4062 20.571-4.6512 29.611-5 15.292-0.59002 34.055 5.4029 49.352 5 18.393-0.48441 35.943-4.6422 54.287-5 22.2-0.43305 41.065-12.957 59.223 0 96.844 69.108 314.29 1.8017 468.84 0v50h-977.17v-50z"
+        inkscape:export-ydpi="73.264122"
+        sodipodi:nodetypes="cccccsssssscccc"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3895"
+        style="stroke:#000000;stroke-width:1px;fill:#c17d11"
+        d="m680 329.09s-5-35 0-35h20v30l-20 5z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3897"
+        style="stroke:#000000;stroke-width:1px;fill:#8f5902"
+        d="m701.04 324.56-1.04-30.47l70-5v10h-65l5 5 65-5v20l-73.962 5.467z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3899"
+        style="stroke:#000000;stroke-width:1px;fill:#8f5902"
+        d="m774.89 320.93 0.11-26.84h105v5h-55v5h60v10h-55v5h65v15l-120-5-0.10509-8.1653z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <path
+        id="path3901"
+        style="stroke:#000000;stroke-width:1px;fill:#c17d11"
+        d="m775 319.09h-85l5 10h80v-10z"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        inkscape:export-xdpi="73.264122"
+    />
+  <rect
+        id="rect3931"
+        style="stroke-width:0;fill:url(#linearGradient3949)"
+        inkscape:export-ydpi="73.264122"
+        inkscape:export-filename="C:\Documents and Settings\Fastallow\Desktop\rect393a1.png"
+        height="171.12"
+        width="982.88"
+        inkscape:export-xdpi="73.264122"
+        y="331.14"
+        x="28.284"
+    />
+ </g
+  >
+ <metadata
+    >
+  <rdf:RDF
+      >
+   <cc:Work
+        >
+    <dc:format
+          >image/svg+xml</dc:format
+        >
+    <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+    <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+    <dc:publisher
+          >
+     <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+      <dc:title
+              >Openclipart</dc:title
+            >
+     </cc:Agent
+          >
+    </dc:publisher
+        >
+   </cc:Work
+      >
+   <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+    <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+    <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+    <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+   </cc:License
+      >
+  </rdf:RDF
+    >
+ </metadata
+  >
+</svg
+>

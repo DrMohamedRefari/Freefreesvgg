@@ -1422,10 +1422,110 @@
 | Vector image of flag of Western Australia with a gold disc with a native black eagle. | freesvg_11993.svg |
 | Vector clip art of flag of state of Victoria in Australia. Color illustration of flag of Victoria with Southern Cross. | freesvg_11994.svg |
 | Vector graphics of flag of the Torres Strait Islanders. Image of flag that represents Torres Strait Islander people. | freesvg_11995.svg |
+| Vector drawing of flag of Tasmania. Color image of flag with a red lion on white disk. | freesvg_11996.svg |
 | Vector illustration of flag of South Australia. Color drawing of flag with a gold disc on it. | freesvg_11997.svg |
+| Vector image of flag of Queensland. Color drawing of flag of Queensland with the state badge. | freesvg_11998.svg |
+| Vector image of The Northern Territory flag with three official Territory colours â€“ black, white and ochre â€“ and the official Northern Territory floral emblem. | freesvg_11999.svg |
 | Vector graphics of flag of New South Wales in Australia. Color image of flag of New South Wales with coat of arms | freesvg_12000.svg |
+| Vector image of the Australian Capital Territory, uses the Canberra city. | freesvg_12001.svg |
+| Vector illustration of the Australian Aboriginal flag, a flag that represents Indigenous Australians. | freesvg_12002.svg |
 | Vector illustration of flag of Norfolk Islands in Australia. Image of green flag with floral symbol in the middle. | freesvg_12003.svg |
+| Black and white vector clip art of earth of Australia. Illustration of view of the earth of Australia from space. | freesvg_12004.svg |
+| Color version of earth of Australia. Color vector image of Commonwealth of Australia. | freesvg_12005.svg |
+| Vector drawing of the outline of map of Australia. Black and white image country of Australia. | freesvg_12006.svg |
 | Vector illustration of painting found in an Australian cave. Black and white drawing of girl portrait from an Australian cave. | freesvg_12007.svg |
+| Vector image of Eureka Flag, the war flag of the Eureka Rebellion at Ballarat in Victoria, Australia. | freesvg_12009.svg |
+| Planet earth vector clip art. Color globe drawing. Black and white version of earth of Australia. | freesvg_12010.svg |
+| Vector graphics of Ayers Rock, a large sandstone rock formation in the southern part of the Northern Territory in central Australia. | freesvg_12011.svg |
+| Vector drawing of koala bear head. Cartoon graphics of bear toy for children. | freesvg_12013.svg |
+| Vector illustration of ANZAC Day symbol. Color drawing of the image used for commemoration of fallen soldiers in Australia and New Zeland. | freesvg_12014.svg |
+| Vector portrait image of an Aboriginal boy. Color line drawing of a boy's head. | freesvg_12018.svg |
+| Vector illustration of a girls with a sun glasses in swimsuits. Color drawing of a ladies ready to go to beach. | freesvg_12019.svg |
+| Vector image of Australian soldier in uniform. Black and white portrait of soldier. | freesvg_12021.svg |
+| Vector drawing of Aboriginal flag with graduate student hat at center. Color image of the Australian Aboriginal flag. | freesvg_12023.svg |
+| Vector illustration of Aboriginal flag with bricklayer trowel in the center. Color illustration of the Australian Aboriginal flag. | freesvg_12024.svg |
+| Vector illustration of the Australian Aboriginal flag, a flag that represents Indigenous Australians | freesvg_12025.svg |
+| Vector image of nurse in uniform. Color drawing of medical staff. | freesvg_12026.svg |
+| Vector image of red boomerang used for sport. Color clip art of an Australian icon. | freesvg_12027.svg |
+| Vector image of great white shark, a species of large lamniform shark. Black and white illustration of ''white death''. | freesvg_12028.svg |
+| Modern sport boomerang vector illustration. Color drawing of Australian Aboriginal boomerang. | freesvg_12030.svg |
+| Color version of earth of Australia. Color vector image of Commonwealth of Australia. illustration of view of the earth from Asia Pacific side. | freesvg_12031.svg |
+| Vector clip art of a warning sign for kangaroos crossing. Yellow and black caution sign drawing. | freesvg_12032.svg |
+| Vector illustration of a warning sign for kangaroos crossing. Orange and black caution sign drawing. | freesvg_12034.svg |
+| Color vector drawing of the city of Melbourne in Australia showing a line of buildings. | freesvg_12035.svg |
+| Vector illustration of Sydney skyline. Color drawing of panorama of town. | freesvg_12036.svg |
+| Vector warning sign for koalas on the road. Color graphics of road sign in transport in Australia. | freesvg_12037.svg |
+| Vector illustration o fa mangy dog. Color drawing of a stray dog. | freesvg_12040.svg |
+| Vector image of two dogs fighting over a bone. Black and white drawing of stray dogs fighting over food. | freesvg_12041.svg |
+| Vector illustration of a brown cartoon puppy. Color toon image of a small dog. | freesvg_12042.svg |
+| Vector illustration of a dog eating sausage. Black and white drawing of a hungry dog eating from a pot. | freesvg_12045.svg |
+| Vector illustration of a hot dog served with mustard and salad. Color drawing of a sausage in bun. | freesvg_12046.svg |
+| Vector illustration of a corn hot dog served with mustard and salad. Color drawing of a sausage on a stick. | freesvg_12047.svg |
+| Vector illustration of a hot dog served with mustard and salad. Black and white image of a sausage in bun. | freesvg_12048.svg |
+| Vector illustration of a brown cartoon puppy on a leash. Color comic image of a small dog on a lead. | freesvg_12049.svg |
+| Vector illustration of a brown cartoon puppy on a leash. Black adn white comic drawing of a small dog on a lead. | freesvg_12050.svg |
+| Vector image of a brown dog. Color drawing of a puppy. | freesvg_12051.svg |
+| Vector image of a long legged dog. Black and white line image of a pet. | freesvg_12052.svg |
+| Vector image of a short-legged breed of dog. Color line image of a pet. | freesvg_12055.svg |
+| Vector image of a dog with a short legs. Black and white line image of a pet. | freesvg_12056.svg |
+| Vector illustration of a cartoon puppy dog. Color drawing of a dog sitting down in a coat with magician hat. | freesvg_12059.svg |
+| Vector illustration of a happy cartoon puppy dog. Black and white line drawing of a dog sitting down in a coat with magician hat. | freesvg_12060.svg |
+| Color cartoon vector drawing of a dog with big ears. Brown image of a dog sitting. | freesvg_12061.svg |
+| Vector graphics of front view of sitting dog. Black and white cartoon image of puppy. | freesvg_12062.svg |
+| Vector illustration of a black lab dog. Color drawing of a big eared dog. | freesvg_12063.svg |
+| Vector illustration of a beagle dog. Color photo-realistic drawing of a big eared dog. | freesvg_12064.svg |
+| Vector illustration of a busy mom. Color image of a woman ironing, talking on phone, feeding a baby and taking care fo dog and cat. | freesvg_12065.svg |
+| Vector image of a hunter with hound and hare in the distance. Black and white drawing of a hunting scene. | freesvg_12066.svg |
+| Vector image of a cairn terrier. Grayscale illustration of a Scottish breed of dog. | freesvg_12068.svg |
+| Vector illustration of a father, daughter and dog under a tree. Color drawing of a family outing in nature. | freesvg_12069.svg |
+| Vector illustration of a bull terrier. Black and white drawing of a terrier breed of dog. | freesvg_12071.svg |
+| Vector illustration of a bulldog. Black and white image of a special breed of dog. | freesvg_12072.svg |
+| Black and white drawing of a Brittany Spaniel dog breed. Vector illustration of a pet. | freesvg_12073.svg |
+| Vector illustration of cat and dog silhouette images. Vector image of ornament or border with dogs and cats. | freesvg_12074.svg |
+| Vector drawing of a a boxer breed of dog. Grayscale illustration of a pet. | freesvg_12077.svg |
+| Vector illustration of a Boston terrier. Black and white drawing of a terrier breed of dog. | freesvg_12078.svg |
+| Vector drawing of a beagle dog. Black and white photo-realistic graphics of a big eared dog. | freesvg_12081.svg |
+| Vector image of a Airedale Terrier. Black and white drawing of a English breed of dog. | freesvg_12083.svg |
+| Vector image big eared dog. Color illustration of dog with big ears. | freesvg_12088.svg |
+| Vector image of a father, daughter and dog. Black and white clip art of a family out for a walk. | freesvg_12089.svg |
+| Vector illustration of a yellow dog. Color drawing of a happy dog with bone. | freesvg_12091.svg |
+| Vector illustration of a green dog trash can. Color drawing of a trash bin with dog leas hanging out of it. | freesvg_12092.svg |
+| Vector image of a dog portrait. Black and white line illustration of a dog's head. | freesvg_12093.svg |
+| Vector drawing of a dog portrait. Black and white line illustration of a dog's head. | freesvg_12094.svg |
+| Vector illustration of a happy running dog. Color drawing of a pet on the run. | freesvg_12095.svg |
+| Vector image of a dog chasing a ball. Color drawing of a pet playing with ball. | freesvg_12097.svg |
+| Vector illustration of an English Setter dog. Black and white drawing of White Setter breed of dogs. | freesvg_12099.svg |
+| Vector illustration of an Irish Setter dog. Greyscale drawing of Setter breed of dogs. | freesvg_12100.svg |
+| Vector illustration of a sitting Rottweiler dog. Silhouette drawing of a sitting pet. | freesvg_12101.svg |
+| Vector illustration of a sitting Rottweiler dog. Silhouette image of a sitting puppy. | freesvg_12102.svg |
+| Vector image of a Doberman Pinscher. Black and white illustration of a Doberman Pinscher with ears up. | freesvg_12103.svg |
+| Vector drawing of a Deerhound, a long-legged breed of dog. Black and white clip art of Scottish Deerhound with small ears. | freesvg_12105.svg |
+| Vector graphics of dachshund, a short-legged, long-bodied dog breed belonging to the hound family. | freesvg_12106.svg |
+| Vector clip art of a Scotch Collie. Black and white illustration of a Scottish breed of dog. | freesvg_12107.svg |
+| Vector illustration of a Scotch Collie. Gray drawing of a Scottish breed of dog. | freesvg_12109.svg |
+| Vector image of a Cocker Spaniel dog. Black and white drawing of a spaniel dog breed. | freesvg_12112.svg |
+| Vector image of a Clumber dog. Black and white drawing of a short-legged dog. | freesvg_12114.svg |
+| Vector image of an animal lover. Color drawing of a boy with a dog and a bird. | freesvg_12116.svg |
+| Vector illustration of a Chihuahua dog breed. Black and white drawing of a Mexican dog breed. | freesvg_12117.svg |
+| Vector image of a Chesapeake Bay Retriever dog. Greyscale illustration of a retriever breed of dog. | freesvg_12118.svg |
+| Vector illustration of an AIGA sign for "No dogs." Black and white image of a round airport sign forbidding dogs. | freesvg_12119.svg |
+| Vector illustration of an AIGA sign for "No dogs." Black and white graphics of an airport sign forbidding dogs. | freesvg_12120.svg |
+| Black and white vector illustration of deer standing on white background. Image of an animal from postcard. | freesvg_12126.svg |
+| Color version of earth of Australia and Asia. Simple blue and green map of hemisphere. | freesvg_12127.svg |
+| Vector image of the North East sticker on the black background. Black and white illustration of a sign for climbing and hiking. | freesvg_12133.svg |
+| Vector illustration of a classic sailboat on a decorative frame. Image of a simple boat on the sea. Sailing boat color drawing. | freesvg_12134.svg |
+| Vector graphics of The de Havilland Mosquito, a British multi-role combat aircraft with a two-man crew that served during and after the Second World War. | freesvg_12136.svg |
+| Vector clip art of a HM Airship R100, built as part of a British government programme to develop airships to provide passenger and mail transport between Britain and the countries of the British Empire | freesvg_12137.svg |
+| Vector image of Fairey Swordfish MK1, a torpedo bomber biplane designed by the Fairey Aviation Company used by the Fleet Air Arm of the Royal Navy during the Second World War. | freesvg_12138.svg |
+| Vector illustration of the Supermarine Spitfire airplane. Color drawing of the Allied Forces fighter aircraft form the World War II. | freesvg_12140.svg |
+| Vector illustration of the rose and thistle. Black and white drawing of English and Scottish wedding flowers. | freesvg_12142.svg |
+| Vector illustration of the English Royal Navy historic flag. Color drawing of the old navy sign. | freesvg_12143.svg |
+| Vector drawing of the Big Ben clock compared to the size of the car. Black and white image of the Big Ben clock hands. | freesvg_12146.svg |
+| Vector illustration of the hammer and dove sign. Red drawing of the Communist Party sign. | freesvg_12148.svg |
+| Red color vector image of the British Crown. Vector drawing fo the Britain Queen symbol from "Keep Calm" poster. | freesvg_12150.svg |
+| Vector illustration of a falling glass half full of water. Color drawing of a glass with liquid about to fall. | freesvg_12153.svg |
+| Vector illustration of a glass of water with a straw. Color drawing of half-full water glass. | freesvg_12158.svg |
+| Vector illustration of a red ice cream. Color image of popsicle on stick. | freesvg_12160.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
