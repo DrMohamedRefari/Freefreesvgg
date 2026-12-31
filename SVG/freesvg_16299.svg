@@ -1,0 +1,167 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2"
+    viewBox="0 0 512 512"
+    version="1.1"
+  >
+  <g
+      id="layer1"
+      transform="translate(0 -540.36)"
+    >
+    <path
+        id="path2985"
+        d="m470 255.5c0 99.69-76.78 180.5-171.5 180.5s-171.5-80.81-171.5-180.5 76.78-180.5 171.5-180.5 171.5 80.81 171.5 180.5z"
+        fill-rule="evenodd"
+        transform="matrix(1.4461 0 0 1.374 -175.65 445.31)"
+        stroke="#000"
+        stroke-width="11.351"
+        fill="#40ff40"
+    />
+    <path
+        id="path3776"
+        stroke="#000"
+        stroke-width="16"
+        fill="none"
+        d="m110 888.36c2 36 27.502 75.305 84 76 56.498 0.69469 139-18 197-82"
+    />
+    <path
+        id="path3778"
+        stroke="#000"
+        stroke-width="16"
+        fill="none"
+        d="m378.21 781.09c-59-4-114 38-114 38s18-73 78-102"
+    />
+    <path
+        id="path3780"
+        stroke="#000"
+        stroke-width="16"
+        fill="none"
+        d="m56 729.36c4-23 8.3195-42.967 34-43 19.708-0.0252 33.858 4.7013 51.062 29.929 17.21 25.23 15.94 57.07 15.94 57.07"
+    />
+    <path
+        id="path3782"
+        d="m173 238.5c0 33.413-14.775 60.5-33 60.5s-33-27.087-33-60.5 14.775-60.5 33-60.5 33 27.087 33 60.5z"
+        fill-rule="evenodd"
+        transform="translate(-15 544.36)"
+        stroke="#000"
+        stroke-width="16"
+    />
+    <path
+        id="path3784"
+        fill-rule="evenodd"
+        fill="#fff"
+        transform="matrix(.27872 0 0 .34315 89.512 698.05)"
+        d="m100.57 305.34c0 32.175-33.771 58.258-75.429 58.258s-75.429-26.083-75.429-58.258 33.771-58.258 75.429-58.258 75.429 26.083 75.429 58.258z"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Smiling face</dc:title
+        >
+        <dc:date
+          >2013-05-12T01:56:55</dc:date
+        >
+        <dc:description
+          >A smiling fun face.\n\nI am using this icon in fsyscall documentation (http://neko-daisuki.ddo.jp/~SumiTomohiko/fsyscall/index.html#supported-system-calls).</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/177989/smiling-face-by-sumitomohiko-177989</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >SumiTomohiko</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >avatar</rdf:li
+            >
+            <rdf:li
+              >bold</rdf:li
+            >
+            <rdf:li
+              >emotion</rdf:li
+            >
+            <rdf:li
+              >face</rdf:li
+            >
+            <rdf:li
+              >green</rdf:li
+            >
+            <rdf:li
+              >smile</rdf:li
+            >
+            <rdf:li
+              >smiling</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
