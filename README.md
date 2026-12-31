@@ -2915,8 +2915,108 @@
 | Vector flag of Mishima in Kagoshima prefecture in Japan. | freesvg_19358.svg |
 | Vector flag of the town of Jumonji in Japan. | freesvg_19359.svg |
 | Vector flag of the town of Wadomari in Japan. | freesvg_19360.svg |
+| Vector flag of the town of Iwase in Ibaraki prefecture, Japan. | freesvg_19361.svg |
 | Vector flag of the town of Nakatanega in Kagoshima prefecture in Japan. | freesvg_19362.svg |
+| Vector flag of the town of Miyama in Kyoto prefecture in Japan. | freesvg_19363.svg |
+| Vector flag of the town of Hanazono which in 2006 merged into the city of Fukaya. | freesvg_19364.svg |
+| Vector clip art of four leaf designs. Drawing of old typography elements. | freesvg_19366.svg |
+| Vector image of typography diagram. Color graphics of diagram showing various types of typing. | freesvg_19386.svg |
+| Albert Einstein quote vector drawing. Black and white graphics of famous person saying. | freesvg_19387.svg |
+| Vector graphics of letter K remix. Color clip art of calligraphy drawing of letter K. | freesvg_19390.svg |
+| Vector clip art of light letter K calligraphy. Color image of designer drawing of letter K. | freesvg_19391.svg |
+| Vector image of man on wooden horse. Black and white illustration of funny illustration of guy on toy horse. | freesvg_19393.svg |
+| Vector illustration of strange knight on a horse. Black and white drawing of fighter on a horse. | freesvg_19394.svg |
+| Vector drawing of man with hat riding a horse. Black and white graphics of castle soldier on a horse. | freesvg_19395.svg |
+| Vector graphics of diver on a horse. Black and white image of man in diving suit riding a horse. | freesvg_19396.svg |
+| Vector clip art of running horse outline. Pencil line drawing of a horse. | freesvg_19397.svg |
+| Galloping horse outline vector image. Line art illustration of a horse walking. | freesvg_19398.svg |
+| Vector graphics of grayscale funny horse. Color image of a cartoon horse. | freesvg_19401.svg |
+| Vector clip art of horse rider on a race. Color image of jockey in blue checkered silks on a thoroughbred race horse. | freesvg_19402.svg |
+| Vector image of lady riding a horse on a coin. Black and white illustration of decorated coin with a woman and a horse. | freesvg_19403.svg |
+| Vector illustration of samurai main on a horse. Black and white drawing of Japanese fighter riding a horse. | freesvg_19404.svg |
+| Jumping horse silhouette vector drawing. Black and white graphics of horse with its front legs up. | freesvg_19405.svg |
+| Very simple horse vector clip art. Outline drawing of standing horse. | freesvg_19406.svg |
+| Prancing horse vector clip art. Black and white image of horse about to fight. | freesvg_19407.svg |
+| Vector illustration of jumping horse. Black and white graphics of horse with its front legs up. | freesvg_19408.svg |
+| Jumping horse with a saddle vector image. Black and white line drawing of animal. | freesvg_19409.svg |
+| Walking horse line art vector graphics. Simple drawing of a horse with its front right leg lifted. | freesvg_19410.svg |
+| Vector graphics of horse with a saddle Line art image of a horse prepared for riding. | freesvg_19411.svg |
+| Vector clip art of chess horse figure. Black and white illustration of head of a chess horse. | freesvg_19412.svg |
+| Horse head outline vector illustration. Drawn head of a horse graphics. | freesvg_19413.svg |
+| Vector image of rider with a scarf on a horse. Black and white illustration of woman rider on a horse. | freesvg_19415.svg |
+| Vector image of brown horse standing. Color drawing of horse looking at camera. | freesvg_19416.svg |
+| Vector image of Ying Yang sign with horse head. Black and white illustration of two horses heads on a Ying Yang symbol. | freesvg_19417.svg |
+| Vector illustration of horse skeleton. Image of horse bones structure. | freesvg_19418.svg |
+| Vector image of grayscale snowflake. Color illustration of photocopied snow flake. | freesvg_19420.svg |
+| Vector drawing of selection of snowflakes. Color graphics of set of different snow flakes. | freesvg_19425.svg |
+| Monochrome snowflake icon vector image. Illustration of black and white snow flake. | freesvg_19431.svg |
+| Vector clip art of pale blue snowflake. Color image of transparent snow crystal. | freesvg_19433.svg |
+| Vector graphics of snow flake with cross decorations. Black and white clip art of line art snow flake. | freesvg_19436.svg |
+| Vector clip art of segmented snowflake. Color image of pale blue snow flake. | freesvg_19437.svg |
+| Vector image of blue straight shaped snowflake. Color illustration of straight lined snow flake. | freesvg_19438.svg |
+| Vector illustration of white snowflakes on black background. Black and white drawing of falling snow flakes of different designs. | freesvg_19439.svg |
+| Vector illustration of funny piglet face. Drawing of small pig face. | freesvg_19442.svg |
+| Vector drawing of pig with a monocle in its right eye. Color graphics of cartoon pig face. | freesvg_19443.svg |
+| Christmas pudding vector graphics. Color clip art of traditional Christmas cake. | freesvg_19444.svg |
+| Christmas pudding with mistletoe vector clip art. Color image of decorated Christmas cake. | freesvg_19445.svg |
+| Three flying balloons with sunglasses on a lead vector drawing. Image of purple, orange and red balloons. | freesvg_19447.svg |
+| Vector image of the four suits in a deck of cards. Drawing of set of sings from playing cards. | freesvg_19448.svg |
+| Vector image of black and white cards icon. Illustration of playing cards sign. | freesvg_19450.svg |
+| Playing card signs angelic and devilish vector drawing. Color graphics of gambling cards symbols with angel and devil characteristics. | freesvg_19451.svg |
+| King of Clubs gaming card vector graphics. Color graphics of card from a playing card set. | freesvg_19452.svg |
+| Double King of Diamonds cartoon vector image . Color drawing of king for playing card sets. | freesvg_19453.svg |
+| King of Spades gaming card vector illustration. Color drawing of card from a playing card set. | freesvg_19454.svg |
+| Double King of Spades cartoon vector graphics. Color clip art of king for playing card sets. | freesvg_19455.svg |
+| Double King of Clubs cartoon vector drawing. Color graphics of king for playing card sets. | freesvg_19456.svg |
+| King of Hearts gaming card vector graphics. Color clip art of card from a playing card set. | freesvg_19457.svg |
+| Double King of Hearts cartoon vector illustration. Color drawing of king for playing card sets. | freesvg_19458.svg |
+| Queen of Spades gaming card vector illustration. Color drawing of card from a playing card set. | freesvg_19460.svg |
+| Double Queen of Spades cartoon vector image. Color illustration of queen for playing card sets. | freesvg_19461.svg |
+| Queen of Clubs gaming card vector image. Color graphics of card from a playing card set. | freesvg_19462.svg |
+| Double Queen of Clubs cartoon vector clip art . Color image of queen for playing card sets. | freesvg_19463.svg |
+| Double Queen of hearts cartoon vector clip art. Color image of queen for playing card sets. | freesvg_19464.svg |
+| Queen of Hearts gaming card vector illustration. Color drawing of card from a playing card set. | freesvg_19465.svg |
+| Queen of Diamonds gaming card vector image. Color clip art of card from a playing card set. | freesvg_19466.svg |
+| Double Queen of Diamonds cartoon vector illustration. Color image of queen for playing card sets. | freesvg_19467.svg |
+| Jack of Hearts gaming card vector graphics. Color clip art of card from a playing card set. | freesvg_19468.svg |
+| Double Jack of Hearts cartoon vector clip art. Color illustration of jack for playing card sets. | freesvg_19469.svg |
+| Jack of Diamonds gaming card vector image. Color graphics of card from a playing card set. | freesvg_19470.svg |
+| Double Jack of Diamonds cartoon vector illustration. Color image of jack for playing card sets. | freesvg_19471.svg |
+| Double Jack of Spades cartoon vector illustration. Color drawing of jack for playing card sets. | freesvg_19473.svg |
+| Jack of Clubs gaming card vector image. Color drawing of card from a playing card set. | freesvg_19474.svg |
+| Double Jack of Clubs cartoon vector drawing. Color image of jack for playing card sets. | freesvg_19475.svg |
+| Queen of spades comic vector drawing. Color illustration of Queen for playing card sets. | freesvg_19476.svg |
+| Vector image of laurel wreath. Black and white illustration of laurel wreath for film festival awards. | freesvg_19482.svg |
+| Fire cracker vector illustration. Color image of celebration cracker | freesvg_19486.svg |
+| Vector image of five bowls with different spices. Color drawing of bowls with aromatic vegetable substances. | freesvg_19487.svg |
+| Tulip flowers vector image. Red flowers photorealistic drawing. | freesvg_19488.svg |
+| Vector image of row of kites. Color clip art of a toy aircrafts. | freesvg_19490.svg |
+| Vector illustration of star award badge. Color drawing of competition award. | freesvg_19495.svg |
+| Star award medal vector image. Color illustration of a medal with a longer red band and a star on it. | freesvg_19497.svg |
+| Vector illustration a medal with blue and red ribbon. Color drawing of a gold medal for being #1. | freesvg_19499.svg |
+| Vector drawing of award trophy. Color graphics of competition award. | freesvg_19501.svg |
+| Colorful rosette ribbon vector illustration. Drawing of abstract geometric vector shape. | freesvg_19505.svg |
+| Vector drawing of racing trophy. Color graphics of winner's cup. | freesvg_19511.svg |
+| Trophy with ribbons vector illustration. Color cup graphics. | freesvg_19513.svg |
+| Bronze medal with blue, white and red ribbon vector image. Color graphics of second place decoration. | freesvg_19516.svg |
+| Platinum medal with blue, white and red ribbon vector image. Color illustration of sport's decoration. | freesvg_19517.svg |
+| Silver medal with blue, white and red ribbon vector image. Color clip art of second place decoration. | freesvg_19518.svg |
+| Platinum medal with ribbons vector clip art. Color image of sport's decoration. | freesvg_19519.svg |
+| Bronze medal with ribbons vector graphics. Color clip art of third place decoration. | freesvg_19520.svg |
 | Cute turkey face layered SVG | freesvg_195209.svg |
+| Silver medal with ribbons vector drawing. Color graphics of second place decoration. | freesvg_19521.svg |
+| Gold medal with striped ribbons vector image. Color illustration of first place decoration. | freesvg_19522.svg |
+| Old style revolver vector illustration. Black and white drawing of simple pistol. | freesvg_19523.svg |
+| Gold medal with ribbons vector drawing. Color graphics of first place decoration. | freesvg_19524.svg |
+| Download to box icon vector illustration. Pack inside clip art. | freesvg_19526.svg |
+| Vector clip art of ladies and a gentleman in theater. Black and white image of a theater box scene. | freesvg_19527.svg |
+| Vector graphics of pastel colored storage boxes. Color clip art of cardboard home storage cases. | freesvg_19528.svg |
+| Vector drawing of blue gifting box with lid. Color graphics of opened gift box. | freesvg_19529.svg |
+| Vector illustration of blue gift wrapped box. Color drawing of present wrapped in a decorative box. | freesvg_19530.svg |
+| Vector graphics of storage box. Color clip art of butler storing box. | freesvg_19532.svg |
+| Vector illustration of flower planting box 1x3. Color drawing of window box planter. | freesvg_19534.svg |
+| Vector clip art of flower planting box 2x3. Color image of window box planter. | freesvg_19535.svg |
+| Vector clip art of three transport packages. Color image of three boxes ready for shipping. | freesvg_19540.svg |
 | Game Controller SVG file for cutting mashines like Cricut and Silhouette. Classic game console gamepad clipart. | freesvg_196027.svg |
 | Heart SVG file for Diy projects. Use this heart SVG cut file for valentine's day crafts. Pixel heart SVG for Cricut and silhouette. Decorate your room with heart signs for Valentine's day.&nbsp; Free SVG for both commercial and personal uses. Print this heart SVG on shirts and sell. &nbsp; | freesvg_196074.svg |
 | Halloween SVG for Cricut and Silhouette. Trick or Treat SVG cut file. Use is trick or Treat SVG file to make well signs, shirts, door signs, timber, and more. &nbsp; | freesvg_196178.svg |
