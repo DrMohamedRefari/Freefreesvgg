@@ -1,0 +1,1707 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="225.77776mm"
+   height="31.825563mm"
+   viewBox="0 0 799.99994 112.76774"
+   id="svg13896"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="Rifle5.svg">
+  <defs
+     id="defs13898">
+    <radialGradient
+       cx="309.85999"
+       cy="63.847"
+       gradientTransform="matrix(1.3592,0,0,1.3245,-111.31,-20.717)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5675"
+       r="17.296"
+       xlink:href="#linearGradient5983" />
+    <linearGradient
+       id="linearGradient5983">
+      <stop
+         offset="0"
+         stop-color="#ffeb98"
+         id="stop138" />
+      <stop
+         offset="1"
+         stop-color="#eec41c"
+         id="stop140" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient34626">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop133" />
+      <stop
+         offset="1"
+         stop-color="#cec6a7"
+         id="stop135" />
+    </linearGradient>
+    <radialGradient
+       cx="202.39999"
+       cy="121.02"
+       gradientTransform="matrix(1,0,0,0.90152,0,12.053)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5697"
+       r="6.1830001">
+      <stop
+         offset="0"
+         stop-color="#f26778"
+         id="stop210" />
+      <stop
+         offset="1"
+         stop-color="#aa0f23"
+         id="stop212" />
+    </radialGradient>
+    <radialGradient
+       cx="265"
+       cy="25"
+       gradientTransform="matrix(2.1222,-0.03267,0.03276,2.1277,-263.35,-19.495)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5699"
+       r="15.5"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="845.15002"
+       cy="248.49001"
+       gradientTransform="matrix(1.5944,2.406e-7,-1.7652e-7,1.2269,-503.38,-54.917)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5703"
+       r="89.321999"
+       xlink:href="#linearGradient6671" />
+    <linearGradient
+       id="linearGradient6671">
+      <stop
+         offset="0"
+         stop-color="#cf0000"
+         id="stop128" />
+      <stop
+         offset="1"
+         stop-color="#6b0000"
+         stop-opacity=".97826"
+         id="stop130" />
+    </linearGradient>
+    <radialGradient
+       cx="240.38"
+       cy="88.080002"
+       gradientTransform="matrix(3.6059,-0.04923,0.02355,1.9971,-84.463,22.981)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5705"
+       r="51.229"
+       xlink:href="#linearGradient33904" />
+    <linearGradient
+       id="linearGradient33904">
+      <stop
+         offset="0"
+         stop-color="#ffd759"
+         id="stop143" />
+      <stop
+         offset="1"
+         stop-color="#c79f17"
+         id="stop145" />
+    </linearGradient>
+    <radialGradient
+       cx="230.36"
+       cy="102.53"
+       gradientTransform="matrix(-4.3016,-0.12817,-0.05317,1.9223,1920.3,36.922)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5725"
+       r="51.229"
+       xlink:href="#linearGradient33904" />
+    <radialGradient
+       cx="311.97"
+       cy="95.069"
+       gradientTransform="matrix(0.67631,2.6658e-7,0,4.0367,100.98,-288.69)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5745"
+       r="14.458"
+       xlink:href="#linearGradient33932" />
+    <linearGradient
+       id="linearGradient33932">
+      <stop
+         offset="0"
+         stop-color="#fff3c8"
+         id="stop148" />
+      <stop
+         offset="1"
+         stop-color="#f0c61c"
+         id="stop150" />
+    </linearGradient>
+    <radialGradient
+       cx="311.97"
+       cy="95.069"
+       gradientTransform="matrix(1.2167,1.3387e-7,0,4.6715,-67.617,-349.05)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5747"
+       r="14.458"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="315.28"
+       cy="153.11"
+       gradientTransform="matrix(0.97727,-0.21201,0.1567,0.72233,-78.499,103.68)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5761"
+       r="11.5"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="315.06"
+       cy="153.05"
+       gradientTransform="matrix(-0.97727,-0.21201,-0.1567,0.72233,679.02,103.61)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5763"
+       r="11.5"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="310"
+       cy="130"
+       gradientTransform="matrix(0.88171,-8.7034e-7,7.9352e-7,0.80388,38.834,25.031)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5765"
+       r="15.5"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="310"
+       cy="130"
+       gradientTransform="matrix(-8.482e-7,-0.81655,0.78489,-7.9721e-7,196.83,397.49)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5767"
+       r="15.5"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="326.57999"
+       cy="144.17999"
+       gradientTransform="matrix(1,0,0,1.4251,-0.74176,-60.917)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5769"
+       r="10.504"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="310"
+       cy="130"
+       gradientTransform="matrix(0.92234,0.38638,-0.37827,0.90297,170.17,-87.888)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5775"
+       r="15.5"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="310"
+       cy="130"
+       gradientTransform="matrix(9.2585e-7,-0.96515,0.94055,9.3299e-7,175.48,443.37)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5777"
+       r="15.5"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="865.35999"
+       cy="100.32"
+       gradientTransform="matrix(2.0164,0.02464,-0.00349,0.28529,-1442.6,69.965)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5779"
+       r="87.306"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="312.95001"
+       cy="157.19"
+       gradientTransform="matrix(-1.2487,-0.27089,-0.3556,1.6391,784.83,-35.282)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5785"
+       r="8.5537004"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="296.20999"
+       cy="157.19"
+       gradientTransform="matrix(-1.2487,-0.27089,-0.3556,1.6391,784.83,-35.282)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5787"
+       r="8.5537004"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="304.72"
+       cy="149.05"
+       gradientTransform="matrix(-1.2487,-0.27089,-0.70624,3.2554,836.71,-274.43)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5789"
+       r="5.7210999"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="314.98999"
+       cy="155"
+       gradientTransform="matrix(1.5496,0,0,1.0232,-1436.5,-96.357)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5791"
+       r="4.5251002"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="315.01999"
+       cy="155.02"
+       gradientTransform="matrix(1.4173,0,0,0.44025,-1394.9,-5.986)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5794"
+       r="5.4545002"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="312.95001"
+       cy="157.19"
+       gradientTransform="matrix(1.2487,-0.27089,0.3556,1.6391,-184.83,-35.282)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5796"
+       r="8.5537004"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="296.20999"
+       cy="157.19"
+       gradientTransform="matrix(1.2487,-0.27089,0.3556,1.6391,-184.83,-35.282)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5798"
+       r="8.5537004"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="304.72"
+       cy="149.05"
+       gradientTransform="matrix(1.2487,-0.27089,0.70624,3.2554,-236.71,-274.43)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5800"
+       r="5.7210999"
+       xlink:href="#linearGradient5983" />
+    <radialGradient
+       cx="314.98999"
+       cy="155"
+       gradientTransform="matrix(1.5496,0,0,1.0232,-272.02,37.182)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5802"
+       r="4.5251002"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="315.01999"
+       cy="155.02"
+       gradientTransform="matrix(1.4173,0,0,0.44025,-230.42,127.55)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5806"
+       r="5.4545002"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="865.26001"
+       cy="315.04001"
+       gradientTransform="matrix(0.99986,0,0,0.4471,-566.23,42.233)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5808"
+       r="87.306"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="311.98001"
+       cy="191.12"
+       gradientTransform="matrix(1.1738,0,0,1.6643,-54.22,-126.95)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5810"
+       r="80.070999"
+       xlink:href="#linearGradient33904" />
+    <radialGradient
+       cx="313.51999"
+       cy="212.23"
+       gradientTransform="matrix(0.80538,1.2859e-7,-1.8406e-7,1.1528,61.018,-32.421)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5812"
+       r="78">
+      <stop
+         offset="0"
+         stop-color="#f8f4e5"
+         id="stop205" />
+      <stop
+         offset="1"
+         stop-color="#e6e0cb"
+         id="stop207" />
+    </radialGradient>
+    <radialGradient
+       cx="312.01001"
+       cy="128.53"
+       gradientTransform="matrix(2.123,-0.00802,5.1e-4,0.13557,-350.47,178.42)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5814"
+       r="74.983002"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="311.85999"
+       cy="93.619003"
+       gradientTransform="matrix(1.1605,0,0,0.13679,-50.077,156.09)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5817"
+       r="82.445999"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="312.20001"
+       cy="184.25"
+       gradientTransform="matrix(1,-4.5681e-7,0,0.33312,-1.3e-4,122.87)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5819"
+       r="6.0156002">
+      <stop
+         offset="0"
+         stop-color="#afc6e9"
+         id="stop200" />
+      <stop
+         offset="1"
+         stop-color="#afc6e9"
+         stop-opacity="0"
+         id="stop202" />
+    </radialGradient>
+    <linearGradient
+       id="linearGradient14631">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop98" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity="0"
+         id="stop100" />
+    </linearGradient>
+    <radialGradient
+       cx="287.85999"
+       cy="215.11"
+       gradientTransform="matrix(1,0,0,0.2828,0,154.28)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5823"
+       r="5.3593998"
+       xlink:href="#linearGradient14631" />
+    <radialGradient
+       cx="241.17"
+       cy="198.5"
+       gradientTransform="matrix(1,0,0,0.56267,0,86.809)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5827"
+       r="5.6093998"
+       xlink:href="#linearGradient14631" />
+    <radialGradient
+       cx="251.48"
+       cy="190.41"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5867"
+       r="2.3785999"
+       xlink:href="#linearGradient34626" />
+    <radialGradient
+       cx="202.39999"
+       cy="121.02"
+       gradientTransform="matrix(1,0,0,0.90152,0,12.053)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5869"
+       r="6.1830001"
+       xlink:href="#linearGradient34626" />
+    <radialGradient
+       cx="298.81"
+       cy="58.941002"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5871"
+       r="1.4829">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop195" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity="0"
+         id="stop197" />
+    </radialGradient>
+    <linearGradient
+       id="linearGradient11905">
+      <stop
+         offset="0"
+         stop-color="#d0132b"
+         id="stop53" />
+      <stop
+         offset="1"
+         stop-color="#43060e"
+         id="stop55" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient6803">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop48" />
+      <stop
+         offset="1"
+         stop-color="#f4eed7"
+         id="stop50" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient12217">
+      <stop
+         offset="0"
+         stop-color="#786721"
+         id="stop43" />
+      <stop
+         offset="1"
+         stop-color="#786721"
+         stop-opacity="0"
+         id="stop45" />
+    </linearGradient>
+    <radialGradient
+       cx="119.18"
+       cy="606.95001"
+       gradientTransform="matrix(-0.49508163,0.22774005,0.38993897,0.84766973,149.64251,-473.19374)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5641"
+       r="15.858"
+       xlink:href="#linearGradient11905" />
+    <radialGradient
+       cx="151.78999"
+       cy="578.34998"
+       gradientTransform="matrix(-0.54495,0,0,0.43932779,391.93818,-206.44071)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5643"
+       r="37.768002"
+       xlink:href="#linearGradient6803" />
+    <radialGradient
+       cx="113"
+       cy="566.78003"
+       gradientTransform="matrix(-0.11741493,0.06720323,0.31776035,0.55519506,157.13012,-280.47381)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5645"
+       r="37.268002"
+       xlink:href="#linearGradient12217" />
+    <radialGradient
+       cx="361.82001"
+       cy="557.60999"
+       gradientTransform="matrix(-0.25980491,-0.04969944,-0.14386135,0.752031,468.26933,-347.95878)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5647"
+       r="37.268002"
+       xlink:href="#linearGradient12217" />
+    <radialGradient
+       cx="189.87"
+       cy="571.78003"
+       gradientTransform="matrix(-0.81611712,0,0,0.95088325,442.81199,-498.73555)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5649"
+       r="14.554"
+       xlink:href="#linearGradient11905" />
+    <radialGradient
+       cx="315"
+       cy="561.16998"
+       gradientTransform="matrix(1.1532777,5.2739716e-8,-3.046107e-8,0.66609239,-143.69318,-336.20751)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5793"
+       r="155.25"
+       xlink:href="#linearGradient6803" />
+    <radialGradient
+       cx="-296.54001"
+       cy="558.65997"
+       gradientTransform="matrix(0.18397,-0.03017,0.08515,0.51929,162.98,262.12)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5805"
+       r="155.25"
+       xlink:href="#linearGradient12217" />
+    <radialGradient
+       cx="1361.3"
+       cy="671.28003"
+       gradientTransform="matrix(0.17882,0.0527,-0.13889,0.47129,307.38,279.74)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5807"
+       r="155.25"
+       xlink:href="#linearGradient12217" />
+    <linearGradient
+       id="linearGradient6918">
+      <stop
+         offset="0"
+         stop-color="#ffde55"
+         id="stop153" />
+      <stop
+         offset="1"
+         stop-color="#ffcb16"
+         id="stop155" />
+    </linearGradient>
+    <radialGradient
+       cx="390.70001"
+       cy="338.62"
+       gradientTransform="matrix(1,0,0,4.3407,0,-1131.2)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient8428"
+       r="5.0973001"
+       xlink:href="#linearGradient6918" />
+    <radialGradient
+       cx="390.47"
+       cy="338.85001"
+       gradientTransform="matrix(1,0,0,4.1956,0,-1082.8)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient8452"
+       r="5.3264999"
+       xlink:href="#linearGradient6918" />
+    <radialGradient
+       cx="400.25"
+       cy="264.90784"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6685"
+       r="7.2811999"
+       xlink:href="#linearGradient33904" />
+    <radialGradient
+       cx="675.12"
+       cy="326.26999"
+       gradientTransform="matrix(1,0,0,1.5883,0,-191.93)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient8420"
+       r="10.154"
+       xlink:href="#linearGradient6918" />
+    <radialGradient
+       cx="668.84003"
+       cy="319.76001"
+       gradientTransform="matrix(1,0,0,1.5431,0,-173.67)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6836"
+       r="5.7708998"
+       xlink:href="#linearGradient6918" />
+    <radialGradient
+       cx="183.05"
+       cy="53.101002"
+       gradientTransform="matrix(0.29212,-1.8131e-7,8.3805e-7,1.3761,129.58,-19.97)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient7700"
+       r="32.238998"
+       xlink:href="#linearGradient33932" />
+    <radialGradient
+       cx="163.88"
+       cy="513.45001"
+       gradientTransform="matrix(1.0268,1.2608,-0.42417,0.34545,215.75,132.04)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5738"
+       r="20.17"
+       xlink:href="#linearGradient4540" />
+    <linearGradient
+       id="linearGradient4540">
+      <stop
+         offset="0"
+         stop-color="#e6b490"
+         id="stop163" />
+      <stop
+         offset="1"
+         stop-color="#e6b490"
+         stop-opacity="0"
+         id="stop165" />
+    </linearGradient>
+    <radialGradient
+       cx="186.21001"
+       cy="505.95999"
+       gradientTransform="matrix(0.90215,0.67521,-0.29994,0.40075,173.65,184.17)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5740"
+       r="20.17"
+       xlink:href="#linearGradient4677" />
+    <linearGradient
+       id="linearGradient4677">
+      <stop
+         offset="0"
+         stop-color="#fff5ed"
+         id="stop158" />
+      <stop
+         offset="1"
+         stop-color="#fff5ed"
+         stop-opacity="0"
+         id="stop160" />
+    </linearGradient>
+    <radialGradient
+       cx="118.16"
+       cy="512.72998"
+       gradientTransform="matrix(0.79252,0.60984,-1.2735,1.655,679.85,-404.84)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5742"
+       r="17.639"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="102.43"
+       cy="506.72"
+       gradientTransform="matrix(1,0,0,1.665,2.3636,-337.92)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5744"
+       r="17.639"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="-38.757999"
+       cy="356.32001"
+       gradientTransform="matrix(0.47753969,-0.03768874,0.1051372,1.5398652,143.82371,-268.02986)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5746"
+       r="53.764999"
+       xlink:href="#linearGradient4999" />
+    <linearGradient
+       id="linearGradient4999">
+      <stop
+         offset="0"
+         stop-color="#c8beb7"
+         id="stop123" />
+      <stop
+         offset="1"
+         stop-color="#c8beb7"
+         stop-opacity="0"
+         id="stop125" />
+    </linearGradient>
+    <radialGradient
+       cx="-58.011002"
+       cy="402.70001"
+       gradientTransform="matrix(0.23272635,-0.147082,0.22535862,0.41217293,79.872521,150.53533)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5748"
+       r="53.764999"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="31.298"
+       cy="309.17999"
+       gradientTransform="matrix(0.26067138,-0.07547013,0.1541936,0.61563002,102.04566,84.000315)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5750"
+       r="53.764999"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="-97.007004"
+       cy="333.29999"
+       gradientTransform="matrix(0.2697012,0.01262649,-0.05606991,1.384282,166.05767,-143.60688)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5752"
+       r="53.764999"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="-59.195"
+       cy="342.89999"
+       gradientTransform="matrix(0.21160953,-0.02107867,0.04042439,0.46908751,153.15326,104.20859)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5756"
+       r="53.764999"
+       xlink:href="#linearGradient14631" />
+    <radialGradient
+       cx="-71.175003"
+       cy="461.54999"
+       gradientTransform="matrix(0.21160953,-0.02107867,0.04042439,0.46908751,153.15326,104.20859)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5760"
+       r="53.764999"
+       xlink:href="#linearGradient14631" />
+    <linearGradient
+       id="linearGradient5009">
+      <stop
+         offset="0"
+         stop-color="#e3dedb"
+         id="stop118" />
+      <stop
+         offset="1"
+         stop-color="#e3dedb"
+         stop-opacity="0"
+         id="stop120" />
+    </linearGradient>
+    <radialGradient
+       cx="-60.241001"
+       cy="256.78"
+       gradientTransform="matrix(-0.11882635,-0.18943007,0.51702676,-0.37489835,2.5072775,305.78614)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5764"
+       r="53.764999"
+       xlink:href="#linearGradient5009" />
+    <filter
+       id="filter10081">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur13" />
+    </filter>
+    <filter
+       height="1.2845"
+       id="filter10113"
+       width="1.2805001"
+       x="-0.14023"
+       y="-0.14223">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur40" />
+    </filter>
+    <filter
+       id="filter18439">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur18441" />
+    </filter>
+    <filter
+       id="filter18443">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur18445" />
+    </filter>
+    <filter
+       height="1.0279"
+       id="filter10101"
+       width="1.5853"
+       x="-0.29262999"
+       y="-0.01396">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur37" />
+    </filter>
+    <filter
+       height="1.0585001"
+       id="filter10097"
+       width="1.2145"
+       x="-0.10726"
+       y="-0.02923">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur34" />
+    </filter>
+    <filter
+       height="1.095"
+       id="filter10093"
+       width="1.2103"
+       x="-0.10517"
+       y="-0.047499999">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur31" />
+    </filter>
+    <filter
+       height="1.1128"
+       id="filter10089"
+       width="1.2688"
+       x="-0.13441999"
+       y="-0.05638">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur28" />
+    </filter>
+    <filter
+       height="1.0544"
+       id="filter10085"
+       width="1.2763"
+       x="-0.13812999"
+       y="-0.027179999">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur25" />
+    </filter>
+    <filter
+       id="filter18457">
+      <feGaussianBlur
+         stdDeviation=".66478"
+         id="feGaussianBlur18459" />
+    </filter>
+    <radialGradient
+       cx="-153.28"
+       cy="336.04001"
+       gradientTransform="matrix(1.002926,-0.12554013,0.10237431,0.94537926,233.80041,-76.120273)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5766"
+       r="53.764999"
+       xlink:href="#linearGradient14631" />
+    <radialGradient
+       cx="-176.09"
+       cy="397.89001"
+       gradientTransform="matrix(0.41308845,-0.04860409,0.1046304,0.94505229,145.14794,-64.480141)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5768"
+       r="53.764999"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="155"
+       cy="253.75"
+       gradientTransform="matrix(0.62621,-0.12178,0.22342,1.1489,4.8733,-24.992)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5992"
+       r="37.023998"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="192.52"
+       cy="268.23999"
+       gradientTransform="matrix(0.10967,0.33572,-1.3454,0.43952,528.49,76.332)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5994"
+       r="37.023998"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="138.00999"
+       cy="259.01001"
+       gradientTransform="matrix(0.02615,0.19019,-0.67086,0.09224,371.66,183.44)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5996"
+       r="37.023998"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="75.128998"
+       cy="214.05"
+       gradientTransform="matrix(0.43681,0.30443,-0.95407,1.3689,256.07,-105.15)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5998"
+       r="19.604"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="95.018997"
+       cy="242.39999"
+       gradientTransform="matrix(0.20221,0.49254,-2.1636,0.88824,572.26,-7.8854)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6000"
+       r="19.604"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="37.570999"
+       cy="240.25999"
+       gradientTransform="matrix(0.49989,0.18328,-0.66678,1.8186,195.99,-221.23)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6002"
+       r="19.604"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="150.34"
+       cy="183.24001"
+       gradientTransform="matrix(1,-6.1035e-8,1.6409e-7,2.6884,-37.626,-349.92)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6004"
+       r="22.798"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="152.67"
+       cy="197.75999"
+       gradientTransform="matrix(1.2689,1.2185e-7,-1.4329e-7,1.4743,-77.965,-98.52)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6006"
+       r="22.798"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="164.27"
+       cy="235.45"
+       gradientTransform="matrix(0.77853,0.01423,-0.04743,2.596,9.9226,-342.93)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6008"
+       r="23.298"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="88.566002"
+       cy="259.81"
+       gradientTransform="matrix(0.55215,-0.2495,0.23823,0.52722,-19.508,132.71)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6010"
+       r="52.604"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="61.383999"
+       cy="299.45999"
+       gradientTransform="matrix(0.21276,0.48996,-0.15294,0.06641,121.13,161.72)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6012"
+       r="52.604"
+       xlink:href="#linearGradient5009" />
+    <radialGradient
+       cx="115.11"
+       cy="-70.778999"
+       gradientTransform="matrix(0.21276,0.48996,-0.15294,0.06641,121.13,161.72)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6014"
+       r="52.604"
+       xlink:href="#linearGradient5009" />
+    <radialGradient
+       cx="162.53999"
+       cy="55.993999"
+       gradientTransform="matrix(-0.13407,0.6386,-0.16318,-0.03426,177.53,140.79)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6018"
+       r="52.604"
+       xlink:href="#linearGradient4999" />
+    <radialGradient
+       cx="111.88"
+       cy="179.19"
+       gradientTransform="matrix(-0.12667,0.64317,-0.13163,-0.02593,167.7,144.37)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6020"
+       r="52.604"
+       xlink:href="#linearGradient5009" />
+    <filter
+       id="filter10737">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur10" />
+    </filter>
+    <filter
+       height="1.1059"
+       id="filter10765"
+       width="1.3216"
+       x="-0.1608"
+       y="-0.052949999">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur22" />
+    </filter>
+    <filter
+       id="filter18584">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18586" />
+    </filter>
+    <filter
+       id="filter18588">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18590" />
+    </filter>
+    <filter
+       id="filter18592">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18594" />
+    </filter>
+    <filter
+       height="1.0821"
+       id="filter10749"
+       width="1.2465"
+       x="-0.12326"
+       y="-0.04104">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur19" />
+    </filter>
+    <filter
+       id="filter18598">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18600" />
+    </filter>
+    <filter
+       id="filter18602">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18604" />
+    </filter>
+    <filter
+       id="filter18606">
+      <feGaussianBlur
+         stdDeviation=".28266"
+         id="feGaussianBlur18608" />
+    </filter>
+    <radialGradient
+       cx="107.55"
+       cy="186.66"
+       gradientTransform="matrix(0.5712,-0.27414,0.79048,1.647,-93.654,-81.396)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6022"
+       r="53.104"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="205.75999"
+       cy="212.57001"
+       gradientTransform="matrix(0.2489,-0.12252,0.20382,0.41405,63.798,127.79)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6024"
+       r="53.104"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="96.271004"
+       cy="247.85001"
+       gradientTransform="matrix(1.9171,-0.84067,0.16693,0.38068,-125.36,226.27)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6032"
+       r="19.063999"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="105.85"
+       cy="197.47"
+       gradientTransform="matrix(0.49738,-0.41454,0.26613,0.31931,5.9956,193.32)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6034"
+       r="19.063999"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="-195.64999"
+       cy="115.38"
+       gradientTransform="matrix(0.15433,-0.06012,0.12199,0.31318,129.61,89.815)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6191"
+       r="26.636"
+       xlink:href="#linearGradient7957" />
+    <linearGradient
+       id="linearGradient7957">
+      <stop
+         offset="0"
+         stop-color="#d38d5f"
+         id="stop103" />
+      <stop
+         offset="1"
+         stop-color="#d38d5f"
+         stop-opacity="0"
+         id="stop105" />
+    </linearGradient>
+    <radialGradient
+       cx="-44.908001"
+       cy="131.42999"
+       gradientTransform="matrix(0.04591,0.16361,-0.21608,0.06064,169.17,133.05)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6188"
+       r="26.636"
+       xlink:href="#linearGradient7957" />
+    <radialGradient
+       cx="104.53"
+       cy="231.03999"
+       gradientTransform="matrix(-0.31918,0.34221,-0.78503,-0.7322,338.35,298.93)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6185"
+       r="26.636"
+       xlink:href="#linearGradient7957" />
+    <radialGradient
+       cx="39.418999"
+       cy="258.66"
+       gradientTransform="matrix(-0.13213,0.21697,-0.43909,-0.2674,246.31,195.54)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5877"
+       r="26.636">
+      <stop
+         offset="0"
+         stop-color="#fff5ed"
+         id="stop190" />
+      <stop
+         offset="1"
+         stop-color="#fff5ed"
+         stop-opacity="0"
+         id="stop192" />
+    </radialGradient>
+    <filter
+       id="filter6061">
+      <feGaussianBlur
+         stdDeviation="1.33505"
+         id="feGaussianBlur7" />
+    </filter>
+    <radialGradient
+       cx="-41.23"
+       cy="235.88"
+       gradientTransform="matrix(0.8579,-0.05009,0.05728,0.98104,173.35,-99.306)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6179"
+       r="26.636"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="-65.269997"
+       cy="204.25999"
+       gradientTransform="matrix(0.85507,-0.0858,0.08299,0.82704,167.91,-70.181)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6176"
+       r="26.636"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="-70.821999"
+       cy="257.78"
+       gradientTransform="matrix(0.2197,-0.11196,0.10591,0.20782,117.06,83.715)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient6173"
+       r="26.636">
+      <stop
+         offset="0"
+         stop-color="#de8787"
+         stop-opacity=".48551"
+         id="stop185" />
+      <stop
+         offset="1"
+         stop-color="#de8787"
+         stop-opacity="0"
+         id="stop187" />
+    </radialGradient>
+    <radialGradient
+       cx="496.67001"
+       cy="124.82"
+       gradientTransform="matrix(1,0,0,1.2059,0,-25.698)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33638"
+       r="0.32345"
+       xlink:href="#linearGradient14631" />
+    <filter
+       height="1.5834"
+       id="filter6892"
+       width="1.2524"
+       x="-0.12621"
+       y="-0.29170001">
+      <feGaussianBlur
+         stdDeviation=".44976"
+         id="feGaussianBlur16" />
+    </filter>
+    <radialGradient
+       cx="240.49001"
+       cy="244.55"
+       gradientTransform="matrix(1,0,0,0.36003,3.2595,152.06)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5050"
+       r="21.249001"
+       xlink:href="#linearGradient4540" />
+    <radialGradient
+       cx="227.69"
+       cy="218.86"
+       gradientTransform="matrix(1,0,0,0.36003,3.2595,152.06)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient5047"
+       r="21.249001"
+       xlink:href="#linearGradient4677" />
+    <radialGradient
+       cx="513.65997"
+       cy="144.89"
+       gradientTransform="matrix(0.46108,-0.0187,0.00638,0.15729,582.06,169.67)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33612"
+       r="64.669998"
+       xlink:href="#linearGradient15098" />
+    <linearGradient
+       id="linearGradient15098">
+      <stop
+         offset="0"
+         stop-color="#784421"
+         id="stop173" />
+      <stop
+         offset="1"
+         stop-color="#784421"
+         stop-opacity="0"
+         id="stop175" />
+    </linearGradient>
+    <radialGradient
+       cx="509.17001"
+       cy="17.229"
+       gradientTransform="matrix(0.55457,-0.19403,0.0736,0.21036,536.64,247.19)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33614"
+       r="64.669998"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="411.17001"
+       cy="65.117996"
+       gradientTransform="matrix(0.44447,-0.43013,0.23967,0.24766,569.92,340.56)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33616"
+       r="64.669998"
+       xlink:href="#linearGradient15140" />
+    <linearGradient
+       id="linearGradient15140">
+      <stop
+         offset="0"
+         stop-color="#deaa87"
+         id="stop168" />
+      <stop
+         offset="1"
+         stop-color="#fca"
+         stop-opacity="0"
+         id="stop170" />
+    </linearGradient>
+    <radialGradient
+       cx="402.20001"
+       cy="217.98"
+       gradientTransform="matrix(-0.00657,-0.38336,0.27917,-0.00479,742.72,376.78)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33618"
+       r="64.669998"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="399"
+       cy="347.84"
+       gradientTransform="matrix(0.00539,-0.38338,0.32413,0.00456,722.31,373.53)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33620"
+       r="64.669998"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="498.20001"
+       cy="113.64"
+       gradientTransform="matrix(0.38829,0.00618,-0.00307,0.1929,303.6,97.34)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33622"
+       r="29.417"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="568.63"
+       cy="180"
+       gradientTransform="matrix(0.11791,-0.2228,0.10399,0.05503,436.75,249.49)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33624"
+       r="29.417"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="470.48999"
+       cy="-31.412001"
+       gradientTransform="matrix(0.48344,0.0311,-0.01787,0.27781,257.78,136.98)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33626"
+       r="29.417"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="501.19"
+       cy="139.58"
+       gradientTransform="matrix(0.45448,-0.26587,0.11668,0.19946,264.09,236.11)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33628"
+       r="29.417"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="466.35001"
+       cy="39.118999"
+       gradientTransform="matrix(0.24072,-0.77733,0.39196,0.12138,350.78,482.64)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33630"
+       r="29.417"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="518.57001"
+       cy="15.642"
+       gradientTransform="matrix(0.57089,-0.13429,0.08208,0.34896,205.55,165.07)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33632"
+       r="29.417"
+       xlink:href="#linearGradient15140" />
+    <linearGradient
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient33634"
+       x1="565.90002"
+       x2="567.75"
+       xlink:href="#linearGradient15167"
+       y1="50.907001"
+       y2="49.139" />
+    <linearGradient
+       id="linearGradient15167">
+      <stop
+         offset="0"
+         stop-color="#1e2433"
+         id="stop93" />
+      <stop
+         offset="1"
+         stop-color="#f1f2f4"
+         id="stop95" />
+    </linearGradient>
+    <linearGradient
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient33636"
+       x1="568.16998"
+       x2="570"
+       xlink:href="#linearGradient15167"
+       y1="53.791"
+       y2="52.089001" />
+    <radialGradient
+       cx="515.96002"
+       cy="158.07001"
+       gradientTransform="matrix(1,0,0,2.6765,190.46,-264.48)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33640"
+       r="6.6346002">
+      <stop
+         offset="0"
+         stop-color="#b1eac8"
+         id="stop180" />
+      <stop
+         offset="1"
+         stop-color="#2ca05a"
+         id="stop182" />
+    </radialGradient>
+    <radialGradient
+       cx="535.56"
+       cy="494.62"
+       gradientTransform="matrix(0.98375,-0.17955,0.53849,2.9503,-214.97,-859.54)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33642"
+       r="16.152"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="512.63"
+       cy="490.67999"
+       gradientTransform="matrix(0.36273,-0.08824,0.12956,0.5326,308.05,280.42)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33644"
+       r="16.152"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="521.21997"
+       cy="514.46002"
+       gradientTransform="matrix(0.29405,-0.00455,0.04657,3.0094,388.24,-1013.2)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33646"
+       r="16.152"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="511.26001"
+       cy="469.23999"
+       gradientTransform="matrix(0.52625,0.05664,-0.2268,2.1074,359.52,-563.36)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33648"
+       r="30.087"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="470.12"
+       cy="493.57999"
+       gradientTransform="matrix(0.14878,0.17354,-0.43355,0.37168,650.27,254.57)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33650"
+       r="30.087"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="410.20999"
+       cy="518.42999"
+       gradientTransform="matrix(0.20652,0.22166,-0.41782,0.38928,618.43,225.71)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33652"
+       r="30.087"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="373.12"
+       cy="479.95999"
+       gradientTransform="matrix(0.30295,0.00246,-0.01365,1.6813,391.05,-341.25)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33654"
+       r="30.087"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="448.31"
+       cy="374.94"
+       gradientTransform="matrix(0.24534,-0.00789,0.09717,3.0215,530.03,-592.56)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33656"
+       r="57.986"
+       xlink:href="#linearGradient4745" />
+    <linearGradient
+       id="linearGradient4745">
+      <stop
+         offset="0"
+         stop-color="#ffe990"
+         id="stop88" />
+      <stop
+         offset="1"
+         stop-color="#f6d344"
+         id="stop90" />
+    </linearGradient>
+    <radialGradient
+       cx="587.20001"
+       cy="469.67001"
+       gradientTransform="matrix(0.55217,-0.00991,0.02792,1.5562,222.73,-247.81)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33658"
+       r="40.827"
+       xlink:href="#linearGradient6671" />
+    <radialGradient
+       cx="636.27002"
+       cy="424.92999"
+       gradientTransform="matrix(0.31112,-0.00183,0.01507,1.2099,357.71,-92.359)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33660"
+       r="40.172001"
+       xlink:href="#linearGradient4745" />
+    <radialGradient
+       cx="539.87"
+       cy="456.35999"
+       gradientTransform="matrix(0.95959,0,0,0.89404,22.267,48.955)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33662"
+       r="40.672001"
+       xlink:href="#linearGradient6707" />
+    <linearGradient
+       id="linearGradient6707">
+      <stop
+         offset="0"
+         stop-color="#373737"
+         id="stop83" />
+      <stop
+         offset="1"
+         stop-color="#1a1a1a"
+         id="stop85" />
+    </linearGradient>
+    <radialGradient
+       cx="539.94"
+       cy="455.72"
+       gradientTransform="matrix(0.50313,-0.28832,0.7659,1.3365,-80.274,3.2892)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33664"
+       r="39.757999"
+       xlink:href="#linearGradient6707" />
+    <radialGradient
+       cx="579.89001"
+       cy="306.14001"
+       gradientTransform="matrix(0.34345,2.1975e-7,0,3.1199,881.79,-619.17)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33666"
+       r="59.731998"
+       xlink:href="#linearGradient4745" />
+    <radialGradient
+       cx="679.34003"
+       cy="300.47"
+       gradientTransform="matrix(0.34345,2.1975e-7,0,3.1199,881.79,-619.17)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33668"
+       r="59.731998"
+       xlink:href="#linearGradient5700" />
+    <linearGradient
+       id="linearGradient5700">
+      <stop
+         offset="0"
+         stop-color="#fcedbb"
+         id="stop78" />
+      <stop
+         offset="1"
+         stop-color="#efc041"
+         stop-opacity="0"
+         id="stop80" />
+    </linearGradient>
+    <radialGradient
+       cx="797.20001"
+       cy="316.69"
+       gradientTransform="matrix(0.34345,2.1975e-7,0,3.1199,881.79,-619.17)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33670"
+       r="59.731998"
+       xlink:href="#linearGradient5700" />
+    <radialGradient
+       cx="637.08002"
+       cy="343.95999"
+       gradientTransform="matrix(0.35927,2.7924e-7,0,2.4757,871.05,-421.95)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33672"
+       r="59.231998"
+       xlink:href="#linearGradient5718" />
+    <linearGradient
+       id="linearGradient5718">
+      <stop
+         offset="0"
+         stop-color="#b5880f"
+         id="stop73" />
+      <stop
+         offset="1"
+         stop-color="#efc041"
+         stop-opacity="0"
+         id="stop75" />
+    </linearGradient>
+    <radialGradient
+       cx="739.20001"
+       cy="269.35001"
+       gradientTransform="matrix(0.35927,2.7924e-7,0,2.4757,871.05,-421.95)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33674"
+       r="59.231998"
+       xlink:href="#linearGradient5718" />
+    <radialGradient
+       cx="739.20001"
+       cy="341.32001"
+       gradientTransform="matrix(0.35927,2.4423e-7,0,2.8305,871.05,-543.07)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33676"
+       r="59.231998"
+       xlink:href="#linearGradient5718" />
+    <radialGradient
+       cx="502.34"
+       cy="314.89999"
+       gradientTransform="matrix(0.65268,0.00109,-0.24772,148.98,234.77,-46772)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33678"
+       r="5.6683998"
+       xlink:href="#linearGradient8185" />
+    <linearGradient
+       id="linearGradient8185">
+      <stop
+         offset="0"
+         stop-color="#9f7559"
+         id="stop68" />
+      <stop
+         offset="1"
+         stop-color="#5c4433"
+         id="stop70" />
+    </linearGradient>
+    <radialGradient
+       cx="483.70001"
+       cy="149.28999"
+       gradientTransform="matrix(3.4822,2.1004,-2.4456,4.0546,-834.39,-1461.2)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33680"
+       r="7.9773002"
+       xlink:href="#linearGradient14901" />
+    <linearGradient
+       id="linearGradient14901">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop63" />
+      <stop
+         offset="1"
+         stop-color="#755959"
+         id="stop65" />
+    </linearGradient>
+    <radialGradient
+       cx="477.10001"
+       cy="150.63"
+       gradientTransform="matrix(3.8076,2.5051,-3.237,4.9201,-853.57,-1777.1)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33682"
+       r="7.2522001"
+       xlink:href="#linearGradient14901" />
+    <radialGradient
+       cx="468.03"
+       cy="146.71001"
+       gradientTransform="matrix(7.2327,6.8015,-3.1952,3.3977,-2448.9,-3529.7)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33684"
+       r="6.4487"
+       xlink:href="#linearGradient14901" />
+    <radialGradient
+       cx="499.48999"
+       cy="84.088997"
+       gradientTransform="matrix(1.2975,0,-1e-5,5.3957,-148.02,-373.7)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33686"
+       r="7.5755"
+       xlink:href="#linearGradient7901" />
+    <linearGradient
+       id="linearGradient7901">
+      <stop
+         offset="0"
+         stop-color="#82593e"
+         id="stop58" />
+      <stop
+         offset="1"
+         stop-color="#4a3628"
+         id="stop60" />
+    </linearGradient>
+    <radialGradient
+       cx="496.16"
+       cy="82.260002"
+       gradientTransform="matrix(1,0,0,3.0169,0,-171.43)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33688"
+       r="6.6321001"
+       xlink:href="#linearGradient7957" />
+    <radialGradient
+       cx="496.16"
+       cy="81.325996"
+       gradientTransform="matrix(-1,0,0,3.0169,1009,-171.43)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33690"
+       r="6.6321001"
+       xlink:href="#linearGradient7957" />
+    <radialGradient
+       cx="500.48999"
+       cy="102.6361"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33692"
+       r="8.1113997"
+       xlink:href="#linearGradient7901" />
+    <radialGradient
+       cx="504.44"
+       cy="132.14999"
+       gradientTransform="matrix(1,-9.9934e-7,0,1.1658,-1.5e-4,-21.771)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33694"
+       r="7.7768002"
+       xlink:href="#linearGradient7901" />
+    <radialGradient
+       cx="504.44"
+       cy="127.82"
+       gradientTransform="matrix(0.96254,0,0,1.6611,18.927,-84.372)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33696"
+       r="7.7584"
+       xlink:href="#linearGradient7901" />
+    <radialGradient
+       cx="504.47"
+       cy="123.46"
+       gradientTransform="matrix(1,0,0,1.5705,2.6e-4,-70.304)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33698"
+       r="7.0331001"
+       xlink:href="#linearGradient7901" />
+    <radialGradient
+       cx="501.66"
+       cy="121.31"
+       gradientTransform="matrix(1,0,0,0.66645,0,39.665)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33700"
+       r="7.5938001"
+       xlink:href="#linearGradient7901" />
+    <radialGradient
+       cx="501.01999"
+       cy="110.29"
+       gradientTransform="matrix(1,0,0,1.0933,0,-10.156)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33702"
+       r="8.0390997"
+       xlink:href="#linearGradient8185" />
+    <radialGradient
+       cx="769.97998"
+       cy="330.98001"
+       gradientTransform="matrix(1.0673,0.47154,-0.17236,0.39014,1.4228,-214.81)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33606"
+       r="45.808998"
+       xlink:href="#linearGradient15098" />
+    <radialGradient
+       cx="805.81"
+       cy="187.31"
+       gradientTransform="matrix(1.1293,0,7.9708e-7,0.31637,-87.76,192.75)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33608"
+       r="45.808998"
+       xlink:href="#linearGradient15140" />
+    <radialGradient
+       cx="731.70001"
+       cy="107.62"
+       gradientTransform="matrix(0.25995,-0.38091,0.20474,0.13973,527.8,492.7)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient33610"
+       r="45.808998"
+       xlink:href="#linearGradient15140" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.3800001"
+     inkscape:cx="399.99996"
+     inkscape:cy="56.383872"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1600"
+     inkscape:window-height="837"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata13901">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-1201.7259,2838.1116)">
+    <g
+       id="g21535">
+      <path
+         id="path2241"
+         style="fill:#ffffff;stroke:#000000;stroke-width:1.70406163;stroke-linejoin:round"
+         d="m 1592.4011,-2806.9332 c -5.1919,7.7187 -5.9796,17.7862 3.1902,20.5581 6.812,2.0592 -12.596,-1.6442 -2.3538,-19.9065 7.6975,-13.7251 1.7019,-5.5997 -0.8364,-0.6516 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path2243"
+         style="fill:#e6e6e6;stroke:#000000;stroke-width:1.70406163;stroke-linejoin:round"
+         d="m 2000.8738,-2834.7012 -502.9788,-2.5427 -8.6682,44.3798 82.9878,2.4694 c 0,0 11.1195,8.5823 17.2239,9.5376 9.4239,-1.2042 17.9431,-2.5093 26.0109,-4.4354 3.0233,-3.7349 18.4245,-15.7908 20.1587,-18.4623 37.9447,-0.777 104.2343,-1.6863 276.8165,-5.4368 8.5431,-0.7903 21.7406,-15.889 21.7406,-15.8889 l 65.6805,0.3426 1.0281,-9.9633 z m -369.5618,30.9502 c -1.4272,2.9455 -14.6885,13.6956 -17.6544,16.056 -5.2803,1.914 -15.14,2.7881 -24.1786,3.5109 -6.9185,-1.3851 -11.9824,-6.0314 -14.2634,-8.5129 l 12.3087,-9.5941 c 0,0 14.4797,-0.8622 43.7877,-1.4599 z"
+         inkscape:connector-curvature="0" />
+      <path
+         id="path2245"
+         style="fill:#76601d;stroke:#000000;stroke-width:1.70406163;stroke-linejoin:round"
+         d="m 1497.9221,-2837.2597 -8.7508,44.2359 c 0,0 -35.4648,8.848 -67.9879,37.9046 -7.6124,2.0708 -7.7775,1.7748 -15.972,3.6556 -21.7593,-16.7701 -91.7633,5.1743 -202.6335,25.2677 7.0644,-71.6521 6.57,-77.0711 21.0152,-86.2601 11.1978,-7.1232 32.8871,-7.0145 141.9429,-13.8189 25.2088,9.6891 29.1045,13.7011 54.05,16.081 17.1602,1.6371 24.32,0.6383 43.2494,-7.8854 18.9293,-8.5236 35.0867,-19.1804 35.0867,-19.1804 z"
+         inkscape:connector-curvature="0" />
+    </g>
+  </g>
+</svg>
