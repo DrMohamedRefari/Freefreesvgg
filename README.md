@@ -1,10 +1,25 @@
 | وصف الصورة | اسم الصورة |
 | --- | --- |
+| Vector illustration of a pirate flag with skull and bones. Black and white graphics of a pirates flag. | freesvg_10376.svg |
+| Philodendron in vivid green color. | freesvg_128448.svg |
+| Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
 | Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
+| Floral decoration in red paper. | freesvg_151848.svg |
 | Vector image of Halloween vampire. Green illustration of scary Halloween face. | freesvg_15253.svg |
+| Happy Eid vector image. Color illustration of Happy Ramadan. | freesvg_15417.svg |
+| Yellow crescenr moon in the dark night. | freesvg_167427.svg |
+| Black and white illustration of boogie man. | freesvg_168629.svg |
+| Japanese plant for home decor. | freesvg_170160.svg |
+| Japanese tree for home decor. | freesvg_170162.svg |
+| Japanese house plant in vector style. | freesvg_170230.svg |
+| https://freesvg.org | freesvg_190153.svg |
+| https://freesvg.org | freesvg_190154.svg |
+| https://freesvg.org | freesvg_190155.svg |
+| Cute turkey face layered SVG | freesvg_195209.svg |
 | Game Controller SVG file for cutting mashines like Cricut and Silhouette. Classic game console gamepad clipart. | freesvg_196027.svg |
 | Heart SVG file for Diy projects. Use this heart SVG cut file for valentine's day crafts. Pixel heart SVG for Cricut and silhouette. Decorate your room with heart signs for Valentine's day.&nbsp; Free SVG for both commercial and personal uses. Print this heart SVG on shirts and sell. &nbsp; | freesvg_196074.svg |
 | Halloween SVG for Cricut and Silhouette. Trick or Treat SVG cut file. Use is trick or Treat SVG file to make well signs, shirts, door signs, timber, and more. &nbsp; | freesvg_196178.svg |
+| I'm Survivor clipart. I'm a Survivor SVG file. | freesvg_196458.svg |
 | Kenya Coat of Arms Shield In Black And White in 2D | freesvg_196624.svg |
 | Bitcoin Cloud Card In 2D black and white | freesvg_196748.svg |
 | In the name of of Allah the Merciful Allah Arabic Calligraphy islamic illustration vector svg free https://www.fontsvector.com/ | freesvg_196809.svg |
