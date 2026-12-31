@@ -1,0 +1,352 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg69304" viewBox="0 0 810.8 771.67" version="1.0">
+  <defs id="defs69306">
+    <clipPath id="clipPath69774" clipPathUnits="userSpaceOnUse">
+      <path id="path69776" d="m277.45 447.25h151.84v-62.6h-151.84v62.6z"/>
+    </clipPath>
+    <clipPath id="clipPath69702" clipPathUnits="userSpaceOnUse">
+      <path id="path69704" d="m476.12 447.46h150.74v-62.16h-150.74v62.16z"/>
+    </clipPath>
+    <clipPath id="clipPath69630" clipPathUnits="userSpaceOnUse">
+      <path id="path69632" d="m476.47 190h149.29v-61.56h-149.29v61.56z"/>
+    </clipPath>
+    <clipPath id="clipPath69558" clipPathUnits="userSpaceOnUse">
+      <path id="path69560" d="m280.38 191.52h149.29v-61.56h-149.29v61.56z"/>
+    </clipPath>
+    <clipPath id="clipPath69486" clipPathUnits="userSpaceOnUse">
+      <path id="path69488" d="m77.718 190.98h149.29v-61.56h-149.29l-0.002 61.56z"/>
+    </clipPath>
+    <clipPath id="clipPath69414" clipPathUnits="userSpaceOnUse">
+      <path id="path69416" d="m78.524 447.99h149.3v-61.56h-149.3l0.004 61.56z"/>
+    </clipPath>
+    <clipPath id="clipPath69356" clipPathUnits="userSpaceOnUse">
+      <path id="path69358" d="m0 720h720v-720h-720v720z"/>
+    </clipPath>
+    <linearGradient id="linearGradient70965" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -131.28 -131.28 0 154.47 598.77)">
+      <stop id="stop69384" stop-color="#fff" offset="0"/>
+      <stop id="stop69386" stop-color="#00a23d" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70967" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -61.777 -61.777 0 154.47 591.05)">
+      <stop id="stop69404" stop-color="#fff" offset="0"/>
+      <stop id="stop69406" stop-color="#a6e7bc" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70969" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 53.69 53.69 0 153.17 393.14)">
+      <stop id="stop69424" offset="0"/>
+      <stop id="stop69426" stop-color="#00a23d" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70971" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -147 -147 0 152.37 339.98)">
+      <stop id="stop69456" stop-color="#fff" offset="0"/>
+      <stop id="stop69458" stop-color="#8210d2" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70973" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -54 -54 0 152.47 334.98)">
+      <stop id="stop69476" stop-color="#fff" offset="0"/>
+      <stop id="stop69478" stop-color="#dab7f9" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70975" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 53.69 53.69 0 152.37 136.13)">
+      <stop id="stop69496" offset="0"/>
+      <stop id="stop69498" stop-color="#8210d2" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70977" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -134 -134 0 355.02 336.02)">
+      <stop id="stop69528" stop-color="#fff" offset="0"/>
+      <stop id="stop69530" stop-color="#5a3d1c" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70979" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -49.497 -49.497 0 355.02 340.93)">
+      <stop id="stop69548" stop-color="#fff" offset="0"/>
+      <stop id="stop69550" stop-color="#d8c9ba" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70981" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 53.69 53.69 0 355.02 136.67)">
+      <stop id="stop69568" offset="0"/>
+      <stop id="stop69570" stop-color="#5a3d1c" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70983" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -137.99 -137.99 0 551.12 342.91)">
+      <stop id="stop69600" stop-color="#fff" offset="0"/>
+      <stop id="stop69602" stop-color="#8f0000" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70985" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -70 -70 0 551.12 329)">
+      <stop id="stop69620" stop-color="#fff" offset="0"/>
+      <stop id="stop69622" stop-color="#a84e4e" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70987" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -56 -56 0 551.12 193)">
+      <stop id="stop69640" stop-color="#8f0000" offset="0"/>
+      <stop id="stop69642" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70989" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -147.3 -147.3 0 552.73 597.76)">
+      <stop id="stop69672" stop-color="#fff" offset="0"/>
+      <stop id="stop69674" stop-color="#00a5e3" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70991" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -67.985 -67.985 0 552.74 600.59)">
+      <stop id="stop69692" stop-color="#fff" offset="0"/>
+      <stop id="stop69694" stop-color="#bee2ed" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70993" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -56.654 -56.654 0 551.49 444.79)">
+      <stop id="stop69712" stop-color="#00a5e3" offset="0"/>
+      <stop id="stop69714" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70995" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -142.67 -142.67 0 354.69 595.8)">
+      <stop id="stop69744" stop-color="#fff" offset="0"/>
+      <stop id="stop69746" stop-color="#ff7f00" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70997" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -62.774 -62.774 0 354.53 590.09)">
+      <stop id="stop69764" stop-color="#fff" offset="0"/>
+      <stop id="stop69766" stop-color="#ffdfca" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient70999" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 -59.921 -59.921 0 353.37 447.42)">
+      <stop id="stop69784" stop-color="#ff7f00" offset="0"/>
+      <stop id="stop69786" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(21.116 -69.505)">
+    <g id="g69352" transform="matrix(1.1269 0 0 -1.0718 -21.68 841.17)">
+      <g id="g69354" clip-path="url(#clipPath69356)">
+        <path id="path69360" d="m721.5-1.572h-721v721.57h721v-721.57z"/>
+      </g>
+    </g>
+    <g id="g69370" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69372">
+        <g id="g69378">
+          <g id="g69380">
+            <path id="path69388" fill="url(#linearGradient70965)" d="m229.11 475.01c0-15.52-12.58-28.11-28.1-28.11h-93.09c-15.519 0-28.103 12.59-28.103 28.11v93.08c0 15.52 12.584 28.11 28.103 28.11h93.09c15.52 0 28.1-12.59 28.1-28.11v-93.08z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69390" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69392">
+        <g id="g69398">
+          <g id="g69400">
+            <path id="path69408" fill="url(#linearGradient70967)" d="m229.22 548.84c0-12.23-12.58-22.14-28.11-22.14h-93.08c-15.519 0-28.103 9.91-28.103 22.14l-0.209 22.64c0 12.23 12.587 22.14 28.112 22.14h93.08c15.51 0 28.1-9.91 28.1-22.14l0.21-22.64z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69410" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69428">
+        <g id="g69430" opacity=".5" clip-path="url(#clipPath69414)">
+          <g id="g69432">
+            <g id="g69434">
+              <g id="g69436">
+                <g id="g69438">
+                  <path id="path69440" fill="url(#linearGradient70969)" d="m227.82 386.43v33.45c0 15.52-12.59 28.11-28.11 28.11h-93.08c-15.525 0-28.106-12.59-28.106-28.11v-33.45h149.3z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69442" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69444">
+        <g id="g69450">
+          <g id="g69452">
+            <path id="path69460" fill="url(#linearGradient70971)" d="m227.02 219.08c0-15.52-12.59-28.1-28.11-28.1h-93.08c-15.527 0-28.112 12.58-28.112 28.1v93.09c0 15.52 12.585 28.11 28.112 28.11h93.08c15.52 0 28.11-12.59 28.11-28.11v-93.09z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69462" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69464">
+        <g id="g69470">
+          <g id="g69472">
+            <path id="path69480" fill="url(#linearGradient70973)" d="m227.22 292.92c0-12.23-12.58-22.14-28.11-22.14h-93.08c-15.519 0-28.103 9.91-28.103 22.14l-0.209 22.64c0 12.22 12.587 22.14 28.112 22.14h93.08c15.51 0 28.1-9.92 28.1-22.14l0.21-22.64z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69482" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69500">
+        <g id="g69502" opacity=".5" clip-path="url(#clipPath69486)">
+          <g id="g69504">
+            <g id="g69506">
+              <g id="g69508">
+                <g id="g69510">
+                  <path id="path69512" fill="url(#linearGradient70975)" d="m227.01 129.42v33.45c0 15.52-12.58 28.11-28.11 28.11h-93.07c-15.53 0-28.112-12.59-28.112-28.11v-33.45h149.29z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69514" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69516">
+        <g id="g69522">
+          <g id="g69524">
+            <path id="path69532" fill="url(#linearGradient70977)" d="m429.67 220.54c0-15.52-12.58-28.1-28.11-28.1h-93.08c-15.52 0-28.1 12.58-28.1 28.1v93.08c0 15.53 12.58 28.12 28.1 28.12h93.08c15.53 0 28.11-12.59 28.11-28.12v-93.08z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69534" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69536">
+        <g id="g69542">
+          <g id="g69544">
+            <path id="path69552" fill="url(#linearGradient70979)" d="m429.77 295.88c0-12.23-12.58-22.15-28.1-22.15h-93.08c-15.52 0-28.11 9.92-28.11 22.15l-0.21 22.63c0 12.23 12.59 22.15 28.11 22.15h93.08c15.52 0 28.11-9.92 28.11-22.15l0.2-22.63z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69554" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69572">
+        <g id="g69574" opacity=".5" clip-path="url(#clipPath69558)">
+          <g id="g69576">
+            <g id="g69578">
+              <g id="g69580">
+                <g id="g69582">
+                  <path id="path69584" fill="url(#linearGradient70981)" d="m429.67 129.96v33.46c0 15.52-12.58 28.1-28.11 28.1h-93.08c-15.52 0-28.1-12.58-28.1-28.1v-33.46h149.29z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69586" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69588">
+        <g id="g69594">
+          <g id="g69596">
+            <path id="path69604" fill="url(#linearGradient70983)" d="m625.77 218.02c0-15.52-12.59-28.11-28.11-28.11h-93.08c-15.53 0-28.11 12.59-28.11 28.11v93.08c0 15.52 12.58 28.11 28.11 28.11h93.08c15.52 0 28.11-12.59 28.11-28.11v-93.08z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69606" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69608">
+        <g id="g69614">
+          <g id="g69616">
+            <path id="path69624" fill="url(#linearGradient70985)" d="m625.87 294.1c0-12.24-12.58-22.15-28.11-22.15h-93.08c-15.52 0-28.1 9.91-28.1 22.15l-0.21 22.63c0 12.23 12.58 22.15 28.11 22.15h93.08c15.52 0 28.1-9.92 28.1-22.15l0.21-22.63z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69626" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69644">
+        <g id="g69646" opacity=".5" clip-path="url(#clipPath69630)">
+          <g id="g69648">
+            <g id="g69650">
+              <g id="g69652">
+                <g id="g69654">
+                  <path id="path69656" fill="url(#linearGradient70987)" d="m625.76 128.44v33.46c0 15.52-12.58 28.1-28.1 28.1h-93.08c-15.53 0-28.11-12.58-28.11-28.1v-33.46h149.29z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69658" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69660">
+        <g id="g69666">
+          <g id="g69668">
+            <path id="path69676" fill="url(#linearGradient70989)" d="m628.1 474.73c0-15.67-12.7-28.38-28.38-28.38h-93.97c-15.68 0-28.39 12.71-28.39 28.38v93.99c0 15.67 12.71 28.38 28.39 28.38h93.97c15.68 0 28.38-12.71 28.38-28.38v-93.99z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69678" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69680">
+        <g id="g69686">
+          <g id="g69688">
+            <path id="path69696" fill="url(#linearGradient70991)" d="m628.21 552.12c0-12.35-12.71-22.36-28.38-22.36h-93.98c-15.67 0-28.38 10.01-28.38 22.36l-0.21 22.85c0 12.35 12.71 22.36 28.38 22.36h93.98c15.67 0 28.38-10.01 28.38-22.36l0.21-22.85z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69698" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69716">
+        <g id="g69718" opacity=".5" clip-path="url(#clipPath69702)">
+          <g id="g69720">
+            <g id="g69722">
+              <g id="g69724">
+                <g id="g69726">
+                  <path id="path69728" fill="url(#linearGradient70993)" d="m626.86 385.3v33.77c0 15.68-12.71 28.39-28.38 28.39h-93.98c-15.67 0-28.38-12.71-28.38-28.39v-33.77h150.74z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69730" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69732">
+        <g id="g69738">
+          <g id="g69740">
+            <path id="path69748" fill="url(#linearGradient70995)" d="m430.61 474.73c0-15.79-12.8-28.59-28.59-28.59h-94.66c-15.79 0-28.59 12.8-28.59 28.59v94.67c0 15.78 12.8 28.59 28.59 28.59h94.66c15.79 0 28.59-12.81 28.59-28.59v-94.67z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69750" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69752">
+        <g id="g69758">
+          <g id="g69760">
+            <path id="path69768" fill="url(#linearGradient70997)" d="m430.08 550.05c0-12.45-12.72-22.53-28.41-22.53h-94.07c-15.68 0-28.4 10.08-28.4 22.53l-0.22 23.02c0 12.43 12.73 22.52 28.41 22.52h94.07c15.68 0 28.41-10.09 28.41-22.52l0.21-23.02z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g69770" transform="matrix(1.25 0 0 -1.25 -58.884 945.22)">
+      <g id="g69788">
+        <g id="g69790" opacity=".5" clip-path="url(#clipPath69774)">
+          <g id="g69792">
+            <g id="g69794">
+              <g id="g69796">
+                <g id="g69798">
+                  <path id="path69800" fill="url(#linearGradient70999)" d="m429.29 384.65v34.02c0 15.78-12.8 28.58-28.59 28.58h-94.66c-15.79 0-28.59-12.8-28.59-28.58v-34.02h151.84z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text id="text69810" font-size="72px" line-height="125%" y="141.19228" x="119.34584" font-family="Bitstream Vera Sans" fill="#ffffff">
+      <tspan id="tspan71021" y="141.19228" x="119.34584">Phone Buttons</tspan>
+    </text>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Phone Buttons</dc:title>
+        <dc:date>2008-09-02T17:41:41</dc:date>
+        <dc:description>button, button, cellular, cellular, clip art, clipart, icons, icons, image, media, mobile, mobile, phone, phone, png, public domain, screen, screen, svg, touch, touch, </dc:description>
+        <dc:source>http://openclipart.org/detail/18978/phone-buttons-by-ben</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>ben</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>button</rdf:li>
+            <rdf:li>cellular</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>icons</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>mobile</rdf:li>
+            <rdf:li>phone</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>screen</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>touch</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

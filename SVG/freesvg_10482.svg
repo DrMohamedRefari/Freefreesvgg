@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg5380" viewBox="0 0 125.52 58.14" version="1.1">
+  <defs id="defs5384">
+    <linearGradient id="linearGradient4689" x1="146.38" xlink:href="#linearGradient3710-1" gradientUnits="userSpaceOnUse" x2="147.41" gradientTransform="translate(-77.461 -45.197)" y1="732.9" y2="758.58"/>
+    <linearGradient id="linearGradient3710-1">
+      <stop id="stop3712-3" stop-color="#999" offset="0"/>
+      <stop id="stop3714-0" stop-color="#333" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4509" x1="146.38" xlink:href="#linearGradient3710-1" gradientUnits="userSpaceOnUse" x2="147.41" gradientTransform="matrix(-1 0 0 1 242.44 8.1598)" y1="732.9" y2="758.58"/>
+  </defs>
+  <g id="g4585" transform="translate(-8.4749 -723.93)">
+    <path id="path3637" d="m133.5 760.43v3l-31.177 18v-3l31.177-18z" fill="#4d4d4d"/>
+    <path id="path3639" d="m78.941 767.93 23.383 13.5v-3l-23.383-13.5v3z" fill="#1a1a1a"/>
+    <path id="path3641" d="m112.72 748.43 20.785 12-31.177 18-20.785-12 31.177-18z" fill="#666"/>
+    <path id="path3643" d="m78.941 743.93 2.5981 22.5 31.177-18-2.5981-22.5-31.177 18z" fill="#4d4d4d"/>
+    <path id="path3645" d="m107.52 724.43 2.5981 1.5-31.177 18-2.5981-1.5 31.177-18z" fill="#666"/>
+    <path id="path3647" d="m78.941 764.93-2.5981-22.5 2.5981 1.5 2.5981 22.5-2.5981-1.5z" fill="#1a1a1a"/>
+    <path id="path3651" fill="url(#linearGradient4509)" d="m79.67 744.15 2.4584 21.189 29.501-16.951-2.4584-21.189-29.501 16.951z"/>
+    <path id="path3653" stroke-linejoin="round" d="m119.2 767.72-5.1962-3-5.1962 3 5.1962 3 5.1962-3z" stroke="#1a1a1a" stroke-width="1px" fill="#4d4d4d"/>
+    <path id="path3657" stroke-linejoin="round" d="m123.11 757.43-10.392-6-25.981 15 10.392 6 25.981-15z" stroke="#1a1a1a" stroke-width="1px" fill="#333"/>
+    <path id="path3655" stroke-linejoin="round" d="m107.53 724.43 2.5938 1.5 2.5938 22.5 20.781 12v3l-31.156 18-23.406-13.5v-3l-2.5938-22.5 31.188-18z" stroke="#000" stroke-width="1px" fill="none"/>
+  </g>
+  <g id="g4697" transform="translate(-30.985 -670.44)">
+    <path id="path4663" d="m31.48 707.08v3l31.177 18v-3l-31.177-18z" fill="#1a1a1a"/>
+    <path id="path4665" d="m86.039 714.58-23.383 13.5v-3l23.383-13.5v3z" fill="#4d4d4d"/>
+    <path id="path4667" d="m52.264 695.08-20.785 12 31.177 18 20.785-12-31.177-18z" fill="#666"/>
+    <path id="path4669" d="m86.039 690.58-2.5981 22.5-31.177-18 2.5981-22.5 31.177 18z" fill="#1a1a1a"/>
+    <path id="path4671" d="m57.46 671.08-2.5981 1.5 31.177 18 2.5981-1.5-31.177-18z" fill="#666"/>
+    <path id="path4673" d="m86.039 711.58 2.5981-22.5-2.5981 1.5-2.5981 22.5 2.5981-1.5z" fill="#4d4d4d"/>
+    <path id="path4675" fill="url(#linearGradient4689)" d="m85.31 690.8-2.4584 21.189-29.501-16.951 2.4584-21.189 29.501 16.951z"/>
+    <path id="path4677" stroke-linejoin="round" d="m45.784 714.36 5.1962-3 5.1962 3-5.1962 3-5.1962-3z" stroke="#1a1a1a" stroke-width="1px" fill="#4d4d4d"/>
+    <path id="path4679" stroke-linejoin="round" d="m41.872 704.08 10.392-6 25.981 15-10.392 6-25.981-15z" stroke="#1a1a1a" stroke-width="1px" fill="#333"/>
+    <path id="path4681" stroke-linejoin="round" d="m57.454 671.08-2.5938 1.5-2.5938 22.5-20.781 12v3l31.156 18 23.406-13.5v-3l2.5938-22.5-31.188-18z" stroke="#000" stroke-width="1px" fill="none"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Isometric widescreen Laptop</dc:title>
+        <dc:date>2010-06-03T15:27:45</dc:date>
+        <dc:description>Isometric (30/30) sketch of a black widescreen Laptop with a non-glare display</dc:description>
+        <dc:source>http://openclipart.org/detail/64273/isometric-widescreen-laptop-by-meitzner.net</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>meitzner.net</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>axonometric</rdf:li>
+            <rdf:li>cleanup</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>hardware</rdf:li>
+            <rdf:li>isometric</rdf:li>
+            <rdf:li>laptop</rdf:li>
+            <rdf:li>mobile computer</rdf:li>
+            <rdf:li>network diagram</rdf:li>
+            <rdf:li>notebook</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

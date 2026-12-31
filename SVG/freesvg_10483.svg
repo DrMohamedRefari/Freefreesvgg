@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 300 300" version="1.0">
+  <title id="title3628">netalloy thin phone</title>
+  <defs id="defs4">
+    <filter id="filter3180">
+      <feGaussianBlur id="feGaussianBlur3182" stdDeviation="1.4477541"/>
+    </filter>
+    <filter id="filter3286" y="-.2" width="1.35" x="-.175" height="1.4">
+      <feGaussianBlur id="feGaussianBlur3288" stdDeviation="0.69628645"/>
+    </filter>
+    <filter id="filter3340">
+      <feGaussianBlur id="feGaussianBlur3342" stdDeviation="2.7469501"/>
+    </filter>
+    <filter id="filter5373" y="-.099254" width="1.2015" x="-.10076" height="1.1985">
+      <feGaussianBlur id="feGaussianBlur5375" stdDeviation="4.4098143"/>
+    </filter>
+    <filter id="filter5435" y="-.045307" width="1.3846" x="-.19228" height="1.0906">
+      <feGaussianBlur id="feGaussianBlur5437" stdDeviation="2.6138373"/>
+    </filter>
+    <linearGradient id="linearGradient5750" x1="170.49" gradientUnits="userSpaceOnUse" y1="202.8" gradientTransform="matrix(1.014 0 0 1.0154 -2.7273 -3.9143)" x2="155.58" y2="217.99">
+      <stop id="stop3348" offset="0"/>
+      <stop id="stop3350" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5752" y2="89.837" gradientUnits="userSpaceOnUse" y1="81.678" x2="62.739" x1="94.531">
+      <stop id="stop5073" offset="0"/>
+      <stop id="stop5075" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5759" x1="46.886" gradientUnits="userSpaceOnUse" y1="82.444" gradientTransform="matrix(.77697 -.75623 .79775 .77371 17.925 219.08)" x2="106.8" y2="73.978">
+      <stop id="stop5779" stop-color="#fff" offset="0"/>
+      <stop id="stop5781" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5762" x1="46.886" gradientUnits="userSpaceOnUse" y1="82.444" gradientTransform="matrix(.93925 -.24248 .24976 .91084 -32.296 48.535)" x2="106.96" y2="85.722">
+      <stop id="stop5785" stop-color="#fff" offset="0"/>
+      <stop id="stop5787" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" stroke-width="0">
+    <rect id="rect5733" height="300.8" width="298.41" y="1.5915" x=".79576" fill="#f00"/>
+    <g id="g5225" transform="translate(-21.992 5.2789)">
+      <path id="path2160" fill-rule="evenodd" fill="#1a1a1a" d="m59.233 31.584l29.695 125.28c2.013-2.23 1.401-4.46 8.919-6.69l-30.091-119.72-10.891-12.36 2.368 13.494z"/>
+      <path id="path2180" opacity=".83889" transform="matrix(1.3478 0 0 1 -37.158 -4.7745)" d="m111.41 163.93c0 5.2738-4.0971 9.5491-9.1512 9.5491s-9.1512-4.2753-9.1512-9.5491 4.0971-9.5491 9.1512-9.5491 9.1512 4.2753 9.1512 9.5491z"/>
+      <path id="path2182" fill-rule="evenodd" fill="#1a1a1a" d="m95.555 167.61l103.18 106.05c20.97 1.35 21.71-4.31 28.78-11.93l-14.21-15.67c-2.1 1.64 4.06 1.34-13.75 3.96l-88.51-90.01-15.495 7.6z"/>
+      <path id="path3158" filter="url(#filter3180)" fill-rule="evenodd" fill="#e6e6e6" d="m62.018 31.584l28.594 121.79 4.707-2.33-29.552-117.8-8.902-15.15 5.153 13.494z"/>
+      <path id="path3184" opacity=".83889" d="m107.03 160.15c0 2.3073-2.1376 4.1777-4.7745 4.1777s-4.7745-1.8704-4.7745-4.1777 2.1376-4.1777 4.7745-4.1777 4.7745 1.8704 4.7745 4.1777z" transform="matrix(1.5833 0 0 1.381 -62.434 -62.997)" filter="url(#filter3286)" fill="#e6e6e6"/>
+      <path id="path3290" d="m104.71 166.02l98.01 100.48c17.41-2.21 10.58 0.47 19.23-5.56l-7.44-8.51c-2.11 1.64 6.61 3.02-13.75 4.35l-90.9-92.79-5.15 2.03z" fill-rule="evenodd" transform="matrix(1.0204 0 0 1.0272 -4.5192 -7.2406)" filter="url(#filter3340)" fill="#f9f9f9"/>
+      <path id="path3344" fill-rule="evenodd" fill="url(#linearGradient5750)" d="m102.98 164.15l87.55 90.49 4.03-3.63-87.65-88.58-3.93 1.72z"/>
+      <path id="path5069" fill-rule="evenodd" fill="url(#linearGradient5752)" d="m60.489 25.973l31.297 126.86 3.541-2.17-31.462-122.16-3.376-2.527z"/>
+    </g>
+    <path id="path5317" fill="none" d="m71.111 175.57l101.06 102.65-7.96 2.39-98.669-101.86 5.57-3.18z"/>
+    <path id="path5319" filter="url(#filter5373)" fill-rule="evenodd" transform="matrix(.99974 -.022667 .022667 .99974 -27.005 8.673)" d="m98.674 169.5l101.06 104.24-4.77 2.39-100.26-104.25 3.974-2.38z"/>
+    <path id="path5377" filter="url(#filter5435)" fill-rule="evenodd" transform="matrix(.99865 -.052018 .052018 .99865 -26.615 9.1064)" d="m54.907 21.485l32.626 136.88-3.183 1.59-29.443-138.46z"/>
+    <path id="path5633" opacity=".6" fill="url(#linearGradient5762)" d="m208.03 67.337c8.78 32.008-105.05 75.683-129.54 84.293-4.961-1.45-22.531-90.583-32.538-109.98 20.196-15.95 153.3-6.32 162.08 25.687z"/>
+    <path id="path5713" opacity=".6" fill="url(#linearGradient5759)" d="m205.08 150.6c28.03 27.19-5.87 81.11-24.74 103.11-5.76 1.26-68.01-70.41-89.616-84.32 10.196-26.99 86.326-45.97 114.36-18.79z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>netalloy mobile side-view</dc:title>
+        <dc:date>2010-04-07T10:36:08</dc:date>
+        <dc:description>clip art, clipart, electronics, mobile phone, </dc:description>
+        <dc:source>http://openclipart.org/detail/38785/netalloy-mobile-side-view-by-netalloy</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>netalloy</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>electronics</rdf:li>
+            <rdf:li>mobile phone</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

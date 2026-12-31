@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3050" viewBox="0 0 117.23 268.28" version="1.0">
+  <defs id="defs3052">
+    <linearGradient id="linearGradient6652" x1="35.19" xlink:href="#linearGradient892" gradientUnits="userSpaceOnUse" y1="76.278" gradientTransform="scale(1.3284 .75279)" x2="8.3461" y2="105.43"/>
+    <linearGradient id="linearGradient892">
+      <stop id="stop893" stop-color="#fff" stop-opacity="0" offset="0"/>
+      <stop id="stop894" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6650" x1="39.691" xlink:href="#linearGradient892" gradientUnits="userSpaceOnUse" y1="49.508" gradientTransform="scale(1.3291 .75236)" x2="70.224" y2="20.482"/>
+    <linearGradient id="linearGradient888">
+      <stop id="stop889" stop-color="#626262" offset="0"/>
+      <stop id="stop890" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3103" gradientUnits="userSpaceOnUse" cy="218.85" cx="110.62" gradientTransform="matrix(1 0 0 .86982 239.29 373.23)" r="8.0792">
+      <stop id="stop895" stop-color="#c6c6c6" offset="0"/>
+      <stop id="stop896" stop-color="#979797" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3112" x1="39.811" xlink:href="#linearGradient892" gradientUnits="userSpaceOnUse" y1="90.197" gradientTransform="matrix(2.1421 0 0 1.5689 248.09 496.41)" x2="17.877" y2="113.72"/>
+    <radialGradient id="radialGradient3120" fx="72.108" fy="39.288" gradientUnits="userSpaceOnUse" cy="56.486" cx="60.005" gradientTransform="matrix(1.9753 0 0 2.573 249.92 317.85)" r="68.589">
+      <stop id="stop1134" stop-color="#8bb7df" offset="0"/>
+      <stop id="stop1136" stop-color="#2a6092" offset=".76209"/>
+      <stop id="stop1135" stop-color="#375e82" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3122" x1="92.438" xlink:href="#linearGradient888" gradientUnits="userSpaceOnUse" y1="-3.9104" gradientTransform="matrix(1.9753 0 0 2.573 249.92 317.85)" x2="27.674" y2="91.077"/>
+    <linearGradient id="linearGradient3125" x1="-77.726" xlink:href="#linearGradient888" gradientUnits="userSpaceOnUse" y1="208.44" gradientTransform="matrix(1.7783 0 0 4.0695 249.19 298.21)" x2="95.644" y2="11.699"/>
+  </defs>
+  <g id="layer1" transform="translate(-291.38 -398.22)">
+    <g id="g3127">
+      <rect id="rect6604" fill-rule="evenodd" rx="5.437" ry="5.437" height="268.28" width="117.23" y="398.22" x="291.38" stroke-width="1.6283" fill="url(#linearGradient3125)"/>
+      <rect id="rect6606" fill-rule="evenodd" height="120.08" width="93.678" stroke="url(#linearGradient3122)" y="417.89" x="303.68" stroke-width="3.3026pt" fill="url(#radialGradient3120)"/>
+      <g id="g6634" stroke-width="1pt" transform="matrix(-1.6102 0 0 3.1564 451.89 317.85)" fill-rule="evenodd">
+        <path id="path6636" fill="url(#linearGradient6650)" d="m42.062 33.46l35.279-0.452c5.446-0.07 12.212 5.409 12.212 10.855v16.283l-47.943-0.452 0.452-26.234z"/>
+        <path id="path6638" fill="url(#linearGradient6652)" d="m78.338 67.629l-31.614 0.096c-4.88 0.014-10.895-4.954-10.847-9.834l0.143-14.589 42.954 0.826-0.636 23.501z"/>
+      </g>
+      <path id="path6608" stroke-width="1pt" fill-rule="evenodd" fill="url(#linearGradient3112)" d="m293 605.9l-0.52 45.39c-0.08 7.24 3.15 11.87 8.82 11.93l64.58 0.67 6.23-18.56-72.11-0.66-0.51-39.1-6.49 0.33z"/>
+      <path id="path6610" stroke="#9f9f9f" stroke-width="1px" fill="none" d="m301.54 589.48h98.29"/>
+      <path id="path6612" stroke="#9f9f9f" stroke-width="1px" fill="none" d="m301.54 602.64h97.87"/>
+      <path id="path6614" stroke="#9f9f9f" stroke-width="1px" fill="none" d="m301.54 615.59h97.87"/>
+      <path id="path6616" stroke="#9f9f9f" stroke-width="1px" fill="none" d="m301.54 628.75h97.87"/>
+      <path id="path6618" stroke="#9f9f9f" stroke-width=".9847px" fill="none" d="m332.99 589.47v51.81"/>
+      <path id="path6620" stroke="#9f9f9f" stroke-width=".9847px" fill="none" d="m367.96 589.47v51.81"/>
+      <rect id="rect6622" stroke-linejoin="round" fill-rule="evenodd" rx="6.332" ry="6.332" height="13.758" width="15.862" stroke="#838383" y="556.71" x="341.98" fill="url(#radialGradient3103)"/>
+      <rect id="rect6624" rx="0" ry="6.332" height="13.354" width="30.202" stroke="#ababab" y="544.49" x="302.17" stroke-width="1.2572" fill="none"/>
+      <rect id="rect6626" rx="0" ry="6.332" height="13.354" width="30.202" stroke="#ababab" y="545.22" x="368.58" stroke-width="1.2572" fill="none"/>
+      <rect id="rect6628" rx="0" ry="6.332" height="13.354" width="30.202" stroke="#ababab" y="565.91" x="302.17" stroke-width="1.2572" fill="none"/>
+      <rect id="rect6630" rx="0" ry="6.332" height="13.354" width="30.202" stroke="#ababab" y="566.65" x="368.58" stroke-width="1.2572" fill="none"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Smartphone</dc:title>
+        <dc:date>2007-01-19T05:33:31</dc:date>
+        <dc:description>A mobile phone based on a computer from "Etiquette Icons" by "Andy Fitzsimon".</dc:description>
+        <dc:source>http://openclipart.org/detail/2937/smartphone-by-torfnase</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>torfnase</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cellphone</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>handy</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>mobile phone</rdf:li>
+            <rdf:li>phone</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>smartphone</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
