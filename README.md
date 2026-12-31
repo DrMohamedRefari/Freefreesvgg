@@ -1,7 +1,17 @@
 | وصف الصورة | اسم الصورة |
 | --- | --- |
+| Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
 | Vector image of Halloween vampire. Green illustration of scary Halloween face. | freesvg_15253.svg |
+| Game Controller SVG file for cutting mashines like Cricut and Silhouette. Classic game console gamepad clipart. | freesvg_196027.svg |
+| Heart SVG file for Diy projects. Use this heart SVG cut file for valentine's day crafts. Pixel heart SVG for Cricut and silhouette. Decorate your room with heart signs for Valentine's day.&nbsp; Free SVG for both commercial and personal uses. Print this heart SVG on shirts and sell. &nbsp; | freesvg_196074.svg |
+| Halloween SVG for Cricut and Silhouette. Trick or Treat SVG cut file. Use is trick or Treat SVG file to make well signs, shirts, door signs, timber, and more. &nbsp; | freesvg_196178.svg |
+| Kenya Coat of Arms Shield In Black And White in 2D | freesvg_196624.svg |
+| Bitcoin Cloud Card In 2D black and white | freesvg_196748.svg |
 | In the name of of Allah the Merciful Allah Arabic Calligraphy islamic illustration vector svg free https://www.fontsvector.com/ | freesvg_196809.svg |
+| Testing soon &nbsp; | freesvg_197546.svg |
+| coming soon CPP | freesvg_197547.svg |
+| This is bag icon | freesvg_197985.svg |
+| Completely redrawn, but as close to the original as possible. | freesvg_198387.svg |
 | Envelope and check icon. Background colors easily adjustable (see comments in svg). | freesvg_201907.svg |
 | Envelope and check icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201908.svg |
 | Envelope and bell icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201910.svg |
@@ -11,7 +21,12 @@
 | Envelope and danger icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201914.svg |
 | Envelope and check svg icon (mail read). Icons colors and background easily adjustable. This file contains commented out code that can adjust or change the icon's background or stroke colors (no need to understand svg specifics, just read the comments to understand the different svg parts). | freesvg_201915.svg |
 | Envelope and bell svg icon (mail alert). Icons colors and background easily adjustable. This file contains commented out code that can adjust or change the icon's background or stroke colors (no need to understand svg specifics, just read the comments to understand the different svg parts). | freesvg_201917.svg |
+| A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
+| Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
+| Blue image of font symbol. | freesvg_59448.svg |
+| Vector image of red train. | freesvg_68873.svg |
+| No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |
 | Barrel Fishs child Animation is made with "9va-pi / 9va-mac". | freesvg_98290.svg |
