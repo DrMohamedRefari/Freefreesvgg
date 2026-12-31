@@ -1,5 +1,7 @@
 | وصف الصورة | اسم الصورة |
 | --- | --- |
+| Fight with yourself | freesvg_100080.svg |
+| From a drawing in Une Excursion aux Climats tropicaux, Leon Provancher, 1890. | freesvg_102603.svg |
 | Vector illustration of a pirate flag with skull and bones. Black and white graphics of a pirates flag. | freesvg_10376.svg |
 | A drawing of flower. | freesvg_110651.svg |
 | A drawing of flower. | freesvg_110681.svg |
@@ -87,6 +89,7 @@
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
+| Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
 | Blue image of font symbol. | freesvg_59448.svg |
 | Gold fish with big mouth. | freesvg_64779.svg |
@@ -94,4 +97,6 @@
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |
 | Road symbol for lady at work. | freesvg_80030.svg |
+| Tree top view. | freesvg_97684.svg |
 | Barrel Fishs child Animation is made with "9va-pi / 9va-mac". | freesvg_98290.svg |
+| Simple drawing of man | freesvg_98800.svg |
