@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 362.17 387.46" version="1.1">
+  <defs id="defs4">
+    <linearGradient id="linearGradient3799">
+      <stop id="stop3801" stop-color="#57534a" stop-opacity=".6902" offset="0"/>
+      <stop id="stop3803" stop-color="#feca79" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4085" x1="642.62" gradientUnits="userSpaceOnUse" y1="601.53" gradientTransform="translate(-185.5 -232.82)" x2="673.43" y2="631.86">
+      <stop id="stop3680" stop-color="#fff" stop-opacity="0" offset="0"/>
+      <stop id="stop3682" stop-color="#b1b1b1" stop-opacity=".19608" offset=".35221"/>
+      <stop id="stop3684" stop-color="#8a8a8a" stop-opacity=".58824" offset=".72929"/>
+      <stop id="stop3676" stop-color="#646464" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4087" x1="642.62" gradientUnits="userSpaceOnUse" y1="601.53" gradientTransform="translate(-185.5 -232.82)" x2="618.43" y2="580.79">
+      <stop id="stop3680-1" stop-color="#fff" stop-opacity="0" offset="0"/>
+      <stop id="stop3682-7" stop-color="#b1b1b1" stop-opacity=".19608" offset=".35221"/>
+      <stop id="stop3684-1" stop-color="#8a8a8a" stop-opacity=".58824" offset=".72929"/>
+      <stop id="stop3676-1" stop-color="#646464" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4089" x1="278.69" xlink:href="#linearGradient3799" gradientUnits="userSpaceOnUse" y1="448.08" gradientTransform="translate(110.27 -1.7748)" x2="308.46" y2="417.72"/>
+    <linearGradient id="linearGradient4091" x1="247.26" xlink:href="#linearGradient3799" gradientUnits="userSpaceOnUse" y1="447.36" gradientTransform="translate(141.35 .36810)" x2="262.86" y2="407.36"/>
+    <linearGradient id="linearGradient4093" x1="497.35" xlink:href="#linearGradient3799" gradientUnits="userSpaceOnUse" y1="403.06" gradientTransform="translate(-32.364 19.908)" x2="450.38" y2="358.8"/>
+    <radialGradient id="radialGradient4095" gradientUnits="userSpaceOnUse" cy="438.08" cx="376.07" gradientTransform="matrix(1 0 0 1.0075 33.864 -10.845)" r="38.864">
+      <stop id="stop3674-9" stop-color="#646464" offset="0"/>
+      <stop id="stop3680-4" stop-color="#fff" offset=".37063"/>
+      <stop id="stop3682-8" stop-color="#b1b1b1" offset=".61044"/>
+      <stop id="stop3684-8" stop-color="#8a8a8a" offset=".80526"/>
+      <stop id="stop3676-2" stop-color="#646464" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4097" x1="268.44" gradientUnits="userSpaceOnUse" y1="580.49" gradientTransform="translate(6.9633 -43.674)" x2="306.68" y2="612.81">
+      <stop id="stop3628" stop-color="#c8c8c8" offset="0"/>
+      <stop id="stop3647" stop-color="#fff" offset=".5"/>
+      <stop id="stop3630" stop-color="#c8c8c8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4099" x1="288.57" gradientUnits="userSpaceOnUse" y1="566.2" gradientTransform="translate(6.9633 -43.674)" x2="325.25" y2="596.65">
+      <stop id="stop3852" stop-color="#fff" offset="0"/>
+      <stop id="stop3854" stop-color="#959595" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4101" x1="519.85" gradientUnits="userSpaceOnUse" y1="287.04" gradientTransform="translate(-32.364 19.908)" x2="457.88" y2="416.66">
+      <stop id="stop3801-2" stop-color="#57534a" stop-opacity=".6902" offset="0"/>
+      <stop id="stop3803-3" stop-color="#feca79" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-163.78 -306.45)">
+    <g id="g4067">
+      <path id="path3645-7-4" fill="#feca79" d="m447.73 445.22c-20.083 22.556-73.875-33.761-55.641-53.14s36.171-39.05 55.072-57.783c7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668z"/>
+      <path id="path3645-7" opacity=".63618" fill="url(#linearGradient4085)" d="m447.73 445.22c-20.083 22.556-73.875-33.761-55.641-53.14s36.171-39.05 55.072-57.783c7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668z"/>
+      <path id="path3645-7-5" opacity=".63618" fill="url(#linearGradient4087)" d="m447.73 445.22c-20.083 22.556-73.875-33.761-55.641-53.14s36.171-39.05 55.072-57.783c7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668z"/>
+      <path id="path3645" stroke="#000" stroke-width="1px" fill="none" d="m391.68 392.08c18.234-19.379 36.171-39.05 55.072-57.783 7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668"/>
+      <path id="path3634-2" fill="#f4c57b" d="m362.99 409.33c-0.49369-5.5198 1.0637-10.935 5.6376-14.167 10.148-5.6413 21.158-1.2708 30.29 4.118 7.2653 4.3311 14.055 9.373 20.565 14.78 11.862 10.196 22.271 22.198 25.368 37.825 0.97421 5.7497 2.6483 12.653-1.4113 17.703-14.499 13.058-38.221-8.5298-49.174-17.181-7.8671-6.3175-15.191-13.405-21.945-20.897-5.7807-6.0334-8.2674-14.056-9.3294-22.181z"/>
+      <path id="path3634-2-2" opacity=".6" fill="url(#linearGradient4089)" d="m362.99 409.33c-0.49369-5.5198 1.0191-11.002 5.593-14.234 10.148-5.6413 21.202-1.2038 30.334 4.185 7.2653 4.3311 14.055 9.373 20.565 14.78 11.862 10.196 22.271 22.198 25.368 37.825 0.89625 5.7497 1.8038 12.832-1.5898 17.882-14.499 12.475-38.042-8.7094-48.995-17.36-7.8671-6.3175-15.191-13.405-21.945-20.897-5.7807-6.0334-8.2674-14.056-9.3294-22.181z"/>
+      <path id="path3634-2-8" opacity=".5" fill="url(#linearGradient4091)" d="m362.99 409.33c-0.49369-5.5198 0.97445-10.957 5.5483-14.189 10.148-5.6413 21.247-1.2485 30.379 4.1403 7.2653 4.3311 14.055 9.373 20.565 14.78 11.862 10.196 22.271 22.198 25.368 37.825 0.89625 5.7497 2.2055 12.966-1.1881 18.016-14.499 12.475-38.444-8.8433-49.397-17.493-7.8671-6.3175-15.191-13.405-21.945-20.897-5.7807-6.0334-8.2674-14.056-9.3294-22.181z"/>
+      <path id="path3645-7-4-2" fill="url(#linearGradient4093)" d="m447.73 445.22c-20.083 22.556-73.875-33.761-55.641-53.14s36.171-39.05 55.072-57.783c7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668z"/>
+      <path id="path3639-9" fill="#feca79" d="m371.07 394.28c8.4333-4.1682 19.176-3.7714 27.412 0.61357 14.144 7.5308 26.784 17.796 37.496 29.557 6.244 6.8551 11.297 16.575 12.559 26.271 0.83074 6.3799-0.22146 13.709-4.6108 18.782v0.17857l0.53572-1.875 0.98214-2.5893 0.80357-4.1964-0.80357-8.8393-1.6964-6.3393-1.9643-3.9286-2.6786-5.5357-4.375-6.6071-3.3928-4.0179-7.5-7.8571-9.4643-7.9464-7.2321-5.1786-8.75-5.5357-5.9821-3.0357-6.25-2.0536-5.2679-1.4286-4.1964 0.0893-5.625 1.4732z"/>
+      <path id="path3639-9-9" opacity=".2" fill="url(#radialGradient4095)" d="m371.07 394.28c8.4333-4.1682 19.176-3.7714 27.412 0.61357 14.144 7.5308 26.784 17.796 37.496 29.557 6.244 6.8551 11.297 16.575 12.559 26.271 0.83074 6.3799-0.22146 13.709-4.6108 18.782v0.17857l0.53572-1.875 0.98214-2.5893 0.80357-4.1964-0.80357-8.8393-1.6964-6.3393-1.9643-3.9286-2.6786-5.5357-4.375-6.6071-3.3928-4.0179-7.5-7.8571-9.4643-7.9464-7.2321-5.1786-8.75-5.5357-5.9821-3.0357-6.25-2.0536-5.2679-1.4286-4.1964 0.0893-5.625 1.4732z"/>
+      <path id="path3634" stroke="#000" stroke-width="1px" fill="none" d="m363.49 409.83c-0.49369-5.5198 0.72891-11.27 5.3028-14.502 10.148-5.6413 21.493-0.93597 30.624 4.4528 7.2653 4.3311 14.055 9.373 20.565 14.78 11.862 10.196 22.271 22.198 25.368 37.825 0.89625 5.7497 2.3263 13.161-1.9916 17.391-13.574 13.295-37.64-8.2183-48.594-16.868-7.8671-6.3175-15.191-13.405-21.945-20.897-5.7807-6.0334-8.2674-14.056-9.3294-22.181z"/>
+      <path id="path2830-1" opacity=".4" fill="url(#linearGradient4097)" d="m385.71 416.65c-1.9643 0.71428-129.56 134.67-186.43 208.57-12.474 16.211-23.151 33.756-33.75 51.25-0.31756 0.52414-0.7921 1.0026-0.89285 1.6072-0.10075 0.6045-0.38605 1.4193-0.35715 2.1428 0.0392 0.98091 0.0357 2.1477 0.71429 2.8572l3.9286 4.1071 1.9643 1.6071 6.25 4.2857c0.68727 0.47127 1.7761 0.4092 2.5 0 17.096-9.6637 32.707-22.942 47.857-35.536 71.466-63.969 198.04-208.75 198.04-208.75l1.25-3.75-0.89286-6.9643-4.6429-8.2143-5.7143-6.6071-10.714-7.3214-9.1071-3.3929-6.6072 1.0714-3.3928 3.0357z"/>
+      <path id="path2830-1-3" opacity=".3" fill="url(#linearGradient4099)" d="m385.71 416.65c-1.9643 0.71428-129.56 134.67-186.43 208.57-12.474 16.211-23.151 33.756-33.75 51.25-0.31756 0.52414-0.7921 1.0026-0.89285 1.6072-0.10075 0.6045-0.38605 1.4193-0.35715 2.1428 0.0392 0.98091 0.0357 2.1477 0.71429 2.8572l3.9286 4.1071 1.9643 1.6071 6.25 4.2857c0.68727 0.47127 1.7761 0.4092 2.5 0 17.096-9.6637 32.707-22.942 47.857-35.536 71.466-63.969 198.04-208.75 198.04-208.75l1.25-3.75-0.89286-6.9643-4.6429-8.2143-5.7143-6.6071-10.714-7.3214-9.1071-3.3929-6.6072 1.0714-3.3928 3.0357z"/>
+      <path id="path2830" stroke="#000" stroke-width="1px" fill="none" d="m385.71 416.65c-1.9643 0.71428-129.56 134.67-186.43 208.57-12.474 16.211-23.151 33.756-33.75 51.25-0.31756 0.52414-0.7921 1.0026-0.89285 1.6072-0.10075 0.6045-0.38605 1.4193-0.35715 2.1428 0.0392 0.98091 0.0357 2.1477 0.71429 2.8572l3.9286 4.1071 1.9643 1.6071 6.25 4.2857c0.68727 0.47127 1.7761 0.4092 2.5 0 17.096-9.6637 32.707-22.942 47.857-35.536 71.466-63.969 198.04-208.75 198.04-208.75 3.0653-6.9124 0.0614-13.281-3.8857-18.929-1.668-2.3867-3.9418-4.6684-6.1143-6.6071-8.5718-7.2522-19.514-14.642-29.821-6.6071z"/>
+      <path id="path3645-7-4-2-8" opacity=".3" fill="url(#linearGradient4101)" d="m447.73 445.22c-20.083 22.556-73.875-33.761-55.641-53.14s36.171-39.05 55.072-57.783c7.2429-7.1784 13.737-15.272 22.199-21.068 11.487-7.8678 28.044-8.6956 39.514-0.46429 8.6119 6.1802 15.543 15.627 16.761 26.326 1.854 16.292-7.7136 27.175-17.654 38.461-19.961 22.664-40.167 45.112-60.25 67.668z"/>
+      <path id="path3639" stroke="#000" stroke-width="1px" fill="none" d="m371.07 394.28c8.4333-4.1682 19.176-3.7714 27.412 0.61357 14.144 7.5308 26.784 17.796 37.496 29.557 6.244 6.8551 11.297 16.575 12.559 26.271 0.83074 6.3799-0.62325 13.798-5.0126 18.871"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Dropper</dc:title>
+        <dc:date>2010-06-01T18:34:31</dc:date>
+        <dc:description>A medicine dropper.</dc:description>
+        <dc:source>http://openclipart.org/detail/63955/dropper-by-laobc</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>laobc</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>health</rdf:li>
+            <rdf:li>medical</rdf:li>
+            <rdf:li>medicine</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
