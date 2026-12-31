@@ -6429,6 +6429,7 @@
 | Poster consisting of black and white circles on gray background. | freesvg_45821.svg |
 | Chessboard pattern on a cube. | freesvg_45822.svg |
 | Chessboard pattern as ornament. | freesvg_45823.svg |
+| Chessboard in blue color. | freesvg_45826.svg |
 | Checker board in green color. | freesvg_45827.svg |
 | Vector image of red chessboard. | freesvg_45828.svg |
 | Simple image of a standard chessboard. | freesvg_45830.svg |
@@ -6438,7 +6439,106 @@
 | Black and white stripes on a wallpaper. | freesvg_45837.svg |
 | Monkey that looks astonished. | freesvg_45840.svg |
 | Comic image of shocked and angry man. | freesvg_45841.svg |
+| Very scary man looking mad. | freesvg_45842.svg |
 | Old Austrian drawing of lady with butterfly. | freesvg_45844.svg |
+| Joke from a newspapers. | freesvg_45845.svg |
+| Comic image of practical joke. | freesvg_45846.svg |
+| Vector image of a brunette girl. | freesvg_45847.svg |
+| Triangular warning sign for electrical shocks. | freesvg_45848.svg |
+| Smiley with surprised face expression. | freesvg_45849.svg |
+| Wizard calling for storm. | freesvg_45851.svg |
+| Astonished monkey's face. | freesvg_45852.svg |
+| Vector image of surprised engineer. | freesvg_45853.svg |
+| Retro image of people doing business. | freesvg_45854.svg |
+| Cartoon image of a shocked dog. | freesvg_45855.svg |
+| Retro image of a blond girl talking. | freesvg_45858.svg |
+| Cartoon image of an alarm waking the man in bed. | freesvg_45860.svg |
+| Simple illustration of man's face. | freesvg_45862.svg |
+| Cartoon image of grinning cat. | freesvg_45865.svg |
+| Festive star smiling. | freesvg_45866.svg |
+| Black drawing of a smile. | freesvg_45867.svg |
+| Vector image of flat smile. | freesvg_45868.svg |
+| Message for ice cubes refilling. | freesvg_45869.svg |
+| Solved Rubik's cube. | freesvg_45870.svg |
+| Rubik's puzzle solved. | freesvg_45871.svg |
+| A red hyper cube. | freesvg_45872.svg |
+| Vector image of transparent cube in blue color. | freesvg_45873.svg |
+| The difference of two cubes. | freesvg_45874.svg |
+| The intersection of two cubes. | freesvg_45875.svg |
+| Cyan blue elongated cube. | freesvg_45876.svg |
+| A bunch of gray cubes. | freesvg_45877.svg |
+| Green cube icon. | freesvg_45878.svg |
+| Rubik's cube in unsolved edition. | freesvg_45879.svg |
+| Two solved Rubik's cubes. | freesvg_45880.svg |
+| Cube shape in black and white. | freesvg_45881.svg |
+| Simple image of wooden cube piece. | freesvg_45882.svg |
+| Simple image of and old artifact. | freesvg_45883.svg |
+| Vector illustration of carved artifact. | freesvg_45884.svg |
+| Vector image of wooden cube part. | freesvg_45885.svg |
+| Vector image of unknown, old artifact. | freesvg_45886.svg |
+| Simple image of cube parts. | freesvg_45887.svg |
+| Engraved cube in different colors. | freesvg_45889.svg |
+| Simple image of engraved cube. | freesvg_45890.svg |
+| Colorful drawing of Rubik's cube. | freesvg_45892.svg |
+| Simple image of Rubik's cube. | freesvg_45893.svg |
+| Vector image of colorful hexagon cube. | freesvg_45894.svg |
+| Simple image of sugar cube. | freesvg_45895.svg |
+| Paper model of a cube. | freesvg_45896.svg |
+| Rubik's cube in black and white. | freesvg_45897.svg |
+| Vector image of blue ice cube melting. | freesvg_45898.svg |
+| Simple image of pattern with black dots. | freesvg_45941.svg |
+| Simple image of dotty, black and white wallpaper. | freesvg_45942.svg |
+| Wall with dots. | freesvg_45943.svg |
+| Vector image wall with dots. | freesvg_45944.svg |
+| Woman's profile in black color. | freesvg_45945.svg |
+| Silhouette of a wild beast. | freesvg_45946.svg |
+| Vector image of a lady in mini dress, singing. | freesvg_45949.svg |
+| Girl's face with rude expression. | freesvg_45951.svg |
+| Portrait of a woman looking flirty. | freesvg_45952.svg |
+| Portrait of Japanese woman. | freesvg_45953.svg |
+| Portrait of a pretty, brunette woman. | freesvg_45954.svg |
+| Vector image of girl's portrait. | freesvg_45955.svg |
+| Head of Japanese girl. | freesvg_45956.svg |
+| Face of an Asian woman. | freesvg_45957.svg |
+| Woman's head with brown hair | freesvg_45958.svg |
+| Female face with brown eyes. | freesvg_45959.svg |
+| Female face with eyes looking up. | freesvg_45960.svg |
+| Simple image of a girl wearing glasses. | freesvg_45961.svg |
+| Simple portrait of a girl's face. | freesvg_45962.svg |
+| Woman with blue eyes. | freesvg_45963.svg |
+| Female face wearing long bob. | freesvg_45964.svg |
+| Girls head with long hair. | freesvg_45965.svg |
+| Vector image of African guy's head. | freesvg_45966.svg |
+| Flirty girl in mini skirt. | freesvg_45967.svg |
+| Vector image of brunette ballerina. | freesvg_45969.svg |
+| Woman with brown eyes. | freesvg_45972.svg |
+| Pretty girl cried up. | freesvg_45973.svg |
+| Vector image of beautiful lady's head. | freesvg_45974.svg |
+| Vector image of a girls with long and short hair. | freesvg_45975.svg |
+| Kid supporting communism. | freesvg_45976.svg |
+| A retro bike with floral pattern. | freesvg_45977.svg |
+| Seven girls standing around in cute dresses and fashionable hats. | freesvg_45978.svg |
+| Vector image of fashionable gray hat. | freesvg_45979.svg |
+| A fashionable green ghoul monster with bolts in its neck, wearing a yellow turtleneck, brown trousers and slippers, holding a martini glass. | freesvg_45981.svg |
+| Illustration of creature playing violin. | freesvg_45982.svg |
+| Comic image of jester who sings. | freesvg_45983.svg |
+| Musician playing flute. | freesvg_45984.svg |
+| Vector image of a humanoid taking a walk. | freesvg_45985.svg |
+| Gnome with scimitar. | freesvg_45986.svg |
+| Vector image of king looking through monocle glass. | freesvg_45987.svg |
+| Comic image of a man on his knees. | freesvg_45988.svg |
+| Tong arm of the law. | freesvg_45989.svg |
+| Cartoon image of a girl sitting on her bed. | freesvg_45990.svg |
+| Two comic characters sitting on a bench. | freesvg_45991.svg |
+| Comic image of a thinking guy. | freesvg_45992.svg |
+| Lazy comic character in coat. | freesvg_45993.svg |
+| Comic image of a fat man carrying a torch. | freesvg_45994.svg |
+| Cartoon image of Cat Woman. | freesvg_45995.svg |
+| Strange creature in a suit. | freesvg_45996.svg |
+| Small kid carrying umbrella. | freesvg_45997.svg |
+| Vector image of Simpson's character. | freesvg_45998.svg |
+| Old man smiling and begging. | freesvg_45999.svg |
+| Vector image of Greek beggar. | freesvg_46002.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
