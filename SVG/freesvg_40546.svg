@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    id="svg4582"
+    sodipodi:docname="potionrouge[1].png"
+    viewBox="0 0 82 97"
+    version="1.1"
+    inkscape:version="0.48.4 r9939"
+  >
+  <defs
+      id="defs4586"
+    >
+    <radialGradient
+        id="radialGradient5990"
+        gradientUnits="userSpaceOnUse"
+        cy="20.04"
+        cx="12.255"
+        gradientTransform="matrix(-.55890 1.1248 -.84245 -.41860 35.988 14.688)"
+        r="2.0071"
+        inkscape:collect="always"
+      >
+      <stop
+          id="stop4620"
+          style="stop-color:#cccccc"
+          offset="0"
+      />
+      <stop
+          id="stop4622"
+          style="stop-color:#cccccc;stop-opacity:0"
+          offset="1"
+      />
+    </radialGradient
+    >
+  </defs
+  >
+  <sodipodi:namedview
+      id="namedview4584"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      guidetolerance="10"
+      pagecolor="#ffffff"
+      gridtolerance="10"
+      inkscape:window-maximized="1"
+      inkscape:zoom="4.4573171"
+      objecttolerance="10"
+      borderopacity="1"
+      inkscape:current-layer="g4592"
+      inkscape:cx="93.264002"
+      inkscape:cy="54.24097"
+      inkscape:window-y="-8"
+      inkscape:window-x="-8"
+      inkscape:window-width="1600"
+      showgrid="false"
+      inkscape:pageopacity="0"
+      inkscape:window-height="837"
+  />
+  <g
+      id="g4592"
+      transform="translate(.76786 13.048)"
+    >
+    <path
+        id="path4596"
+        style="fill:#bf0c0f"
+        inkscape:connector-curvature="0"
+        d="m36.017 27.938c-3.5591-0.15767-8.511-0.04754-8.7296 4.3438-7.2616 14.426-24.6 24.135-26.06 41 2.8701 7.0697 12.441 6.832 18.869 8.3204 19.292 2.042 39.951 2.7875 58.114-4.0391 5.791-3.0082 3.1669-10.323 0.42032-14.719-6.908-12.532-19.895-21.308-24.96-34.844-5.878 0.305-11.77-0.262-17.653-0.062z"
+    />
+    <path
+        id="path4594"
+        style="fill:#1b0d0e"
+        inkscape:connector-curvature="0"
+        d="m22.5 84.023c-26.999-3.164-29.137-12.515-8.41-36.784 5.384-6.304 10.452-13.424 12.27-17.239 2.883-6.05 3.099-7.272 3.119-17.653 0.011-6.1334 0.359-10.944 0.771-10.69 0.412 0.2533 0.746 5.722 0.74 12.152-0.012 14.869-1.496 18.316-14.538 33.773-9.8247 11.644-14.817 20.428-14.27 25.107 0.671 5.729 11.902 9.149 32.818 9.995 16.282 0.657 29.149-0.645 37.6-3.807 5.373-2.011 7.401-4.083 7.399-7.561-0.001-3.38-5.745-13.786-10.66-19.316-9.539-10.73-13.345-15.814-15.817-21.124-2.218-4.765-2.504-6.704-2.512-17.067-0.006-6.43 0.328-11.899 0.74-12.152 0.412-0.2543 0.76 4.5566 0.771 10.69 0.02 10.381 0.236 11.603 3.119 17.653 1.818 3.8155 6.8854 10.935 12.27 17.239 17.419 20.395 18.511 29.839 3.96 34.233-10.694 3.2294-33.517 4.4083-49.37 2.5502z"
+    />
+    <path
+        id="path4616"
+        sodipodi:rx="1.5070758"
+        sodipodi:ry="1.3880961"
+        style="stroke:#ffffff;stroke-width:.1;fill:url(#radialGradient5990)"
+        sodipodi:type="arc"
+        d="m13.802 20.759c0 0.76662-0.67474 1.3881-1.5071 1.3881-0.83234 0-1.5071-0.62147-1.5071-1.3881 0-0.76662 0.67474-1.3881 1.5071-1.3881 0.83234 0 1.5071 0.62147 1.5071 1.3881z"
+        transform="translate(33.445 -25.155)"
+        sodipodi:cy="20.759485"
+        sodipodi:cx="12.294565"
+    />
+    <use
+        id="use5894"
+        xlink:href="#path4616"
+        transform="matrix(.76352 -.45947 .45947 .76352 11.074 45.82)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5896"
+        xlink:href="#path4616"
+        transform="matrix(1.0789 -.13336 .13336 1.0789 -13.615 23.338)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5898"
+        xlink:href="#path4616"
+        transform="matrix(.91486 -.52133 .52133 .91486 1.3786 47.437)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5900"
+        xlink:href="#path4616"
+        transform="matrix(.78972 -.37863 .37863 .78972 13.465 40.276)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5902"
+        xlink:href="#path4616"
+        transform="matrix(.89405 .16736 -.16736 .89405 -4.1895 9.6509)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5904"
+        xlink:href="#path4616"
+        transform="matrix(1.0564 -.14432 .14432 1.0564 -8.2557 16.612)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5906"
+        xlink:href="#path4616"
+        transform="matrix(1.0114 .29939 -.29939 1.0114 -1.7762 8.2261)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5908"
+        xlink:href="#path4616"
+        transform="matrix(1.0074 .51984 -.51984 1.0074 -6.0458 -1.9461)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5910"
+        xlink:href="#path4616"
+        transform="matrix(.76316 .53718 -.53718 .76316 4.6451 -8.7729)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5912"
+        xlink:href="#path4616"
+        transform="matrix(1.0448 .041882 -.041882 1.0448 -8.5865 19.997)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5914"
+        xlink:href="#path4616"
+        transform="matrix(.97529 .22950 -.22950 .97529 -5.9708 3.467)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5916"
+        xlink:href="#path4616"
+        transform="matrix(.71752 .50506 -.50506 .71752 8.5904 -14.591)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5918"
+        xlink:href="#path4616"
+        transform="matrix(.99135 -.31274 .31274 .99135 -10.355 32.13)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5920"
+        xlink:href="#path4616"
+        transform="matrix(.78348 -.40733 .40733 .78348 5.2 28.594)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5922"
+        xlink:href="#path4616"
+        transform="matrix(.86835 .62936 -.62936 .86835 -6.5823 -12.575)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5924"
+        xlink:href="#path4616"
+        transform="matrix(1.0052 -.12644 .12644 1.0052 -11.651 12.937)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5926"
+        xlink:href="#path4616"
+        transform="matrix(.87524 -.26660 .26660 .87524 3.3708 26.447)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5928"
+        xlink:href="#path4616"
+        transform="matrix(.92010 -.51218 .51218 .92010 2.7704 32.753)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5930"
+        xlink:href="#path4616"
+        transform="matrix(.83118 .49569 -.49569 .83118 1.2941 -11.16)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5932"
+        xlink:href="#path4616"
+        transform="matrix(.85416 .56281 -.56281 .85416 -1.4625 -12.081)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5934"
+        xlink:href="#path4616"
+        transform="matrix(.77914 -.49103 .49103 .77914 9.668 31.095)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5936"
+        xlink:href="#path4616"
+        transform="matrix(1.0892 .19403 -.19403 1.0892 -2.2662 7.231)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5938"
+        xlink:href="#path4616"
+        transform="matrix(1.0056 .50176 -.50176 1.0056 -9.2027 -15.788)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5940"
+        xlink:href="#path4616"
+        transform="matrix(.82349 -.37620 .37620 .82349 .73224 14.395)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5942"
+        xlink:href="#path4616"
+        transform="matrix(1.0688 -.26725 .26725 1.0688 -5.703 7.1974)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5944"
+        xlink:href="#path4616"
+        transform="matrix(.71548 .48254 -.48254 .71548 2.5881 -26.178)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5946"
+        xlink:href="#path4616"
+        transform="matrix(.89157 -.12386 .12386 .89157 -5.5411 11.718)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5948"
+        xlink:href="#path4616"
+        transform="matrix(.92325 .16008 -.16008 .92325 -9.2822 -12.29)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5950"
+        xlink:href="#path4616"
+        transform="matrix(1.0514 -.39289 .39289 1.0514 -6.7112 24.945)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5980"
+        xlink:href="#path4616"
+        transform="matrix(.91674 -.50980 .50980 .91674 3.9356 52.147)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5982"
+        xlink:href="#path4616"
+        transform="matrix(.87333 .44735 -.44735 .87333 -8.8823 .28113)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5984"
+        xlink:href="#path4616"
+        transform="matrix(.93409 .090949 -.090949 .93409 -5.5621 25.245)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+    <use
+        id="use5986"
+        xlink:href="#path4616"
+        transform="matrix(.72955 .50097 -.50097 .72955 4.6758 -5.3067)"
+        height="86"
+        width="82"
+        y="0"
+        x="0"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

@@ -3626,6 +3626,7 @@
 | Vector image of racing car seen from above. | freesvg_40461.svg |
 | Vector image of a sports car with dragon drawing on top. | freesvg_40463.svg |
 | A retro-styled video game character. | freesvg_40464.svg |
+| Vector image of play symbol. | freesvg_40466.svg |
 | Purple icon of play button. | freesvg_40467.svg |
 | The rear connection jacks on a DVD player. | freesvg_40470.svg |
 | Illustration of 8-bit pixel element. | freesvg_40472.svg |
@@ -3637,6 +3638,105 @@
 | Vector image of television screen. | freesvg_40482.svg |
 | Vector image of simple remote control. | freesvg_40483.svg |
 | Vector image of see-through video folder. | freesvg_40486.svg |
+| Score bar for a game or video overlay. | freesvg_40487.svg |
+| Vector image of video tape icon. | freesvg_40488.svg |
+| Vector image of grey electronic device. | freesvg_40489.svg |
+| Vector image of hand drawn camera icon. | freesvg_40490.svg |
+| Speech bubble without text. | freesvg_40497.svg |
+| Vector image of a white thinking cloud. | freesvg_40501.svg |
+| Vector image of a blue bubble. | freesvg_40502.svg |
+| Vector image of green speech bubble. | freesvg_40503.svg |
+| Vector image of a thought cloud. | freesvg_40504.svg |
+| Vector image of talk cloud. | freesvg_40505.svg |
+| Vector image of red, talk cloud. | freesvg_40506.svg |
+| Three rounded cartoon bubbles. | freesvg_40508.svg |
+| Vector image of simple speech cloud. | freesvg_40509.svg |
+| Vector graphics of speech balloon. | freesvg_40510.svg |
+| Vector image of a bubbling test tube. | freesvg_40511.svg |
+| Cartoon of a child blowing bubble gum. | freesvg_40512.svg |
+| Vector image of simple glowing bubble. | freesvg_40513.svg |
+| Vector image of two speech balloons. | freesvg_40514.svg |
+| Vector image of blue bubble icon. | freesvg_40515.svg |
+| Vector image of pink, glossy bubbles. | freesvg_40517.svg |
+| Vector image of a witch sitting in her home. | freesvg_40518.svg |
+| Vector image of horned God of witches. | freesvg_40521.svg |
+| Vector silhouette of a witch's mirror reflection. | freesvg_40523.svg |
+| Witch's house with a crow on a tree. | freesvg_40524.svg |
+| Vector image of a warning sign. | freesvg_40525.svg |
+| Cartoon image of a frog with a hat. | freesvg_40526.svg |
+| Witch riding a broomstick on Halloween night. | freesvg_40527.svg |
+| Halloween pumpkin wearing a hat. | freesvg_40528.svg |
+| Vector image of a witch with pattern made of skulls. | freesvg_40529.svg |
+| Retro, black and white text frame. | freesvg_40530.svg |
+| Vector image of a witch flying on a broom. | freesvg_40531.svg |
+| Witch with white hat, broom and a cat. | freesvg_40532.svg |
+| Vector image of a cute witch on a broomstick. | freesvg_40533.svg |
+| Vector illustration of a girl with wicked lady. | freesvg_40534.svg |
+| A black witch hat with a red ribbon and bow. | freesvg_40535.svg |
+| Vector image of a witch healer. | freesvg_40536.svg |
+| Vector illustration of imaginary creatures. | freesvg_40537.svg |
+| Vector image of large metal pot for cooking. | freesvg_40538.svg |
+| Vector silhouette of a witch with a rifle. | freesvg_40539.svg |
+| Vector image of a colorful hat. | freesvg_40540.svg |
+| Vector image of religious symbol. | freesvg_40541.svg |
+| Vector image of bats flying above the church in sunset. | freesvg_40542.svg |
+| Vector image of a witch flying on a broomstick, surrounded by bats and cats. | freesvg_40543.svg |
+| Red potion with bubbles. | freesvg_40546.svg |
+| Vector image of red liquid. | freesvg_40547.svg |
+| Cartoon image of a wicked lady. | freesvg_40548.svg |
+| Vector illustration of a woman wearing a crown. | freesvg_40549.svg |
+| Vector image of a woman sweeping the street. | freesvg_40550.svg |
+| Image of large metal pot on fire. | freesvg_40551.svg |
+| Vector image of flower with leaves. | freesvg_40552.svg |
+| Vector silhouette of pagan symbol. | freesvg_40553.svg |
+| Vector image of a an old lady in front of her house. | freesvg_40554.svg |
+| Vector image of magic piece of glass. | freesvg_40555.svg |
+| Vector image of a five-pointed star with basic elements. | freesvg_40556.svg |
+| Cauldron with green bubbling potion. | freesvg_40557.svg |
+| Vector image of a scary ghost. | freesvg_40558.svg |
+| Vector image of Halloween symbol. | freesvg_40559.svg |
+| Shadow of a man standing with hands in his pockets. | freesvg_40616.svg |
+| Vector drawing of a wanderer with hands in his pockets. | freesvg_40617.svg |
+| Vector image of a white paper in a back pocket. | freesvg_40620.svg |
+| Outline of part of a shirt with collar, pocket, and tie. | freesvg_40621.svg |
+| Retro illustration of a tall, strange man. | freesvg_40622.svg |
+| Vector illustration of an old, pocket watch. | freesvg_40623.svg |
+| Vector image of Swiss knife with single blade. | freesvg_40624.svg |
+| Vector image of an old pocket knife. | freesvg_40626.svg |
+| Illustration of a Swiss pocket knife. | freesvg_40628.svg |
+| Vector image of sharp blade. | freesvg_40629.svg |
+| Colorful image of toy train with five wagons. | freesvg_40630.svg |
+| Vector image of Christmas tree ornaments. | freesvg_40633.svg |
+| Vector image of star with five pointers. | freesvg_40634.svg |
+| Vector image of a toy pony. | freesvg_40636.svg |
+| Blue and yellow submarine designed as a toy. | freesvg_40640.svg |
+| Vector image of toy scooter. | freesvg_40641.svg |
+| Vector image of red fire truck. | freesvg_40642.svg |
+| Vector drawing of metal sword. | freesvg_40644.svg |
+| Red and green toy locomotive. | freesvg_40645.svg |
+| Vector image of black and white toy train. | freesvg_40646.svg |
+| Cartoon image of a happy dolphin. | freesvg_40647.svg |
+| Vector image of a cartoon monkey. | freesvg_40649.svg |
+| Vector image of teddy bear. | freesvg_40650.svg |
+| Toy wagon with a taped-over logo. | freesvg_40653.svg |
+| Vector image of a simple colored toy. | freesvg_40655.svg |
+| Vector image of a girl with different outfits in black and white. | freesvg_40656.svg |
+| Vector drawing of a surprise box. | freesvg_40658.svg |
+| Cartoon image of stuffed toy. | freesvg_40661.svg |
+| Silhouette of a toy sword. | freesvg_40662.svg |
+| These soldiers represent the Soviet infantry soldiers during the World War II. | freesvg_40663.svg |
+| Soviet sailors during the World War II. | freesvg_40664.svg |
+| Cartoon image of stuffed animal. | freesvg_40665.svg |
+| Vector image of colorful train. | freesvg_40666.svg |
+| Cartoon image of a cuddly troll. | freesvg_40667.svg |
+| Vector image of cartoon toy. | freesvg_40670.svg |
+| Vector image of a ribbon for cancer awareness. | freesvg_40671.svg |
+| Vector image of a raising awareness bow in teal color. | freesvg_40672.svg |
+| Vector image of a prostate cancer ribbon. | freesvg_40673.svg |
+| Purple ribbon for sarcoma, testicular cancer, and pancreatic cancer. | freesvg_40674.svg |
+| Pink ribbon as a symbol of breast cancer awareness. | freesvg_40675.svg |
+| Vector image of a liver cancer ribbon. | freesvg_40676.svg |
+| Lymphoma awareness ribbon in lime-green color. | freesvg_40677.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
