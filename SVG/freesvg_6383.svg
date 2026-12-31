@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 458.56 485.29" version="1.1">
+  <defs id="defs4">
+    <linearGradient id="linearGradient3804">
+      <stop id="stop3806" stop-color="#fff" offset="0"/>
+      <stop id="stop3808" stop-color="#0c0" offset=".5"/>
+      <stop id="stop3810" stop-color="#060" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3855">
+      <stop id="stop3857" stop-color="#fff" offset="0"/>
+      <stop id="stop3859" stop-color="#cc0" offset=".5"/>
+      <stop id="stop3861" stop-color="#660" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3773">
+      <stop id="stop3775" stop-color="#fff" offset="0"/>
+      <stop id="stop3777" stop-color="#00f" offset=".5"/>
+      <stop id="stop3779" stop-color="#009" offset="1"/>
+    </linearGradient>
+    <filter id="filter3833" height="1.3307" width="1.1738" y="-.16535" x="-.086903" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3835" stdDeviation="7.7036415"/>
+    </filter>
+    <filter id="filter3837" height="1.4183" width="1.1352" y="-.20915" x="-.067582" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3839" stdDeviation="9.2111528"/>
+    </filter>
+    <radialGradient id="radialGradient3918" xlink:href="#linearGradient3773" gradientUnits="userSpaceOnUse" cy="211.1" cx="162.82" gradientTransform="matrix(1.0371 0 0 1.0371 .10006 -15.446)" r="68.69"/>
+    <radialGradient id="radialGradient3920" gradientUnits="userSpaceOnUse" cy="224.28" cx="142.02" gradientTransform="matrix(1.4074 0 0 1.4074 -59.675 -93.111)" r="68.69">
+      <stop id="stop3757" stop-color="#fff" offset="0"/>
+      <stop id="stop3763" stop-color="#f00" offset=".5"/>
+      <stop id="stop3759" stop-color="#900" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient3922" xlink:href="#linearGradient3855" gradientUnits="userSpaceOnUse" cy="209.76" cx="144.89" gradientTransform="matrix(1.3152 0 0 1.3152 -45.048 -73.35)" r="68.69"/>
+    <radialGradient id="radialGradient3924" xlink:href="#linearGradient3804" gradientUnits="userSpaceOnUse" cy="227.17" cx="158.2" gradientTransform="matrix(1.3368 0 0 1.3368 -49.783 -79.981)" r="68.69"/>
+    <filter id="filter3932" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3934" stdDeviation="1.4057033"/>
+    </filter>
+    <filter id="filter3940" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3942" stdDeviation="1.4226317"/>
+    </filter>
+    <filter id="filter3952" height="1.4054" width="1.148" y="-.20268" x="-.073988" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3954" stdDeviation="7.305773"/>
+    </filter>
+    <filter id="filter3958" height="1.2507" width="1.2431" y="-.12535" x="-.12156" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3960" stdDeviation="7.2157575"/>
+    </filter>
+    <filter id="filter3818" height="1.2468" width="1.2318" y="-.12342" x="-.11591" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3820" stdDeviation="6.9015673"/>
+    </filter>
+    <radialGradient id="radialGradient3066" xlink:href="#linearGradient3804" gradientUnits="userSpaceOnUse" cy="227.17" cx="158.2" gradientTransform="matrix(.29876 0 0 .29876 240.7 173.35)" r="68.69"/>
+    <radialGradient id="radialGradient3073" xlink:href="#linearGradient3773" gradientUnits="userSpaceOnUse" cy="211.1" cx="162.82" gradientTransform="matrix(.18908 0 0 .18908 331.04 190.65)" r="68.69"/>
+    <radialGradient id="radialGradient3080" xlink:href="#linearGradient3855" gradientUnits="userSpaceOnUse" cy="209.76" cx="144.89" gradientTransform="matrix(.25332 0 0 .25332 314.86 244.45)" r="68.69"/>
+  </defs>
+  <g id="layer1" transform="translate(-134.19 -23.064)">
+    <path id="path3767" style="color:#000000" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" transform="matrix(.84171 .59912 -1.4909 1.8508 410.83 -139.18)" filter="url(#filter3837)" fill="#afafaf"/>
+    <path id="path3822" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" fill="#999" transform="matrix(.72790 0 0 .72790 199.91 126.31)"/>
+    <path id="path3812" style="color:#000000" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" transform="matrix(.18858 .78070 -.815 .29471 594.55 -61.773)" filter="url(#filter3818)" fill="#999"/>
+    <path id="path3956" style="color:#000000" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" transform="matrix(.59888 .25875 -.31338 1.0354 151.13 -129.38)" filter="url(#filter3958)" fill="#999"/>
+    <path id="path3831" filter="url(#filter3833)" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" transform="matrix(.59201 .48118 -.66844 .81690 237.55 147.98)"/>
+    <path id="path2985" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" fill="url(#radialGradient3920)" transform="matrix(.72790 0 0 .72790 58.913 280.41)"/>
+    <path id="path3765" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" transform="matrix(.17129 .71526 -.74027 .27 576.8 -39.403)"/>
+    <path id="path3769" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" fill="url(#radialGradient3918)" transform="matrix(.72790 0 0 .72790 330.19 3.3075)"/>
+    <path id="path3841" style="color:#000000" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" transform="matrix(.14370 .61498 -1.0754 .35523 687.76 235.4)" filter="url(#filter3952)" fill="#999"/>
+    <path id="path3843" filter="url(#filter3940)" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" transform="matrix(.12397 .56629 -.804 .29589 624.24 263.61)"/>
+    <path id="path3845" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" fill="url(#radialGradient3922)" transform="matrix(.72790 0 0 .72790 330.19 280.41)"/>
+    <path id="path3865" filter="url(#filter3932)" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" transform="matrix(.61713 .10106 -.16247 .83085 114.01 -46.572)"/>
+    <path id="path3867" d="m246.48 191.71c0 37.937-30.754 68.69-68.69 68.69-37.937 0-68.69-30.754-68.69-68.69 0-37.937 30.754-68.69 68.69-68.69 37.937 0 68.69 30.754 68.69 68.69z" style="color:#000000" fill="url(#radialGradient3924)" transform="matrix(.72790 0 0 .72790 58.913 3.3075)"/>
+    <path id="path3064" opacity=".5" d="m302.72 223.53c-8.7508 5.5138-15.68 13.67-19.656 23.344 2.4317 1.6172 5.3607 2.5625 8.5 2.5625 8.4786 0 15.344-6.8964 15.344-15.375 0-4.0814-1.5897-7.7815-4.1875-10.531z" style="color:#000000" fill="url(#radialGradient3066)"/>
+    <path id="path3071" opacity=".5" d="m352.88 221.72c-1.2297 1.9377-1.9688 4.2227-1.9688 6.6875 0 6.9164 5.6148 12.531 12.531 12.531 2.8736 0 5.5117-0.96621 7.625-2.5938-4.5795-6.9319-10.828-12.688-18.188-16.625z" style="color:#000000" fill="url(#radialGradient3073)"/>
+    <path id="path3078" opacity=".5" d="m357.78 282.28c-7.307 0-13.25 5.9118-13.25 13.219 0 6.4992 4.6972 11.885 10.875 13 6.157-3.7746 11.451-8.8262 15.469-14.812-0.88947-6.4428-6.4064-11.406-13.094-11.406z" style="color:#000000" fill="url(#radialGradient3080)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Spheres</dc:title>
+        <dc:date>2011-02-15T00:42:49</dc:date>
+        <dc:description>There are 4 spheres with light an opaque one.</dc:description>
+        <dc:source>http://openclipart.org/detail/118369/spheres-by-liquidsnake</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>LiquidSnake</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ball</rdf:li>
+            <rdf:li>balls</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>colorful</rdf:li>
+            <rdf:li>inkscape</rdf:li>
+            <rdf:li>light</rdf:li>
+            <rdf:li>shadow</rdf:li>
+            <rdf:li>sphere</rdf:li>
+            <rdf:li>spheres</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
