@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 561.83 370.21" version="1.0">
+  <defs id="defs4">
+    <linearGradient id="linearGradient10105">
+      <stop id="stop10107" stop-color="#d67c88" offset="0"/>
+      <stop id="stop10109" stop-color="#a81c37" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient2411" gradientUnits="userSpaceOnUse" cy="172.72" cx="516.14" gradientTransform="matrix(-.41949 .23585 -.088921 -.15816 586.65 216.41)" r="188.42">
+      <stop id="stop11098" stop-color="#292d2c" offset="0"/>
+      <stop id="stop11100" stop-color="#972a3f" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient2413" xlink:href="#linearGradient10105" gradientUnits="userSpaceOnUse" cy="432.24" cx="246.5" gradientTransform="matrix(.0075280 .20144 -.33984 .0127 391.53 316.19)" r="280.91"/>
+    <radialGradient id="radialGradient2415" xlink:href="#linearGradient10105" gradientUnits="userSpaceOnUse" cy="171.52" cx="562.42" gradientTransform="matrix(-.96907 .64884 -.24205 -.36150 1149 -131.58)" r="121.25"/>
+  </defs>
+  <g id="layer2" opacity="0" stroke="#000" transform="translate(-85.01 -79.755)">
+    <rect id="rect2237" opacity="1" stroke-linejoin="round" height="449.04" width="665.61" y="21.656" x="38.217" fill="#d38d5f"/>
+    <path id="path2240" stroke-width="1px" fill="none" d="m639.49 223.57c-39.24 25.72-88.55 38.31-131.85 64.33-28.17 20.68-53.51 45.41-80.89 80.89-23.04 25.72-37.97 54.57-87.26 71.34-37.06 4.34-84.33-1.53-133.12-8.92-37.37-9.77-67.21-12.01-118.47-35.67-7.808-21.91 4.712-30.76 20.38-37.58 22.48-10.51 39.05-13.14 56.69-17.2 58.93-14.32 52.7-17 68.15-23.56-18.48 13.28 5.58 18.04 18.47 20.38 47.7 7.25 61.2-3.6 81.53-10.83 31.73-12.86 61.63-47.75 91.72-80.25 19.4-23.27 43.25-47.65 69.43-72.61 32.8-31.88 69.32-62.82 108.91-92.998 13.73 16.977 25.53 36.348 32.49 61.788 7.1 26.96 17.85 53.92 3.82 80.89z"/>
+  </g>
+  <g id="layer3" transform="translate(-85.01 -79.755)">
+    <g id="g2403" fill-rule="evenodd">
+      <path id="path2244" stroke="#000" stroke-width="1px" fill="url(#radialGradient2411)" d="m602.55 80.255l-136.31 104.46c-21.58 21.72-56.82 50.27-98.72 82.16-39.12 40.19-86.46 48.83-135.67 50.32-19.33 18.03 19.8 19.63 52.86 22.93 51.7-6.13 90.96-34.04 122.3-75.8 27.57-30.24 56.76-61.29 91.08-94.9 39.24-35.63 69.78-59.64 104.46-89.175z"/>
+      <path id="path3220" stroke="#000" stroke-width="1px" fill="#972a3f" d="m639.49 222.93c-7.28 15.22-15.22 29.79-24.2 43.31-12.12 14.49-18.82 30.33-24.21 46.5-8.15 20.94-15.73 42.44-17.19 70.06l-2.55 42.04h-17.2c-2.07-28.39-2.48-47.62-7.64-92.99-3.14-20.31-3.03-44.42-36.95-43.95 24.52-14.36 46.19-24.92 65.61-32.49 23.45-10.32 47.46-20.51 64.33-32.48z"/>
+      <path id="path5161" stroke="#000" stroke-width="1px" fill="#292d2c" d="m87.261 394.9c-2.261 7.27 7.198 10.63 14.649 14.65 38.97 17.37 75.27 21.39 112.74 31.21 48.82 9.01 81.73 9.34 112.1 8.28 27.01-1.59 58.95-24.11 70.7-37.58 25.02-26.44 37.59-46.04 53.51-64.33 25.64-31.18 44.87-44.78 61.14-54.14 11.57-3.92 17.53 1.5 24.21 5.74-5.31-6.54-12.39-11.67-26.12-11.47-20.26 12.82-39.4 30.09-57.96 49.68-21.46 25.68-41.98 52.29-64.97 76.44-17.78 15.92-38.08 27.32-64.33 28.02-19.12 1.59-44.37 0.11-77.07-5.09-29.72-0.65-59.45-9.52-89.17-16.56-23.14-5.2-46.29-12.87-69.429-24.85z"/>
+      <path id="path5163" stroke="#000" stroke-width="1px" fill="#292d2c" d="m554.14 424.2v14.02h18.47l-0.64-14.65-17.83 0.63z"/>
+      <path id="path2242" stroke="#000" stroke-width="1px" fill="url(#radialGradient2413)" d="m639.49 223.57c-39.24 25.72-88.55 38.31-131.85 64.33-28.17 20.68-53.51 45.41-80.89 80.89-23.04 25.72-37.97 54.57-87.26 71.34-37.06 4.34-84.33-1.53-133.12-8.92-37.37-9.77-67.21-12.01-118.47-35.67-7.808-21.91 4.712-30.76 20.38-37.58 22.48-10.51 39.05-13.14 56.69-17.2 58.93-14.32 52.7-17 68.15-23.56-18.48 13.28 5.58 18.04 18.47 20.38 47.7 7.25 61.2-3.6 81.53-10.83 31.73-12.86 61.63-47.75 91.72-80.25 19.4-23.27 43.25-47.65 69.43-72.61 32.8-31.88 69.32-62.82 108.91-92.998 13.73 16.977 25.53 36.348 32.49 61.788 7.1 26.96 17.85 53.92 3.82 80.89z"/>
+      <path id="path10113" stroke-width="0" fill="url(#radialGradient2415)" d="m606.37 84.076c-0.64 21.024-0.34 42.274 5.73 64.964-2.32 19.96 3.57 41.29-37.58 54.78-28.8 5.71-58.26 10.32-82.16 24.21-39.62 26.99-51.77 47.12-64.97 67.51-38.83 36.86-43.74 33.61-56.69 29.3-1.98-8.1-3.33-16.57 14.65-36.3l81.53-87.9c32.83-33.69 67.42-66.51 107.01-96.82 10.88-6.997 23.1-23.336 32.48-19.744z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>red shoe</dc:title>
+        <dc:date>2008-08-30T20:12:16</dc:date>
+        <dc:description>Based on http://commons.wikimedia.org/wiki/File:Red_High_Heel_Pumps.jpg</dc:description>
+        <dc:source>http://openclipart.org/detail/18886/red-shoe-by-papapishu</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>papapishu</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>clothing</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>high heel</rdf:li>
+            <rdf:li>red</rdf:li>
+            <rdf:li>shoe</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

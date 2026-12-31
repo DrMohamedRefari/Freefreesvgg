@@ -51,7 +51,71 @@
 | Veterinary vector sticker. | Veterinary sticker logo SVG – Free Vector Download |
 | Chilean Flag drawn with Inkscape. | Wavy Chilean Vector Flag SVG – Free Vector Download |
 | A Chilean Flag with Shading effect using layers. Drawn with Inkscape. | Wavy flag of Chile SVG – Free Vector Download |
+| Vector illustration of a set of three coat hangers. Blue and purple clothes hanger drawing. | freesvg_10004.svg |
+| Vector illustration of a coat hanger sign. Drawing of a green and white clothes hanger symbol. | freesvg_10005.svg |
+| Vector illustration of a baseball cap. Drawing of an orange sports hat with team name. | freesvg_10006.svg |
 | Fight with yourself | freesvg_100080.svg |
+| Vector illustration of a selection of clothing items. Black and white drawing of jacket, pants, shirt, scarf, glove, hat, cap and socks. | freesvg_10011.svg |
+| Vector illustration of a clothes iron. Color drawing of an electric iron. | freesvg_10012.svg |
+| Vector illustration of a child in a bunny suit from behind. Black and white line drawing of a bunny costume for children. | freesvg_10013.svg |
+| Vector illustration of a child in a bunny suit from the front. Black and white line drawing of a bunny costume for children. | freesvg_10014.svg |
+| Vector illustration of a green hat. Color drawing of a shamrock. | freesvg_10015.svg |
+| Color vector illustration of a hat and shillelagh with two shamrocks and a clover. St Patrick's day clothing color drawing. | freesvg_10016.svg |
+| Black and white vector illustration of a hat and shillelagh with two shamrocks and a clover. St Patrick's day clothing drawing. | freesvg_10017.svg |
+| Vector illustration of a three-cornered hat. Grayscale drawing of a ladies hat. | freesvg_10018.svg |
+| Vector illustration of a T-shirt with Guam badge. Color image of a white shirt with collar. | freesvg_10019.svg |
+| Vector illustration of children getting dressed. Color image of kids trying on clothes in the bedroom. | freesvg_10020.svg |
+| Vector illustration of a kid putting his shirt on. Color drawing of a child getting dressed. | freesvg_10021.svg |
+| Vector illustration of a pair of athletic crew socks. Color drawing of sports socks. | freesvg_10022.svg |
+| Vector illustration of a hat. Black and white drawing of a sombrero. | freesvg_10023.svg |
+| Vector illustration of a simple shirt. Black and white line drawing of a long sleeved shirt. | freesvg_10024.svg |
+| Vector illustration of a wooden coat hanger. Color drawing of a wardrobe hanger. | freesvg_10025.svg |
+| Vector illustration of a red handbag with a white trim. Color drawing of a ladies accessory bag. | freesvg_10026.svg |
+| Vector illustration of a man's hat. Black and white line drawing of male headwear. | freesvg_10027.svg |
+| Vector illustration of Scotman's clothes. Black and white drawing of a Scottish kilt. | freesvg_10029.svg |
+| Vector illustration of a male jacket. Color drawing of a grey man's jacket. | freesvg_10030.svg |
+| Vector illustration of a pair of gloves. Color drawing of a pair of pink mittens. | freesvg_10031.svg |
+| Vector illustration of a t-shirt with o-neck. Color image of a blue short sleeved shirt. . | freesvg_10032.svg |
+| Vector illustration of a t-shirt with o-neck. Color image of a brown short sleeved shirt. . | freesvg_10033.svg |
+| Vector illustration of a t-shirt with o-neck. Color image of a pink short sleeved shirt. | freesvg_10036.svg |
+| Vector illustration of a t-shirt with o-neck. Color image of a purple short sleeved shirt. . | freesvg_10037.svg |
+| Vector illustration of a t-shirt with o-neck. Color image of a red short sleeved shirt. . | freesvg_10038.svg |
+| Vector illustration of a female handbag. Color image of a red lady purse. | freesvg_10040.svg |
+| Vector illustration of a female top and skirt. Color drawing of ladies clothing. | freesvg_10043.svg |
+| Vector illustration of a white t-shirt. Color drawing of a tee. | freesvg_10044.svg |
+| Vector image of a white t-shirt. Color drawing of a tee. | freesvg_10045.svg |
+| Vector drawing of a ladies hand bag. Color image of a green purse with brown handles and decorations. | freesvg_10046.svg |
+| Vector illustration of an adventure hat. Color drawing of a brown adventurer hat. | freesvg_10048.svg |
+| Vector illustration of bell bottom blue jeans. Color drawing of simple bootleg ladies pants. | freesvg_10049.svg |
+| Vector illustration of a Leprechauns hat. Color drawing of a cocked Irish folklore hat. | freesvg_10050.svg |
+| Vector image of a Leprechauns hat. Color drawing of a cocked Irish folklore hat. | freesvg_10051.svg |
+| Vector illustration of a simple jacket. Black and white image of a male coat. | freesvg_10052.svg |
+| Vector illustration of a dracula costume coat. Black and white drawing of a white overall. | freesvg_10053.svg |
+| Vector illustration of a man in toga. Black and white drawing of a Roman clothing garment. | freesvg_10055.svg |
+| Vector illustration of a woman in chiton. Black and white drawing of a Roman female clothing garment. | freesvg_10056.svg |
+| Vector illustration of a man in chlamys. Black and white drawing of Ancient Greek clothing garment. | freesvg_10057.svg |
+| Vector illustration of Charlie Chaplin's bowler hat. Grayscale image of male headwear. | freesvg_10058.svg |
+| Vector illustration of blue jeans with patterns and stitches. Color drawing of female fashion pants. | freesvg_10059.svg |
+| Vector illustration of high hill shoe. Color drawing of ladies footware. | freesvg_10060.svg |
+| Vector illustration of high hill shoe. Brown drawing of ladies footware. | freesvg_10061.svg |
+| Vector image of a red cap. Drawing of a red sports hat. | freesvg_10063.svg |
+| Vector illustration of green bow tie, a type of necktie. | freesvg_10064.svg |
+| Vector drawing of a simple peasant, hat. Brown cartoon image of male headwear. | freesvg_10065.svg |
+| Vector illustration of red Fedora hat. Color drawing of felt hat made by Borsalino. | freesvg_10066.svg |
+| Vector image of a pimp purple hat with black ribbon. Drawing of women's decorative hat. | freesvg_10067.svg |
+| Vecotr illustration of a traditional top hat, broad-brimmed hat, predominantly worn by men from the latter part of the 18th to the middle of the 20th century. | freesvg_10068.svg |
+| Vector clip art of fez, traditional Turkish hat. Drawing of red fez, a part of the traditional clothing of Turkey. | freesvg_10069.svg |
+| Vector drawing of a purple top hat. Drawing of a traditional top hat. Color graphics of male headwear. | freesvg_10070.svg |
+| Vector illustration of a baseball cap with an emblem. Drawing of yellow and blue sports hat. | freesvg_10071.svg |
+| Vector drawing of a cowboy hat. Brown illustration of high-crowned, wide-brimmed cowboy hat. | freesvg_10072.svg |
+| Vector clip art of an adventure hat. Color drawing of a brown adventurer hat. | freesvg_10074.svg |
+| Vector image of a male t-shirt template. Black and white illustration of front and back of men's shirt. | freesvg_10077.svg |
+| Outline vector illustration of a bow tie, a type of necktie. Cartoon black and white illustration of bow tie with print. | freesvg_10078.svg |
+| Vector illustration of glove, garment covering the whole hand. Outline black and white clip art of mitten. | freesvg_10081.svg |
+| Baseball cap vector illustration. Black and white drawing of cap, part of the traditional baseball uniform. | freesvg_10082.svg |
+| Vector image of a racing car sketch. Black and white pencil drawing of a race car. | freesvg_10092.svg |
+| Vector illustration of a green car. Color drawing of a small passenger vehicle. | freesvg_10093.svg |
+| Mock up vector illustration of a generic car diagnostics scanner. Color image of a vehicle repair unit. | freesvg_10095.svg |
 | From a drawing in Une Excursion aux Climats tropicaux, Leon Provancher, 1890. | freesvg_102603.svg |
 | Vector illustration of a pirate flag with skull and bones. Black and white graphics of a pirates flag. | freesvg_10376.svg |
 | A drawing of flower. | freesvg_110651.svg |
@@ -10670,6 +10734,7 @@
 | Hot cup of coffee on a saucer. | freesvg_49477.svg |
 | Vector image of eagle's head. | freesvg_49478.svg |
 | A caterpillar crawling upside down. | freesvg_49479.svg |
+| Vector image of a tyre with wheel. Grayscale graphics of a vehicle alloy wheel. | freesvg_4948.svg |
 | Retro image of cassette. | freesvg_49480.svg |
 | ''Chico and son'' piano. | freesvg_49481.svg |
 | A fuzzy green tennis ball in high definition. | freesvg_49483.svg |
@@ -10777,6 +10842,7 @@
 | Animated image of scuba diver. | freesvg_49627.svg |
 | Animated image of blue dinosaur. | freesvg_49628.svg |
 | Animated version of dinosaur. | freesvg_49629.svg |
+| Vector drawing of a checkered flag (flat version) symbolizing the end of a car race. Black and white illustration of a sign used in Formula 1. | freesvg_4963.svg |
 | Green animation of dragon. | freesvg_49630.svg |
 | Cartoon image of small dog. | freesvg_49631.svg |
 | A simple, not so scary cartoon mummy. | freesvg_49632.svg |
@@ -10787,6 +10853,7 @@
 | Vector image of red helicopter. | freesvg_49637.svg |
 | Angry can of spray. | freesvg_49638.svg |
 | Dog in square shape. | freesvg_49639.svg |
+| Vector image of a white flag with handle, meaning slow-moving vehicle ahead, slow down. Black and white drawing of a sign used in Formula 1. | freesvg_4964.svg |
 | Vector image of square tux. | freesvg_49640.svg |
 | Colorful image of animated girl. | freesvg_49641.svg |
 | Green shamrock with smiling face. | freesvg_49643.svg |
@@ -10796,6 +10863,7 @@
 | Cartoon drawing of a man's head. | freesvg_49647.svg |
 | Black and white image of chubby man. | freesvg_49648.svg |
 | man's head with broken glasses. | freesvg_49649.svg |
+| Vector graphics of a red flag, symbolizing the practice session or race has been suspended. Illustration of a sign used in Formula 1. | freesvg_4965.svg |
 | Vector image of clown's head. | freesvg_49650.svg |
 | Vector image of pink octopus. | freesvg_49651.svg |
 | Animated image of snake. | freesvg_49652.svg |
@@ -10806,6 +10874,7 @@
 | Cartoon image of red car driving. | freesvg_49657.svg |
 | Simple portrait of young woman. | freesvg_49658.svg |
 | Animated bee image. | freesvg_49659.svg |
+| Yellow and red striped flag with handle vector image, warns drivers of a slippery track surface, usually due to oil or water. Yellow and red drawing of a sign used in Formula 1. | freesvg_4966.svg |
 | Cartoon cow image. | freesvg_49660.svg |
 | Cartoon image of dragonfly. | freesvg_49662.svg |
 | Vector image of comic solider's head. | freesvg_49663.svg |
@@ -10815,6 +10884,7 @@
 | Icon of shared folder. | freesvg_49667.svg |
 | Vector image of empty folder. | freesvg_49668.svg |
 | Cartoon image of French aristocracy. | freesvg_49669.svg |
+| Vector drawing of black with orange circle flag, warns a driver that he has a mechanical problem and must return to his pit. | freesvg_4967.svg |
 | Vector image of comic grandma's head. | freesvg_49670.svg |
 | Caricature drawing of man's face. | freesvg_49671.svg |
 | Vector illustration of ape's head. | freesvg_49672.svg |
@@ -10836,6 +10906,7 @@
 | Vector image of blue eye. | freesvg_49687.svg |
 | Cartoon image of zombie. | freesvg_49688.svg |
 | Girl hugging a cat. | freesvg_49689.svg |
+| Vector drawing of a black flag. Black flag is most often used to signal to the driver that he has been excluded from the race. . Image of a sign used in Formula 1. | freesvg_4969.svg |
 | Cat on a rug. | freesvg_49690.svg |
 | Vector image of ostrich. | freesvg_49691.svg |
 | Animated panda image. | freesvg_49692.svg |
@@ -10845,6 +10916,7 @@
 | Pair of foxes kissing. | freesvg_49696.svg |
 | Cartoon image of cute dog. | freesvg_49697.svg |
 | Vector image of animated girl. | freesvg_49699.svg |
+| Vector image of half black, half white flag, warning a driver of unsporting conduct that, if repeated, could lead to disqualification. Black and white image of a sign used in Formula 1. | freesvg_4970.svg |
 | Vector image of mosquito full of blood. | freesvg_49700.svg |
 | Animated image of happy couple. | freesvg_49701.svg |
 | Cartoon face on helicopter. | freesvg_49702.svg |
@@ -10854,6 +10926,7 @@
 | Box of French cheese. | freesvg_49707.svg |
 | Vector image of fish. | freesvg_49708.svg |
 | Black and white man's and woman's head. | freesvg_49709.svg |
+| Vector image of blue flag, warns a driver that he is about to be lapped and to let the faster car overtake. Image of a sign used in Formula 1. | freesvg_4971.svg |
 | Comic image of scientist. | freesvg_49710.svg |
 | Black and white image of funny head. | freesvg_49711.svg |
 | Profile of man with crooked nose. | freesvg_49712.svg |
@@ -10864,6 +10937,7 @@
 | Vector illustration of French poodle. | freesvg_49717.svg |
 | Cartoon guy in weird outfit. | freesvg_49718.svg |
 | Cartoon image of cheeky face. | freesvg_49719.svg |
+| Green flag vector illustration, indicating drivers may go at racing speed. Drawing of a sign used in Formula 1. | freesvg_4972.svg |
 | Vector illustration of old man's head. | freesvg_49720.svg |
 | Vector drawing of multitasking man. | freesvg_49721.svg |
 | Animated figure in black and white. | freesvg_49722.svg |
@@ -10874,11 +10948,13 @@
 | Cartoon image of ballet dancer. | freesvg_49727.svg |
 | Cartoon image of a bat. | freesvg_49728.svg |
 | Colorful butterfly image. | freesvg_49729.svg |
+| Kissing couple with heart and banner vector drawing. Line color graphics of man and woman kissing. | freesvg_4973.svg |
 | Vector image of fish with fishing rod. | freesvg_49730.svg |
 | Cartoon image of fish. | freesvg_49731.svg |
 | Cartoon image of brunette girl. | freesvg_49737.svg |
 | Comic image of tiger's head. | freesvg_49738.svg |
 | Vector image of cartoon sky. | freesvg_49739.svg |
+| Cartoon image of happy heart with rays behind. Vector representation of the power of love. | freesvg_4974.svg |
 | Comic image of mermaid. | freesvg_49740.svg |
 | Simple cartoon of a car driving on a road. | freesvg_49741.svg |
 | Cartoon image of mermaid. | freesvg_49742.svg |
@@ -10888,6 +10964,7 @@
 | Animation of character's head. | freesvg_49747.svg |
 | Vector image of a flute. | freesvg_49748.svg |
 | Cartoon hammers in two separate colors. | freesvg_49749.svg |
+| Color drawing of love hearts. Sign of love celebration. | freesvg_4975.svg |
 | Shiny cartoon gold star. | freesvg_49750.svg |
 | Funny drawing of mom. | freesvg_49751.svg |
 | Funny image od dad. | freesvg_49752.svg |
@@ -10898,6 +10975,7 @@
 | Blond cartoon girl with brown eyes and pigtails. | freesvg_49757.svg |
 | Animated image of mum carrying presents and balloons. | freesvg_49758.svg |
 | Avatar of blond woman. | freesvg_49759.svg |
+| Vector image of heart with ribbon and stylised wings. Color drawing of love heart. Sign of love celebration. | freesvg_4976.svg |
 | Business woman image. | freesvg_49760.svg |
 | Man's avatar in blue shirt and wearing glasses. | freesvg_49761.svg |
 | Man's avatar in black and blue shirt. | freesvg_49762.svg |
@@ -10908,6 +10986,7 @@
 | Vector image of pink butterfly. | freesvg_49767.svg |
 | Vector image of cartoon butterflies. | freesvg_49768.svg |
 | Vector drawing of man sneezing and coughing. | freesvg_49769.svg |
+| Cartoon illustration of an anxious heart in a cartoon landscape. Color drawing of heart, sun and clouds. | freesvg_4977.svg |
 | Black and white image of old man's face. | freesvg_49770.svg |
 | Black and white comic face with mustache. | freesvg_49771.svg |
 | Vector image of a bold man with beard. | freesvg_49772.svg |
@@ -10918,6 +10997,7 @@
 | Comic image of shark. | freesvg_49777.svg |
 | Vector image of green frog. | freesvg_49778.svg |
 | Cartoon image of red dog. | freesvg_49779.svg |
+| Vector illustration of Valentine frog with cute pink hearts. | freesvg_4978.svg |
 | Simple blue cartoon man with hat. | freesvg_49780.svg |
 | Vector illustrations of cartoon eyes. | freesvg_49781.svg |
 | Vector drawing of eyes. | freesvg_49782.svg |
@@ -10927,6 +11007,7 @@
 | A simple summer landscape featuring green grass, a blue sky and white clouds. | freesvg_49786.svg |
 | Vector image of a yellow sun. | freesvg_49787.svg |
 | Vector graphics of two kidneys. | freesvg_49789.svg |
+| Vector image of Valentine's Day sign. Orange drawing of love hearts. Sign of love celebration. | freesvg_4979.svg |
 | Color version of cartoon germs. | freesvg_49790.svg |
 | Vector illustration of a germ with human face. | freesvg_49791.svg |
 | Vector image of a germ. | freesvg_49792.svg |
@@ -10936,6 +11017,7 @@
 | Caricature of a dog running fast. | freesvg_49796.svg |
 | Vector graphics of a germ. | freesvg_49797.svg |
 | Image is taken from the book "The Art of Caricaturing" by Mitchell Smith, 1941. | freesvg_49799.svg |
+| Vector image of Valentine love heart. Red and graphics of a loving heart. | freesvg_4980.svg |
 | This image is taken from the book "The Art of Caricaturing" by Mitchell Smith, 1941. | freesvg_49800.svg |
 | Vector illustration of a cactus flower. | freesvg_49801.svg |
 | Image of a smiling boy. | freesvg_49802.svg |
@@ -10944,14 +11026,17 @@
 | Caricature of a girl. | freesvg_49805.svg |
 | Caricature of a fireman. | freesvg_49806.svg |
 | Caricature image of a moose. | freesvg_49809.svg |
+| Vector illustration of Valentine Red Maori heart. Red drawing of love heart. | freesvg_4981.svg |
 | Caricature of a man with sad face. | freesvg_49812.svg |
 | Vector drawing of middle-aged man. | freesvg_49814.svg |
+| Heart-shaped vector drawing with words BE MY VALENTINE written inside. Pink graphics of a loving heart. | freesvg_4982.svg |
 | Vector illustration of a happy man. | freesvg_49821.svg |
 | Vector image of cartoon figure with big head. | freesvg_49825.svg |
 | Illustration of a cartoon character on the run. | freesvg_49826.svg |
 | A cartoon pigeon drawn in Inkscape. | freesvg_49827.svg |
 | Vector image of a paintbrush with wooden handle. | freesvg_49828.svg |
 | 220 AC electrical warning label. | freesvg_49829.svg |
+| Vector image of gold heart with pink wings and a little splash of small golden hearts. | freesvg_4983.svg |
 | Pink heart with text inside. | freesvg_49830.svg |
 | Outline image of the Sun on black background. | freesvg_49831.svg |
 | Line drawing of two happy cartoon figures. | freesvg_49832.svg |
@@ -10960,6 +11045,7 @@
 | Drawing of a man in vector format. | freesvg_49836.svg |
 | Cartoon graphics of a dog. | freesvg_49837.svg |
 | Vector illustration of a cat, cartoon style. | freesvg_49839.svg |
+| Vector illustration of heart with shadow. Vector image of Valentine's Day sign. | freesvg_4984.svg |
 | Cartoon illustration of two dogs playing soccer. | freesvg_49840.svg |
 | Vector image of a cartoon creature. | freesvg_49841.svg |
 | Caricature of a man with colorful shirt. | freesvg_49842.svg |
@@ -10970,11 +11056,13 @@
 | Cartoon image of Loch Ness Monster. | freesvg_49847.svg |
 | Cartoon illustration of a boy with light bulb above his head. | freesvg_49848.svg |
 | Cartoon Boy flying a kite. | freesvg_49849.svg |
+| Vector images of heart filled with 10 different patterns. Color drawing of love and affection with different fill. | freesvg_4985.svg |
 | Vector image of a frog with snorkel, red shorts and goggles. | freesvg_49851.svg |
 | A teacher standing in front of blackboard conducting a scientific experiment. | freesvg_49854.svg |
 | Vector image of a house, cartoon style. | freesvg_49855.svg |
 | Part of a ruler. | freesvg_49857.svg |
 | Tree icon, cartoon style. | freesvg_49858.svg |
+| Vector illustration of red little hearts in the shape of a love heart. Sign of love celebration. | freesvg_4986.svg |
 | Black and white vector image of a raccoon. | freesvg_49862.svg |
 | Cartoon illustration of a tornado twirl. | freesvg_49864.svg |
 | Cartoon style, rooster crowing. | freesvg_49865.svg |
@@ -10982,8 +11070,13 @@
 | Cartoon drawing of a robot holding a book. | freesvg_49867.svg |
 | Cartoon drawing of a gift in a black box with a read bow. | freesvg_49868.svg |
 | Vector image of a wooden club. | freesvg_49869.svg |
+| Vector image of yellow little stars in the shape of a love heart. Sign of love celebration. | freesvg_4987.svg |
 | Caricature of a whale in vector format. | freesvg_49870.svg |
 | Cartoon vector image of a green turtle. | freesvg_49871.svg |
+| Vector image of glossy heart. Illustration of red heart with three smaller hearts. | freesvg_4988.svg |
+| Pretty pink lacy heart vector image. Drawing of sign of love. | freesvg_4989.svg |
+| Two pink hearts with a dark pink heart in the center vector illustration. Graphics of sign of love. | freesvg_4990.svg |
+| Vector image of heart, symbol for playing cards. | freesvg_4991.svg |
 | Silhouette of Arabian racehorse. | freesvg_49910.svg |
 | Vector image of speedboat. | freesvg_49911.svg |
 | Retro drawing of man cycling. | freesvg_49912.svg |
@@ -10991,6 +11084,7 @@
 | Vector image of computer guy meme. | freesvg_49917.svg |
 | Simple computer illustration. | freesvg_49918.svg |
 | Vector image of important computer part. | freesvg_49919.svg |
+| Vector illustration of sign of loving face and red heart. Color drawing of sign of love. | freesvg_4992.svg |
 | Vector image of computer's first aid box. | freesvg_49920.svg |
 | Cartoon image of computer geek. | freesvg_49923.svg |
 | Retro image of colorful computer. | freesvg_49924.svg |
@@ -10998,6 +11092,7 @@
 | Computer in trash can. | freesvg_49926.svg |
 | Sign for computer and recycling. | freesvg_49927.svg |
 | Silhouette of a computer mouse. | freesvg_49929.svg |
+| Vector image of cupid and grandmother. Drawing of Cupid, god of desire, erotic love, attraction and affection, and old women. | freesvg_4993.svg |
 | Vector illustration of cloud computing. | freesvg_49930.svg |
 | Vector image of brain computer. | freesvg_49932.svg |
 | Silhouette of a lady working on personal computer. | freesvg_49933.svg |
@@ -11005,6 +11100,7 @@
 | Computer maze as abstract poster or wallpaper. | freesvg_49935.svg |
 | Black and white image of computer, tablet and phone icons. | freesvg_49936.svg |
 | Simple drawing of PC. | freesvg_49939.svg |
+| Vector image of heart and two smaller hearts inside. Drawing representing the power of love. | freesvg_4994.svg |
 | Black and white image of outlined computer. | freesvg_49942.svg |
 | Retro image of TV. | freesvg_49943.svg |
 | Simple computer symbol. | freesvg_49945.svg |
@@ -11022,14 +11118,17 @@
 | Vector image of computer memory chip. | freesvg_49965.svg |
 | Silhouette of computer screen. | freesvg_49966.svg |
 | Vector image of desktop and monitor. | freesvg_49967.svg |
+| Cartoon cupid vector image. Color drawing of God of desire, erotic love, attraction and affection. | freesvg_4997.svg |
 | Vector image of monitor profile. | freesvg_49970.svg |
 | Vector image of low voltage connector. | freesvg_49973.svg |
 | Simplified icon of mapping software user. | freesvg_49975.svg |
+| Vector illustration of ''SWEET, SWEET LOVE'' song. Drawing of words of a long forgotten song. | freesvg_4998.svg |
 | Black and white image of gravestone. | freesvg_49980.svg |
 | Hand-shaped computer pointer. | freesvg_49984.svg |
 | Silhouette of old camera. | freesvg_49985.svg |
 | Vector image of computer brain. | freesvg_49987.svg |
 | Man, sitting down, working on a PC. | freesvg_49988.svg |
+| Vector graphics of heart with shining highlights and shadow. Drawing representation of the power of love. | freesvg_4999.svg |
 | Glowing ''Black Friday'' text. | freesvg_49990.svg |
 | Vector image of purple octopus. | freesvg_49992.svg |
 | Green cartoon swimming turtle. | freesvg_49993.svg |
@@ -11038,6 +11137,7 @@
 | Vector image of stripped orange fish. | freesvg_49997.svg |
 | Vector image of green and orange fish. | freesvg_49998.svg |
 | Cute image of sea star. | freesvg_49999.svg |
+| Vector image of a heart pierced by an arrow. Pink image depicting love. | freesvg_5000.svg |
 | Encyclopedia image of a turtle. | freesvg_50000.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
