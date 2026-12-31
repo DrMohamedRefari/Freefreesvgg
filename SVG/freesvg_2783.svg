@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg2" viewBox="0 0 128 128" version="1.0">
+  <defs id="defs4">
+    <linearGradient id="linearGradient4258">
+      <stop id="stop4260" stop-color="#a2a2a2" offset="0"/>
+      <stop id="stop4262" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4246">
+      <stop id="stop4248" stop-color="#cfcfcf" offset="0"/>
+      <stop id="stop4250" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4234">
+      <stop id="stop4236" stop-color="#fff" offset="0"/>
+      <stop id="stop4238" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6930" x1="8.7" xlink:href="#linearGradient4234" gradientUnits="userSpaceOnUse" y1="-21.6" gradientTransform="translate(-.17729 .024996)" x2="16.725" y2="15.675"/>
+    <linearGradient id="linearGradient6932" x1="20.6" xlink:href="#linearGradient4234" gradientUnits="userSpaceOnUse" y1="-10.075" gradientTransform="translate(-.17729 .024996)" x2="32" y2="10.325"/>
+    <linearGradient id="linearGradient1391" x1="31.948" xlink:href="#linearGradient4258" gradientUnits="userSpaceOnUse" y1="55.892" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="42.12" y2="39.317"/>
+    <linearGradient id="linearGradient1394" x1="17.3" xlink:href="#linearGradient4258" gradientUnits="userSpaceOnUse" y1="56.503" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="27.408" y2="39.853"/>
+    <linearGradient id="linearGradient1397" x1="4.875" xlink:href="#linearGradient4258" gradientUnits="userSpaceOnUse" y1="53.7" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="9.65" y2="39.825"/>
+    <linearGradient id="linearGradient1402" x1="44.302" xlink:href="#linearGradient4246" gradientUnits="userSpaceOnUse" y1="37.678" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="33.273" y2="27.928"/>
+    <linearGradient id="linearGradient1405" x1="30.525" xlink:href="#linearGradient4246" gradientUnits="userSpaceOnUse" y1="35.7" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="18.3" y2="26.325"/>
+    <linearGradient id="linearGradient1408" x1="15.273" xlink:href="#linearGradient4246" gradientUnits="userSpaceOnUse" y1="38.1" gradientTransform="matrix(2.7256 0 0 2.7256 -1.5425 -4.7658)" x2="5.175" y2="28.355"/>
+  </defs>
+  <g id="layer1">
+    <path id="path1306" fill-rule="evenodd" fill="url(#linearGradient1408)" d="m13.176 10.308l-9.9425 95.722h37.608l4.83-95.313-32.496-0.409z"/>
+    <path id="path1308" fill-rule="evenodd" fill="url(#linearGradient1405)" d="m79.559 10.308l7.126 95.522h-46.602l4.927-95.522h34.549z"/>
+    <path id="path1310" fill-rule="evenodd" fill="url(#linearGradient1402)" d="m109.73 10.512l14.03 95.108-37.607 0.21-6.875-95.113 30.452-0.205z"/>
+    <path id="path1312" fill-rule="evenodd" d="m30.756 4.5693h24.53l1.022 57.442-31.003-0.226 5.451-57.216z"/>
+    <path id="path1314" fill-rule="evenodd" d="m68.914 4.5693h24.531l8.175 57.238h-31.411l-1.295-57.238z"/>
+    <path id="path2774" fill-rule="evenodd" fill="url(#linearGradient1397)" d="m3.3028 117.57l-0.1308-11.74h37.198l0.13 11.51-37.197 0.23z"/>
+    <path id="path3502" fill-rule="evenodd" fill="url(#linearGradient1394)" d="m86.108 117.49l0.176-11.94-46.193 0.21 0.021 11.53 45.996 0.2z"/>
+    <path id="path3504" fill-rule="evenodd" fill="url(#linearGradient1391)" d="m121.99 117.57l1.97-12.15h-38.426l0.279 12.13 36.177 0.02z"/>
+    <g id="g4595" transform="matrix(2.7256 0 0 2.7256 -1.4681 -.94999)" fill-rule="evenodd">
+      <path id="path2044" fill="#3a3a3a" d="m10.398 25.986l10.35 0.014 0.45-3.072-11.375 0.012 0.575 3.046z"/>
+      <path id="path2772" fill="#3a3a3a" d="m26.573 26.509l10.42-0.03 0.825-3.554h-11.52l0.275 3.584z"/>
+      <path id="path4232" fill="url(#linearGradient6930)" d="m11.823 2.025h9l0.375 21.075-11.375-0.083 2-20.992z"/>
+      <path id="path4242" fill="url(#linearGradient6932)" d="m25.823 2.025h9l3 21h-11.525l-0.475-21z"/>
+    </g>
+    <path id="path1425" stroke="#000" fill="none" d="m30.896 4.1284l-0.602 6.1806-17.129 0.037-9.9655 95.484 0.0851 11.75h118.74l1.96-12.18-14.23-94.884-15.718-0.119-0.63-5.8431-24.381 0.2377-0.034 5.7754-13.438-0.442-0.306-5.7755-24.347-0.2211z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

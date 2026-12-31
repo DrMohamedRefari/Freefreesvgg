@@ -3993,7 +3993,107 @@
 | Vector graphics of a glass with a yellow liquid. optimized for a white background. | freesvg_2695.svg |
 | Simple vector illustration of an empty .bottle | freesvg_2697.svg |
 | Vector graphics of a cup pf coffee. | freesvg_2698.svg |
+| Vector graphics of red soda can without label. | freesvg_2699.svg |
 | Vector graphics of a plastic coffee cup. | freesvg_2701.svg |
+| Vector graphics of a bottle filled with liquid and a glass. | freesvg_2702.svg |
+| Black and white vector image of a fox with long, thick tail. | freesvg_2713.svg |
+| Vector illustration of two bears boxing. This image is from the Roosevelt Bears illustrated by V. Floyd Campbell. | freesvg_2714.svg |
+| Vector illustration of a cute baby panda. | freesvg_2717.svg |
+| Vector graphics of a pencil dressed like Santa claus with bag of gifts. Created by pencilsauce.com using Inkscape. | freesvg_2718.svg |
+| Cartoon vector illustrations about Christmas. Created by pencilsauce.com using Inkscape. | freesvg_2720.svg |
+| Vector illustration showing Santa Claus on the roof, climbing chimney. | freesvg_2721.svg |
+| Vector illustration of Santa's head. Created by pencilsauce.com using Inkscape. | freesvg_2722.svg |
+| Vector graphics of a smiley face wearing a Christmas hat. | freesvg_2723.svg |
+| Simple outline vector image of a Christmas tree. | freesvg_2725.svg |
+| Colorful decorated Christmas tree. Green tree for Christmas designs. | freesvg_2726.svg |
+| Black and white vector image of decorated Christmas tree. | freesvg_2727.svg |
+| Simple green Christmas tree vector graphics. | freesvg_2728.svg |
+| Black and white vector outline image of Christmas tree. | freesvg_2729.svg |
+| Vector clip art of a decorated Christmas tree. Simple illustration of a Christmas decoration. | freesvg_2730.svg |
+| Vector graphics of reindeer. Cartoon illustration of a deer for your Christmas designs. | freesvg_2731.svg |
+| Black and white outline vector graphics of a decorated Christmas tree. | freesvg_2732.svg |
+| Vector image of decorated Christmas tree in black and white color. | freesvg_2733.svg |
+| Vector graphics of a flying star. | freesvg_2736.svg |
+| Vector graphics of an elf hat. Green elf cap for Christmas decorations. | freesvg_2741.svg |
+| Vector illustration of Rudolf The Reindeer. | freesvg_2742.svg |
+| Vector illustration of a pair of stereo headphones, from a U.S. patent drawing. | freesvg_2760.svg |
+| Vector illustration of a pair of stereo headphones from a U.S. patent drawing. | freesvg_2761.svg |
+| Outline vector graphics of hollow treble clef for use at drawings. | freesvg_2762.svg |
+| Vector image of a simple hollow bass clef. | freesvg_2763.svg |
+| Vector illustration of eight note. Outline graphics of musical note. | freesvg_2764.svg |
+| Vector graphics of two sixteeth musical notes. | freesvg_2765.svg |
+| Vector graphics of guitar tab with six lines. Empty sheet for music notes. | freesvg_2766.svg |
+| Vector illustration of a male singer singing and playing guitar. | freesvg_2767.svg |
+| Vector illustration of loudspeakers. Pair of computer speakers in dark color. | freesvg_2771.svg |
+| Vector illustration of pair of speakers. Simple graphics of computer speakers. | freesvg_2772.svg |
+| Simple vector drawing of headphones with plug. | freesvg_2773.svg |
+| Vector graphics of electric guitar. Simple image of music instrument with strings. | freesvg_2777.svg |
+| Vector illustration of MP3 player. Simple audio device for playing audio files. | freesvg_2778.svg |
+| Vector graphics of MP3 player. Simple image of simple audio device. | freesvg_2779.svg |
+| Vector graphics of a radio device. | freesvg_2780.svg |
+| Musical keyboard keys in vector format. | freesvg_2782.svg |
+| Vector graphics of three white and two black keyboard keys. | freesvg_2783.svg |
+| Vector illustration of yellow bugle. Colored image of simple brass instrument. | freesvg_2784.svg |
+| Black and white bugle instrument in vector format. | freesvg_2785.svg |
+| An old bell vector illustration from an old sheet music cover http://scriptorium.lib.duke.edu:80/dynaweb/sheetmusic/. | freesvg_2786.svg |
+| Wooden music vector instrument with notes on yellow background. | freesvg_2788.svg |
+| Vector graphics of a money bag icon. | freesvg_2799.svg |
+| Vector graphics of modern cash register by Francesco Architetto Rollandin. | freesvg_2801.svg |
+| Vector graphics of simple Plus Sign and Dollar symbol with some shine and outline. | freesvg_2803.svg |
+| Vector graphics of a market stand with fruits and vegetables. | freesvg_2804.svg |
+| Vector graphics of a gold lorry. | freesvg_2805.svg |
+| Vector graphics of a bag of money. Illustration of a bag with dollar sign on it. | freesvg_2806.svg |
+| Vector drawing of a wallet by Francesco Architetto Rollandin. Colored image of a billfold. | freesvg_2807.svg |
+| Vector illustration of stack of gold coins. | freesvg_2808.svg |
+| Vector illustration of a single hypothetical silver coin, drawn in Inkscape. | freesvg_2810.svg |
+| Vector graphics of a small pile of hypothetical silver coins, drawn in Inkscape. | freesvg_2811.svg |
+| Vector graphics of Franc silver coin. Source ; "Dictionnaire encyclopÃ©dique illustrÃ©" Armand Colin, Paris (circa 1916). | freesvg_2812.svg |
+| Vector graphics of French Franc coin. Source : "Dictionnaire encyclopÃ©dique illustrÃ©" Armand Colin, Paris (circa 1916). | freesvg_2813.svg |
+| Vector graphics of French old coin. Source : "Dictionnaire encyclopÃ©dique illustrÃ©" Armand Colin, Paris (circa 1916). | freesvg_2814.svg |
+| Vector graphics of French Franc coin. Source : "Dictionnaire encyclopÃ©dique illustrÃ©" Armand Colin, Paris (circa 1916). | freesvg_2815.svg |
+| Vector graphics of one coin. A hypothetical golden coin, drawn in Inkscape. | freesvg_2816.svg |
+| Vector graphics of a pile of hypothetical golden coins, drawn in Inkscape. | freesvg_2817.svg |
+| Vector illustration of a young man counting coins. | freesvg_2818.svg |
+| Vector graphics of gold coins piled around a human skull. Not sure where the top of the skull went, suppose it was cut off to make a skeleton-hat or something. | freesvg_2819.svg |
+| Vector illustration of American Express credit card icon. | freesvg_2823.svg |
+| Vector illustration of debit cash card. Image of credit card with text inside. | freesvg_2824.svg |
+| Vector graphics of blue house icon with dollar sign inside. | freesvg_2826.svg |
+| Vector illustration against capitalism. A punk rocker smashes a dollar sign. | freesvg_2828.svg |
+| Vector graphics of banknotes and coins. Colorful illustration of money. | freesvg_2829.svg |
+| European currency monetary symbol in vector format. Euro sign for currency. | freesvg_2830.svg |
+| Close-up vector image of European currency coin. | freesvg_2831.svg |
+| Vector graphics of euro coins. Image of European currency in vector format. | freesvg_2832.svg |
+| Vector icon of currency exchange. Symbol for currency exchange in svg format. | freesvg_2833.svg |
+| Vector illustration of a bag of money with dollar sign. | freesvg_2834.svg |
+| Black and white vector illustration of greedy hand. The Biography of a Grizzly by Ernest Seton-Thompson (1900). | freesvg_2835.svg |
+| Black and white vector illustration of a man holding a big dollar sign. | freesvg_2836.svg |
+| Vector illustration of a man with big bag of money on his shoulders. | freesvg_2837.svg |
+| Vector graphics of pile of money bags. | freesvg_2838.svg |
+| Vector illustration of an abstract coin with embossed Â“1Â” and border. Inspired by 1 euroÂ€ coin. | freesvg_2840.svg |
+| Vector illustration of golden credit card. | freesvg_2843.svg |
+| Vector illustration of green piggy bank. Image of a toy piggy bank for saving money. | freesvg_2845.svg |
+| Vector graphics of a piggy bank in pink color. | freesvg_2846.svg |
+| Vector graphics of a gold bar. Glossy image of golden bar. | freesvg_2847.svg |
+| Vector graphics of a piggy bank deposit. | freesvg_2848.svg |
+| Black and white Christmas vector illustration. Santa Claus and bear with hundreds of children behind them. | freesvg_2860.svg |
+| Black and white vintage vector graphics of Santa Claus. | freesvg_2861.svg |
+| Vector image of snowman with cool glasses. | freesvg_2862.svg |
+| Vector graphics of snowflakes for your Christmas decorations. | freesvg_2863.svg |
+| Vector silhouette of a leaf. | freesvg_2865.svg |
+| Vector graphics of colorful festive lights. | freesvg_2866.svg |
+| Vector image of decorated Christmas tree. Simple illustration of holiday decoration. | freesvg_2867.svg |
+| Vector graphics of decorated Christmas tree. | freesvg_2868.svg |
+| Glossy red Christmas gift. Vector image of a present wrapped with ribbon. | freesvg_2869.svg |
+| Wonderful winter Christmas landscape. Vector background for Christmas designs. | freesvg_2870.svg |
+| Winter vector background. Christmas landscape with decorations. | freesvg_2871.svg |
+| Vector graphics of green flower leaves and red berries. | freesvg_2873.svg |
+| Vector graphics of winter landscape for Christmas. | freesvg_2874.svg |
+| Vector image of happy Panda dressed in Santa Claus suit. | freesvg_2875.svg |
+| Vector image of green plate with red trim. Decorated plate for Christmas decorations. | freesvg_2876.svg |
+| Decorated Christmas plate. | freesvg_2877.svg |
+| Decorated Christmas tree. Vector icon with simple Christmas tree. | freesvg_2879.svg |
+| Vector graphics of Christmas gift. Green present box with yellow ribbon. | freesvg_2880.svg |
+| Flower Christmas decoration in vector format. | freesvg_2881.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
