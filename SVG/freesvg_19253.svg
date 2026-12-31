@@ -1,0 +1,3389 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg2"
+    sodipodi:docname="Ruler.svg"
+    viewBox="0 0 1055 249"
+    version="1.1"
+    inkscape:version="0.48.2 r9819"
+  >
+  <sodipodi:namedview
+      id="namedview547"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      guidetolerance="10"
+      pagecolor="#ffffff"
+      gridtolerance="10"
+      inkscape:window-maximized="1"
+      inkscape:zoom="0.88341232"
+      objecttolerance="10"
+      borderopacity="1"
+      inkscape:current-layer="imagebot_2"
+      inkscape:cx="566.47741"
+      inkscape:guide-bbox="true"
+      inkscape:cy="124.5"
+      inkscape:window-y="0"
+      inkscape:window-x="0"
+      inkscape:window-width="1280"
+      showgrid="false"
+      inkscape:pageopacity="0"
+      inkscape:window-height="776"
+      showguides="true"
+  />
+  <defs
+      id="defs4"
+    >
+    <filter
+        id="imagebot_4"
+        color-interpolation-filters="sRGB"
+        width="1.0381"
+        y="-.76691"
+        x="-.01906"
+        height="2.5338"
+      >
+      <feGaussianBlur
+          id="imagebot_542"
+          stdDeviation="7.79029"
+      />
+    </filter
+    >
+    <filter
+        id="imagebot_6"
+        color-interpolation-filters="sRGB"
+        width="1.0258"
+        y="-.52308"
+        x="-.01291"
+        height="2.0462"
+      >
+      <feGaussianBlur
+          id="imagebot_541"
+          stdDeviation="5.31351"
+      />
+    </filter
+    >
+    <filter
+        id="imagebot_530"
+        color-interpolation-filters="sRGB"
+      >
+      <feGaussianBlur
+          id="imagebot_540"
+          stdDeviation="0.64751"
+      />
+    </filter
+    >
+    <filter
+        id="imagebot_532"
+        color-interpolation-filters="sRGB"
+      >
+      <feGaussianBlur
+          id="imagebot_537"
+          stdDeviation="6.47508"
+      />
+    </filter
+    >
+    <radialGradient
+        id="radialGradient3527"
+        gradientUnits="userSpaceOnUse"
+        cy="-78.802"
+        cx="148.79"
+        gradientTransform="matrix(.81448 .011744 -.0019231 .024363 -30.468 104.97)"
+        r="515.26"
+        inkscape:collect="always"
+      >
+      <stop
+          id="imagebot_550"
+          stop-color="#ffffff"
+          stop-opacity=".48855"
+          offset="0"
+      />
+      <stop
+          id="imagebot_549"
+          stop-color="#e6e6e6"
+          stop-opacity=".33588"
+          offset="1"
+      />
+    </radialGradient
+    >
+  </defs
+  >
+  <g
+      id="imagebot_2"
+      label="Livello 1"
+    >
+    <path
+        id="imagebot_531"
+        style="filter:url(#imagebot_532);stroke-width:.5;fill:#949494;fill-opacity:.14508"
+        transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+        d="m35.057 401.24h987.9c17.356 0 31.329 13.973 31.329 31.329v181.8c0 17.356-13.973 31.329-31.329 31.329h-987.9c-17.356 0-31.329-13.973-31.329-31.329v-181.8c0-17.356 13.973-31.329 31.329-31.329z"
+    />
+    <path
+        id="imagebot_529"
+        style="fill-opacity:.14508;filter:url(#imagebot_530);stroke:#a3a3a3;stroke-width:.5;fill:#c5c5c5"
+        transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+        d="m31.057 397.24h987.9c17.356 0 31.329 13.973 31.329 31.329v181.8c0 17.356-13.973 31.329-31.329 31.329h-987.9c-17.356 0-31.329-13.973-31.329-31.329v-181.8c0-17.356 13.973-31.329 31.329-31.329z"
+    />
+    <g
+        id="g3548"
+        stroke="#8b8b8b"
+        fill="none"
+      >
+      <path
+          id="imagebot_528"
+          d="m21.948 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_527"
+          d="m26.477 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_526"
+          d="m31.37 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_525"
+          d="m36.262 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_524"
+          d="m41.155 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_523"
+          d="m46.047 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_522"
+          d="m50.94 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_521"
+          d="m55.832 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_520"
+          d="m60.724 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_519"
+          d="m65.536 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_518"
+          d="m70.066 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_517"
+          d="m74.595 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_516"
+          d="m79.488 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_515"
+          d="m84.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_514"
+          d="m89.273 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_513"
+          d="m94.165 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_512"
+          d="m99.058 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_511"
+          d="m103.95 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_510"
+          d="m108.84 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_509"
+          d="m113.65 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_508"
+          d="m118.18 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_507"
+          d="m122.71 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_506"
+          d="m127.61 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_505"
+          d="m132.5 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_504"
+          d="m137.39 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_503"
+          d="m142.28 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_502"
+          d="m147.18 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_501"
+          d="m152.07 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_500"
+          d="m156.96 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_499"
+          d="m161.77 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_498"
+          d="m166.3 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_497"
+          d="m170.83 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_496"
+          d="m175.72 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_495"
+          d="m180.62 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_494"
+          d="m185.51 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_493"
+          d="m190.4 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_492"
+          d="m195.29 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_491"
+          d="m200.19 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_490"
+          d="m205.08 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_489"
+          d="m209.89 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_488"
+          d="m214.42 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_487"
+          d="m218.95 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_486"
+          d="m223.84 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_485"
+          d="m228.73 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_484"
+          d="m233.63 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_483"
+          d="m238.52 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_482"
+          d="m243.41 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_481"
+          d="m248.3 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_480"
+          d="m253.2 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_479"
+          d="m258.01 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_478"
+          d="m262.54 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_477"
+          d="m267.07 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_476"
+          d="m271.96 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_475"
+          d="m276.85 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_474"
+          d="m281.74 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_473"
+          d="m286.64 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_472"
+          d="m291.53 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_471"
+          d="m296.42 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_470"
+          d="m301.31 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_469"
+          d="m306.13 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_468"
+          d="m310.66 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_467"
+          d="m315.18 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_466"
+          d="m320.08 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_465"
+          d="m324.97 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_464"
+          d="m329.86 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_463"
+          d="m334.76 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_462"
+          d="m339.65 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_461"
+          d="m344.54 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_460"
+          d="m349.43 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_459"
+          d="m354.24 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_458"
+          d="m358.77 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_457"
+          d="m363.3 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_456"
+          d="m368.2 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_455"
+          d="m373.09 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_454"
+          d="m377.98 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_453"
+          d="m382.87 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_452"
+          d="m387.76 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_451"
+          d="m392.66 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_450"
+          d="m397.55 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_449"
+          d="m402.36 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_448"
+          d="m406.89 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_447"
+          d="m411.42 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_446"
+          d="m416.31 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_445"
+          d="m421.21 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_444"
+          d="m426.1 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_443"
+          d="m430.99 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_442"
+          d="m435.88 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_441"
+          d="m440.78 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_440"
+          d="m445.67 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_439"
+          d="m450.48 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_438"
+          d="m455.01 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_437"
+          d="m459.54 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_436"
+          d="m464.43 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_435"
+          d="m469.32 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_434"
+          d="m474.22 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_433"
+          d="m479.11 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_432"
+          d="m484 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_431"
+          d="m488.89 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_430"
+          d="m493.79 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_429"
+          d="m498.6 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_428"
+          d="m503.13 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_427"
+          d="m507.66 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_426"
+          d="m512.55 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_425"
+          d="m517.44 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_424"
+          d="m522.33 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_423"
+          d="m527.23 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_422"
+          d="m532.12 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_421"
+          d="m537.01 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_420"
+          d="m541.9 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_419"
+          d="m546.72 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_418"
+          d="m551.24 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_417"
+          d="m555.78 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_416"
+          d="m560.67 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_415"
+          d="m565.56 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_414"
+          d="m570.45 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_413"
+          d="m575.34 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_412"
+          d="m580.24 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_411"
+          d="m585.13 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_410"
+          d="m590.02 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_409"
+          d="m594.83 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_408"
+          d="m599.36 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_407"
+          d="m603.89 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_406"
+          d="m608.78 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_405"
+          d="m613.68 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_404"
+          d="m618.57 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_403"
+          d="m623.46 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_402"
+          d="m628.36 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_401"
+          d="m633.25 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_400"
+          d="m638.14 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_399"
+          d="m642.95 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_398"
+          d="m599.36 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_397"
+          d="m603.89 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_396"
+          d="m608.78 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_395"
+          d="m613.68 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_394"
+          d="m618.57 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_393"
+          d="m623.46 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_392"
+          d="m628.36 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_391"
+          d="m633.25 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_390"
+          d="m638.14 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_389"
+          d="m642.95 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_388"
+          d="m647.48 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_387"
+          d="m652.01 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_386"
+          d="m656.9 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_385"
+          d="m661.8 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_384"
+          d="m666.69 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_383"
+          d="m671.58 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_382"
+          d="m676.47 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_381"
+          d="m681.37 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_380"
+          d="m686.26 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_379"
+          d="m691.07 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_378"
+          d="m695.6 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_377"
+          d="m700.13 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_376"
+          d="m705.02 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_375"
+          d="m709.91 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_374"
+          d="m714.81 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_373"
+          d="m719.7 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_372"
+          d="m724.59 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_371"
+          d="m729.48 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_370"
+          d="m734.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_369"
+          d="m739.19 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_368"
+          d="m695.6 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_367"
+          d="m700.13 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_366"
+          d="m705.02 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_365"
+          d="m709.91 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_364"
+          d="m714.81 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_363"
+          d="m719.7 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_362"
+          d="m724.59 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_361"
+          d="m729.48 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_360"
+          d="m734.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_359"
+          d="m739.19 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_358"
+          d="m743.72 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_357"
+          d="m748.25 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_356"
+          d="m753.14 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_355"
+          d="m758.03 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_354"
+          d="m762.92 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_353"
+          d="m767.82 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_352"
+          d="m772.71 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_351"
+          d="m777.6 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_350"
+          d="m782.49 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_349"
+          d="m787.31 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_348"
+          d="m791.84 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_347"
+          d="m796.36 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_346"
+          d="m801.26 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_345"
+          d="m806.15 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_344"
+          d="m811.04 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_343"
+          d="m815.93 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_342"
+          d="m820.83 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_341"
+          d="m825.72 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_340"
+          d="m830.61 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_339"
+          d="m835.42 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_338"
+          d="m791.84 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_337"
+          d="m796.36 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_336"
+          d="m801.26 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_335"
+          d="m806.15 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_334"
+          d="m811.04 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_333"
+          d="m815.93 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_332"
+          d="m820.83 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_331"
+          d="m825.72 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_330"
+          d="m830.61 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_329"
+          d="m835.42 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_328"
+          d="m839.95 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_327"
+          d="m844.48 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_326"
+          d="m849.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_325"
+          d="m854.27 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_324"
+          d="m859.16 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_323"
+          d="m864.05 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_322"
+          d="m868.94 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_321"
+          d="m873.84 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_320"
+          d="m878.73 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_319"
+          d="m883.54 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_318"
+          d="m888.07 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_317"
+          d="m892.6 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_316"
+          d="m897.49 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_315"
+          d="m902.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_314"
+          d="m907.28 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_313"
+          d="m912.17 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_312"
+          d="m917.06 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_311"
+          d="m921.96 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_310"
+          d="m926.85 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_309"
+          d="m931.66 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_308"
+          d="m888.07 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_307"
+          d="m892.6 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_306"
+          d="m897.49 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_305"
+          d="m902.38 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_304"
+          d="m907.28 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_303"
+          d="m912.17 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_302"
+          d="m917.06 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_301"
+          d="m921.96 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_300"
+          d="m926.85 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_299"
+          d="m931.66 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_298"
+          d="m936.19 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_297"
+          d="m940.72 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_296"
+          d="m945.61 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_295"
+          d="m950.5 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_294"
+          d="m955.4 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_293"
+          d="m960.29 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_292"
+          d="m965.18 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_291"
+          d="m970.07 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_290"
+          d="m974.97 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_289"
+          d="m979.78 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_288"
+          d="m984.31 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_287"
+          d="m988.84 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_286"
+          d="m993.73 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_285"
+          d="m998.62 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_284"
+          d="m1003.5 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_283"
+          d="m1008.4 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_282"
+          d="m1013.3 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_281"
+          d="m1018.2 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_280"
+          d="m1023.1 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_279"
+          d="m1027.9 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_278"
+          d="m984.31 399.21v29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_277"
+          d="m988.84 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_276"
+          d="m993.73 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_275"
+          d="m998.62 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_274"
+          d="m1003.5 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_273"
+          d="m1008.4 399.21v15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_272"
+          d="m1013.3 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_271"
+          d="m1018.2 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_270"
+          d="m1023.1 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_269"
+          d="m1027.9 399.02v8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+    </g
+    >
+    <g
+        id="g3810"
+        stroke="#8b8b8b"
+        fill="none"
+      >
+      <path
+          id="imagebot_268"
+          d="m21.948 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_267"
+          d="m26.477 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_266"
+          d="m31.37 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_265"
+          d="m36.262 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_264"
+          d="m41.155 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_263"
+          d="m46.047 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_262"
+          d="m50.94 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_261"
+          d="m55.832 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_260"
+          d="m60.724 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_259"
+          d="m65.536 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_258"
+          d="m70.066 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_257"
+          d="m74.595 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_256"
+          d="m79.488 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_255"
+          d="m84.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_254"
+          d="m89.273 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_253"
+          d="m94.165 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_252"
+          d="m99.058 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_251"
+          d="m103.95 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_250"
+          d="m108.84 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_249"
+          d="m113.65 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_248"
+          d="m118.18 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_247"
+          d="m122.71 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_246"
+          d="m127.61 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_245"
+          d="m132.5 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_244"
+          d="m137.39 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_243"
+          d="m142.28 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_242"
+          d="m147.18 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_241"
+          d="m152.07 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_240"
+          d="m156.96 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_239"
+          d="m161.77 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_238"
+          d="m166.3 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_237"
+          d="m170.83 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_236"
+          d="m175.72 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_235"
+          d="m180.62 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_234"
+          d="m185.51 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_233"
+          d="m190.4 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_232"
+          d="m195.29 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_231"
+          d="m200.19 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_230"
+          d="m205.08 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_229"
+          d="m209.89 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_228"
+          d="m214.42 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_227"
+          d="m218.95 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_226"
+          d="m223.84 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_225"
+          d="m228.73 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_224"
+          d="m233.63 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_223"
+          d="m238.52 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_222"
+          d="m243.41 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_221"
+          d="m248.3 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_220"
+          d="m253.2 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_219"
+          d="m258.01 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_218"
+          d="m262.54 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_217"
+          d="m267.07 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_216"
+          d="m271.96 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_215"
+          d="m276.85 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_214"
+          d="m281.74 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_213"
+          d="m286.64 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_212"
+          d="m291.53 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_211"
+          d="m296.42 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_210"
+          d="m301.31 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_209"
+          d="m306.13 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_208"
+          d="m310.66 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_207"
+          d="m315.18 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_206"
+          d="m320.08 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_205"
+          d="m324.97 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_204"
+          d="m329.86 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_203"
+          d="m334.76 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_202"
+          d="m339.65 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_201"
+          d="m344.54 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_200"
+          d="m349.43 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_199"
+          d="m354.24 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_198"
+          d="m358.77 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_197"
+          d="m363.3 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_196"
+          d="m368.2 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_195"
+          d="m373.09 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_194"
+          d="m377.98 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_193"
+          d="m382.87 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_192"
+          d="m387.76 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_191"
+          d="m392.66 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_190"
+          d="m397.55 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_189"
+          d="m402.36 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_188"
+          d="m406.89 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_187"
+          d="m411.42 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_186"
+          d="m416.31 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_185"
+          d="m421.21 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_184"
+          d="m426.1 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_183"
+          d="m430.99 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_182"
+          d="m435.88 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_181"
+          d="m440.78 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_180"
+          d="m445.67 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_179"
+          d="m450.48 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_178"
+          d="m455.01 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_177"
+          d="m459.54 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_176"
+          d="m464.43 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_175"
+          d="m469.32 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_174"
+          d="m474.22 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_173"
+          d="m479.11 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_172"
+          d="m484 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_171"
+          d="m488.89 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_170"
+          d="m493.79 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_169"
+          d="m498.6 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_168"
+          d="m503.13 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_167"
+          d="m507.66 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_166"
+          d="m512.55 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_165"
+          d="m517.44 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_164"
+          d="m522.33 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_163"
+          d="m527.23 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_162"
+          d="m532.12 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_161"
+          d="m537.01 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_160"
+          d="m541.9 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_159"
+          d="m546.72 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_158"
+          d="m551.24 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_157"
+          d="m555.78 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_156"
+          d="m560.67 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_155"
+          d="m565.56 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_154"
+          d="m570.45 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_153"
+          d="m575.34 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_152"
+          d="m580.24 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_151"
+          d="m585.13 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_150"
+          d="m590.02 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_149"
+          d="m594.83 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_148"
+          d="m599.36 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_147"
+          d="m603.89 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_146"
+          d="m608.78 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_145"
+          d="m613.68 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_144"
+          d="m618.57 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_143"
+          d="m623.46 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_142"
+          d="m628.36 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_141"
+          d="m633.25 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_140"
+          d="m638.14 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_139"
+          d="m642.95 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_138"
+          d="m599.36 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_137"
+          d="m603.89 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_136"
+          d="m608.78 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_135"
+          d="m613.68 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_134"
+          d="m618.57 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_133"
+          d="m623.46 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_132"
+          d="m628.36 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_131"
+          d="m633.25 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_130"
+          d="m638.14 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_129"
+          d="m642.95 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_128"
+          d="m647.48 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_127"
+          d="m652.01 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_126"
+          d="m656.9 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_125"
+          d="m661.8 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_124"
+          d="m666.69 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_123"
+          d="m671.58 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_122"
+          d="m676.47 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_121"
+          d="m681.37 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_120"
+          d="m686.26 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_119"
+          d="m691.07 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_118"
+          d="m695.6 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_117"
+          d="m700.13 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_116"
+          d="m705.02 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_115"
+          d="m709.91 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_114"
+          d="m714.81 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_113"
+          d="m719.7 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_112"
+          d="m724.59 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_111"
+          d="m729.48 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_110"
+          d="m734.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_109"
+          d="m739.19 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_108"
+          d="m695.6 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_107"
+          d="m700.13 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_106"
+          d="m705.02 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_105"
+          d="m709.91 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_104"
+          d="m714.81 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_103"
+          d="m719.7 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_102"
+          d="m724.59 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_101"
+          d="m729.48 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_100"
+          d="m734.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_99"
+          d="m739.19 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_98"
+          d="m743.72 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_97"
+          d="m748.25 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_96"
+          d="m753.14 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_95"
+          d="m758.03 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_94"
+          d="m762.92 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_93"
+          d="m767.82 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_92"
+          d="m772.71 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_91"
+          d="m777.6 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_90"
+          d="m782.49 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_89"
+          d="m787.31 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_88"
+          d="m791.84 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_87"
+          d="m796.36 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_86"
+          d="m801.26 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_85"
+          d="m806.15 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_84"
+          d="m811.04 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_83"
+          d="m815.93 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_82"
+          d="m820.83 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_81"
+          d="m825.72 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_80"
+          d="m830.61 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_79"
+          d="m835.42 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_78"
+          d="m791.84 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_77"
+          d="m796.36 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_76"
+          d="m801.26 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_75"
+          d="m806.15 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_74"
+          d="m811.04 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_73"
+          d="m815.93 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_72"
+          d="m820.83 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_71"
+          d="m825.72 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_70"
+          d="m830.61 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_69"
+          d="m835.42 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_68"
+          d="m839.95 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_67"
+          d="m844.48 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_66"
+          d="m849.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_65"
+          d="m854.27 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_64"
+          d="m859.16 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_63"
+          d="m864.05 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_62"
+          d="m868.94 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_61"
+          d="m873.84 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_60"
+          d="m878.73 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_59"
+          d="m883.54 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_58"
+          d="m888.07 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_57"
+          d="m892.6 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_56"
+          d="m897.49 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_55"
+          d="m902.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_54"
+          d="m907.28 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_53"
+          d="m912.17 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_52"
+          d="m917.06 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_51"
+          d="m921.96 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_50"
+          d="m926.85 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_49"
+          d="m931.66 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_48"
+          d="m888.07 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_47"
+          d="m892.6 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_46"
+          d="m897.49 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_45"
+          d="m902.38 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_44"
+          d="m907.28 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_43"
+          d="m912.17 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_42"
+          d="m917.06 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_41"
+          d="m921.96 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_40"
+          d="m926.85 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_39"
+          d="m931.66 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_38"
+          d="m936.19 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_37"
+          d="m940.72 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_36"
+          d="m945.61 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_35"
+          d="m950.5 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_34"
+          d="m955.4 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_33"
+          d="m960.29 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_32"
+          d="m965.18 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_31"
+          d="m970.07 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_30"
+          d="m974.97 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_29"
+          d="m979.78 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_28"
+          d="m984.31 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_27"
+          d="m988.84 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_26"
+          d="m993.73 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_25"
+          d="m998.62 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_24"
+          d="m1003.5 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_23"
+          d="m1008.4 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_22"
+          d="m1013.3 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_21"
+          d="m1018.2 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_20"
+          d="m1023.1 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_19"
+          d="m1027.9 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_18"
+          d="m984.31 638.36v-29.34"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_17"
+          d="m988.84 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_16"
+          d="m993.73 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_15"
+          d="m998.62 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_14"
+          d="m1003.5 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_13"
+          d="m1008.4 638.36v-15.28"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_12"
+          d="m1013.3 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_11"
+          d="m1018.2 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_10"
+          d="m1023.1 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+      <path
+          id="imagebot_9"
+          d="m1027.9 638.55v-8.12"
+          transform="translate(-11.29 -11.29) matrix(1 0 0 1 11.812 -385.7)"
+          label="Livello 1"
+      />
+    </g
+    >
+    <path
+        id="imagebot_7"
+        style="stroke:#eaeaea;stroke-width:.32335;fill:url(#radialGradient3527)"
+        inkscape:connector-curvature="0"
+        d="m43.596 97.788h969.55c17.192 0 31.033 5.9141 31.033 13.26v11.977c0 7.3462-13.841 13.26-31.033 13.26h-969.55c-17.192 0-31.033-5.9141-31.033-13.26v-11.977c0-7.3462 13.841-13.26 31.033-13.26z"
+    />
+    <path
+        id="imagebot_5"
+        style="filter:url(#imagebot_6);stroke:#ffffff;stroke-width:5;fill:none"
+        d="m25.938 510.45c0-13.506 10.873-24.38 24.379-24.38h953.38c3.55 0 6.92 0.752 9.96 2.106"
+        inkscape:connector-curvature="0"
+        transform="matrix(1.0294 0 0 .53086 -10.935 -159.91)"
+        label="Livello 1"
+    />
+    <path
+        id="imagebot_3"
+        style="stroke-opacity:.86010;filter:url(#imagebot_4);stroke:#6b6b6b;stroke-width:3;fill:none"
+        d="m1020.1 522.47c0 13.506-10.88 24.379-24.382 24.379h-953.38c-1.0367 0-2.0578-0.064-3.0597-0.189"
+        inkscape:connector-curvature="0"
+        transform="matrix(1.0294 0 0 .61799 -14.935 -192.46)"
+        label="Livello 1"
+    />
+    <title
+        id="title545"
+      >Livello 1</title
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Plastic Ruler</dc:title
+        >
+        <dc:date
+          >2012-09-10T20:19:15</dc:date
+        >
+        <dc:description
+          >Transparent plastic ruler, reloaded.</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/172280/plastic-ruler-by-mi_brami-172280</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >mi_brami</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >Ruler</rdf:li
+            >
+            <rdf:li
+              >drawig</rdf:li
+            >
+            <rdf:li
+              >plastic</rdf:li
+            >
+            <rdf:li
+              >technical</rdf:li
+            >
+            <rdf:li
+              >transparent</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
