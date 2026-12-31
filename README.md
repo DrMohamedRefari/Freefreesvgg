@@ -4188,12 +4188,112 @@
 | Simple vector graphics of a star with shadows and glows. | freesvg_3065.svg |
 | Vector graphics of decorated Christmas tree. Simple image of a Christmas tree. | freesvg_3067.svg |
 | Very simple vector drawing of a Christmas tree. | freesvg_3068.svg |
+| Vector graphics of blue Christmas ball decorated with colorful ribbons. | freesvg_3069.svg |
 | Vector illustration of Christmas hat. | freesvg_3070.svg |
 | Christmas vector background showing one Santa Claus with empty bag and another Santa Claus with bag full of gifts. | freesvg_3071.svg |
 | Vector graphics of a shiny Christmas tree. Decorative vector image for Christmas designs. | freesvg_3074.svg |
 | Vector illustration of Christmas tree created with ribbon and stars. | freesvg_3075.svg |
 | A Remix of the Reindeer and Santa silhouette from the beautiful Christmas card by ChrisDesign. Original image can be found http://openclipart.org/detail/9280/xmas-card-by-chrisdesign | freesvg_3076.svg |
+| Simple vector graphics of snowman, created in Inkscape. | freesvg_3077.svg |
 | Vector illustration of Christmas tree with colorful decoration. | freesvg_3078.svg |
+| Vector Christmas card with colorful illustration and text "Merry Christmas". | freesvg_3079.svg |
+| Two green leaves connected with a ribbon. Floral decoration for holidays. | freesvg_3080.svg |
+| Vector illustration of a woman holding a mask. | freesvg_3081.svg |
+| Vector illustration of Santa Claus hat. | freesvg_3093.svg |
+| Colorful decorated Christmas background with Merry Christmas message in Spanish. | freesvg_3094.svg |
+| Vector illustration of a yellow Christmas bell. | freesvg_3096.svg |
+| Vector graphics of yellow plate with decorative illustration. | freesvg_3097.svg |
+| Old fat Santa Claus with an empty frame for advertising message. | freesvg_3100.svg |
+| Vector graphics of Santa Claus delivering Christmas presents with a car. Image is taken from The Mahoning Dispatch, November 29, 1912. | freesvg_3102.svg |
+| Vector illustration of an owl wearing elf hat and bringing Christmas gifts. | freesvg_3103.svg |
+| Vintage vector illustration of people shop around a holiday in 1919. | freesvg_3104.svg |
+| Vector graphics of Santa Claus with a fancy hair, beard and mustache. | freesvg_3105.svg |
+| An original creation created using Inkscape by Merlin2525. Santa Claus is drawn with fancy hair, beard and mustache. | freesvg_3106.svg |
+| Vector graphics of a simple Christmas hat, created with Inkscape. | freesvg_3107.svg |
+| Vector graphics of cute Christmas penguin with hat and scarf. | freesvg_3109.svg |
+| Black and white outline vector graphics of a stamp with Santa Claus and text Merry Christmas and Happy New Year. | freesvg_3110.svg |
+| Vector image of a Gold Ribbon. The shading effect was achieved by using gradients. | freesvg_3111.svg |
+| Vector graphics of decorated Christmas tree. Colorful ribbons on a Xmas tree. | freesvg_3112.svg |
+| Christmas landscape created from one single line. Abstract Christmas illustration. | freesvg_3113.svg |
+| Vector illustration of a Christmas tree with lights, bulbs, and a star on top. | freesvg_3117.svg |
+| This is a simple Christmas tree with lights, bulbs, and a star on top. | freesvg_3118.svg |
+| Vector graphics of cartoon style Christmas tree. | freesvg_3119.svg |
+| Vector illustration of a little girl enjoying Christmas time. | freesvg_3120.svg |
+| Vector illustration of kids wearing Christmas suits. | freesvg_3121.svg |
+| Vector illustration of a little girl in Christmas setting. | freesvg_3122.svg |
+| Bird view of a blue car. Convertible vehicle seen from top. | freesvg_3123.svg |
+| Vector graphics of prototype of Polish D class car, Warszawa 210, which never came in production. | freesvg_3126.svg |
+| Vector graphics of a Polish vehicle Syrena 105, built in 1950's and 1960's. | freesvg_3127.svg |
+| Vector image of a car model Syrena 105 B, manufactured by Polish car maker. | freesvg_3128.svg |
+| Vector illustration of a pick up vehicle called Syrena, built by Polish manufacturer FSM. | freesvg_3129.svg |
+| Vector graphics of a prototype of a sports car by Polish manufacturer that never went in production. | freesvg_3130.svg |
+| Vector illustration of sports car. Image of a black racing vehicle. | freesvg_3132.svg |
+| Vector image of a big car. Front view of an automobile in grey color. | freesvg_3137.svg |
+| Vector image of a sports car. Illustration of a luxury vehicle in orange color. | freesvg_3138.svg |
+| Rough vector illustration of Mitsubishi vehicle. Image of an automobile of Japanese manufacturer. | freesvg_3139.svg |
+| Simple vector graphics of a bus. | freesvg_3141.svg |
+| Vector graphics of BMX bike. Image of a cycle designed for motocross cycling. | freesvg_3142.svg |
+| Vector illustration of Fiat 500 car. Image of a small vehicle, manufactured by Fiat. | freesvg_3148.svg |
+| Vector illustration of tachometer. Image of an instrument that measures the rotation speed of shaft or disk. | freesvg_3149.svg |
+| Vector image of a tachometer. Illustration of a device that measures rotation of disk or shaft. | freesvg_3150.svg |
+| Vector graphics of a tachometer, measuring rotation speed of a disk or shaft. | freesvg_3151.svg |
+| Vector symbol for disabled people. Image of person sitting in wheelchair. | freesvg_3170.svg |
+| Vector sign for handicapped people. Pictogram of a person sitting in wheelchair. | freesvg_3171.svg |
+| Black and white vector illustration of a girl with shamrocks in her hair. | freesvg_3172.svg |
+| Vector illustration of a laughing leprechaun with pipe wearing a green hat with buckle and a shamrock. | freesvg_3173.svg |
+| Vector illustration of a smiling child. Image of a smiling, blond child. | freesvg_3174.svg |
+| Vector illustration of a medieval priest with sacrament. Element extracted from "The Priest" of Hans Holbeins. | freesvg_3175.svg |
+| Vector graphics of an old woman. Image is extracted from "The Old Woman" of Hans Holbeins Dance of Death woodcuts. | freesvg_3176.svg |
+| Vector illustration of a man fighting human skeleton which symbolizes death. | freesvg_3177.svg |
+| Vector graphics of a blond girl. Smiling face of a female person. | freesvg_3180.svg |
+| Vector graphics of redhead woman. Happy face of a female person. | freesvg_3181.svg |
+| Vector image of a smiling woman with blond hair. Cartoon style vector illustration of a female person. | freesvg_3182.svg |
+| Vector illustration of a Viking carving a stone with ships in background. | freesvg_3186.svg |
+| Vector graphics of a valentine heart with the silhouettes of two kids making Valentine's Day cards. | freesvg_3188.svg |
+| Vector cartoon of a face feeling sick. Face of stick figure showing signs of sickness. | freesvg_3189.svg |
+| Vector graphics of a stick figure. Simple drawing of cartoon character. | freesvg_3190.svg |
+| Vector image of a cartoon character trying to listen to something. | freesvg_3191.svg |
+| Vector graphics of a payment button. Glossy black button with "Buy now" text. | freesvg_3197.svg |
+| Vector image of a glossy payment button with "Buy now" text. | freesvg_3198.svg |
+| Vector graphics of a payment button, designed for an online store. | freesvg_3199.svg |
+| Vector graphics of a payment button, designed for an online store. | freesvg_3200.svg |
+| Vector graphics of a payment button, designed for an online store. | freesvg_3201.svg |
+| Vector image of a payment button with "Buy now" text. | freesvg_3202.svg |
+| Vector graphics of a payment button, designed for an online store. | freesvg_3203.svg |
+| Vector graphics of dollar banknotes. Illustration showing dollar bills. | freesvg_3208.svg |
+| Vector illustration of a bag with a dollar sign on it. | freesvg_3210.svg |
+| Vector illustration of an envelope with an invoice sticking out and a red paid stamp. | freesvg_3213.svg |
+| Vector graphics of a metallic safe. Illustration of a safe lockable box. | freesvg_3214.svg |
+| Vector graphics of a safe on grey background. | freesvg_3215.svg |
+| Donation box for charity | freesvg_3216.svg |
+| Vector illustration of a wallet with stitched edges. | freesvg_3219.svg |
+| Vector graphics of one Euro coin. Image of currency of European Union. | freesvg_3220.svg |
+| Vector illustration of Capitalism kills campaign. Image of Euro symbol stamping on a person. | freesvg_3223.svg |
+| Anti-capitalism vector illustration with a Euro symbol crashing a human being. | freesvg_3224.svg |
+| Vector illustration of a paper shopping bag with big holes. | freesvg_3225.svg |
+| Vector image of treble clef. Image of treble clef, a music symbol for pitch of second line. | freesvg_3226.svg |
+| Vector graphics of scribbled treble clef music symbol. | freesvg_3227.svg |
+| Vector image of treble clef, a musical symbol also known as G clef. | freesvg_3228.svg |
+| Vector graphics of treble clef. Image of musical symbol for treble clef. | freesvg_3229.svg |
+| Black and white clip art of a music group - singer, guitar and bass. | freesvg_3230.svg |
+| Vector drawing of an electric guitar from a US patent office drawing. | freesvg_3232.svg |
+| Vector image of an eight note. Image of a musical note. | freesvg_3233.svg |
+| Vector illustration of a conductor leading a marine or military style band. | freesvg_3235.svg |
+| A pipe player playing two pipes from a pre-1920's brochure from the Library of Congress. | freesvg_3236.svg |
+| Vector illustration of a conductor from a music program from the Library of Congress. | freesvg_3237.svg |
+| Vector illustration of a conductor working from a 1920's music program from the Library of Congress. | freesvg_3239.svg |
+| Vector illustration of a conductor from music program from the Library of Congress. | freesvg_3240.svg |
+| Vector illustration of a piano from a music program from the Library of Congress. | freesvg_3241.svg |
+| Vector illustration of Bohumir Kryl conducting his band from music program from the Library of Congress. | freesvg_3242.svg |
+| Vector caricature of the band leader Bohumir Kryl from a 1920's music program from the Library of Congress. | freesvg_3243.svg |
+| Vector illustration of band leader T Preston Brooke from a 1920's music program from the Library of Congress. | freesvg_3244.svg |
+| Vector illustration of an orchestra tipica or Mexican type orchestra from a music program from the Library of Congress. | freesvg_3245.svg |
+| Vector graphics of three fiddlers playing instruments. Image is taken from a music program from the Library of Congress. | freesvg_3246.svg |
+| Vector graphics of the Les Paul Guitar in black. | freesvg_3249.svg |
+| Vector drawing of a piano in front of a curtain used on the cover of a brochure from the Library of Congress. | freesvg_3250.svg |
+| Vector graphics of pan flute. This is from a concert brochure from Library of Congress. | freesvg_3251.svg |
+| Vector illustration of a cartoon soldier running away from the war. | freesvg_3287.svg |
+| Vector graphics of toy soldier. | freesvg_3288.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
