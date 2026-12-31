@@ -15329,11 +15329,13 @@
 | Vector image of a blank vinyl record. Grayscale and black drawing of gramophone record. | freesvg_6003.svg |
 | Vector illustration of treble clef in music notation book. | freesvg_6004.svg |
 | Harp on a branch vector drawing graphics. Black and white vector illustration. | freesvg_6005.svg |
+| Vector image of bandoneon, essential instrument in most tango ensembles. Drawing of Argentinian traditional music instrument. | freesvg_6008.svg |
 | Vector illustration of bombo, Argentine drum. Drawing of Argentinian traditional music instrument. | freesvg_6009.svg |
 | Vector image of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6011.svg |
 | Vector illustration of disco dancers Silhouette of dancers with starlit background. | freesvg_6012.svg |
 | Musical brain note vector illustration. | freesvg_6013.svg |
 | Vector drawing of turntable. Illustration of music player. Drawing of device for playing music. | freesvg_6014.svg |
+| Vector illustration of radio receiver with an antenna. Clip art of a vintage electronic device. | freesvg_6015.svg |
 | Vector portrait of a punker. Image of man with headphones listening to the music. | freesvg_6017.svg |
 | Vector image of monkey orchestra. Black and white cartoon image of monkeys playing instruments. | freesvg_6018.svg |
 | Vector clip art of loudspeaker. Graphics of loud speaker, used for music. | freesvg_6020.svg |
@@ -15342,7 +15344,105 @@
 | Black and white vector image of two sixteenth note. Drawing of simple musical symbol. | freesvg_6023.svg |
 | Uncle Sam shaking the farmer's hand vector illustration. Black and white of Uncle Sam, personification of the American government. | freesvg_6024.svg |
 | Woman carrying protester sign vector image. Black and white cartoon drawing of protesters. | freesvg_6025.svg |
+| Flag of the city of Vancouver vector image. Drawing of flag of Vancouver, coastal seaport city on the mainland of British Columbia, Canada. | freesvg_6027.svg |
 | Vector silhouette of the globe of northern hemisphere. Simple blue map of hemisphere. | freesvg_6030.svg |
+| Vector flag of Quebec,the second most populous province in east-central Canada. | freesvg_6033.svg |
+| Vector illustration of the flag of Ontario, province of Canada. | freesvg_6034.svg |
+| Vector illustration of flag of Newfoundland and Labrador, Canadian island. | freesvg_6035.svg |
+| Vector image of flag of Acadia,colony located in Eastern Canada's Maritime provinces. | freesvg_6036.svg |
+| Vector image of the Indian ocean raid. Black and white drawing of Indian battle with navy ship. | freesvg_6038.svg |
+| Vector illustration of Statue of Liberty. Grayscale silhouette drawing of tourist attraction in New York City. | freesvg_6039.svg |
+| Vector clip art of Statue of Liberty. Black silhouette drawing of New York tourist attraction. | freesvg_6040.svg |
+| Vector illustration of a Maya civilization relief. Black and white drawing of a decorative art from the Mesoamerican civilization. | freesvg_6041.svg |
+| Vector illustration of projection of Earth. Black and white drawing of Earth in a circle. | freesvg_6042.svg |
+| Vector illustration of the upper part of the Statue of Liberty. Color graphics of New York tourist attraction. | freesvg_6043.svg |
+| Color vector illustration of native American couple in traditional clothes. Drawing of man and woman in love. | freesvg_6045.svg |
+| Vector graphics of a globe, centered over North America, with state borders and circles of longitude and latitude. | freesvg_6047.svg |
+| Vector image of flag of Nunavut, the largest, northernmost and newest territory of Canada. Drawing of Canada's province. | freesvg_6057.svg |
+| Vector drawing of Manitoba, a Canadian prairie province. Illustration of flag of Canada's eighth-largest region. | freesvg_6058.svg |
+| Vector image of flag of Montserrat, British Overseas Territory located in the Caribbean. Color flag of British territory in the Leeward Islands. | freesvg_6060.svg |
+| Political map of the Mexico vector illustration. Graphics of map of the Mexico with a districts borders. | freesvg_6063.svg |
+| Color vector outline illustration of states of South America. Outlined drawing of state borders in South America. | freesvg_6064.svg |
+| Vector illustration of a mother holding jars of candies with children ready to party. Black and white drawing of a family ready to party. | freesvg_6065.svg |
+| Vector graphics of windings. Illustration of selection of different symbols. | freesvg_6066.svg |
+| Vector illustration of clown head. Color drawing of a grinning figure. | freesvg_6067.svg |
+| Color image of beach ball, an inflatable ball for beach and water games | freesvg_6069.svg |
+| Vector drawing of principal control device for playing video games. Graphics of joystick with shadow. | freesvg_6070.svg |
+| Illustration of colorful beach ball with shadow. Drawing of sports equipment. | freesvg_6071.svg |
+| Vector illustration of boys running. Black and white clip art of children playing hide and seek. | freesvg_6072.svg |
+| Vector illustration of a laughing face emoticon. Color drawing of a smiling smiley. | freesvg_6073.svg |
+| Vector image happy man in blue helmet driving green formula . Cartoon illustration of male sitting in a racing car with helmet. | freesvg_6075.svg |
+| Vector illustration of a red camper van with happy face. Color drawing of a comic vehicle. | freesvg_6076.svg |
+| Vector images of a set of left and right smiling arrows. Cartoon blue arrow set. | freesvg_6080.svg |
+| Vector illustration of a snowman. Color drawing of a snow man. | freesvg_6081.svg |
+| Vector image of a sledge. Color drawing of a bobsled. | freesvg_6082.svg |
+| Vector illustration of an imaginary country, the Banana Republic. Color drawing of a flag. | freesvg_6083.svg |
+| Vector illustration of a robotoon. Color image of a cartoon character. | freesvg_6085.svg |
+| Vector image of 3D Tetris blocks in different colors. Computer game images. | freesvg_6089.svg |
+| Vector illustration of a hippo ready for snorkeling. Color drawing of a cartoon character hippopotamus in beachwear. | freesvg_6090.svg |
+| Vector illustration of a skydiver hippo. Color drawing of a cartoon character hippopotamus with a parachute. | freesvg_6091.svg |
+| Vector illustration of a zipline toy. Clor drawing of a zip line. | freesvg_6093.svg |
+| Vector illustration of a blood bowl pitch. Fantasy football game board color drawing. | freesvg_6096.svg |
+| Vector illustration of a cute cat with green eyes and big, black eyebrows. | freesvg_6097.svg |
+| Vector illustration of a cartoon pink pig. Color drawing of a funny piglet. | freesvg_6098.svg |
+| Vector illustration of a funny horse's face. Cartoon graphics of domestic animal. | freesvg_6099.svg |
+| Vector illustration of an Easter egg hen. Color drawing of a holiday season chicken. | freesvg_6100.svg |
+| Vector illustration of an Easter egg duck. Color drawing of a holiday season duckling. | freesvg_6101.svg |
+| Vector illustration of an Easter egg bunny. Color drawing of a holiday season rabbit. | freesvg_6102.svg |
+| Vector illustration of a passenger vehicle. Image of a red school bus. | freesvg_6103.svg |
+| Vector silhouette of two men with sticks. Image is taken from English Fairy Tales from 1927. | freesvg_6146.svg |
+| Silhouette of group of people going fishing. Image is taken from English Fairy Tales from 1927. | freesvg_6148.svg |
+| Illustration of an old man with long, curvy tail. | freesvg_6149.svg |
+| Illustration of a businessman wearing business suit and holding suitcase in his hand. | freesvg_6155.svg |
+| Black silhouette of hiker hiking up a mountain. | freesvg_6156.svg |
+| Cartoon vector graphics of a bull. | freesvg_6157.svg |
+| Vector silhouette of a child photographing a woman. Converted from public domain bitmap on karenswhimsy.com. | freesvg_6158.svg |
+| Vector silhouette of a chariot. | freesvg_6159.svg |
+| Vector illustration of a vintage transport vehicle from "Ethels Keepsake" circa 1888 - archive.org | freesvg_6160.svg |
+| Silhouette image of young horse and his mother from "Ethels Keepsake" circa 1888 - archive.org | freesvg_6161.svg |
+| Black silhouette of a kid and a parent from "Ethels Keepsake" circa 1888 - archive.org. | freesvg_6162.svg |
+| Silhouette of a girl feeding birds from "Ethels Keepsake", taken from archive.org | freesvg_6163.svg |
+| Silhouette of a cow with horns. Outline vector image of domestic animal. | freesvg_6166.svg |
+| Black vector silhouette of a domestic animal. | freesvg_6167.svg |
+| Vector graphics of Uzi machine gun. Image of automatic weapon made in Israel. | freesvg_6169.svg |
+| A silhouette of a woman using a Kodak Brownie camera from a Kodak ad found in Library of Congress collection. | freesvg_6171.svg |
+| Vectorized image from an still from the final scene of Ingmar Bergman's film "The Seventh Seal". | freesvg_6172.svg |
+| Road vector sign for dollar van hazard. | freesvg_6173.svg |
+| Vector warning traffic symbol for dollar van hazard. | freesvg_6174.svg |
+| Image of a man holding fuel dispenser near his head. | freesvg_6175.svg |
+| Vector graphics of golden dollar coin. Illustration of golden money. | freesvg_6177.svg |
+| Vector set of locked and unlocked floppy disks in black and white. | freesvg_6179.svg |
+| Green vector label for organic food. | freesvg_6180.svg |
+| Vector box label for fragile goods. Shipping sticker warning for fragile goods inside the package. | freesvg_6181.svg |
+| Vector graphics of blank tag. Image of product label in svg format. | freesvg_6184.svg |
+| Vector graphics of a blank product label. | freesvg_6185.svg |
+| Clip art of Soviet old-fashioned matchbox label. | freesvg_6186.svg |
+| Vector graphics of white peeling label with barcode. | freesvg_6187.svg |
+| Vector label on Soviet-Estonian matchbox. | freesvg_6188.svg |
+| Vector graphics of Soviet-Estonian matchbox label with a drawing of Viking ship. | freesvg_6189.svg |
+| Black and white vector blank label with flowers and decorative elements. | freesvg_6190.svg |
+| Illustration of simple frame with decorated borders. | freesvg_6191.svg |
+| Simple vector frame with tribal clip art of a dragon. | freesvg_6192.svg |
+| Vector graphics of a Linux keyboard key with an image of a penguin. | freesvg_6193.svg |
+| Vector graphics of dropper bottle with blank white label. | freesvg_6194.svg |
+| Simple vector badge with text "I love Romania". | freesvg_6196.svg |
+| CD label template for printing. The top layers contain some print marks which should be removed before printing. | freesvg_6201.svg |
+| Blank vector tag. Image of an empty clothing label. | freesvg_6202.svg |
+| Transgenic cotton vector label for agricultural products. | freesvg_6204.svg |
+| Non-transgenic cotton vector icon for agricultural products. | freesvg_6205.svg |
+| Red discount label with text "40% off". Vector graphics of a discount sticker for stores and shops. | freesvg_6206.svg |
+| Illustration of 3D vector rubber stamp. | freesvg_6207.svg |
+| Vector graphics of wavy red banner. Image of red ribbon decorated with golden stripes. | freesvg_6208.svg |
+| Wavy red ribbon decorated with yellow stripes. | freesvg_6209.svg |
+| Vector illustration of waving red banner. Image of glossy ribbon. | freesvg_6211.svg |
+| Vector image of red ribbon. Illustration of waving banner. | freesvg_6212.svg |
+| An Inkscape vector drawing of pink liquid soap in a glass dispenser. | freesvg_6213.svg |
+| Vector graphics of a blank label. Outline image of a product sticker. | freesvg_6214.svg |
+| Vector illustration of a Soviet-Estonian matchbox label. | freesvg_6216.svg |
+| Vector image of bamboo stalks with leaves. Color drawing of plants. Graphics of the fastest-growing plants in the world. | freesvg_6235.svg |
+| Vector image of parrot. Blue macaw on a branch vector drawing. | freesvg_6244.svg |
+| A blue elephant vector drawing. Cartoon image of large mammal. | freesvg_6245.svg |
+| Colorful vector image of gecko, tropical lizard. | freesvg_6246.svg |
 | Gold fish with big mouth. | freesvg_64779.svg |
 | Vector image of red train. | freesvg_68873.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
