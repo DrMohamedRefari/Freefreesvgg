@@ -1,0 +1,662 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg21907" viewBox="0 0 174.64 150.18" version="1.1">
+  <defs id="defs21909">
+    <radialGradient id="radialGradient27415" gradientUnits="userSpaceOnUse" cy="500.28" cx="275.36" gradientTransform="matrix(1.6481 .00032165 -.000085511 .50827 -595.37 529.47)" r="76.21">
+      <stop id="stop39122-0" stop-color="#980101" offset="0"/>
+      <stop id="stop39124-6" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient27417" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(-4.2294 65.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient40420-91">
+      <stop id="stop40422-4" stop-opacity=".58462" offset="0"/>
+      <stop id="stop40424-6" stop-color="#eee" stop-opacity=".43077" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient27419" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(-4.2294 75.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27421" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(-4.2294 70.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27423" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(-4.2294 80.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27425" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(.77058 65.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27427" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(.77058 75.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27429" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(.77058 70.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27431" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(.77058 80.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27433" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(5.7706 65.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27435" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(5.7706 75.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27437" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(5.7706 70.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27439" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(5.7706 80.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27441" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(10.771 65.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27443" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(10.771 75.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27445" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(10.771 70.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27447" y2="374.54" xlink:href="#linearGradient40420-91" gradientUnits="userSpaceOnUse" x2="230.32" gradientTransform="translate(10.771 80.979)" y1="378.79" x1="226.79"/>
+    <linearGradient id="linearGradient27609" y2="412.41" gradientUnits="userSpaceOnUse" x2="205.17" gradientTransform="translate(-335.14 364.82)" y1="396.86" x1="205.17">
+      <stop id="stop41822-6" stop-color="#eee" offset="0"/>
+      <stop id="stop41824-0" stop-color="#eee" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient13787" gradientUnits="userSpaceOnUse" cy="510.29" cx="284.34" gradientTransform="matrix(.0034379 1.4953 -1.3423 .00067482 -498.55 -974.31)" r="88.206">
+      <stop id="stop39102" stop-color="#ccc" offset="0"/>
+      <stop id="stop39104" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(1260.6 552.87)">
+    <path id="rect35758" style="color:#000000" d="m-1246.9-552.14h147.19c7.2022 0 13 5.6937 13 12.766v123.18c0 7.0724-5.7982 12.766-13 12.766h-147.19c-7.2022 0-13-5.6937-13-12.766v-123.18c0-7.0724 5.7982-12.766 13-12.766z" stroke-dashoffset="1.4" stroke="#000" stroke-linecap="round" stroke-miterlimit="6" stroke-width=".67518" fill="url(#radialGradient13787)"/>
+    <g id="g35760" transform="translate(-1051.9 -1304.5)">
+      <path id="rect35762" style="color:#000000" d="m-197.4 762h151.71v26.059h-151.71z" stroke="#000" stroke-width=".7124" fill="url(#radialGradient27415)"/>
+      <g id="g35764" opacity=".53086" stroke="#980101" stroke-width=".1" transform="translate(-414.92 325.61)">
+        <g id="g35766" opacity=".55144">
+          <path id="path35768" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35770" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35772" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35774" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35776" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35778" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35780" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35782" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35784" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35786" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35788" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35790" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35792" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35794" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35796" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35798" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g35800" opacity=".55144" transform="translate(25 5.8594e-7)">
+          <path id="path35802" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35804" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35806" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35808" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35810" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35812" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35814" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35816" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35818" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35820" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35822" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35824" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35826" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35828" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35830" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35832" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g35834" opacity=".55144" transform="translate(50 5.8594e-7)">
+          <path id="path35836" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35838" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35840" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35842" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35844" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35846" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35848" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35850" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35852" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35854" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35856" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35858" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35860" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35862" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35864" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35866" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g35868" opacity=".55144" transform="translate(75 5.8594e-7)">
+          <path id="path35870" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35872" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35874" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35876" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35878" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35880" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35882" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35884" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35886" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35888" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35890" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35892" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35894" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35896" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35898" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35900" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g35902" opacity=".55144" transform="translate(100 5.8594e-7)">
+          <path id="path35904" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35906" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35908" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35910" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35912" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35914" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35916" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35918" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35920" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35922" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35924" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35926" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35928" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35930" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35932" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35934" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g35936" opacity=".55144" transform="translate(125 5.8594e-7)">
+          <path id="path35938" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35940" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35942" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35944" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35946" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35948" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35950" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35952" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path35954" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path35956" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path35958" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path35960" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path35962" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path35964" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path35966" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path35968" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+      </g>
+      <path id="path35970" d="m-195.22 787.62v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3803 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662" stroke="#f44800" stroke-width=".1" fill="none"/>
+      <path id="path35972" d="m-46.881 765.06h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.059h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7" stroke="#fd3301" stroke-width=".1" fill="none"/>
+      <path id="rect35974" opacity=".39506" stroke-linejoin="round" d="m-194.88 763.71h146.83v20.986h-146.83z" stroke="#980101" stroke-linecap="round" stroke-width=".20431" fill="url(#linearGradient27609)"/>
+    </g>
+    <g id="g35976" transform="translate(-1051.9 -1272.1)">
+      <path id="rect35978" style="color:#000000" d="m-197.4 762h151.71v26.059h-151.71z" stroke="#000" stroke-width=".7124" fill="url(#radialGradient27415)"/>
+      <g id="g35980" opacity=".53086" stroke="#980101" stroke-width=".1" transform="translate(-414.92 325.61)">
+        <g id="g35982" opacity=".55144">
+          <path id="path35984" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path35986" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path35988" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path35990" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path35992" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path35994" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path35996" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path35998" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36000" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36002" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36004" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36006" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36008" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36010" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36012" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36014" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36016" opacity=".55144" transform="translate(25 5.8594e-7)">
+          <path id="path36018" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36020" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36022" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36024" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36026" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36028" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36030" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36032" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36034" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36036" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36038" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36040" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36042" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36044" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36046" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36048" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36050" opacity=".55144" transform="translate(50 5.8594e-7)">
+          <path id="path36052" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36054" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36056" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36058" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36060" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36062" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36064" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36066" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36068" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36070" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36072" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36074" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36076" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36078" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36080" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36082" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36084" opacity=".55144" transform="translate(75 5.8594e-7)">
+          <path id="path36086" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36088" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36090" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36092" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36094" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36096" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36098" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36100" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36102" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36104" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36106" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36108" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36110" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36112" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36114" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36116" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36118" opacity=".55144" transform="translate(100 5.8594e-7)">
+          <path id="path36120" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36122" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36124" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36126" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36128" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36130" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36132" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36134" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36136" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36138" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36140" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36142" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36144" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36146" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36148" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36150" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36152" opacity=".55144" transform="translate(125 5.8594e-7)">
+          <path id="path36154" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36156" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36158" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36160" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36162" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36164" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36166" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36168" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36170" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36172" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36174" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36176" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36178" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36180" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36182" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36184" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+      </g>
+      <path id="path36186" d="m-195.22 787.62v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3803 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662" stroke="#f44800" stroke-width=".1" fill="none"/>
+      <path id="path36188" d="m-46.881 765.06h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.059h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7" stroke="#fd3301" stroke-width=".1" fill="none"/>
+      <path id="rect36190" opacity=".39506" stroke-linejoin="round" d="m-194.88 763.71h146.83v20.986h-146.83z" stroke="#980101" stroke-linecap="round" stroke-width=".20431" fill="url(#linearGradient27609)"/>
+    </g>
+    <g id="g36192" transform="translate(-1051.9 -1238.9)">
+      <path id="rect36194" style="color:#000000" d="m-197.4 762h151.71v26.059h-151.71z" stroke="#000" stroke-width=".7124" fill="url(#radialGradient27415)"/>
+      <g id="g36196" opacity=".53086" stroke="#980101" stroke-width=".1" transform="translate(-414.92 325.61)">
+        <g id="g36198" opacity=".55144">
+          <path id="path36200" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36202" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36204" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36206" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36208" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36210" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36212" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36214" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36216" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36218" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36220" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36222" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36224" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36226" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36228" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36230" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36232" opacity=".55144" transform="translate(25 5.8594e-7)">
+          <path id="path36234" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36236" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36238" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36240" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36242" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36244" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36246" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36248" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36250" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36252" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36254" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36256" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36258" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36260" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36262" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36264" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36266" opacity=".55144" transform="translate(50 5.8594e-7)">
+          <path id="path36268" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36270" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36272" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36274" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36276" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36278" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36280" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36282" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36284" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36286" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36288" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36290" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36292" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36294" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36296" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36298" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36300" opacity=".55144" transform="translate(75 5.8594e-7)">
+          <path id="path36302" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36304" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36306" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36308" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36310" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36312" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36314" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36316" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36318" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36320" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36322" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36324" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36326" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36328" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36330" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36332" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36334" opacity=".55144" transform="translate(100 5.8594e-7)">
+          <path id="path36336" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36338" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36340" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36342" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36344" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36346" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36348" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36350" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36352" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36354" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36356" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36358" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36360" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36362" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36364" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36366" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36368" opacity=".55144" transform="translate(125 5.8594e-7)">
+          <path id="path36370" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36372" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36374" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36376" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36378" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36380" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36382" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36384" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36386" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36388" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36390" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36392" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36394" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36396" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36398" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36400" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+      </g>
+      <path id="path36402" d="m-195.22 787.62v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3803 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662" stroke="#f44800" stroke-width=".1" fill="none"/>
+      <path id="path36404" d="m-46.881 765.06h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.059h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7" stroke="#fd3301" stroke-width=".1" fill="none"/>
+      <path id="rect36406" opacity=".39506" stroke-linejoin="round" d="m-194.88 763.71h146.83v20.986h-146.83z" stroke="#980101" stroke-linecap="round" stroke-width=".20431" fill="url(#linearGradient27609)"/>
+    </g>
+    <g id="g36408" transform="translate(-1051.9 -1205)">
+      <path id="rect36410" style="color:#000000" d="m-197.4 762h151.71v26.059h-151.71z" stroke="#000" stroke-width=".7124" fill="url(#radialGradient27415)"/>
+      <g id="g36412" opacity=".53086" stroke="#980101" stroke-width=".1" transform="translate(-414.92 325.61)">
+        <g id="g36414" opacity=".55144">
+          <path id="path36416" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36418" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36420" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36422" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36424" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36426" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36428" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36430" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36432" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36434" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36436" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36438" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36440" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36442" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36444" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36446" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36448" opacity=".55144" transform="translate(25 5.8594e-7)">
+          <path id="path36450" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36452" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36454" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36456" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36458" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36460" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36462" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36464" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36466" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36468" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36470" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36472" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36474" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36476" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36478" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36480" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36482" opacity=".55144" transform="translate(50 5.8594e-7)">
+          <path id="path36484" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36486" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36488" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36490" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36492" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36494" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36496" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36498" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36500" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36502" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36504" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36506" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36508" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36510" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36512" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36514" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36516" opacity=".55144" transform="translate(75 5.8594e-7)">
+          <path id="path36518" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36520" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36522" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36524" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36526" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36528" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36530" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36532" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36534" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36536" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36538" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36540" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36542" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36544" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36546" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36548" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36550" opacity=".55144" transform="translate(100 5.8594e-7)">
+          <path id="path36552" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36554" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36556" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36558" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36560" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36562" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36564" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36566" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36568" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36570" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36572" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36574" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36576" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36578" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36580" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36582" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+        <g id="g36584" opacity=".55144" transform="translate(125 5.8594e-7)">
+          <path id="path36586" opacity=".80658" d="m222.19 444.84v-5h5v5z" fill="url(#linearGradient27417)"/>
+          <path id="path36588" opacity=".80658" d="m222.19 454.84v-5h5v5z" fill="url(#linearGradient27419)"/>
+          <path id="path36590" opacity=".80658" d="m222.19 449.84v-5h5v5z" fill="url(#linearGradient27421)"/>
+          <path id="path36592" opacity=".80658" d="m222.19 459.84v-5h5v5z" fill="url(#linearGradient27423)"/>
+          <path id="path36594" opacity=".80658" d="m227.19 444.84v-5h5v5z" fill="url(#linearGradient27425)"/>
+          <path id="path36596" opacity=".80658" d="m227.19 454.84v-5h5v5z" fill="url(#linearGradient27427)"/>
+          <path id="path36598" opacity=".80658" d="m227.19 449.84v-5h5v5z" fill="url(#linearGradient27429)"/>
+          <path id="path36600" opacity=".80658" d="m227.19 459.84v-5h5v5z" fill="url(#linearGradient27431)"/>
+          <path id="path36602" opacity=".80658" d="m232.19 444.84v-5h5v5z" fill="url(#linearGradient27433)"/>
+          <path id="path36604" opacity=".80658" d="m232.19 454.84v-5h5v5z" fill="url(#linearGradient27435)"/>
+          <path id="path36606" opacity=".80658" d="m232.19 449.84v-5h5v5z" fill="url(#linearGradient27437)"/>
+          <path id="path36608" opacity=".80658" d="m232.19 459.84v-5h5v5z" fill="url(#linearGradient27439)"/>
+          <path id="path36610" opacity=".80658" d="m237.19 444.84v-5h5v5z" fill="url(#linearGradient27441)"/>
+          <path id="path36612" opacity=".80658" d="m237.19 454.84v-5h5v5z" fill="url(#linearGradient27443)"/>
+          <path id="path36614" opacity=".80658" d="m237.19 449.84v-5h5v5z" fill="url(#linearGradient27445)"/>
+          <path id="path36616" opacity=".80658" d="m237.19 459.84v-5h5v5z" fill="url(#linearGradient27447)"/>
+        </g>
+      </g>
+      <path id="path36618" d="m-195.22 787.62v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3803 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662m3.3804 25.662v-25.662" stroke="#f44800" stroke-width=".1" fill="none"/>
+      <path id="path36620" d="m-46.881 765.06h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.059h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7m150.7 2.0589h-150.7" stroke="#fd3301" stroke-width=".1" fill="none"/>
+      <path id="rect36622" opacity=".39506" stroke-linejoin="round" d="m-194.88 763.71h146.83v20.986h-146.83z" stroke="#980101" stroke-linecap="round" stroke-width=".20431" fill="url(#linearGradient27609)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Solar Panel 2</dc:title>
+        <dc:date>2013-04-10T19:44:08</dc:date>
+        <dc:description>A solar panel. Drawn with Inkscape.</dc:description>
+        <dc:source>http://openclipart.org/detail/176944/solar-panel-2-by-merlin2525-176944</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Merlin2525</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ambiente</rdf:li>
+            <rdf:li>avenir</rdf:li>
+            <rdf:li>bateria</rdf:li>
+            <rdf:li>bater&#xC3;&#xAD;a</rdf:li>
+            <rdf:li>batterie</rdf:li>
+            <rdf:li>battery</rdf:li>
+            <rdf:li>cell</rdf:li>
+            <rdf:li>cells</rdf:li>
+            <rdf:li>cellule</rdf:li>
+            <rdf:li>cellules</rdf:li>
+            <rdf:li>celula</rdf:li>
+            <rdf:li>celulas</rdf:li>
+            <rdf:li>clean</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>comercial</rdf:li>
+            <rdf:li>commercial</rdf:li>
+            <rdf:li>commerciale</rdf:li>
+            <rdf:li>continu</rdf:li>
+            <rdf:li>corriente</rdf:li>
+            <rdf:li>courant</rdf:li>
+            <rdf:li>cristal</rdf:li>
+            <rdf:li>crystal</rdf:li>
+            <rdf:li>current</rdf:li>
+            <rdf:li>c&#xC3;&#xA9;lula</rdf:li>
+            <rdf:li>c&#xC3;&#xA9;lulas</rdf:li>
+            <rdf:li>dc</rdf:li>
+            <rdf:li>diode</rdf:li>
+            <rdf:li>diodes</rdf:li>
+            <rdf:li>diodo</rdf:li>
+            <rdf:li>diodos</rdf:li>
+            <rdf:li>direct</rdf:li>
+            <rdf:li>directa</rdf:li>
+            <rdf:li>eco</rdf:li>
+            <rdf:li>ecologia</rdf:li>
+            <rdf:li>ecologie</rdf:li>
+            <rdf:li>ecology</rdf:li>
+            <rdf:li>ecolog&#xC3;&#xAD;a</rdf:li>
+            <rdf:li>efecto</rdf:li>
+            <rdf:li>effect</rdf:li>
+            <rdf:li>effet</rdf:li>
+            <rdf:li>efficace</rdf:li>
+            <rdf:li>efficacite</rdf:li>
+            <rdf:li>efficacit&#xC3;&#xA9;</rdf:li>
+            <rdf:li>efficiency</rdf:li>
+            <rdf:li>efficient</rdf:li>
+            <rdf:li>eficiencia</rdf:li>
+            <rdf:li>eficiente</rdf:li>
+            <rdf:li>electicite</rdf:li>
+            <rdf:li>electric</rdf:li>
+            <rdf:li>electricidad</rdf:li>
+            <rdf:li>electricity</rdf:li>
+            <rdf:li>electrico</rdf:li>
+            <rdf:li>electrique</rdf:li>
+            <rdf:li>el&#xC3;&#xA9;ctrico</rdf:li>
+            <rdf:li>energia</rdf:li>
+            <rdf:li>energie</rdf:li>
+            <rdf:li>energy</rdf:li>
+            <rdf:li>energ&#xC3;&#xAD;a</rdf:li>
+            <rdf:li>entorno</rdf:li>
+            <rdf:li>enviroment</rdf:li>
+            <rdf:li>environment</rdf:li>
+            <rdf:li>environnement</rdf:li>
+            <rdf:li>foton</rdf:li>
+            <rdf:li>fotones</rdf:li>
+            <rdf:li>fotovoltaica</rdf:li>
+            <rdf:li>fotovoltaico</rdf:li>
+            <rdf:li>fot&#xC3;&#xB3;n</rdf:li>
+            <rdf:li>futur</rdf:li>
+            <rdf:li>future</rdf:li>
+            <rdf:li>futuro</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>inversor</rdf:li>
+            <rdf:li>inverter</rdf:li>
+            <rdf:li>l'efficacite</rdf:li>
+            <rdf:li>l'efficacit&#xC3;&#xA9;</rdf:li>
+            <rdf:li>l'&#xC3;&#xA9;lectricit&#xC3;&#xA9;</rdf:li>
+            <rdf:li>limpia</rdf:li>
+            <rdf:li>medio</rdf:li>
+            <rdf:li>module</rdf:li>
+            <rdf:li>modulo</rdf:li>
+            <rdf:li>monocristalino</rdf:li>
+            <rdf:li>monocristallin</rdf:li>
+            <rdf:li>monocrystaline</rdf:li>
+            <rdf:li>monocrystalline</rdf:li>
+            <rdf:li>m&#xC3;&#xB3;dulo</rdf:li>
+            <rdf:li>nettoyer</rdf:li>
+            <rdf:li>onduleur</rdf:li>
+            <rdf:li>panel</rdf:li>
+            <rdf:li>panneau</rdf:li>
+            <rdf:li>photon</rdf:li>
+            <rdf:li>photons</rdf:li>
+            <rdf:li>photovoltaic</rdf:li>
+            <rdf:li>photovoltaique</rdf:li>
+            <rdf:li>photovolta&#xC3;&#xAF;que</rdf:li>
+            <rdf:li>policristalino</rdf:li>
+            <rdf:li>polycristallin</rdf:li>
+            <rdf:li>polycrystaline</rdf:li>
+            <rdf:li>polycrystalline</rdf:li>
+            <rdf:li>porvenir</rdf:li>
+            <rdf:li>rastreador</rdf:li>
+            <rdf:li>residencial</rdf:li>
+            <rdf:li>residential</rdf:li>
+            <rdf:li>residentiel</rdf:li>
+            <rdf:li>r&#xC3;&#xA9;sidentiel</rdf:li>
+            <rdf:li>silicio</rdf:li>
+            <rdf:li>silicium</rdf:li>
+            <rdf:li>silicon</rdf:li>
+            <rdf:li>sol</rdf:li>
+            <rdf:li>solaire</rdf:li>
+            <rdf:li>solar</rdf:li>
+            <rdf:li>soleil</rdf:li>
+            <rdf:li>sun</rdf:li>
+            <rdf:li>technologie</rdf:li>
+            <rdf:li>technology</rdf:li>
+            <rdf:li>tecnologia</rdf:li>
+            <rdf:li>tecnolog&#xC3;&#xAD;a</rdf:li>
+            <rdf:li>tracker</rdf:li>
+            <rdf:li>traqueur</rdf:li>
+            <rdf:li>verde</rdf:li>
+            <rdf:li>vert</rdf:li>
+            <rdf:li>volt</rdf:li>
+            <rdf:li>voltio</rdf:li>
+            <rdf:li>&#xC3;&#xA9;cologie</rdf:li>
+            <rdf:li>&#xC3;&#xA9;lectrique</rdf:li>
+            <rdf:li>&#xC3;&#xA9;nergie</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
