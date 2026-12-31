@@ -8436,9 +8436,109 @@
 | Silhouette of person driving a motorbike. | freesvg_49257.svg |
 | Vector image of colorful balloons. | freesvg_49258.svg |
 | Jeep with floral pattern. | freesvg_49259.svg |
+| Vector image of ''Happy Halloween'' wallpaper. | freesvg_49275.svg |
 | Wallpaper for Halloween. | freesvg_49276.svg |
 | Vector image of ''Happy Halloween'' poster. | freesvg_49277.svg |
 | Cartoon image of Jack O'Lantern. | freesvg_49278.svg |
+| Creepy image of Jack O'Lantern. | freesvg_49279.svg |
+| A donut with chocolate frosting and Halloween sprinkles. | freesvg_49280.svg |
+| A chocolate donut with orange sprinkles. | freesvg_49281.svg |
+| Halloween image of castle with graves. | freesvg_49297.svg |
+| A purple eye mask for Halloween. | freesvg_49300.svg |
+| Colorful image of a bat with Halloween motifs. | freesvg_49301.svg |
+| Vector image of demon's symbol. | freesvg_49302.svg |
+| Cartoon image of witch's face. | freesvg_49304.svg |
+| Silhouette of ''Trick or treat'' poster. | freesvg_49305.svg |
+| Wallpaper with Halloween scenario. | freesvg_49307.svg |
+| Inverse silhouette of Halloween tree. | freesvg_49308.svg |
+| Silhouette of Halloween tree. | freesvg_49309.svg |
+| Scary tree on red background. | freesvg_49310.svg |
+| Hazard statement for evil souls. | freesvg_49311.svg |
+| Hazard symbol with statement. | freesvg_49312.svg |
+| Hazard cat symbol with statement. | freesvg_49313.svg |
+| ''Happy Halloween'' with net and spider. | freesvg_49314.svg |
+| Smiling pumpkins carved for Halloween. | freesvg_49315.svg |
+| Scary scene for Halloween poster. | freesvg_49316.svg |
+| Caricature for Halloween night. | freesvg_49317.svg |
+| Vector image of Halloween spider net. | freesvg_49318.svg |
+| Silhouette of haunted house. | freesvg_49319.svg |
+| Full Moon with owls. | freesvg_49320.svg |
+| Stencil for Halloween holiday. | freesvg_49321.svg |
+| Wallpaper with bats and pumpkins. | freesvg_49323.svg |
+| Vector image of Halloween pattern. on poster. | freesvg_49324.svg |
+| Cartoon image of cool pumpkin. | freesvg_49325.svg |
+| Pumpkin with ''Halloween'' title. | freesvg_49327.svg |
+| Animated beast image. | freesvg_49328.svg |
+| A spider net over a purple background. | freesvg_49329.svg |
+| Black spider on a web. | freesvg_49330.svg |
+| Silhouette of bat. | freesvg_49331.svg |
+| A spider on a web over a blue background. | freesvg_49332.svg |
+| Black image of vegetation. | freesvg_49333.svg |
+| Vector image of fall tree. | freesvg_49334.svg |
+| Vector image of abstract colorful tree. | freesvg_49335.svg |
+| Abstract plant with rainbow colors. | freesvg_49337.svg |
+| Silhouette of unusual plant. | freesvg_49338.svg |
+| Vector image of unusual green tree. | freesvg_49339.svg |
+| Vintage silhouette of children walking with umbrellas. | freesvg_49340.svg |
+| Silhouette of nature's landscape. | freesvg_49341.svg |
+| Simple image of bush. | freesvg_49343.svg |
+| Vector image of four trees. | freesvg_49344.svg |
+| Black image of abstract tree. | freesvg_49389.svg |
+| Abstract image of colorful tree. | freesvg_49390.svg |
+| Man reading book under tree. | freesvg_49391.svg |
+| Tree silhouette without leafs. | freesvg_49392.svg |
+| Silhouette of tree on hill. | freesvg_49393.svg |
+| Silhouette of wild nature. | freesvg_49394.svg |
+| Silhouette of boy and girl holding hands. | freesvg_49395.svg |
+| Silhouette of tree with roots. | freesvg_49396.svg |
+| Nomadic horseman and sky father in Greek culture. | freesvg_49397.svg |
+| Postard with nature motifs. | freesvg_49398.svg |
+| Black image of tree with leafs. | freesvg_49399.svg |
+| Abstract image of silver tree. | freesvg_49412.svg |
+| Simple illustration of red tree. | freesvg_49413.svg |
+| Unusual image of prismatic tree. | freesvg_49415.svg |
+| Vector image of simple analog clock. | freesvg_49442.svg |
+| Red juicy tomato image. | freesvg_49443.svg |
+| Blue image of water drop. | freesvg_49444.svg |
+| Vector image of blood drop. | freesvg_49445.svg |
+| Vector drawing of slime drop. | freesvg_49446.svg |
+| Vector image of purple drop. | freesvg_49447.svg |
+| Vector image of standard battery. | freesvg_49448.svg |
+| Simple image of opened envelope. | freesvg_49450.svg |
+| Closed envelope icon. | freesvg_49451.svg |
+| Vector image of envelope knife. | freesvg_49452.svg |
+| Vector image of light bulb on. | freesvg_49453.svg |
+| Vector image of pair of onions. | freesvg_49455.svg |
+| Vector image of red pocket knife. | freesvg_49456.svg |
+| An opened, red Swiss knife. | freesvg_49457.svg |
+| Realistic knife image. | freesvg_49458.svg |
+| Simple image of compas. | freesvg_49459.svg |
+| Vector image of spring leaf. | freesvg_49460.svg |
+| Colorful image of burger. | freesvg_49461.svg |
+| Simple image f black billiard ball. | freesvg_49462.svg |
+| Vector image of extraterrestrial. | freesvg_49463.svg |
+| A red home icon. | freesvg_49465.svg |
+| Vector image of standard revolver. | freesvg_49466.svg |
+| Pair of cherries. | freesvg_49467.svg |
+| Simple image of green suitcase. | freesvg_49468.svg |
+| Vector image of key hole. | freesvg_49469.svg |
+| Blurred image of lily. | freesvg_49470.svg |
+| A typical desktop webcam. | freesvg_49471.svg |
+| Cherry-topped ice cream, in cone. | freesvg_49472.svg |
+| Vector illustration of girl waiting. | freesvg_49473.svg |
+| Realistic image of perfect eye. | freesvg_49474.svg |
+| Vector image of egg with shadow. | freesvg_49475.svg |
+| Vector image of loud speaker. | freesvg_49476.svg |
+| Hot cup of coffee on a saucer. | freesvg_49477.svg |
+| Vector image of eagle's head. | freesvg_49478.svg |
+| A caterpillar crawling upside down. | freesvg_49479.svg |
+| Retro image of cassette. | freesvg_49480.svg |
+| ''Chico and son'' piano. | freesvg_49481.svg |
+| A man looking downward with smooth skin. | freesvg_49485.svg |
+| Electronic measuring instrument that combines several measurement functions. | freesvg_49486.svg |
+| Vector image of multi-meter. | freesvg_49487.svg |
+| Old Soviet measuring instruments. | freesvg_49488.svg |
+| Vector illustration of Havana's cigar. | freesvg_49489.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
