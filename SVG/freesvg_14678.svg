@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg5064"
+    sodipodi:docname="terrain de foot.svg"
+    viewBox="0 0 598.11 347.09"
+    version="1.1"
+    inkscape:version="0.48.2 r9819"
+  >
+  <defs
+      id="defs5066"
+    >
+    <linearGradient
+        id="linearGradient5642"
+        y2="1271.6"
+        gradientUnits="userSpaceOnUse"
+        x2="1015.2"
+        gradientTransform="matrix(5.6383 0 0 5.6383 -4875 -6729.1)"
+        y1="1250.3"
+        x1="879.58"
+        inkscape:collect="always"
+      >
+      <stop
+          id="stop4942"
+          style="stop-color:#4ff700"
+          offset="0"
+      />
+      <stop
+          id="stop4944"
+          style="stop-color:#fff7ff"
+          offset="1"
+      />
+    </linearGradient
+    >
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="-8"
+      fit-margin-left="0"
+      pagecolor="#ffffff"
+      inkscape:window-height="1018"
+      inkscape:window-maximized="1"
+      inkscape:zoom="0.7"
+      inkscape:window-x="-8"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="343.01112"
+      inkscape:cy="11.147995"
+      fit-margin-top="0"
+      fit-margin-right="0"
+      fit-margin-bottom="0"
+      inkscape:window-width="1920"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="px"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Calque 1"
+      inkscape:groupmode="layer"
+      transform="translate(-81.707 -227.29)"
+    >
+    <g
+        id="g5625"
+      >
+      <path
+          id="path4938"
+          d="m679.77 426.44-258.84 131.02-339.22-269.97 193.31-49.33z"
+          sodipodi:nodetypes="ccccc"
+          style="color:#000000;fill:url(#linearGradient5642)"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4948"
+          d="m420.81 557.44-0.0554 16.913 259.03-131.52 0.0317-16.42z"
+          sodipodi:nodetypes="ccccc"
+          style="color:#000000;fill:#704b2d"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4950"
+          d="m420.87 557.3-339.14-269.78 0.011 14.07 339.02 272.8z"
+          sodipodi:nodetypes="ccccc"
+          style="color:#000000;fill:#a36d41"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4952"
+          d="m97.313 293.53 178.72-47.82 388.14 179.72-242.78 121.28z"
+          sodipodi:nodetypes="ccccc"
+          style="stroke-linejoin:round;color:#000000;stroke:#ffffff;stroke-linecap:round;stroke-miterlimit:0;stroke-width:5.638;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4954"
+          d="m213.22 385.57 206.79-74.92"
+          sodipodi:nodetypes="cc"
+          style="color:#000000;stroke:#ffffff;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4956"
+          d="m464.56 525.35-84.821-66.193 147.5-64.942 95.147 50.975"
+          sodipodi:nodetypes="cccc"
+          style="stroke-linejoin:round;color:#000000;stroke:#ffffff;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4958"
+          d="m137.08 282.46 38.26 26.682 113.27-32.723-42.288-23.158"
+          style="stroke-linejoin:round;color:#000000;stroke:#ffffff;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path4962"
+          sodipodi:rx="9.9107141"
+          sodipodi:ry="5.0000005"
+          style="stroke:#ffffff;stroke-miterlimit:0;fill:none"
+          sodipodi:type="arc"
+          d="m936.16 1260.3c0 2.7614-4.4372 5-9.9107 5s-9.9107-2.2386-9.9107-5 4.4372-5 9.9107-5 9.9107 2.2386 9.9107 5z"
+          transform="matrix(4.8713 0 0 5.6282 -4195.5 -6746.8)"
+          sodipodi:cy="1260.3318"
+          sodipodi:cx="926.25"
+      />
+      <path
+          id="path4970"
+          sodipodi:rx="1.9636286"
+          sodipodi:ry="1.1537119"
+          style="fill:#ffffff"
+          sodipodi:type="arc"
+          d="m925.89 1269.2c0 0.6372-0.87915 1.1537-1.9636 1.1537-1.0845 0-1.9636-0.5165-1.9636-1.1537s0.87915-1.1537 1.9636-1.1537c1.0845 0 1.9636 0.5165 1.9636 1.1537z"
+          transform="matrix(5.6383 0 0 5.6383 -4893.2 -6808.8)"
+          sodipodi:cy="1269.2157"
+          sodipodi:cx="923.92859"
+      />
+      <path
+          id="path4970-2"
+          sodipodi:rx="1.9636286"
+          sodipodi:ry="1.1537119"
+          style="fill:#ffffff"
+          sodipodi:type="arc"
+          d="m925.89 1269.2c0 0.6372-0.87915 1.1537-1.9636 1.1537-1.0845 0-1.9636-0.5165-1.9636-1.1537s0.87915-1.1537 1.9636-1.1537c1.0845 0 1.9636 0.5165 1.9636 1.1537z"
+          transform="matrix(3.1004 0 0 3.1004 -2645.9 -3655.2)"
+          sodipodi:cy="1269.2157"
+          sodipodi:cx="923.92859"
+      />
+      <path
+          id="path4970-2-1"
+          sodipodi:rx="1.9636286"
+          sodipodi:ry="1.1537119"
+          style="fill:#ffffff"
+          sodipodi:type="arc"
+          d="m925.89 1269.2c0 0.6372-0.87915 1.1537-1.9636 1.1537-1.0845 0-1.9636-0.5165-1.9636-1.1537s0.87915-1.1537 1.9636-1.1537c1.0845 0 1.9636 0.5165 1.9636 1.1537z"
+          transform="matrix(3.1004 0 0 3.1004 -2373.2 -3494.2)"
+          sodipodi:cy="1269.2157"
+          sodipodi:cx="923.92859"
+      />
+      <path
+          id="path5025"
+          d="m490.95 409.52c-29.687-1.3673-58.161-0.96641-65.499 30.258"
+          sodipodi:nodetypes="cc"
+          style="color:#000000;stroke:#ffffff;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path5027"
+          d="m256.01 286.35c-1.3763 16.064-17.896 20.656-50.594 13.941"
+          sodipodi:nodetypes="cc"
+          style="color:#000000;stroke:#ffffff;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path5029"
+          d="m157.76 276.5 0.35522-34.645 65.855-11.747-0.0461 29.053"
+          sodipodi:nodetypes="cccc"
+          style="stroke-linejoin:round;color:#000000;stroke:#000000;stroke-linecap:round;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+      <path
+          id="path5031"
+          d="m495.23 508.95v-53.867l98.249-42.005-0.25311 47.713"
+          sodipodi:nodetypes="cccc"
+          style="stroke-linejoin:round;color:#000000;stroke:#000000;stroke-linecap:round;stroke-miterlimit:0;stroke-width:5.6383;fill:none"
+          inkscape:connector-curvature="0"
+      />
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Football field</dc:title
+        >
+        <dc:date
+          >2012-07-03T11:56:49</dc:date
+        >
+        <dc:description
+          >terrain de football pour carte</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/171021/football-field-by-lolonene-171021</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >lolonene</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >field</rdf:li
+            >
+            <rdf:li
+              >foot</rdf:li
+            >
+            <rdf:li
+              >football</rdf:li
+            >
+            <rdf:li
+              >terrain</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

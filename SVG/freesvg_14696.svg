@@ -1,0 +1,1036 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg2"
+    sodipodi:docname="bilson.svg"
+    inkscape:export-filename="/home/yekcim/Desktop/footbomb_ico.png"
+    viewBox="0 0 48 48"
+    sodipodi:version="0.32"
+    inkscape:export-xdpi="90"
+    version="1.0"
+    inkscape:output_extension="org.inkscape.output.svg.inkscape"
+    inkscape:export-ydpi="90"
+    inkscape:version="0.46"
+    sodipodi:docbase="/home/yekcim/Mes dessins/Wormux/weapons"
+  >
+  <defs
+      id="defs4"
+    >
+    <linearGradient
+        id="linearGradient3851"
+      >
+      <stop
+          id="stop3853"
+          style="stop-color:#dcdcdc"
+          offset="0"
+      />
+      <stop
+          id="stop3855"
+          style="stop-color:white"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient3749"
+      >
+      <stop
+          id="stop3751"
+          style="stop-color:#722e00"
+          offset="0"
+      />
+      <stop
+          id="stop3813"
+          style="stop-color:#722e00"
+          offset=".5"
+      />
+      <stop
+          id="stop3753"
+          style="stop-color:#722e00;stop-opacity:0"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient3306"
+        y2="273.73"
+        xlink:href="#linearGradient3851"
+        gradientUnits="userSpaceOnUse"
+        x2="-746.71"
+        gradientTransform="matrix(.095278 0 0 .095278 312.86 115.93)"
+        y1="401.66"
+        x1="-746.71"
+        inkscape:collect="always"
+    />
+    <radialGradient
+        id="radialGradient3310"
+        xlink:href="#linearGradient3749"
+        gradientUnits="userSpaceOnUse"
+        cy="260.15"
+        cx="-601.8"
+        gradientTransform="matrix(1 0 0 1.2 0 -52.03)"
+        r="2.5254"
+        inkscape:collect="always"
+    />
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="49"
+      pagecolor="#ffffff"
+      inkscape:window-height="722"
+      inkscape:zoom="2.918644"
+      inkscape:window-x="8"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="-21.805447"
+      inkscape:cy="24.084151"
+      inkscape:window-width="1024"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="px"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Calque 1"
+      inkscape:groupmode="layer"
+      transform="translate(-232.88 -134.09)"
+    >
+    <g
+        id="g3272"
+        inkscape:export-ydpi="90"
+        inkscape:export-xdpi="90"
+        inkscape:export-filename="/home/yekcim/Desktop/g3272.png"
+        transform="matrix(.59415 0 0 .59415 106.37 38.434)"
+      >
+      <path
+          id="path1927"
+          style="fill:#ad4700"
+          d="m250.74 134.34c9.49-0.2 17.53 6.67 17.51 10.58-0.02 3.81-7.49 10.4-17.21 10.4-9.64 0-17.79-7.06-17.92-10.58-0.13-3.53 8.13-10.2 17.62-10.4z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path2817"
+          style="stroke-linejoin:round;stroke:#722e00;stroke-linecap:round;stroke-width:.84154;fill:none"
+          d="m250.72 138.43c8.64-0.36 17.41 2.8 17.53 6.49s-9.61 6.93-17.6 6.65c-8.08-0.28-17.52-4.6-17.53-6.83 0-2.23 8.97-5.95 17.6-6.31z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="rect2819"
+          style="fill:url(#linearGradient3306)"
+          d="m238.11 138.21c1.18 2.44 2 7.41 0 13.27 0.97 0.62 2.03 1.16 3.14 1.66 3.13-6.11 1.66-14.73 0-16.55-1.13 0.47-2.1 0.99-3.14 1.62z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="ccccc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path2832"
+          style="fill:url(#linearGradient3306)"
+          d="m259.73 153.87c1.35-0.58 2.5-1.25 3.64-1.97 2.76-4.35 1.83-10.23 0-13.97-1.15-0.77-2.23-1.48-3.64-2.06 1.91 3.09 3.06 12.69 0 18z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="ccccc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3729"
+          style="stroke:#ececec;stroke-linecap:round;stroke-width:.95278;fill:none"
+          d="m245.94 138.96c2.88-0.65 7.72-0.72 10.72-0.24"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="cc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3731"
+          style="stroke:#722e00;stroke-linecap:round;stroke-width:.10481;fill:none"
+          d="m245.94 138.96c2.88-0.65 7.72-0.72 10.72-0.24"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="cc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3757"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 201.67 34.644)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3761"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 201.5 32.454)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3765"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 202.74 32.268)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3769"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 203.11 34.423)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3773"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 204.63 34.359)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3777"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 204.29 32.203)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3781"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 205.88 32.091)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3785"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 206.15 34.222)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3789"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.68 34.278)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3793"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.51 32.123)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3797"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.52 32.099)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3801"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 209.15 32.192)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3805"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 209.15 34.333)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3809"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 210.84 34.426)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3747"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:cy="260.15005"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 210.78 32.381)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3735"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0082160 -.080164 .095277 .00048683 215.27 91.78)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3737"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.013811 -.080193 .095277 .00048683 213.4 91.626)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3739"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.013811 -.080193 .095277 .00048683 214.86 91.513)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3741"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0082160 -.080164 .095277 .00048683 219.68 91.442)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3743"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0040195 -.080143 .095277 .00048683 223.73 91.438)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3745"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(.0015758 -.080114 .095277 .00048683 228.56 91.559)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3733"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:cy="277.82773"
+          sodipodi:type="arc"
+          sodipodi:start="5.8925783"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          transform="matrix(.0015758 -.080114 .095277 .00048683 230.2 91.664)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+      />
+      <path
+          id="path3924"
+          style="stroke-linejoin:round;stroke:#612700;stroke-linecap:round;stroke-width:2.0197;fill:none"
+          d="m268.23 144.8c0-3.23-5.32-10.47-17.27-10.47-12.05 0-17.83 7.48-17.83 10.47 0 3.14 5.96 10.52 17.83 10.52 11.77 0 17.27-7.15 17.27-10.52z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <g
+          id="g1957"
+          inkscape:export-ydpi="90"
+          inkscape:export-xdpi="90"
+          transform="matrix(.042835 0 0 .042835 236.3 129.22)"
+        >
+        <path
+            id="path1951"
+            style="fill:#803400"
+            d="m260.06 300.91c-19.82 1.44-40.01 4.62-58.03 13.31-8.64 8.23-16.27 20.21-14.19 32.66 3.51 8.68 15.02 7.95 22.04 4.53 7.87-2.25 19.49-3.5 22.12-12.63-1.42-2.53 5.44-2.64 4.84-2.4-5.03 4.51-8.04 11.57-13.53 15.21-8.03 0.94-19.28-0.2-23.25 8.66-1.97 6.89 3.37 13.51 9.44 16-6.59 10.99-11.68 26.36-3.25 37.75 11.81 15.7 34.76 16.51 52.13 10.88 13.85-4.24 29.21-11.51 34.93-25.6 6.96 12.43 18.54 24.62 33.53 25.6 7.98 0.03 14.64-6.18 18.44-12.07 7.65 8.51 20.66 15.79 31.75 9.5 5.09-2.74 8.35-7.81 10.63-12.97 9.45 9.12 23.33 18.18 36.9 12.72 6.53-3.09 10.15-10.38 11.13-17.34 6.6 9.95 19.88 18.46 31.84 12.59 10.18-5.21 13.86-17.07 16.72-27.25 2.45 0.25 5.92-2.19 7.44-1.34 1.26 11.19 6.95 24.79 19.19 27.22 6.65 0.81 12.28-5.09 12.21-11.6 0.68-3.79 1.36-5.23 2.25-0.9 3.58 10.72 16.85 19.26 27.57 12.9 7.56-5.34 11.42-14.44 16.06-22.12 1.56-4.74-2.93-8.66-5-12.41-3.21-4.41-9.23-1.46-10.82 2.8-1.66 2-4.28 6.36-6.56 6.11-1.18-9.25 9.44-17.97 3.47-26.97-4.41-5.83-10.71-13.81-19.03-11.31-6.68 1.79-10.73 8.61-14.97 12.81-5.04-10.62-23.58-10.42-27.18 1.34-1.68 1.29-4.81 2.75-6.66 2.72-6.88-17.02-31.9-22.38-45.19-9.56-4.29 3.75-7.53 8.78-8.87 14.34-5.5-8.56-13.12-15.28-18.6-23.71-5.79-6.09-19.34-5.3-20.75 4.21-0.03 4.04 1.84 8.64-1.78 11.72-6.06 11.51-9.88 25.04-19.81 33.78-5.27-1-11.12-6.89-9.63-12.4 10.04-19.96 13.14-46.84-1.43-65.38-5.47-7.89-17.76-4.49-21.41 3.44-8.5 14.2-8.79 31.86-7.37 47.97 0.51 6.86 3.44 13.73 4.74 20.03-2.83 4.77-11.04 8.25-14.68 2.72-1.1-4.75 4.62-7.52 5.18-12.09 2.85-6.75 2.18-15.69-2.24-20.97 9.39-5.11 6.79-20.05-2.07-24.47-3.95-2.94-10.32-3.01-14.15-1.82 3.78-15.75-9.12-31.07-24.21-34.05-6.42-1.87-13.2-2.33-19.89-2.16zm5.41 31.06c4.9 0.57 11.9-0.35 14.91 4.25-0.65 4.92-7.46 5.5-11.16 7.28-2.87 1.01-5.91 1.77-8.88 2.31 3.22-3.69 6.48-8.8 4.6-13.87l0.53 0.03zm31.91 16.47c-0.4 4.48 3.28 9.2 5.15 11.78-7.66 3.22-11.33 11.96-12.56 19.44-6.22-8.27-16.35-12.2-26.09-14.57 12.26-2.73 24.94-7.48 33.5-16.65zm157.4 24.81c11.81-0.02 17.38 20.15 5.63 24.53-7.63 1.23-11.62-8.24-12.47-14.4-0.84-4.46 1.51-10.5 6.84-10.13zm-51.69 6.87c4.69 3.82 11.04 11.9 7.1 17.69-3.65-3.39-7.48-6.71-11.81-9.19 1.57-2.82 3.08-5.73 4.71-8.5zm-164.97 0.32c9.2 2.04 20.54 0.88 27.63 7.44-4.42 5.39-12.27 7.07-18.81 8.78-5.33 0.91-13.12 1.07-16.19-4.1 0.04-4.91 5.05-7.98 6.78-12.25l0.59 0.13z"
+        />
+        <path
+            id="path1926"
+            style="fill:#d7cc62"
+            d="m261.88 304.87c-1.18 0.01-2.33 0.03-3.5 0.08-18.69 1.53-37.34 5-53.6 12.15-7.19 6.59-12.89 15.96-13.65 26.44 0.64 7.07 9.5 7.19 13.73 5.21 7.7-2.64 17.51-3.28 22.93-9.14 1.54-2.62-5.02-5.25 0.58-5.36 15.87-4.4 33.56-9.68 51.74-3.93 7.05 3.11 4.41 11.55-0.72 13.14-8.2 4.77-18.29 6.32-28.01 8.08 2.63-6.16 10.29-10.6 10.29-17.79-3.91-5.08-10.92-1.01-15.01 0.35-9.22 4.43-13.55 14.48-20.29 20.87-6.99 2.34-18.51-0.63-22.44 6.29-1.89 6.18 5.57 12.25 11.64 12.29-5.62 10.91-15.39 24.65-5.71 38.81 11.57 13.72 30.96 12.96 44.45 9.57 14.61-4.46 31.07-10.84 35.94-26.01 2.89-11.37-9.38-21.99-20.43-24.87-8.8-3.05-19.14-4.55-27.23-6.22 20.48-3.13 43.85-6.64 55.38-23.51 6.65-9.22 1.29-25.38-11-31.16-8.01-4.3-16.78-5.33-25.09-5.29zm84.04 16.73c-9.77 3.64-11.3 13.47-13.57 21.79-2.65 15.43-3.08 32.39 4.71 50.53-4.11 4.14-7.5 11.64-17.94 8.72-6.6-2.5-7.11-8.68-4.78-11.15 4.04-6.54 8.34-13.97 4.5-23.44-3.87-6.2-13.46-5.79-16.65-3.22-7.37 5.68-9.04 15.31-8.43 24.87 2.48 9.65 10.85 21.33 23.29 28.66 10.35 5.23 18.31 1.03 21.8-3.86 2.31-2.79 3.87-5.92 5.29-9.22 5.16 7.17 15.64 16.37 25.3 15.44 10.94-1.89 13.67-10.92 16.72-18.44 38.57 40.46 60.13 2.81 34.94-31.37-4.15-5.74-11.29-11.19-13.57-17.01-5.31-5.45-14.74-3.71-14.73 1.07-0.47 3.39 2.27 7.75-0.71 10.22-6.75 13.01-11.5 27.6-21.94 38.3-4.13 2.92-12.49-3.06-14.58-7.5-3.3-4.37-3.33-8.05-0.93-10.86 6.22-14.98 11.12-31.79 3.86-51.31-1.86-3.34-5.26-12.84-12.58-12.22zm-36.66 18.65c-0.5-0.02-0.96 0.03-1.43 0.07-6.79 1.3-8.22 8.37-4.28 14.65 4.59 6.13 15.59 7.42 17.29 2.72 2.91-3.88 2.21-12.43-6.86-16.37-1.61-0.66-3.22-1.02-4.72-1.07zm39.81 0.5v0.14c3.49 11.54 1.21 21.72-1.72 31.09-1.94-11.04-3.5-22.92 1.72-31.23zm184.73 15.22c-5.62 0.32-7.75 5.23-11 7.72-7.48 7.65-10.67 17.65-15.15 27.01-2.01-6.94 2.34-12.17 4.07-17.79 2.19-2.38 2.12-8.01-4.36-10.36-10.09-3.51-14.42 2.64-15.58 8.07-11.92 3.46-11.39 5.79-14.72-3-4.25-6.33-12.89-11.28-23.08-11.08-0.68 0.02-1.38 0.01-2.08 0.07-54.07 15.18 14.95 103.67 28.88 29.38 5.99 0.98 14.23-3.78 14.93-4.29-2.01 8.27 4.93 31.02 17.08 30.16 7.01-0.48 5.24-7.81 7.43-11.72 1.76-6.52 4.4-12.53 8.29-17.94-0.2 8.62-4.1 18.38 6.58 28.44 6.51 5.77 15.01 4.34 17.72 0.72 5.36-5.68 8.88-12.51 12.79-19.09-2.66-3.46-5.43-13.02-7.86-6.64-4.09 3.37-5.7 9.21-12.51 10.29-3.42-1.84-2.6-5.72-2.64-7.79 0.25-7.08 5.02-12.27 5.57-19.15-1.87-4.43-6.2-9.76-11.86-12.79-0.47-0.08-0.92-0.2-1.36-0.22-0.4-0.02-0.76-0.02-1.14 0zm-79.18 13.29c14.78-0.65 23.37 24.25 8.79 31.66-15.48 7.87-28.35-26.62-11.79-31.16 1.03-0.28 2.01-0.45 3-0.5zm-52.95 4.72c11.15 7.79 19.31 20.32 9.36 29.51-4.4-3.2-13.05-12-18.37-12.86 3.06-5.53 6.21-10.99 9.01-16.65zm-165.44 1.86c0.23-0.01 0.49 0.09 0.78 0.21 10.75 2.47 23.12 1.58 32.66 8.86 2.29 6.28-5.33 9.19-9.29 11.72-8.86 3.53-21.02 7.75-31.23 0.79-6.83-6.32 1.86-13.08 4-17.79 1.14-0.83 1.44-3.76 3.08-3.79z"
+        />
+      </g
+      >
+    </g
+    >
+    <g
+        id="g3553"
+        inkscape:export-ydpi="90"
+        inkscape:export-xdpi="90"
+        transform="matrix(1.121 1.121 -1.121 1.121 138.05 -285.41)"
+      >
+      <path
+          id="path3555"
+          style="fill:#ad4700"
+          d="m250.74 134.34c9.49-0.2 17.53 6.67 17.51 10.58-0.02 3.81-7.49 10.4-17.21 10.4-9.64 0-17.79-7.06-17.92-10.58-0.13-3.53 8.13-10.2 17.62-10.4z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3557"
+          style="stroke-linejoin:round;stroke:#722e00;stroke-linecap:round;stroke-width:.65012;fill:none"
+          d="m250.72 138.43c8.64-0.36 17.41 2.8 17.53 6.49s-9.61 6.93-17.6 6.65c-8.08-0.28-17.52-4.6-17.53-6.83 0-2.23 8.97-5.95 17.6-6.31z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3559"
+          style="fill:url(#linearGradient3306)"
+          d="m238.11 138.21c1.18 2.44 2 7.41 0 13.27 0.97 0.62 2.03 1.16 3.14 1.66 3.13-6.11 1.66-14.73 0-16.55-1.13 0.47-2.1 0.99-3.14 1.62z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="ccccc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3561"
+          style="fill:url(#linearGradient3306)"
+          d="m259.73 153.87c1.35-0.58 2.5-1.25 3.64-1.97 2.76-4.35 1.83-10.23 0-13.97-1.15-0.77-2.23-1.48-3.64-2.06 1.91 3.09 3.06 12.69 0 18z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="ccccc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3563"
+          style="stroke:#ececec;stroke-linecap:round;stroke-width:.95278;fill:none"
+          d="m245.94 138.96c2.88-0.65 7.72-0.72 10.72-0.24"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="cc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3565"
+          style="stroke:#722e00;stroke-linecap:round;stroke-width:.10481;fill:none"
+          d="m245.94 138.96c2.88-0.65 7.72-0.72 10.72-0.24"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="cc"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <path
+          id="path3567"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 201.67 34.644)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3569"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 201.5 32.454)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3571"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 202.74 32.268)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3573"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 203.11 34.423)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3575"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 204.63 34.359)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3577"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 204.29 32.203)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3579"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 205.88 32.091)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3581"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 206.15 34.222)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3583"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.68 34.278)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3585"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.51 32.123)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3587"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 207.52 32.099)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3589"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 209.15 32.192)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3591"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 209.15 34.333)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3593"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="260.15005"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 210.84 34.426)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3595"
+          sodipodi:rx="2.5253813"
+          sodipodi:ry="3.0304577"
+          style="fill:url(#radialGradient3310)"
+          sodipodi:cy="260.15005"
+          sodipodi:type="arc"
+          d="m-599.27 260.15a2.5254 3.0305 0 1 1 -5.05 0 2.5254 3.0305 0 1 1 5.05 0z"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          transform="matrix(.00089251 -.17467 .17467 .00089251 210.78 32.381)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-601.7984"
+      />
+      <path
+          id="path3597"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0082160 -.080164 .095277 .00048683 215.27 91.78)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3599"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.013811 -.080193 .095277 .00048683 213.4 91.626)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3601"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.013811 -.080193 .095277 .00048683 214.86 91.513)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3603"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0082160 -.080164 .095277 .00048683 219.68 91.442)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3605"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(-.0040195 -.080143 .095277 .00048683 223.73 91.438)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3607"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:type="arc"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          sodipodi:cy="277.82773"
+          transform="matrix(.0015758 -.080114 .095277 .00048683 228.56 91.559)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          sodipodi:start="5.8925783"
+      />
+      <path
+          id="path3609"
+          sodipodi:rx="14.268405"
+          sodipodi:ry="4.2931485"
+          style="stroke-linejoin:round;stroke:#ffffff;stroke-linecap:round;stroke-width:5.3434;fill:none"
+          sodipodi:cy="277.82773"
+          sodipodi:type="arc"
+          sodipodi:start="5.8925783"
+          sodipodi:open="true"
+          inkscape:export-ydpi="90"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          transform="matrix(.0015758 -.080114 .095277 .00048683 230.2 91.664)"
+          inkscape:export-xdpi="90"
+          sodipodi:cx="-585.50964"
+          sodipodi:end="9.7207341"
+          d="m-572.32 276.19a14.268 4.2931 0 1 1 -26.84 0.39"
+      />
+      <path
+          id="path3611"
+          style="stroke-linejoin:round;stroke:#612700;stroke-linecap:round;stroke-width:1.2616;fill:none"
+          d="m268.23 144.8c0-3.23-5.32-10.47-17.27-10.47-12.05 0-17.83 7.48-17.83 10.47 0 3.14 5.96 10.52 17.83 10.52 11.77 0 17.27-7.15 17.27-10.52z"
+          inkscape:export-ydpi="90"
+          sodipodi:nodetypes="czzzz"
+          inkscape:export-filename="/home/yekcim/Mes dessins/Wormux/weapons/g1957.png"
+          inkscape:export-xdpi="90"
+      />
+      <g
+          id="g3613"
+          inkscape:export-ydpi="90"
+          inkscape:export-xdpi="90"
+          transform="matrix(.042835 0 0 .042835 236.3 129.22)"
+        >
+        <path
+            id="path3615"
+            style="fill:#803400"
+            d="m260.06 300.91c-19.82 1.44-40.01 4.62-58.03 13.31-8.64 8.23-16.27 20.21-14.19 32.66 3.51 8.68 15.02 7.95 22.04 4.53 7.87-2.25 19.49-3.5 22.12-12.63-1.42-2.53 5.44-2.64 4.84-2.4-5.03 4.51-8.04 11.57-13.53 15.21-8.03 0.94-19.28-0.2-23.25 8.66-1.97 6.89 3.37 13.51 9.44 16-6.59 10.99-11.68 26.36-3.25 37.75 11.81 15.7 34.76 16.51 52.13 10.88 13.85-4.24 29.21-11.51 34.93-25.6 6.96 12.43 18.54 24.62 33.53 25.6 7.98 0.03 14.64-6.18 18.44-12.07 7.65 8.51 20.66 15.79 31.75 9.5 5.09-2.74 8.35-7.81 10.63-12.97 9.45 9.12 23.33 18.18 36.9 12.72 6.53-3.09 10.15-10.38 11.13-17.34 6.6 9.95 19.88 18.46 31.84 12.59 10.18-5.21 13.86-17.07 16.72-27.25 2.45 0.25 5.92-2.19 7.44-1.34 1.26 11.19 6.95 24.79 19.19 27.22 6.65 0.81 12.28-5.09 12.21-11.6 0.68-3.79 1.36-5.23 2.25-0.9 3.58 10.72 16.85 19.26 27.57 12.9 7.56-5.34 11.42-14.44 16.06-22.12 1.56-4.74-2.93-8.66-5-12.41-3.21-4.41-9.23-1.46-10.82 2.8-1.66 2-4.28 6.36-6.56 6.11-1.18-9.25 9.44-17.97 3.47-26.97-4.41-5.83-10.71-13.81-19.03-11.31-6.68 1.79-10.73 8.61-14.97 12.81-5.04-10.62-23.58-10.42-27.18 1.34-1.68 1.29-4.81 2.75-6.66 2.72-6.88-17.02-31.9-22.38-45.19-9.56-4.29 3.75-7.53 8.78-8.87 14.34-5.5-8.56-13.12-15.28-18.6-23.71-5.79-6.09-19.34-5.3-20.75 4.21-0.03 4.04 1.84 8.64-1.78 11.72-6.06 11.51-9.88 25.04-19.81 33.78-5.27-1-11.12-6.89-9.63-12.4 10.04-19.96 13.14-46.84-1.43-65.38-5.47-7.89-17.76-4.49-21.41 3.44-8.5 14.2-8.79 31.86-7.37 47.97 0.51 6.86 3.44 13.73 4.74 20.03-2.83 4.77-11.04 8.25-14.68 2.72-1.1-4.75 4.62-7.52 5.18-12.09 2.85-6.75 2.18-15.69-2.24-20.97 9.39-5.11 6.79-20.05-2.07-24.47-3.95-2.94-10.32-3.01-14.15-1.82 3.78-15.75-9.12-31.07-24.21-34.05-6.42-1.87-13.2-2.33-19.89-2.16zm5.41 31.06c4.9 0.57 11.9-0.35 14.91 4.25-0.65 4.92-7.46 5.5-11.16 7.28-2.87 1.01-5.91 1.77-8.88 2.31 3.22-3.69 6.48-8.8 4.6-13.87l0.53 0.03zm31.91 16.47c-0.4 4.48 3.28 9.2 5.15 11.78-7.66 3.22-11.33 11.96-12.56 19.44-6.22-8.27-16.35-12.2-26.09-14.57 12.26-2.73 24.94-7.48 33.5-16.65zm157.4 24.81c11.81-0.02 17.38 20.15 5.63 24.53-7.63 1.23-11.62-8.24-12.47-14.4-0.84-4.46 1.51-10.5 6.84-10.13zm-51.69 6.87c4.69 3.82 11.04 11.9 7.1 17.69-3.65-3.39-7.48-6.71-11.81-9.19 1.57-2.82 3.08-5.73 4.71-8.5zm-164.97 0.32c9.2 2.04 20.54 0.88 27.63 7.44-4.42 5.39-12.27 7.07-18.81 8.78-5.33 0.91-13.12 1.07-16.19-4.1 0.04-4.91 5.05-7.98 6.78-12.25l0.59 0.13z"
+        />
+        <path
+            id="path3617"
+            style="fill:#d7cc62"
+            d="m261.88 304.87c-1.18 0.01-2.33 0.03-3.5 0.08-18.69 1.53-37.34 5-53.6 12.15-7.19 6.59-12.89 15.96-13.65 26.44 0.64 7.07 9.5 7.19 13.73 5.21 7.7-2.64 17.51-3.28 22.93-9.14 1.54-2.62-5.02-5.25 0.58-5.36 15.87-4.4 33.56-9.68 51.74-3.93 7.05 3.11 4.41 11.55-0.72 13.14-8.2 4.77-18.29 6.32-28.01 8.08 2.63-6.16 10.29-10.6 10.29-17.79-3.91-5.08-10.92-1.01-15.01 0.35-9.22 4.43-13.55 14.48-20.29 20.87-6.99 2.34-18.51-0.63-22.44 6.29-1.89 6.18 5.57 12.25 11.64 12.29-5.62 10.91-15.39 24.65-5.71 38.81 11.57 13.72 30.96 12.96 44.45 9.57 14.61-4.46 31.07-10.84 35.94-26.01 2.89-11.37-9.38-21.99-20.43-24.87-8.8-3.05-19.14-4.55-27.23-6.22 20.48-3.13 43.85-6.64 55.38-23.51 6.65-9.22 1.29-25.38-11-31.16-8.01-4.3-16.78-5.33-25.09-5.29zm84.04 16.73c-9.77 3.64-11.3 13.47-13.57 21.79-2.65 15.43-3.08 32.39 4.71 50.53-4.11 4.14-7.5 11.64-17.94 8.72-6.6-2.5-7.11-8.68-4.78-11.15 4.04-6.54 8.34-13.97 4.5-23.44-3.87-6.2-13.46-5.79-16.65-3.22-7.37 5.68-9.04 15.31-8.43 24.87 2.48 9.65 10.85 21.33 23.29 28.66 10.35 5.23 18.31 1.03 21.8-3.86 2.31-2.79 3.87-5.92 5.29-9.22 5.16 7.17 15.64 16.37 25.3 15.44 10.94-1.89 13.67-10.92 16.72-18.44 38.57 40.46 60.13 2.81 34.94-31.37-4.15-5.74-11.29-11.19-13.57-17.01-5.31-5.45-14.74-3.71-14.73 1.07-0.47 3.39 2.27 7.75-0.71 10.22-6.75 13.01-11.5 27.6-21.94 38.3-4.13 2.92-12.49-3.06-14.58-7.5-3.3-4.37-3.33-8.05-0.93-10.86 6.22-14.98 11.12-31.79 3.86-51.31-1.86-3.34-5.26-12.84-12.58-12.22zm-36.66 18.65c-0.5-0.02-0.96 0.03-1.43 0.07-6.79 1.3-8.22 8.37-4.28 14.65 4.59 6.13 15.59 7.42 17.29 2.72 2.91-3.88 2.21-12.43-6.86-16.37-1.61-0.66-3.22-1.02-4.72-1.07zm39.81 0.5v0.14c3.49 11.54 1.21 21.72-1.72 31.09-1.94-11.04-3.5-22.92 1.72-31.23zm184.73 15.22c-5.62 0.32-7.75 5.23-11 7.72-7.48 7.65-10.67 17.65-15.15 27.01-2.01-6.94 2.34-12.17 4.07-17.79 2.19-2.38 2.12-8.01-4.36-10.36-10.09-3.51-14.42 2.64-15.58 8.07-11.92 3.46-11.39 5.79-14.72-3-4.25-6.33-12.89-11.28-23.08-11.08-0.68 0.02-1.38 0.01-2.08 0.07-54.07 15.18 14.95 103.67 28.88 29.38 5.99 0.98 14.23-3.78 14.93-4.29-2.01 8.27 4.93 31.02 17.08 30.16 7.01-0.48 5.24-7.81 7.43-11.72 1.76-6.52 4.4-12.53 8.29-17.94-0.2 8.62-4.1 18.38 6.58 28.44 6.51 5.77 15.01 4.34 17.72 0.72 5.36-5.68 8.88-12.51 12.79-19.09-2.66-3.46-5.43-13.02-7.86-6.64-4.09 3.37-5.7 9.21-12.51 10.29-3.42-1.84-2.6-5.72-2.64-7.79 0.25-7.08 5.02-12.27 5.57-19.15-1.87-4.43-6.2-9.76-11.86-12.79-0.47-0.08-0.92-0.2-1.36-0.22-0.4-0.02-0.76-0.02-1.14 0zm-79.18 13.29c14.78-0.65 23.37 24.25 8.79 31.66-15.48 7.87-28.35-26.62-11.79-31.16 1.03-0.28 2.01-0.45 3-0.5zm-52.95 4.72c11.15 7.79 19.31 20.32 9.36 29.51-4.4-3.2-13.05-12-18.37-12.86 3.06-5.53 6.21-10.99 9.01-16.65zm-165.44 1.86c0.23-0.01 0.49 0.09 0.78 0.21 10.75 2.47 23.12 1.58 32.66 8.86 2.29 6.28-5.33 9.19-9.29 11.72-8.86 3.53-21.02 7.75-31.23 0.79-6.83-6.32 1.86-13.08 4-17.79 1.14-0.83 1.44-3.76 3.08-3.79z"
+        />
+      </g
+      >
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Football</dc:title
+        >
+        <dc:date
+          >2010-05-10T19:22:01</dc:date
+        >
+        <dc:description
+        />
+        <dc:source
+          >https://openclipart.org/detail/59683/football-by-yekcim</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >yeKcim</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >ball</rdf:li
+            >
+            <rdf:li
+              >balloon</rdf:li
+            >
+            <rdf:li
+              >sports2010</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
