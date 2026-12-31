@@ -2754,20 +2754,120 @@
 | Vector clip art of barn. Color image of farming house. | freesvg_13771.svg |
 | Vector graphics of tree branch in autumn. Color image of yellow leaves on a branch. | freesvg_13772.svg |
 | Vector illustration of autumn header. Color drawing of fall banner. | freesvg_13773.svg |
+| Vector image of autumn tree branch. Color illustration of tree branch with fall leaves. | freesvg_13774.svg |
+| Vector image of autumn header. Drawing of black and white banner. | freesvg_13775.svg |
 | Vector illustration of autumn leaf with Kanji sign. Color drawing of fall leaf with Japanese sign. | freesvg_13777.svg |
 | Vector graphics of yellow autumn leaf. Color image of fall leaf. | freesvg_13781.svg |
+| Vector clip art of coloring book leaf. Red and white illustration of tree leaf line drawing. | freesvg_13784.svg |
 | Vector illustration of brown autumn leaves on branch. Drawing of color tree branch with leaves. | freesvg_13786.svg |
+| Vector image of autumn decoration banner. Color illustration of fall leaves on pink background. | freesvg_13787.svg |
 | Vector illustration of female model portrait. Black and white drawing of side portrait of a woman. | freesvg_13788.svg |
+| Vector graphics of tree leaf sign. Color clip art of label for a natural product. | freesvg_13789.svg |
 | This is a vectorized clip art request fill from the worldlabel.com gift. | freesvg_1379.svg |
 | Vector drawing of Oak leaf. Color graphics of Oaktree leaf in fall. | freesvg_13790.svg |
 | Vector image of windy day banner. Drawing of colorful banner. | freesvg_13794.svg |
+| Vector clip art of coloring book leaf. Black and white illustration of tree leaf line drawing. | freesvg_13796.svg |
+| Autumn leaves vector illustration. Drawing of brown leaves. Color image of leaf, an organ of plant. | freesvg_13798.svg |
+| Vector clip art o tree in autumn. Color image of tree in fall. | freesvg_13799.svg |
 | The vector version of the jpeg that was gifted by worldlabel. Face of a boy in svg vector format. | freesvg_1380.svg |
+| Vector image of orange and green maple leaves. Color graphics of two tree leaves. | freesvg_13802.svg |
+| Vector illustration of maple leaf. Color drawing of mapletree orange leaf. | freesvg_13803.svg |
+| vector image of Autumn leaf. Color drawing of fallen leaf. | freesvg_13804.svg |
+| Vector illustration of pumpkin. Color image of vegetable. Orange drawing of Halloween pumpkin. | freesvg_13805.svg |
+| Vector illustration of red leaves. Drawing of color tree branch with leaves. | freesvg_13807.svg |
+| Vector illustration of brown leaves. Drawing of color tree branch with leaves. | freesvg_13808.svg |
+| Vector illustration of orange leaves. Drawing of color tree branch with leaves. | freesvg_13809.svg |
+| Vector illustration of Camellia flower. Black and white image of flower shrub. Color graphics of flowering plants. | freesvg_13810.svg |
+| Vector clip art of Chinese lantern on moonlight. Color image of Japanese lamp at evening. | freesvg_13811.svg |
+| Vector drawing of monochrome falling leaves. Black silhouette image of autumn leaves falling from a tree. | freesvg_13812.svg |
+| Vector image of fall leaf. Color illustration of autumn leaf. | freesvg_13813.svg |
+| Vector drawing of autumn leaves. Color image of fall leaves. | freesvg_13814.svg |
+| Vector image of man and woman dancing on the stage. Color illustration of Afro-American couple dancing. | freesvg_13816.svg |
+| Vector image of penny whistle, a simple, six-holed woodwind instrument. Color illustration of traditional British music instrument. | freesvg_13817.svg |
+| A color drawing of a bodhran, an Irish frame drum used in traditional Irish music, with a wooden rim and cream skin. | freesvg_13818.svg |
+| Vector drawing of egg shaped frame. Black and white image of round decorative frame. | freesvg_13819.svg |
+| Vector illustration of ornate box frame. Black and white drawing of rectangular decorative frame. | freesvg_13820.svg |
+| Vector graphics of ornate lantern frame. Black and white clip art of decoration for wall lighting. | freesvg_13821.svg |
+| Vector image of ornate decorative frame Black and white drawing of painting decoration frame. | freesvg_13822.svg |
+| Vector image of fancy stage frame. Black and white illustration of decoration for a theatre stage. | freesvg_13823.svg |
+| Vector illustration of church stone table. Black and white drawing of table with two pillars. | freesvg_13826.svg |
+| Round label for a kinubi kidogo vector image. Color image of black string instrument. | freesvg_13827.svg |
+| Round label for a kinubi kidogo vector image. Color image of white string instrument. | freesvg_13828.svg |
+| Vector image of a piano with musical notes. Black and white clip art of musical instrument. | freesvg_13829.svg |
 | Worldlabel image that was converted from the source jpeg. Vector of a boy's face. | freesvg_1383.svg |
+| Vector illustration of sound recording graph. Image of white sound wave. | freesvg_13831.svg |
+| Vector illustration of sound recording graph. Image of black sound wave. | freesvg_13832.svg |
+| Vector illustration of an old tape recorder. Color drawing of a retro tape recorder. | freesvg_13833.svg |
+| Vector graphics of musical notes in music notation book. Black and white drawing of musical symbols. | freesvg_13834.svg |
+| Vector image of orchestra playing notes. Black and white clip art of musical play notes for instrument player. | freesvg_13835.svg |
+| Music playing notes vector image. Color illustration of music playnotes. | freesvg_13836.svg |
+| Vector image of musical notepaper. Black and white drawing of music notes. | freesvg_13837.svg |
 | An adult and a child walking holding hands. Based on a public domain Swedish road sign. | freesvg_1384.svg |
+| Vector illustration of John Ono Lennon, English musician, singer and songwriter. Black and white image of member of the rock band the Beatles, the most commercially successful band in the history of popular music. | freesvg_13840.svg |
+| Vector illustration of bombo drum, Argentine drum. Color drawing of Argentinian traditional music instrument. | freesvg_13842.svg |
+| Vector illustration of a neon sign inspired by the song Rays Rockhouse from Ray Charles and Jon Hendricks. Color drawing of a rock cafe sign. | freesvg_13843.svg |
+| Vector image of a pair of bongos. Color drawing of an Afro-Cuban percussion instrument. | freesvg_13846.svg |
+| Drawing of an illustrated scene of soldiers singing. Black and white drawing of men singing and playing guitars. | freesvg_13847.svg |
+| Simple line art vector illustration of an acoustic guitar. Black and white drawing of a string musical instrument. | freesvg_13848.svg |
+| Vector image of musical notes on white background. Black and white drawing of musical symbols. | freesvg_13849.svg |
 | Two children walking, holding hands. | freesvg_1385.svg |
+| Vector illustration of Cyrano de Bergerac. Black and white image of a French dramatist and duelist. | freesvg_13850.svg |
+| Vector image of color audio tape. Drawing of old audio cassette. | freesvg_13851.svg |
+| Color illustration of labels for drum instrument- Vector image of drum machine sticker. | freesvg_13854.svg |
+| Vector image of nature harmony scene. Color illustration of man and woman in love with nature. | freesvg_13855.svg |
+| Vector image of love scene in Japan. Color illustration of evening at sea in Japan. | freesvg_13856.svg |
 | Some shading on Ryans trace. The firefox rendering differs quite a lot Inkscape. | freesvg_1386.svg |
+| Vector image of a suitcase with travelling stickers. Brown piece of luggage stickered with labels from different hotels. | freesvg_13866.svg |
+| Vector illustration of a personalized badge for promotion of free software. Color drawing of a round customizable sticker for free OS marketing. | freesvg_13867.svg |
+| Vector illustration of sticker for Working class kids against racism. Color drawing of a label for an anti-racism group. | freesvg_13868.svg |
+| Vector illustration of an oval shaped nature landscape detail. Color drawing of a tree in nature drawn in an oval shaped frame. | freesvg_13869.svg |
 | Boy with blonde hair clip art. | freesvg_1387.svg |
+| Vector illustration of a sign prohibiting fork lift access. Color drawing of a label banning fork lift vehicles. | freesvg_13870.svg |
+| Vector illustration of a "Don't open by craft knife" sign. Color drawing of a knife proibition sign. | freesvg_13871.svg |
+| Vector illustration of a bloody melting "Made In China" text sticker. Color drawing of a sign for items made in China under poor working conditions. | freesvg_13872.svg |
+| Vector drawing of an egg shaped aquarium. Color illustration of an empty head. | freesvg_13873.svg |
+| Vector illustration of a chunky Penguin mascot. Color cartoon drawing of a tux. | freesvg_13874.svg |
+| Vector illustration of a happy Halloween banner with bats on both sides. Black and white drawing of a Halloween celebration logo. | freesvg_13876.svg |
+| Vector illustration of a Halloween bat. Color drawing of a flying bind bird. | freesvg_13878.svg |
+| Vector clip art of Halloween pumpkin 3. Color graphics of an orange Halloween symbol on blank background. | freesvg_13879.svg |
+| Vector clip art of Halloween pumpkin 2. Illustration of red Halloween symbol on white background. | freesvg_13880.svg |
+| Vector image of Halloween pumpkin 1. Color drawing of an orange Halloween symbol on white background. | freesvg_13881.svg |
+| Silhouette vector image of Spooky graveyard. Black and white drawing of graves under tree full of owls. | freesvg_13882.svg |
+| Silhouette vector illustration of grave with bat. Black and white drawing of grave cross with bird on it. | freesvg_13883.svg |
+| Hunched witch walking with a stick vector image. Black and white drawing of an old witch. | freesvg_13886.svg |
+| Vector clip art of skeleton of a man holding its own head on a plate. Black and white illustration of scary human skeleton. Color illustration of Human skeleton serving head. | freesvg_13887.svg |
+| Vector illustration of scary human skeleton. Black and white drawing of man on X-ray | freesvg_13888.svg |
+| Silhouette vector image of witch on broom on the blank background. Black and white clip art of flying witch with with half Moon. | freesvg_13889.svg |
+| Vector image of flying witch Halloween banner. Color illustration of witch on a broom with Halloween writing. | freesvg_13890.svg |
+| Vector image of happy Halloween symbol. Color drawing of red banner for Halloween celebration. | freesvg_13892.svg |
+| Vector illustration of happy Halloween flying witch. Silhouette clip art of witch on a broom. | freesvg_13893.svg |
+| Vector image of happy Halloween poster. Black and white illustration of Halloween poster with skull and graveyard scene. | freesvg_13894.svg |
+| Vector graphics of Halloween scenery with human skull. Black and white clip art of graveyard with skull. | freesvg_13895.svg |
+| Black and white vector drawing of Halloween scenery. Color image of Halloween graveyard. | freesvg_13896.svg |
+| Vector illustration of human skull. Black and white drawing of Halloween skull. | freesvg_13897.svg |
+| Silhouette vector image of witch on a broom with Moon scenery in the background. Black and white clip art of flying witch. | freesvg_13898.svg |
+| Silhouette vector graphics of witch on broom. Black and white clip art of flying witch with blank background. | freesvg_13899.svg |
 | An image from the US government EPA "Sunwise" program. I converted it from PDF format. the source link is here - http://www.epa.gov/sunwise/doc/poster.pdf | freesvg_1390.svg |
+| Vector clip art of Halloween pumpkin. Color Halloween symbol on orange background. | freesvg_13900.svg |
+| Vector drawing of a simple Halloween logo. Color graphics of Halloween colorful typography. | freesvg_13901.svg |
+| Vector illustration of Halloween scenery with witch, moon, bird and a tree. Color drawing of Halloween scene. | freesvg_13902.svg |
+| Vector image of Halloween pumpkins. Color illustration of two Halloween mascots. | freesvg_13903.svg |
+| Vector illustration of a beer drinker. Black and white image of an obese guy drinking beer. | freesvg_13909.svg |
+| Vector illustration of a group of men at table drinking wine. Black and white drawing of gentlemen in suits drinking. | freesvg_13910.svg |
+| Vector illustration of a wine bottle and glass by a mirror. Black ans white drawing of a wine serving next to a framed mirror. | freesvg_13911.svg |
+| Vector illustration of a drunk pinguin. Color drawing of a drunken tux. | freesvg_13912.svg |
+| Vector image of two flies cutting spider's web. Color drawing of flies and spiders in a spiderweb. | freesvg_13913.svg |
+| Vector illustration of a drunken owl. Color image of Owl and a bottle of alcohol. | freesvg_13914.svg |
+| Vector illustration of a "No food allowed sign". Color drawing of a sign that forbids entrance with food or drinks. | freesvg_13916.svg |
+| Vector illustration of an AIGA sign for drinking water. Black and white drawing of an international airport symbol. | freesvg_13917.svg |
+| Vector image of an AIGA sign for drinking water. Black and white drawing of an international airport symbol. | freesvg_13918.svg |
+| Vector illustration of a war helmet. Black and white silhouette drawing of a head cover used in anti war propaganda. | freesvg_13919.svg |
+| Vector image of a man sitting in an armchair with his daughter in lap and son playing on floor. Color illustration of a dad with kids. | freesvg_13923.svg |
+| Vector illustration of blurred letters. Color drawing of incomprehensible blue, red and black writing. | freesvg_13924.svg |
+| Vector drawing of a "NATO means war" sign. Blue color illustration of a | freesvg_13929.svg |
+| Vector illustration of war scene from World War I. Black and white drawing of soldiers fighting. | freesvg_13931.svg |
+| Silhouette vector drawing of US civil war soldier. Black and white portrait of soldier. | freesvg_13932.svg |
+| Vector illustration of tomahawk, a type of axe from North America. Color drawing of one hand weapon. | freesvg_13937.svg |
 | A plate with cutlery vector graphics. | freesvg_1394.svg |
 | Cartoon vegetables (garlic or onion, potato, carrot) based on US government PD file. | freesvg_1395.svg |
 | The classic American Thanksgiving entree - roast turkey vector image. | freesvg_1397.svg |
