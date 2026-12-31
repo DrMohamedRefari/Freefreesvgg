@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg4073"
+    sodipodi:docname="meeting_point_bn.svg"
+    inkscape:export-filename="/home/roger/mis-dibujos/open/meeting_point_bn.png"
+    viewBox="0 0 179.85 179.85"
+    sodipodi:version="0.32"
+    inkscape:export-xdpi="90"
+    version="1.0"
+    inkscape:output_extension="org.inkscape.output.svg.inkscape"
+    inkscape:export-ydpi="90"
+    inkscape:version="0.46"
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="38"
+      pagecolor="#ffffff"
+      inkscape:window-height="778"
+      inkscape:zoom="0.98994949"
+      inkscape:window-x="0"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="220.11522"
+      inkscape:cy="252.88688"
+      inkscape:window-width="640"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="mm"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(-70.073 -53.864)"
+    >
+    <g
+        id="g3997"
+        style="fill:#000000"
+        transform="matrix(.70711 -.70711 .70711 .70711 -159.87 142.12)"
+      >
+      <path
+          id="path3459"
+          style="opacity:.98640;fill:#000000"
+          d="m174 197.38v15h-30v30h30v15l30-30-30-30z"
+      />
+      <path
+          id="path3464"
+          style="opacity:.98640;fill:#000000"
+          d="m276 257.36v-15h30v-30h-30v-15l-30 30 30 30z"
+      />
+      <path
+          id="path3466"
+          style="opacity:.98640;fill:#000000"
+          d="m195 278.36h15v30h30v-30h15l-30-30-30 30z"
+      />
+      <path
+          id="path3468"
+          style="opacity:.98640;fill:#000000"
+          d="m255 176.36h-15v-30h-30v30h-15l30 30 30-30z"
+      />
+      <path
+          id="path3470"
+          sodipodi:rx="14.506403"
+          sodipodi:ry="14.506403"
+          style="opacity:.98640;fill:#000000"
+          sodipodi:type="arc"
+          d="m224.51 212.36a14.506 14.506 0 1 1 -29.02 0 14.506 14.506 0 1 1 29.02 0z"
+          transform="translate(15.494 14.849)"
+          sodipodi:cy="212.36218"
+          sodipodi:cx="210"
+      />
+    </g
+    >
+    <rect
+        id="rect3472"
+        style="stroke-linejoin:round;stroke:#000000;stroke-linecap:round;stroke-width:8.8583;fill:none"
+        ry="6.7877"
+        height="171"
+        width="171"
+        y="58.293"
+        x="74.502"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >meeting point symbol</dc:title
+        >
+        <dc:date
+          >2009-10-15T20:42:10</dc:date
+        >
+        <dc:description
+          >Simple meeting point symbol in black and white.</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/27812/meeting-point-symbol-by-rg1024-27812</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >rg1024</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >meeting</rdf:li
+            >
+            <rdf:li
+              >point</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
