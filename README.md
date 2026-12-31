@@ -4733,11 +4733,111 @@
 | Simple black and white image of a window. | freesvg_42554.svg |
 | Vector image of translator symbol. | freesvg_42555.svg |
 | Symbol of a regional parliament. | freesvg_42556.svg |
+| Poster with black ink spatter. | freesvg_42558.svg |
+| Black and white splatter on a piece of paper. | freesvg_42559.svg |
 | Vector image of a playground symbol. | freesvg_42561.svg |
 | Abstract image of an animal face. | freesvg_42624.svg |
 | Cartoon image of a dog hugging a cat. | freesvg_42626.svg |
+| Abstract image of colorful mandala. | freesvg_42639.svg |
+| Vector image of pink and yellow flames. | freesvg_42642.svg |
+| Vector illustration of various types of lamps. | freesvg_42643.svg |
+| Contour image of flames in red and yellow color. | freesvg_42645.svg |
 | Superhero who with hair in flames. | freesvg_42646.svg |
+| Colorful image of fire ring. | freesvg_42649.svg |
+| Silhouette of a horse with golden flames. | freesvg_42650.svg |
+| Vector image of four flames on blue background. | freesvg_42662.svg |
+| Black and white image of burning candle and fairies. | freesvg_42665.svg |
+| Orange candle burning. | freesvg_42668.svg |
+| Desert landscape with silhouettes of cactus trees. | freesvg_42669.svg |
+| Vector pack with various trees. | freesvg_42670.svg |
+| Vector image of orange flower. | freesvg_42671.svg |
+| Drawing of a crying mouse. | freesvg_42672.svg |
+| Image of yellow Cattleya orchid. | freesvg_42674.svg |
+| Purple image of an orchid flower. | freesvg_42675.svg |
+| Household plant with bright green leaves. | freesvg_42676.svg |
+| Image of red ginger plant. | freesvg_42677.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
+| Image of a Philodendron leaves. | freesvg_42679.svg |
+| A cycas (sago palm), a cycad plant with stiff, feathery dark and light green fronds. | freesvg_42680.svg |
+| Image of Bromelia flower. | freesvg_42682.svg |
+| Illustration of Bromelia leaves. | freesvg_42683.svg |
+| Illustration of a plant with green leaves. | freesvg_42686.svg |
+| Botanical drawing of a bromeliad plant with long green leaves and two red flower spikes. | freesvg_42687.svg |
+| Tree leaves in green and yellow color. | freesvg_42689.svg |
+| Vector image of tree leaves. | freesvg_42690.svg |
+| Vector image of agave plant. | freesvg_42694.svg |
+| Image of green foliage. | freesvg_42695.svg |
+| Top view of a tree with green leaves. | freesvg_42698.svg |
+| A palm tree grown indoors. | freesvg_42699.svg |
+| Tree with various icons instead of branches. | freesvg_42700.svg |
+| Black silhouette of a graduate. | freesvg_42725.svg |
+| Cartoon ninja in attack. | freesvg_42726.svg |
+| Ninja carrying a hammer, ready to attack. | freesvg_42729.svg |
+| Simple drawing of a ninja. | freesvg_42732.svg |
+| Masked ninjas in the night. | freesvg_42733.svg |
+| Black logotype with ninja mask. | freesvg_42734.svg |
+| A ninja working on a laptop computer. | freesvg_42737.svg |
+| Comic icon of a ninja. | freesvg_42743.svg |
+| Black ninja flying in the air over a temple. | freesvg_42744.svg |
+| Cartoon image of ninja creature. | freesvg_42745.svg |
+| Comic image of a ninja. | freesvg_42748.svg |
+| Masked warrior with a sword. | freesvg_42750.svg |
+| Ninja attacking with a sword. | freesvg_42751.svg |
+| Vector illustration of a ninja girl. | freesvg_42752.svg |
+| Ninja dressed as a pirate. | freesvg_42753.svg |
+| Blurred image of a ninja. | freesvg_42754.svg |
+| Masked ninja with colored eyes. | freesvg_42756.svg |
+| Silhouette of a "wanted" poster with image of ninja agent. | freesvg_42757.svg |
+| Vector image of black face with big eyes. | freesvg_42758.svg |
+| Comic image of a ninja fighting a cop. | freesvg_42759.svg |
+| Cartoon image of a man showing Kung fu moves. | freesvg_42760.svg |
+| A penguin in a ninja outfit. | freesvg_42766.svg |
+| Laptop keyboard with alphabet and Arabic letters. | freesvg_42770.svg |
+| A mini keyboard with key mapping entries. | freesvg_42771.svg |
+| A full keyboard template with key mapping entries. | freesvg_42772.svg |
+| A compact keyboard template with key mapping entries. | freesvg_42773.svg |
+| Abstract clef on a blue background. | freesvg_42774.svg |
+| Sillhouete of a star, mouse, sickle and keyboard. | freesvg_42775.svg |
+| Keyboard outline for key mapping. | freesvg_42777.svg |
+| Letter "I" from computer keyboard. | freesvg_42778.svg |
+| L key from a computer keyboard. | freesvg_42779.svg |
+| V key from a computer keyboard. | freesvg_42780.svg |
+| Computer keyboard with white buttons. | freesvg_42781.svg |
+| Illustration of a computer keyboard. | freesvg_42782.svg |
+| Silhouette of a standard computer keyboard. | freesvg_42783.svg |
+| Simple image of computer keyboard and a mouse. | freesvg_42786.svg |
+| Black and white clef with musical keyboard. | freesvg_42787.svg |
+| Black unusual clef with keyboard keys. | freesvg_42788.svg |
+| A small icon depicting a computer screen, keyboard, and mouse. | freesvg_42789.svg |
+| Black and white image of a piano keyboard. | freesvg_42790.svg |
+| Piano keys in the shape of a musical note. | freesvg_42791.svg |
+| Grey computer keys with ctrl marked. | freesvg_42792.svg |
+| Large brackets, opening and closing. | freesvg_42794.svg |
+| Simple image of computer hardware. | freesvg_42795.svg |
+| Image of computer keyboard and screen. | freesvg_42796.svg |
+| Pink skull on a black background. | freesvg_42797.svg |
+| Basic image of a simple, modern PC. | freesvg_42798.svg |
+| Photo-realistic image of a computer keyboard. | freesvg_42799.svg |
+| Basic QWERTY keyboard on a slider phone. | freesvg_42802.svg |
+| Vector image of generic smartphone. | freesvg_42803.svg |
+| Vector image of computer configuration. | freesvg_42804.svg |
+| A desktop PC in a simple form. | freesvg_42805.svg |
+| Vector image of musical instrument. | freesvg_42806.svg |
+| Drawing of computer components on a yellow background. | freesvg_42808.svg |
+| Delete key among other keys. | freesvg_42810.svg |
+| Vector image of a function key. | freesvg_42811.svg |
+| Simple image of "x" key from a computer keyboard. | freesvg_42812.svg |
+| ''y'' key button from computer keyboard. | freesvg_42813.svg |
+| Vector image of a key button. | freesvg_42814.svg |
+| Vector image of "c" key. | freesvg_42815.svg |
+| Image of a "Control" key on computer keyboard. | freesvg_42816.svg |
+| Brackets as seen in math equations. | freesvg_42817.svg |
+| Symbols for System administrator's day. | freesvg_42818.svg |
+| Profile drawing of a typewriter machine. | freesvg_42819.svg |
+| ALT and CTRL keys. | freesvg_42826.svg |
+| Simple keyboard icon. | freesvg_42827.svg |
+| Vector image of a penguin holding red flag with computer keyboard and a mouse. | freesvg_42836.svg |
+| Illustration of "panic" button on a computer keyboard. | freesvg_42837.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
