@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 64 64" version="1.0">
+  <g id="layer1">
+    <g id="g3159" stroke-width="1px">
+      <path id="path2383" d="m61.097 31.243a30.485 31.243 0 1 1 -60.971 0 30.485 31.243 0 1 1 60.971 0z" stroke="#e6e6e6" fill="#e5ff80" transform="translate(1.8935 .50493)"/>
+      <path id="path3155" d="m20.45 3.0296s4.881 12.596 5.68 20.197c1.166 11.079-1.36 36.986-3.282 36.986l-4.67-1.136c5.342-5.514 6.111-16.378 6.311-35.598-1.001-9.938-3.692-11.6-6.438-19.061l2.399-1.3884z" stroke="#e6e6e6" fill="#e6e6e6" fill-rule="evenodd"/>
+      <path id="path3157" d="m44.834 3.2189s-4.881 12.596-5.68 20.197c-1.166 11.079 1.36 36.986 3.282 36.986l4.418-1.514c-5.342-5.514-5.859-16-6.059-35.219 1.001-9.939 3.692-11.601 6.438-19.062l-2.399-1.3881z" stroke="#ececec" fill="#ececec" fill-rule="evenodd"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>tennisball_flat</dc:title>
+        <dc:date>2008-08-09T00:22:16</dc:date>
+        <dc:description>A flat image of a basic tennis ball.</dc:description>
+        <dc:source>http://openclipart.org/detail/18350/tennisball_flat-by-tmurphy018</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>TMurphy018</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ball</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>sport</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>tennis</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
