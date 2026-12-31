@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg3993"
+   sodipodi:docname="camera.svg"
+   viewBox="0 0 126 286.1"
+   version="1.1"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15)">
+  <defs
+     id="defs16" />
+  <sodipodi:namedview
+     id="base"
+     bordercolor="#666666"
+     inkscape:pageshadow="2"
+     inkscape:window-y="20"
+     fit-margin-left="0.5"
+     pagecolor="#ffffff"
+     fit-margin-top="0.5"
+     inkscape:window-maximized="1"
+     inkscape:zoom="3.4078621"
+     inkscape:window-x="0"
+     inkscape:window-height="1060"
+     showgrid="true"
+     borderopacity="0"
+     inkscape:current-layer="layer2"
+     inkscape:cx="26.147921"
+     inkscape:cy="97.6124"
+     fit-margin-right="0.5"
+     fit-margin-bottom="0.6"
+     inkscape:window-width="1920"
+     inkscape:pageopacity="0"
+     inkscape:document-units="px"
+     inkscape:document-rotation="0"
+     inkscape:pagecheckerboard="false">
+    <inkscape:grid
+       id="grid4020"
+       originy="-644.40001"
+       enabled="true"
+       originx="-389.5"
+       visible="true"
+       snapvisiblegridlinesonly="true"
+       type="xygrid"
+       empspacing="5"
+       spacingx="1"
+       spacingy="1" />
+  </sodipodi:namedview>
+  <g
+     id="layer1"
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     transform="translate(-389.5 -121.86)">
+    <path
+       id="path3970"
+       sodipodi:nodetypes="ccccc"
+       style="fill:#000000"
+       inkscape:connector-curvature="0"
+       d="m435 152.36-45 220h5l45-220z" />
+    <path
+       id="path3970-7"
+       sodipodi:nodetypes="ccccc"
+       style="fill:#000000"
+       inkscape:connector-curvature="0"
+       d="m450 152.36 65 230h-5l-65-230z" />
+    <path
+       id="path3970-2"
+       sodipodi:nodetypes="ccccc"
+       style="fill:#000000"
+       inkscape:connector-curvature="0"
+       d="m440 152.36-20 255h5l20-255z" />
+    <rect
+       id="rect4604"
+       style="fill:#000000"
+       height="20"
+       width="10"
+       y="127.36"
+       x="470" />
+    <rect
+       id="rect4532"
+       style="fill-rule:evenodd;fill:#000000"
+       height="30"
+       width="55"
+       y="122.36"
+       x="420" />
+  </g>
+  <g
+     id="layer2"
+     inkscape:label="Layer"
+     inkscape:groupmode="layer"
+     transform="translate(-389.5 -121.86)">
+    <path
+       id="path3958"
+       sodipodi:nodetypes="ccccc"
+       style="fill:#000000"
+       inkscape:connector-curvature="0"
+       d="m460 123.61v23.75l-30 18.75v-35z" />
+    <path
+       id="path4635"
+       style="fill:#999999;stroke-width:0.792151"
+       d="m 430,152.45999 v -22.31151 l 25,-2.78888 h -30 v 25.10014"
+       sodipodi:nodetypes="ccccc"
+       inkscape:connector-curvature="0" />
+  </g>
+  <metadata
+     id="metadata13">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:publisher>
+          <cc:Agent
+             rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>camera</dc:title>
+        <dc:date>2012-11-29T12:41:50</dc:date>
+        <dc:description>a camera</dc:description>
+        <dc:source>https://openclipart.org/detail/173435/camera-by-jammi-evil-173435</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Jammi Evil</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cam</rdf:li>
+            <rdf:li>camera</rdf:li>
+            <rdf:li>film</rdf:li>
+            <rdf:li>record</rdf:li>
+            <rdf:li>show</rdf:li>
+            <rdf:li>stativ</rdf:li>
+            <rdf:li>tripod</rdf:li>
+            <rdf:li>video</rdf:li>
+            <rdf:li>watch</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
