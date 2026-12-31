@@ -7138,7 +7138,107 @@
 | Pencil drawing of an owl. | freesvg_47136.svg |
 | Victorian illustration from encyclopedia. | freesvg_47137.svg |
 | Old book engraving of nautilus. | freesvg_47138.svg |
+| Vector image of retro astrological card. | freesvg_47139.svg |
 | Constellation card with Pegasus. | freesvg_47140.svg |
+| Retro image of a star chart. | freesvg_47141.svg |
+| Old image of star card. | freesvg_47142.svg |
+| Vector image of star representation. | freesvg_47143.svg |
+| Vector image of engraved star card. | freesvg_47144.svg |
+| Simple image of heavens illustration. | freesvg_47145.svg |
+| Old image of constellations. | freesvg_47146.svg |
+| Historical image of an old star chart. | freesvg_47147.svg |
+| Vector image of an old astrological chart. | freesvg_47148.svg |
+| Vector image of retro astronomy chart. | freesvg_47149.svg |
+| Vector image of simple astronomy chart from the past. | freesvg_47150.svg |
+| Simple illustration of constellations card. | freesvg_47151.svg |
+| Chart of heaven. | freesvg_47152.svg |
+| Starry sky in a drawing. | freesvg_47153.svg |
+| Old chart of astronomy. | freesvg_47154.svg |
+| Vector image of B letter. | freesvg_47157.svg |
+| Silver ring with engraved text. | freesvg_47158.svg |
+| Vector image of decorative framework. | freesvg_47159.svg |
+| Silhouette of a triangular mirror framework. | freesvg_47160.svg |
+| An empty triangular frame with ornate black flourishes and scrollwork along its edges and corners. | freesvg_47161.svg |
+| Framework in oval shape. | freesvg_47162.svg |
+| Framework with ornaments. | freesvg_47163.svg |
+| Vector image of square mirror frame. | freesvg_47164.svg |
+| Vector image of frame silhouette. | freesvg_47165.svg |
+| Vector image of black framework. | freesvg_47166.svg |
+| Silhouette of a divided mirror frame. | freesvg_47167.svg |
+| Black and white cadre. | freesvg_47168.svg |
+| Silhouette of a stylish mirror frame. | freesvg_47169.svg |
+| Silhouette of a mirror cadre. | freesvg_47170.svg |
+| Simple illustration of a mirror frame. | freesvg_47171.svg |
+| Vector image of decorative framework with pointers. | freesvg_47172.svg |
+| Vector image of an unusual cadre. | freesvg_47173.svg |
+| Vector image of a square cadre. | freesvg_47174.svg |
+| Vector image of ornamental mirror framework. | freesvg_47175.svg |
+| Mirror cadre in vintage style. | freesvg_47176.svg |
+| Mirror framework in square shape. | freesvg_47177.svg |
+| Silhouette of a mirror framework. | freesvg_47178.svg |
+| Vector image of framework with ornaments. | freesvg_47179.svg |
+| Decorative cadre in black and white color. | freesvg_47180.svg |
+| Black and white kitschy frame. | freesvg_47181.svg |
+| Cadre with decoration. | freesvg_47182.svg |
+| Simple image of geometric cadre. | freesvg_47183.svg |
+| Square cadre with flowery angles. | freesvg_47184.svg |
+| Decorative frame border. | freesvg_47185.svg |
+| Vector illustration of decorative mirror frame. | freesvg_47186.svg |
+| Silhouette of a wooden framework. | freesvg_47187.svg |
+| A decorative frame shaped like an eight-pointed star with scrolled ornaments around its edge, drawn as a black outline with a blank center. | freesvg_47188.svg |
+| Simple lady's frame from the court. | freesvg_47189.svg |
+| Decorative frame from the court. | freesvg_47190.svg |
+| Vector image of round mirror frame. | freesvg_47191.svg |
+| A decorative frame with grapevine motif. | freesvg_47192.svg |
+| Decorative border made of Celtic knot. | freesvg_47193.svg |
+| Vector image of a starry cadre. | freesvg_47194.svg |
+| Vector image of four trendy frames. | freesvg_47205.svg |
+| Geometrical frame in triangular shape. | freesvg_47206.svg |
+| Vector image of round trendy frame. | freesvg_47207.svg |
+| Framework in vintage style. | freesvg_47208.svg |
+| Silhouette of a floral frame for graphic designers. | freesvg_47209.svg |
+| Vector illustration of a floral frame. | freesvg_47210.svg |
+| Decorative old frame. | freesvg_47211.svg |
+| Square framework with decorations. | freesvg_47212.svg |
+| Decorative frame in shape of a star. | freesvg_47213.svg |
+| Kitschy silhouette of a mirror cadre. | freesvg_47214.svg |
+| Silhouette of decorative stylish frame. | freesvg_47215.svg |
+| Cadre in kitschy style. | freesvg_47216.svg |
+| Framework in kitschy style. | freesvg_47217.svg |
+| Decorative frame in triangle shape. | freesvg_47218.svg |
+| Silhouette of four frames. | freesvg_47221.svg |
+| Vector image of outlined frame. | freesvg_47222.svg |
+| Black and white cadre image. | freesvg_47223.svg |
+| Cadre with floral decoration. | freesvg_47224.svg |
+| Decorative frame with floral pattern. | freesvg_47225.svg |
+| Vector image of black rounded framework. | freesvg_47226.svg |
+| Silhouette of a flourish frame. | freesvg_47227.svg |
+| Silhouette of a cadre. | freesvg_47228.svg |
+| Black image of mirror cadre. | freesvg_47229.svg |
+| Silhouette of a decorative framework. | freesvg_47230.svg |
+| Simple image of vintage cadre. | freesvg_47231.svg |
+| Round cadre in vintage style. | freesvg_47232.svg |
+| Black cadre in vintage style. | freesvg_47233.svg |
+| Triangle used as a decorative border. | freesvg_47234.svg |
+| Four smaller frames decorated with flowers. | freesvg_47235.svg |
+| Vintage framework with flowers. | freesvg_47236.svg |
+| Frame in vintage style. | freesvg_47238.svg |
+| Decorative triangular border. | freesvg_47242.svg |
+| Decorative frame with peacock motif. | freesvg_47243.svg |
+| Border with flower decoration. | freesvg_47244.svg |
+| Vector image of decorative black and white floral frame in vintage style. | freesvg_47245.svg |
+| Pink frame in ornamental style. | freesvg_47246.svg |
+| Silhouette of an Eastern frame. | freesvg_47247.svg |
+| Oval frame in vintage style. | freesvg_47248.svg |
+| Vintage style frame. | freesvg_47249.svg |
+| Frame in Eastern style. | freesvg_47250.svg |
+| Cadre in butterfly shape. | freesvg_47251.svg |
+| Black and white image of unusual cadre shape. | freesvg_47252.svg |
+| Decorative frame in a shape of a butterfly. | freesvg_47253.svg |
+| Vector image of ornamental cadre. | freesvg_47254.svg |
+| Vector image of priest's head. | freesvg_47258.svg |
+| A single slot gaming video card. | freesvg_47259.svg |
+| Silhouette of a gaming console. | freesvg_47261.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
