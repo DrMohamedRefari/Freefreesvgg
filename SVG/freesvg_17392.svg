@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    id="svg2"
+    sodipodi:docname="VGA port.svg"
+    viewBox="0 0 48 48"
+    version="1.1"
+    inkscape:version="0.48.4 r9939"
+  >
+  <defs
+      id="defs4"
+    >
+    <radialGradient
+        id="radialGradient3773"
+        gradientUnits="userSpaceOnUse"
+        cy="1020.1"
+        cx="20.421"
+        gradientTransform="matrix(.99609 -4.3145e-8 2.0134e-8 .46484 3.6586 561.18)"
+        r="15.059"
+        inkscape:collect="always"
+      >
+      <stop
+          id="stop3769"
+          style="stop-color:#2d2d2d"
+          offset="0"
+      />
+      <stop
+          id="stop3783"
+          style="stop-color:#666666"
+          offset="0.8"
+      />
+      <stop
+          id="stop3771"
+          style="stop-color:#cccccc"
+          offset="1"
+      />
+    </radialGradient
+    >
+    <radialGradient
+        id="radialGradient3863"
+        gradientUnits="userSpaceOnUse"
+        cy="1020.4"
+        cx="14.319"
+        gradientTransform="matrix(2.274 .0000024645 -.0000019254 1.7766 -16.56 -781.4)"
+        r="14.072"
+        inkscape:collect="always"
+      >
+      <stop
+          id="stop3859"
+          style="stop-color:#19aeff"
+          offset="0"
+      />
+      <stop
+          id="stop3861"
+          style="stop-color:#005c94"
+          offset="1"
+      />
+    </radialGradient
+    >
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-y="-8"
+      pagecolor="#ffffff"
+      inkscape:snap-intersection-paths="true"
+      inkscape:snap-smooth-nodes="true"
+      inkscape:window-maximized="1"
+      inkscape:zoom="1"
+      inkscape:window-x="-8"
+      inkscape:window-height="961"
+      showgrid="true"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="27.761912"
+      inkscape:cy="37.092619"
+      inkscape:object-nodes="true"
+      inkscape:window-width="1280"
+      inkscape:object-paths="true"
+      inkscape:pageopacity="0.0"
+      inkscape:document-units="px"
+    >
+    <inkscape:grid
+        id="grid2985"
+        enabled="true"
+        visible="true"
+        snapvisiblegridlinesonly="true"
+        type="xygrid"
+        empspacing="5"
+    />
+  </sodipodi:namedview
+  >
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(0 -1004.4)"
+    >
+    <path
+        id="rect2987"
+        sodipodi:nodetypes="sssssssss"
+        style="fill-rule:evenodd;color:#000000;fill:url(#radialGradient3773)"
+        inkscape:connector-curvature="0"
+        d="m12 1028.4h24c1.662 0 3.3606 1.3776 3 3l-2 9c-0.36054 1.6224-1.338 3-3 3h-20c-1.662 0-2.6395-1.3776-3-3l-2-9c-0.36054-1.6224 1.338-3 3-3z"
+    />
+    <path
+        id="path2992"
+        style="fill:#666666"
+        inkscape:connector-curvature="0"
+        d="m3 1032.4-2 3 2 3h3l2-3-2-3h-3zm1.5 1.5c0.82843 0 1.5 0.6716 1.5 1.5s-0.67157 1.5-1.5 1.5-1.5-0.6716-1.5-1.5 0.67157-1.5 1.5-1.5z"
+    />
+    <path
+        id="path2997"
+        d="m13 1029.4h22c1.662 0 3.4566 1.402 3 3l-2 7c-0.45658 1.598-1.338 3-3 3h-18c-1.662 0-2.5434-1.402-3-3l-2-7c-0.45658-1.598 1.338-3 3-3z"
+        sodipodi:nodetypes="sssssssss"
+        style="fill-rule:evenodd;color:#000000;fill:url(#radialGradient3863)"
+        inkscape:connector-curvature="0"
+    />
+    <path
+        id="path3827"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(6 1012.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3829"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(8.5 1016.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3831"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(6.5 1020.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3833"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(10 1012.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3835"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(12.5 1016.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3837"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(10.5 1020.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3839"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(14 1012.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3841"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(16.5 1016.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3843"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(14.5 1020.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3845"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(18 1012.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3847"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(20.5 1016.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3849"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(18.5 1020.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3851"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(2 1012.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3853"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(4.5 1016.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3855"
+        sodipodi:rx="1.5"
+        sodipodi:ry="1.5"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        sodipodi:type="arc"
+        d="m15 19.5a1.5 1.5 0 1 1 -3 0 1.5 1.5 0 1 1 3 0z"
+        transform="translate(2.5 1020.4)"
+        sodipodi:cy="19.5"
+        sodipodi:cx="13.5"
+    />
+    <path
+        id="path3868"
+        style="fill:#666666"
+        inkscape:connector-curvature="0"
+        d="m42 1032.4-2 3 2 3h3l2-3-2-3h-3zm1.5 1.5c0.82843 0 1.5 0.6716 1.5 1.5s-0.67157 1.5-1.5 1.5-1.5-0.6716-1.5-1.5 0.67157-1.5 1.5-1.5z"
+    />
+    <path
+        id="rect4212"
+        style="fill-rule:evenodd;color:#000000;fill:#2d2d2d"
+        d="m15 5v12h5v4h-2v1h13v-1h-2v-4h5v-12h-19zm1 1h17v10h-17v-10zm12.719 0.5938l-7 5.0002 0.562 0.812 7-4.9998-0.562-0.8124zm1.969 1l-4 3.0002 0.624 0.781 4-3-0.624-0.7812zm-9.688 9.4062h7v4h-7v-4z"
+        transform="translate(0 1004.4)"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

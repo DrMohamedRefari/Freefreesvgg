@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2"
+    viewBox="0 0 64 64"
+    version="1.1"
+  >
+  <g
+      id="layer1"
+      transform="translate(0 -988.36)"
+    >
+    <path
+        id="path3043"
+        d="m9 1025.4h45v14h-45v-14z"
+        fill="#393"
+    />
+    <path
+        id="rect3026"
+        d="m9 1000.4h9v14h-9v-14z"
+        fill="#ff0097"
+    />
+    <path
+        id="path3037"
+        d="m9 1025.4h36v14h-36v-14z"
+        fill="#81b900"
+    />
+    <path
+        id="path3039"
+        d="m9 1025.4h27v14h-27v-14z"
+        fill="#f09609"
+    />
+    <path
+        id="path3041"
+        d="m9 1025.4h18v14h-18v-14z"
+        fill="#f44e24"
+    />
+    <path
+        id="path3045"
+        d="m9 1025.4h9v14h-9v-14z"
+        fill="#e51400"
+    />
+    <path
+        id="rect3013"
+        fill="#404040"
+        d="m6 997.36v20h51v-5h3v-10h-3v-5h-51zm3 3h45v14h-45v-14z"
+    />
+    <path
+        id="path3024"
+        fill="#404040"
+        d="m6 1022.4v20h51v-5h3v-10h-3v-5h-51zm3 3h45v14h-45v-14z"
+    />
+    <path
+        id="path3047"
+        d="m34 1012.4v-4h14l-18-6v4h-14l18 6z"
+        fill="#404040"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >battery</dc:title
+        >
+        <dc:date
+          >2013-11-20T08:54:34</dc:date
+        >
+        <dc:description
+          >battery symbol states</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/188934/battery-by-crisg-188934</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >crisg</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >battery</rdf:li
+            >
+            <rdf:li
+              >battery state</rdf:li
+            >
+            <rdf:li
+              >icon</rdf:li
+            >
+            <rdf:li
+              >low battery</rdf:li
+            >
+            <rdf:li
+              >recharged</rdf:li
+            >
+            <rdf:li
+              >recharging</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
