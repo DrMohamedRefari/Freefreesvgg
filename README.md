@@ -2125,9 +2125,109 @@
 | Vector illustration of lighting speed cup. Color drawing of a red emblem for a car race. | freesvg_12957.svg |
 | A grumpy old man sitting in a wheel chair vector image.Black and white illustration of paraplegic. | freesvg_12958.svg |
 | Vector illustration of a Tango computer icon. Drawing of a computer screen and keyboard. | freesvg_12959.svg |
+| Vector image of a very simple laptop computer pictured from the rear. Grayscale drawing of an open laptop PC with a pear sign instead of an apple. | freesvg_12960.svg |
 | Vector image of icon for computer monitor. Grayscale drawing of a PC screen. | freesvg_12961.svg |
+| Vector graphics of grey key of a computer keyboard with letter A. Color clip art of PC button. | freesvg_12962.svg |
+| Vector clip art of an open book on a computer monitor. Black and white image of computer screen. | freesvg_12963.svg |
 | Vector illustration of a PS2 keyboard port for a computer. Color drawing of a the input plug for a Playstation 2. | freesvg_12964.svg |
+| Vector illustration of a PS2 mouse port for a computer. Color drawing of a the input plug for Playstation 2. | freesvg_12965.svg |
+| Vector image of a computer diskette. Color illustration of a floppy disk. Blue illustration of an icon for an external storage media. | freesvg_12966.svg |
+| Vector illustration of a computer keyboard with a mouse in front of it. Color drawing of computer peripherals viewed from top. Color drawing of a German layout computer keyboard. | freesvg_12967.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
+| Vector image of PC with hard drive. Color graphics of a computer webicon. Clip art of a desktop computer with a keyboard, monitor and a mouse. | freesvg_12969.svg |
+| Vector illustration of a desktop computer with all peripherals. Color drawing of a monitor, CPU, keyboard and mouse. | freesvg_12970.svg |
+| Vector image of a laptop icon. Black and white illustration of portable PC. | freesvg_12972.svg |
+| Vector illustration of an opened laptop computer. Color drawing of a portable personal computer. | freesvg_12973.svg |
+| Vector drawing of MoonBook laptop. Color graphics of of a netbook portable PC. | freesvg_12974.svg |
+| Vector illustration of a communist computer. Color drawing of a red star with a silhouette of a computer keyboard over it. | freesvg_12975.svg |
+| Vector clipart for computer and network diagrams. Grayscale drawing of a desktop computer CPU. | freesvg_12976.svg |
+| Color graphics of a young man sitting at the table and using computer. Clip art of child doing his homework. | freesvg_12978.svg |
+| Vector illustration of the line man carrying a computer. Color drawing of a male person carrying a desktop PC CPU. | freesvg_12980.svg |
+| Vector image of a boy in comic-style playing old games on his computer. Color drawing of a gamer with his game console. | freesvg_12982.svg |
+| Vector image of set-u computer. Line art illustration of a desktop computer with all peripherals. Color drawing of a monitor, CPU, keyboard, mouse and speakers. | freesvg_12983.svg |
+| Vector illustration of a cartoon icon for a PC. Color freehand drawing of a personal computer. | freesvg_12984.svg |
+| Vector illustration of a webicon for a website survey. Color drawing of an online survey sign. | freesvg_12985.svg |
+| Vector illustration of an icon for an online survey. Color drawing of a symbol for a computer questionnaire. | freesvg_12986.svg |
+| Vector illustration for a Free WiFi inside label. Color drawing of a sticker for free Wi-Fi. | freesvg_12988.svg |
+| Vector illustration of a computer mouse. Color photorealistic drawing of a computer input device. | freesvg_12989.svg |
+| Vector illustration of a typical computer motherboard. Color drawing of a PC component. | freesvg_12990.svg |
+| Photorealistic image of hand holding a spoon. Color illustration of spoon in hand. | freesvg_12992.svg |
+| Network firewall pair vector illustration. Web fire wall color drawing. | freesvg_12993.svg |
+| Silhouette vector illustration of stencil version of the MH17 Airplane as an outline. Black and white drawing of a Boeing 777 taking off. | freesvg_12994.svg |
+| Vector illustration of a Boeing 777 airplane taking off. Black and white image of bottom of a Beoing passenger plane. | freesvg_12995.svg |
+| Vector illustration of Vladimir Putin. Black and white drawing of a portrait of Russian President. | freesvg_12996.svg |
+| Vector illustration of the Tux. Color drawing of the Linux Mascot drawn out of squares. | freesvg_12998.svg |
+| Vector illustration of a Mac or Linux LCD screen. Color drawing of a computer monitor. | freesvg_12999.svg |
+| Color vector illustration of a Linux server icon. Computer operating system hardware color illustration. | freesvg_13004.svg |
+| Linux terminal window vector drawing. Color graphics of Linux operating system default screen. | freesvg_13007.svg |
+| Linux terminal window vector clip art. Grayscale and black image of Linux operating system default screen. | freesvg_13008.svg |
+| Vector illustration of wallpaper Linux. Color drawing of wallpaper for computer operating system. | freesvg_13009.svg |
+| Vector illustration of the Linux mascot. Color drawing of the Tux. | freesvg_13010.svg |
+| Vector image of Linux text with funny Penguin face. Color drawing of the Linux logo. | freesvg_13011.svg |
+| vector illustration of Linux shell terminal window. Color drawing of Linux operating system default screen. | freesvg_13013.svg |
+| Vector illustration of the Linux mascot penguin in shape of padepokan. Color drawing of the stylized Linux mascot. | freesvg_13015.svg |
+| Vector illustration of Linux permission system in octal mode. Black and white drawing of an operating system chart. | freesvg_13016.svg |
+| Vector illustration of a penguin standing. Color watercolor image of a tux. | freesvg_13017.svg |
+| Vector illustration of the Linux AVI file icon. Color drawing of a file type icon on Linux operating system. | freesvg_13019.svg |
+| Vector illustration of a Linux penguin as a red outline. Monochrome drawing of a penguin in red color. | freesvg_13021.svg |
+| Vector illustration of a happy penguin. Color drawing of a Linux penguin mascot jumping with joy. | freesvg_13022.svg |
+| Vector illustration for a Linux powered logo sign. Black and white drawing of an operating system logo. | freesvg_13023.svg |
+| Vector illustration of a funky castle. Grayscale image of a tilting castle. | freesvg_13027.svg |
+| Vector illustration of a photorealistic keyboard. Grayscale drawing of a white computer keyboard. | freesvg_13040.svg |
+| Vector illustration of the Linux Tux pointing the right way. Color drawing of "Linux is the way" poster. | freesvg_13042.svg |
+| Vector illustration of a tux asleep. Color drawing of a sleeping penguin. | freesvg_13044.svg |
+| Vector drawing of a tux waving a red flag. Color drawing of a penguin with a red flag. | freesvg_13046.svg |
+| Operating system competition sign version vector illustration. Color drawing of Linux competition logo proposal. | freesvg_13048.svg |
+| Vector illustration of a world globe featuring South Asia, Australia, Singapore, Indonesia, Malaysia, etc. Color drawing of a World map. | freesvg_13051.svg |
+| Vector illustration of a world globe featuring Asia. Color drawing of a World map. | freesvg_13052.svg |
+| Vector illustration of an Asian silk making frame. Black and white drawing of Asian omen making silk. | freesvg_13053.svg |
+| Vector image of rabbits watching the moon through a telescope. Black and white drawing of animals moonwatching. | freesvg_13054.svg |
+| Continental map of Asia vector image. Drawing of map of the Asia showing all the countries. | freesvg_13057.svg |
+| Vector image of flag of state of Kuwait, an Arab country in Western Asia. Red, black, white and green illustration of flag. | freesvg_13060.svg |
+| Vector illustration of map of India, a country of Asia. Outline graphics of Asia continent. | freesvg_13061.svg |
+| Vector image of flag of the Socialist Republic of South Vietnam from 1948 to 1975. | freesvg_13063.svg |
+| Vector illustration of Palestinian flag. Color image of flag of the State of Palestine. | freesvg_13066.svg |
+| Vector illustration of flag of Brunei, a sovereign state located on the north coast of the island of Borneo in Southeast Asia. Color image of flag with coat of arms. | freesvg_13069.svg |
+| Vector image of flag of Macao, Special Administrative Region of the People's Republic of China. | freesvg_13070.svg |
+| Vector image of four paper lanterns. Color drawing of traditional Chinese lamps. | freesvg_13074.svg |
+| Vector image of a world globe. Color drawing of planet Earth. | freesvg_13075.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Puntadewa, or Yudistira, the first Pandawa, a king that bring justice to the friend and foe as well. | freesvg_13076.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Sadewa, the fifth Pandawa, twin with Nakula. | freesvg_13077.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Nakula, the fourth Pandawa, twin with Sadewa. | freesvg_13078.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Krisna, the incarnation of Wisnu, the God who protects the universe. | freesvg_13079.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Arjuna, the third Pandawa, a handsome and mighty fletcher | freesvg_13080.svg |
+| Vector illustration of a stylized character in Wayang, traditional puppet theatre. Color drawing of Gatotkaca, the son of Bima, known as the strongest warrior that can fly. | freesvg_13081.svg |
+| Vector illustration of a man in a boat on a blue lake hunting fish. Color drawing of a person angling. | freesvg_13084.svg |
+| Vector illustration of the flag of Tibet. Color drawing of the Tibetian flag. | freesvg_13094.svg |
+| Vector illustration of a simple map drawn on a fan. Color drawing of a cooling fan with a map decoration on it. | freesvg_13095.svg |
+| Vector illustration of the gold seal sign. Color drawing of a premium class badge. | freesvg_13105.svg |
+| Vector illustration of a silhouette of a boar. Black and white image of a wild pig. | freesvg_13106.svg |
+| Vector illustration of the Free Culture Research Conference logo. Color drawing of a sign for a cultural gathering. | freesvg_13107.svg |
+| Vector illustration of a blank outline for a Royal Navy ship crest. Color drawing of an army ship badge frame. | freesvg_13109.svg |
+| Vector image of the coat of arms of Fischenthal, Zurich, Switzerland, without frame. Blue and white illustration of two fish. | freesvg_13112.svg |
+| Vector image of the coat of arms of Fischenthal, Zurich, Switzerland, with frame. Blue and white illustration of two fish. | freesvg_13113.svg |
+| Vector drawing of the coat of arms of Urdorf, Zurich, Switzerland, without frame. Red and white graphics of a key. | freesvg_13114.svg |
+| Vector graphics of the coat of arms of Dinhard, Zurich, Switzerland, with frame. Red and white clip art of a key. | freesvg_13115.svg |
+| Vector clip art of the coat of arms of Sternenberg, Zurich, Switzerland, without frame. Blue and white image of eggs and star. | freesvg_13116.svg |
+| Vector image of the coat of arms of Sternenberg, Zurich, Switzerland, with frame. Blue and white image of eggs and star. | freesvg_13117.svg |
+| Vector illustration of the coat of arms of Uster, Zurich, Switzerland, without frame. Red and white drawing of stripes. | freesvg_13118.svg |
+| Vector drawing of the coat of arms of Berg am Irchel, Zurich, Switzerland, without frame. Blue and white graphics of a wild boar. | freesvg_13119.svg |
+| Vector graphics of the coat of arms of Wetzikon, Zurich, Switzerland, without frame. Red and green clip art of a flame. | freesvg_13120.svg |
+| Vector illustration of eagles crest. Black and white image of two eagles around their nest. | freesvg_13121.svg |
+| Vector illustration of a winged walking lion. Color drawing of a red lion with wings, used for emblems. | freesvg_13122.svg |
+| Vector drawing of the coat of arms of Zell municipality in Zurich, Switzerland. Color illustration of a snail on green square shaped background. | freesvg_13126.svg |
+| Vector drawing of the coat of arms of Mettmenstetten municipality in Zurich, Switzerland with a shield shaped frame. Color illustration of two unicorn heads silhouettes. | freesvg_13129.svg |
+| Figure from the coat of arms of Monchaltorf municipality in the canton of Zurich, Switzerland: a monk in a black robe holding a yellow bible. | freesvg_13130.svg |
+| Coat of arms of Monchaltorf municipality in the canton of Zurich, Switzerland: a black-robed monk holding a yellow book with a cross, in a shield-shaped frame. | freesvg_13131.svg |
+| Vector drawing of the coat of arms of Zumikon municipality in Zurich, Switzerland. Color illustration of two door keys on a blue background. | freesvg_13132.svg |
+| Vector drawing of the coat of arms of Zumikon municipality in Zurich, Switzerland. Color image of two door keys on a blue shield shaped background. | freesvg_13133.svg |
+| Vector drawing of the coat of arms of Wallisellen municipality in Zurich, Switzerland. Color image of a hand holding door key on blue and yellow shield shaped background. | freesvg_13135.svg |
+| Vector image of the coat of arms of Embrach, Zurich, Switzerland, without frame. Red and white illustration of two keys. | freesvg_13136.svg |
+| Vector graphics of the coat of arms of Schwerzenbach, Zurich, Switzerland, without frame. Black and yellow clip art of white fish. | freesvg_13138.svg |
+| Vector clip art of the coat of arms of Schwerzenbach, Zurich, Switzerland, with frame. Black and yellow image of white fish. | freesvg_13139.svg |
+| Vector image of the coat of arms of Industriequartier, Zurich, Switzerland, without frame. Black and white illustration of a wheel. | freesvg_13140.svg |
+| Vector graphics of the coat of arms of Aussersihl, Zurich, Switzerland, with frame. Black and white clip art of a anchor. | freesvg_13143.svg |
+| Vector image of the coat of arms of Hirzel, Zurich, Switzerland, without frame. Black and yellow illustration of a ram. | freesvg_13144.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1344.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1345.svg |
