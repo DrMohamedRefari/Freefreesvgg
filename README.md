@@ -5439,6 +5439,106 @@
 | Just a simple glass with a fluid inside. | freesvg_44016.svg |
 | Wine glass with white wine. | freesvg_44017.svg |
 | Simplistic glasses logo, where the glasses look like hills. | freesvg_44018.svg |
+| Vector image of reading glasses. | freesvg_44020.svg |
+| Two pairs of eyes with eyeglasses frames. | freesvg_44022.svg |
+| Simple aviation sun glasses used in pilots or policemen. | freesvg_44023.svg |
+| Sunglasses with pink lenses. | freesvg_44024.svg |
+| Vector illustration of reading glasses. | freesvg_44025.svg |
+| Simple image of zooming glass logo. | freesvg_44026.svg |
+| Two images of search icons. | freesvg_44027.svg |
+| Glasses made for three dimensional movie watching. | freesvg_44029.svg |
+| Red wine in a tall glass. | freesvg_44030.svg |
+| Image of reading glasses with frames. | freesvg_44031.svg |
+| Simple and transparent magnifying glass. | freesvg_44032.svg |
+| A glass of pink wine. | freesvg_44033.svg |
+| Vector image of an empty wine glass. | freesvg_44034.svg |
+| Vector image of a beer bottle and a beer glass. | freesvg_44035.svg |
+| A simple magnifying glass. | freesvg_44036.svg |
+| Icon for web or Internet search. | freesvg_44037.svg |
+| Vector silhouette of eyeglasses. | freesvg_44038.svg |
+| Simple image of eyeglasses frames. | freesvg_44039.svg |
+| Vector image of zoom icon. | freesvg_44040.svg |
+| Illustration of magnifying glass. | freesvg_44041.svg |
+| Vector image of red sunglasses. | freesvg_44042.svg |
+| Lemonade in glass, with ice cubes and straw. | freesvg_44043.svg |
+| Silhouette of a search icon. | freesvg_44044.svg |
+| Glass button with pink flower. | freesvg_44046.svg |
+| Drawing of a champagne glass. | freesvg_44047.svg |
+| Vector image of square glass. | freesvg_44049.svg |
+| Wine glass shapes and silhouettes. | freesvg_44050.svg |
+| Vector image of wine glass. | freesvg_44054.svg |
+| Vector illustration of an empty glass. | freesvg_44055.svg |
+| Glasses with eyes behind them. | freesvg_44056.svg |
+| Glass bowl covered with red cloth. | freesvg_44057.svg |
+| Vector illustration of cherries, candles and two glasses. | freesvg_44059.svg |
+| Vector image of green glasses. | freesvg_44060.svg |
+| Black and white illustration of glass jar. | freesvg_44063.svg |
+| Earth mage holding magical stone. | freesvg_44074.svg |
+| Vector illustration of magical caves. | freesvg_44076.svg |
+| Snooker ball with number eight. | freesvg_44078.svg |
+| Simple image of shaman's wand. | freesvg_44081.svg |
+| Vector image of shaman's stick. | freesvg_44082.svg |
+| Vector image of a magic wooden stick. | freesvg_44083.svg |
+| A magic wand and top hat for doing magic tricks. | freesvg_44084.svg |
+| Vector image of magician's equipment. | freesvg_44085.svg |
+| Magic wand with stars. | freesvg_44087.svg |
+| Simple image of magician stick. | freesvg_44088.svg |
+| Doll in pink and purple dress with magic wand. | freesvg_44089.svg |
+| Magician's hat and wand. | freesvg_44090.svg |
+| Silhouette of a magic lamp. | freesvg_44091.svg |
+| Silhouette of an Oriental dancer. | freesvg_44092.svg |
+| Vector illustration of a beautiful lady from black and white movies. | freesvg_44093.svg |
+| Vector image of a magic wand. | freesvg_44094.svg |
+| Caricature of a famous magician. | freesvg_44095.svg |
+| Cartoon image of a great mage. | freesvg_44096.svg |
+| Vector image of fantasy wizard. | freesvg_44097.svg |
+| Drawing of a fairy from a storybook. | freesvg_44099.svg |
+| Vector image of Aladin's lamp. | freesvg_44100.svg |
+| Black and white image of an illusionist. | freesvg_44101.svg |
+| Vector illustration of an unicorn. | freesvg_44109.svg |
+| Vector image of a magician performing. | freesvg_44110.svg |
+| Simple image of old wizard. | freesvg_44113.svg |
+| Little penguin as a fairy, making your wishes come true. | freesvg_44114.svg |
+| Red hexagram symbol in a circle. | freesvg_44115.svg |
+| Abstract image of a goat. | freesvg_44116.svg |
+| Vector drawing of a fat genie. | freesvg_44117.svg |
+| Vector image of a congratulation card. | freesvg_44118.svg |
+| Black and white image of Egyptian queen. | freesvg_44119.svg |
+| Vector image of of an icon theme. | freesvg_44120.svg |
+| Vector image of desktop preferences icon. | freesvg_44121.svg |
+| Vector silhouettes of two cars. | freesvg_44122.svg |
+| Black and white illustration of a queen and a beggar. | freesvg_44123.svg |
+| Vector image of a magician's hat. | freesvg_44124.svg |
+| Vector image of different poisons. | freesvg_44126.svg |
+| Cartoon image of a magician with cards. | freesvg_44127.svg |
+| Child's doodle of having fun at school park. | freesvg_44130.svg |
+| Vector image of preschool child's drawing. | freesvg_44131.svg |
+| Art from a child's perspective. | freesvg_44132.svg |
+| Vector image of kindergarten's drawing. | freesvg_44133.svg |
+| Kid's drawing of a church. | freesvg_44134.svg |
+| Simple drawing of a storybook king. | freesvg_44137.svg |
+| Storybook drawing of wizard Merlin. | freesvg_44139.svg |
+| Silhouette of an old sorcerer. | freesvg_44140.svg |
+| Retro image of a wicked enchanter. | freesvg_44141.svg |
+| Silhouette of a Halloween cat. | freesvg_44142.svg |
+| Vector image of a teleporter. | freesvg_44146.svg |
+| Comic image of an alchemist. | freesvg_44147.svg |
+| Mystery of a labyrinth. | freesvg_44149.svg |
+| One path to depict the only path. | freesvg_44150.svg |
+| Heptagram with overlapping beams. | freesvg_44152.svg |
+| Stamp of a seahorse for scrap book . | freesvg_44153.svg |
+| Fairy silhouette made of black circles. | freesvg_44181.svg |
+| Silhouette of a wizard and his cat. | freesvg_44182.svg |
+| Cartoon image of a bold dude. | freesvg_44183.svg |
+| Simple illustration of a dude with muscles. | freesvg_44184.svg |
+| Vector image of a man with red hair. | freesvg_44185.svg |
+| Bold man with tattoos. | freesvg_44186.svg |
+| Black silhouette of a sorcerer. | freesvg_44187.svg |
+| Cartoon image of St Nicolas. | freesvg_44191.svg |
+| Rainbow colors on wallpaper. | freesvg_44192.svg |
+| Vector image of gray scale pattern. | freesvg_44193.svg |
+| Golden Chinese letters saying ''True love''. | freesvg_44235.svg |
+| Vector image of ''I love you'' sign. | freesvg_44237.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |

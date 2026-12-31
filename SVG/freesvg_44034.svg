@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns1="http://sozi.baierouge.fr" id="svg2" viewBox="0 0 130.17 373.54" version="1.1" inkscape:version="0.91 r13725">
+  <defs id="defs6094">
+    <radialGradient id="radialGradient3841" fx="204.51" fy="673.48" gradientUnits="userSpaceOnUse" cy="720.22" cx="203.57" gradientTransform="matrix(1 0 0 .28 0 518.56)" r="89.286">
+      <stop id="stop3837" style="stop-color:#b3b3b3" offset="0"/>
+      <stop id="stop3849" style="stop-color:#adadad" offset=".40696"/>
+      <stop id="stop3847" style="stop-color:#c3c3c3" offset=".56788"/>
+      <stop id="stop3845" style="stop-color:#b9b9b9" offset=".70343"/>
+      <stop id="stop3843" style="stop-color:#d0d0d0" offset=".93585"/>
+      <stop id="stop3839" style="stop-color:#b3b3b3" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4136" y2="717.93" gradientUnits="userSpaceOnUse" x2="191.71" y1="750.04" x1="192.6">
+      <stop id="stop4132" style="stop-color:#999999" offset="0"/>
+      <stop id="stop4134" style="stop-color:#999999;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4187" fx="216.52" fy="567.85" gradientUnits="userSpaceOnUse" cy="696.14" cx="216.43" gradientTransform="matrix(.99215 -.023419 .0090832 .38480 -4.766 436.71)" r="49.474">
+      <stop id="stop3897" style="stop-color:#e8e8e8" offset="0"/>
+      <stop id="stop3899" style="stop-color:#d8d8d8" offset=".48078"/>
+      <stop id="stop3901" style="stop-color:#d4d4d4" offset=".57207"/>
+      <stop id="stop3903" style="stop-color:#e8e8e8" offset=".76715"/>
+      <stop id="stop3905" style="stop-color:#d0d0d0" offset=".87548"/>
+      <stop id="stop3907" style="stop-color:#bfbfbf" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3996" y2="586.25" gradientUnits="userSpaceOnUse" x2="243.2" gradientTransform="matrix(.99992 .012628 -.012628 .99992 8.5625 -2.8193)" y1="586.76" x1="168.5">
+      <stop id="stop3913" style="stop-color:#adadad" offset="0"/>
+      <stop id="stop4004" style="stop-color:#d6d6d6" offset=".33570"/>
+      <stop id="stop3915" style="stop-color:#ffffff" offset=".55746"/>
+      <stop id="stop3917" style="stop-color:#e0e0e0" offset=".64162"/>
+      <stop id="stop3919" style="stop-color:#d2d2d2" offset=".70343"/>
+      <stop id="stop3921" style="stop-color:#d4d4d4" offset=".85418"/>
+      <stop id="stop3923" style="stop-color:#d4d4d4" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4258" fx="213.53" fy="440.75" gradientUnits="userSpaceOnUse" cy="426.57" cx="213.55" gradientTransform="matrix(.77632 .014431 -.0056894 .30607 50.192 292.93)" r="34.648">
+      <stop id="stop4254" style="stop-color:#e0e0e0" offset="0"/>
+      <stop id="stop4256" style="stop-color:#808080;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4204" y2="435.55" gradientUnits="userSpaceOnUse" x2="211.29" y1="449.55" x1="210.97">
+      <stop id="stop4200" style="stop-color:#e6e6e6" offset="0"/>
+      <stop id="stop4202" style="stop-color:#d2d2d2;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4116" y2="445.84" gradientUnits="userSpaceOnUse" x2="218.64" y1="451.5" x1="219.06">
+      <stop id="stop4112" style="stop-color:#6b6b6b;stop-opacity:.86260" offset="0"/>
+      <stop id="stop4114" style="stop-color:#1a1a1a;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4126" height="1.5222" width="1.1581" color-interpolation-filters="sRGB" y="-.26108" x="-.079043">
+      <feGaussianBlur id="feGaussianBlur4128" stdDeviation="1.2692169"/>
+    </filter>
+    <linearGradient id="linearGradient4068" y2="286.06" gradientUnits="userSpaceOnUse" x2="187.26" y1="296.01" x1="137.87">
+      <stop id="stop4064" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop4066" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4230" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4232" stdDeviation="4.4135708"/>
+    </filter>
+    <linearGradient id="linearGradient4080" y2="290.67" gradientUnits="userSpaceOnUse" x2="192.94" y1="296.01" x1="137.87">
+      <stop id="stop4084" style="stop-color:#ffffff;stop-opacity:.71756" offset="0"/>
+      <stop id="stop4086" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4074" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4076" stdDeviation="3.4035391"/>
+    </filter>
+    <linearGradient id="linearGradient4096" y2="178.36" gradientUnits="userSpaceOnUse" x2="304" y1="178.36" x1="128">
+      <stop id="stop4092" style="stop-color:#cacaca" offset="0"/>
+      <stop id="stop4098" style="stop-color:#f3f3f3" offset=".79545"/>
+      <stop id="stop4094" style="stop-color:#dadada" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4196" y2="178.36" gradientUnits="userSpaceOnUse" x2="304.5" y1="178.36" x1="127.5">
+      <stop id="stop4192" style="stop-color:#eaeaea" offset="0"/>
+      <stop id="stop4194" style="stop-color:#cccccc" offset="1"/>
+    </linearGradient>
+    <filter id="filter4126-2" height="1.5222" width="1.1581" color-interpolation-filters="sRGB" y="-.26108" x="-.079043">
+      <feGaussianBlur id="feGaussianBlur4128-0" stdDeviation="1.2692169"/>
+    </filter>
+    <linearGradient id="linearGradient6089" y2="437.34" gradientUnits="userSpaceOnUse" x2="214.12" y1="452.73" x1="212.45">
+      <stop id="stop4208" style="stop-color:#e6e6e6" offset="0"/>
+      <stop id="stop4210" style="stop-color:#e6e6e6;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient6091" y2="445.84" gradientUnits="userSpaceOnUse" x2="218.64" y1="451.5" x1="219.06">
+      <stop id="stop4112-8" style="stop-color:#868686;stop-opacity:.87023" offset="0"/>
+      <stop id="stop4114-0" style="stop-color:#585858;stop-opacity:0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-113.49 -177.64)">
+    <g id="g4809" transform="matrix(.62771 0 0 .62771 43.333 82.862)">
+      <path id="path2995" style="stroke:url(#linearGradient4136);stroke-width:3.6346;fill:url(#radialGradient3841)" d="m292.86 720.22a89.286 25 0 1 1 -178.57 0 89.286 25 0 1 1 178.57 0z" transform="matrix(1.138 0 0 1.0643 -16.219 -48.978)"/>
+      <path id="path4181" style="fill:url(#radialGradient4187)" d="m241.62 685.91c-0.20025 11.108-15.649 12.481-26.5 12.344-10.872-0.13731-26.422-0.51942-26.281-11.688-4.3554 6.2898-9.1642 11.244-13.219 15.062-4.2577 2.7755-7.5253 4.5663-8.3438 6.2188-0.67079 1.3543-0.8783 2.6083-0.75 3.7812-1.152 7.5345 16.098 11.592 32.969 13.188 1.2713 0.12022 2.5539 0.2199 3.8125 0.3125 2.7132 0.21028 5.3135 0.36684 7.7188 0.4375 1.3778 0.0405 2.8852 0.0694 4.4375 0.0625 1.5434 0.007 3.036-0.0222 4.4062-0.0625 3.4849-0.10238 7.4066-0.34563 11.438-0.75 0.031-0.003 0.0627 0.003 0.0937 0 16.839-1.5858 34.066-5.6431 32.969-13.156 0.13573-1.1819-0.0734-2.4464-0.75-3.8125-0.8257-1.6671-4.1227-3.4943-8.4375-6.3125-4.1704-3.9365-9.1243-9.0775-13.562-15.625z"/>
+      <path id="path3945" style="fill:url(#linearGradient3996)" d="m189.92 439.49c10.948 11.173 19.659 144.91 11.32 212.96-0.5467 12.84-6.5609 24.779-12.391 34.13-0.14101 11.168 15.411 11.537 26.283 11.674 10.872 0.13733 26.352-1.2426 26.493-12.411-5.66-13.014-10.57-20.851-11.332-32.619-6.9646-69.544-3.5249-203.66 10.258-213.02z"/>
+      <path id="path3809" style="fill:#dbdbdb" d="m127.41 160.57c-8.9128 26.462-11.24 63.064-13.031 97.75-0.24402 4.0745-0.42684 8.1394-0.59375 12.188-0.01 0.23964-0.0216 0.47925-0.0312 0.71875-0.0814 1.6738-0.13917 3.3621-0.1875 5.0625-0.058 2.0415-0.11589 4.1146-0.125 6.1875-0.009 2.1062 0.0199 4.2129 0.0625 6.3438 0.50554 25.286 4.7079 52.026 13.75 73.625 0.0216 0.0515 0.0409 0.10478 0.0625 0.15625 1.8372 4.7667 3.8615 9.3052 6.0625 13.562 14.242 27.547 27.198 50.133 48.938 61.938 20.492 11.128 48.048 10.949 67.312 0 21.507-12.223 34.696-34.391 48.938-61.938 2.2253-4.3042 4.2716-8.8946 6.125-13.719 0.047-0.11229 0.0783-0.23118 0.125-0.34375 9.3854-22.604 13.506-50.77 13.656-77 0.00096-0.16772-0.00064-0.33244 0-0.5 0.007-1.0673 0.008-2.1317 0-3.1875-0.008-0.9987-0.0426-2.0085-0.0625-3-0.005-0.22874 0.006-0.4594 0-0.6875-0.015-0.66078-0.0424-1.3116-0.0625-1.9688-0.0464-1.5206-0.0833-3.0322-0.15625-4.5312-0.0116-0.23855-0.019-0.48079-0.0312-0.71875-0.19773-4.7954-0.44389-9.6084-0.75-14.438-0.0152-0.29092-0.0472-0.58385-0.0625-0.875-0.0379-0.58483-0.0543-1.1651-0.0937-1.75-1.7659-33.209-4.2237-67.653-12.719-92.875h-2.125-172.88-2.125z"/>
+      <path id="path4234" style="fill:url(#radialGradient4258)" d="m248.19 426.57a34.648 10.607 0 1 1 -69.296 0 34.648 10.607 0 1 1 69.296 0z" transform="matrix(1.4082 0 0 1.0464 -85.04 -16.891)"/>
+      <path id="path4100" style="filter:url(#filter4126);stroke:url(#linearGradient4116);fill:url(#linearGradient4204)" d="m234.76 445.84a19.269 5.8336 0 1 1 -38.537 0 19.269 5.8336 0 1 1 38.537 0z" transform="matrix(1.0127 0 0 .85903 -2.1939 56.222)"/>
+      <path id="path4036" style="filter:url(#filter4230);fill:url(#linearGradient4068)" d="m277.56 162.54c-43.75 0.24737-87.501-0.25772-131.25 0.20454-8.6956 51.189-11.336 104.06-4.7848 155.77 8.5912 42.788 32.959 81.393 64.597 107.99 7.646 5.353 17.746 3.313 24.045-3.5595 13.481-11.631 23.687-26.953 34.674-41.099 22.581-34.106 31.459-76.87 29.406-118.57-0.16875-33.814-3.8828-67.443-8.4062-100.81-2.7604 0.0227-5.5208 0.0455-8.2812 0.0682z" transform="matrix(1 0 0 1.0836 0 -13.588)"/>
+      <path id="path4078" style="filter:url(#filter4074);fill:url(#linearGradient4080)" d="m277.56 162.54c-43.75 0.24737-87.501-0.25772-131.25 0.20454-8.6956 51.189-11.336 104.06-4.7848 155.77 8.5912 42.788 32.959 81.393 64.597 107.99 7.646 5.353 17.746 3.313 24.045-3.5595 13.481-11.631 23.687-26.953 34.674-41.099 22.581-34.106 31.459-76.87 29.406-118.57-0.16875-33.814-3.8828-67.443-8.4062-100.81-2.7604 0.0227-5.5208 0.0455-8.2812 0.0682z" transform="matrix(-1.0122 0 0 1.0909 432.26 -13.956)"/>
+      <path id="path4088" style="stroke:url(#linearGradient4196);stroke-width:2.7583;fill:url(#linearGradient4096)" d="m304 178.36a88 22 0 1 1 -176 0 88 22 0 1 1 176 0z" transform="matrix(1.0057 0 0 .30809 -1.2273 106.91)"/>
+      <path id="path4100-8" style="filter:url(#filter4126-2);stroke:url(#linearGradient6091);fill:url(#linearGradient6089)" d="m234.76 445.84a19.269 5.8336 0 1 1 -38.537 0 19.269 5.8336 0 1 1 38.537 0z" transform="matrix(1.4403 0 0 1.2058 -94.677 156.23)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>wine glass</dc:title>
+        <dc:date>2013-01-26T17:18:37</dc:date>
+        <dc:description>empty wine glass</dc:description>
+        <dc:source>https://openclipart.org/detail/174543/wine-glass-by-jarda-174543</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>jarda</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>empty</rdf:li>
+            <rdf:li>glass</rdf:li>
+            <rdf:li>wine</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
