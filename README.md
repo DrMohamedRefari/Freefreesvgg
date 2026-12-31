@@ -4633,10 +4633,110 @@
 | Cartoon image of a juicy strawberry. | freesvg_42373.svg |
 | Vector illustration of a big pineapple. | freesvg_42374.svg |
 | Drawing of a fruit platter. | freesvg_42375.svg |
+| Vintage illustration of a strawberry. | freesvg_42376.svg |
 | Decorative fragment with fruit plate in oval frame. | freesvg_42378.svg |
 | Plum fruit in blue purple color. | freesvg_42384.svg |
 | Vector image of wild fruit. | freesvg_42385.svg |
 | Black and white image of fruit on a branch. | freesvg_42386.svg |
+| Photo-realistic image of a lemon fruit. | freesvg_42389.svg |
+| Photo-realistic image of an orange. | freesvg_42390.svg |
+| Vector image of pineapple. | freesvg_42391.svg |
+| Vector illustration of pears, strawberries, cherries and grapes. | freesvg_42392.svg |
+| Vector image of a delicious orange fruit. | freesvg_42393.svg |
+| Half of an orange fruit. | freesvg_42394.svg |
+| Colorful tree with fresh fruits. | freesvg_42398.svg |
+| Red and yellow chili pepper. | freesvg_42399.svg |
+| Lemon with human face. | freesvg_42402.svg |
+| Image of sliced of kiwi fruit. | freesvg_42404.svg |
+| Papaya sliced in two pieces. | freesvg_42406.svg |
+| Vector graphics of red, yellow and green chili peppers. | freesvg_42409.svg |
+| Green tile with floral decoration. | freesvg_42411.svg |
+| Green hand holding a flower, representing green power. | freesvg_42412.svg |
+| Glass bottle in green color. | freesvg_42413.svg |
+| Green icon for "undo" button. | freesvg_42416.svg |
+| Vector image of a redo command. | freesvg_42417.svg |
+| Green arrow pointing downwards. | freesvg_42418.svg |
+| Image of green soda can. | freesvg_42420.svg |
+| Green turtle hoof. | freesvg_42424.svg |
+| Drawing of turtle's hoof. | freesvg_42425.svg |
+| Shiny image of green rectangle with shadow effect. | freesvg_42426.svg |
+| Vector image of leaf symbol. | freesvg_42427.svg |
+| Red and green car trailer. | freesvg_42429.svg |
+| A simple green leaf. | freesvg_42430.svg |
+| Vector image of green piece of paper. | freesvg_42431.svg |
+| Vector image of green lock. | freesvg_42432.svg |
+| A green puzzle part. | freesvg_42434.svg |
+| A bunch of little green aliens. | freesvg_42435.svg |
+| Glossy button in green color. | freesvg_42437.svg |
+| 3D image of glossy tick symbol. | freesvg_42439.svg |
+| Pencil leaving a trace on paper. | freesvg_42440.svg |
+| Vector graphics of a green cube in three dimensions. | freesvg_42443.svg |
+| Vector image of abstract traditional sign. | freesvg_42444.svg |
+| Green light bulb on a black background. | freesvg_42445.svg |
+| Vector image of green eye. | freesvg_42446.svg |
+| Image of green dragon spitting fire. | freesvg_42448.svg |
+| Glossy image of a green cross. | freesvg_42449.svg |
+| A green LED button with black border. | freesvg_42450.svg |
+| Vector illustration of two green eyes. | freesvg_42451.svg |
+| A green pencil icon with a shadow. | freesvg_42453.svg |
+| Black and white image of scrub brush. | freesvg_42470.svg |
+| Vector silhouette of a person. | freesvg_42473.svg |
+| Vector illustration of an abstract Asian art. | freesvg_42474.svg |
+| Vector illustration of a bamboo tree. | freesvg_42475.svg |
+| Vector image of an ice cream cone. | freesvg_42477.svg |
+| Black and white flower leaves. | freesvg_42478.svg |
+| Black and white outline of flowers. | freesvg_42479.svg |
+| A black and white outline of violets. | freesvg_42480.svg |
+| Drawing of a princess in a beautiful dress. | freesvg_42484.svg |
+| Silhouette of an insect. | freesvg_42485.svg |
+| Vector image of five different bullets. | freesvg_42486.svg |
+| Icon of an unread e-mail. | freesvg_42487.svg |
+| A logo with white and black circles. | freesvg_42488.svg |
+| Paper sheet with lines. | freesvg_42489.svg |
+| Vector image of a bus. | freesvg_42490.svg |
+| Drawing of a cat's head. | freesvg_42491.svg |
+| Black and white drawing of a cat. | freesvg_42492.svg |
+| Vector illustration of a woman. | freesvg_42494.svg |
+| Black image of a sea animal. | freesvg_42501.svg |
+| Silhouette of binoculars icon. | freesvg_42502.svg |
+| Vector image of a male goat walking. | freesvg_42504.svg |
+| Contour image of a ram. | freesvg_42505.svg |
+| Silhouette of a ram jumping. | freesvg_42506.svg |
+| Contour image of a standing lion. | freesvg_42507.svg |
+| Silhouette of a doe. | freesvg_42508.svg |
+| Silhouette of deer running. | freesvg_42509.svg |
+| Black silhouette of a male deer standing. | freesvg_42510.svg |
+| Vector image of a dog's head. | freesvg_42513.svg |
+| An illustration of cute small dog. | freesvg_42514.svg |
+| Retro, black and white title of Thanksgiving header. | freesvg_42516.svg |
+| An ink drawing of an Asian figure. | freesvg_42517.svg |
+| Black and white image of bulldog terrier. | freesvg_42518.svg |
+| Wooden block in black and white. | freesvg_42523.svg |
+| Silhouette of vases in various sizes. | freesvg_42524.svg |
+| Black and white vases of different sizes. | freesvg_42525.svg |
+| Silhouette of a small pitcher. | freesvg_42526.svg |
+| Black and white sailboat icon. | freesvg_42527.svg |
+| Nuclear weapon sign. | freesvg_42528.svg |
+| Simple image of an old telephone. | freesvg_42530.svg |
+| Illustration of a Moon phases in 2015. | freesvg_42531.svg |
+| Vector image of a calendar with Moon phases in 2016. | freesvg_42532.svg |
+| Vector illustration of Moon calendar for 2017. | freesvg_42533.svg |
+| A stylized black and white drawing of a tree. | freesvg_42534.svg |
+| Black and white image of a hookah. | freesvg_42535.svg |
+| A black and white human eye with eyebrow. | freesvg_42536.svg |
+| Lower and upper case of G letter. | freesvg_42539.svg |
+| Vector illustration of fish skeleton. | freesvg_42548.svg |
+| Vector illustration of a package. | freesvg_42550.svg |
+| Vector image of storehouse silhouette. | freesvg_42551.svg |
+| Briefcase silhouette in black color. | freesvg_42552.svg |
+| Graphic illustration of a symbol for heavy load. | freesvg_42553.svg |
+| Simple black and white image of a window. | freesvg_42554.svg |
+| Vector image of translator symbol. | freesvg_42555.svg |
+| Symbol of a regional parliament. | freesvg_42556.svg |
+| Vector image of a playground symbol. | freesvg_42561.svg |
+| Abstract image of an animal face. | freesvg_42624.svg |
+| Cartoon image of a dog hugging a cat. | freesvg_42626.svg |
+| Superhero who with hair in flames. | freesvg_42646.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |

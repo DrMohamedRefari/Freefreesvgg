@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns1="http://sozi.baierouge.fr" id="svg2" viewBox="0 0 733.82 713.58" version="1.1" inkscape:version="0.91 r13725">
+  <defs id="defs4">
+    <linearGradient id="linearGradient4539">
+      <stop id="stop4541" style="stop-color:#00ff00" offset="0"/>
+      <stop id="stop4543" style="stop-color:#00ff00;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <filter id="filter4523" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4525" stdDeviation="5.0059375"/>
+    </filter>
+    <filter id="filter4895" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4897" stdDeviation="6.7377173"/>
+    </filter>
+    <radialGradient id="radialGradient4990" gradientUnits="userSpaceOnUse" cy="359.08" cx="219.21" gradientTransform="matrix(1.1462 .59965 -.43056 .82615 132.74 -61.741)" r="341.93">
+      <stop id="stop4699" style="stop-color:#00e500" offset="0"/>
+      <stop id="stop4701" style="stop-color:#00e500;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4992" y2="569.51" gradientUnits="userSpaceOnUse" x2="230" y1="239.51" x1="228.57">
+      <stop id="stop4229" style="stop-color:#00ff00" offset="0"/>
+      <stop id="stop4231" style="stop-color:#00ff00;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4994" gradientUnits="userSpaceOnUse" cy="306.14" cx="261.91" gradientTransform="matrix(1.1661 -.031569 .024903 .91996 -78.747 4.7106)" r="214.33">
+      <stop id="stop4239" style="stop-color:#edff00" offset="0"/>
+      <stop id="stop4241" style="stop-color:#008000;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4996" y2="518.08" gradientUnits="userSpaceOnUse" x2="325.71" y1="223.79" x1="-100">
+      <stop id="stop4369" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop4371" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4998" xlink:href="#linearGradient4539" gradientUnits="userSpaceOnUse" cy="177.13" cx="308.49" gradientTransform="matrix(.41504 .10427 -.10847 .43175 176.04 8.3201)" r="214.33"/>
+    <radialGradient id="radialGradient5000" xlink:href="#linearGradient4539" gradientUnits="userSpaceOnUse" cy="736.43" cx="182.06" gradientTransform="matrix(.41504 .10427 -.10847 .43175 176.04 8.3201)" r="214.33"/>
+    <radialGradient id="radialGradient5002" xlink:href="#linearGradient4539" gradientUnits="userSpaceOnUse" cy="595.95" cx="802.5" gradientTransform="matrix(.41504 .10427 -.10847 .43175 176.04 8.3201)" r="214.33"/>
+    <radialGradient id="radialGradient5004" gradientUnits="userSpaceOnUse" cy="167.85" cx="209.37" gradientTransform="matrix(-.090939 1.2818 -2.8487 -.20211 493.16 -200.31)" r="326.28">
+      <stop id="stop4906" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop4908" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(133.59 -31.857)">
+    <g id="g4976">
+      <rect id="rect4889" style="opacity:.90708;filter:url(#filter4895);fill:#000000" transform="matrix(1.026 0 0 1.0238 -5.0593 -7.2108)" rx="92.546" ry="92.751" height="664.68" width="682.86" y="54.331" x="-109.1"/>
+      <rect id="rect4693" style="opacity:.90708;stroke:#00ff00;fill:#005e00" rx="94.954" ry="94.954" height="664.68" width="682.86" y="54.331" x="-109.1"/>
+      <rect id="rect4695" style="opacity:.90708;fill:url(#radialGradient4990)" rx="86.873" ry="86.873" height="636.4" width="652.56" y="68.474" x="-94.954"/>
+      <path id="path4391" style="opacity:.90708;filter:url(#filter4523);fill:#000000" d="m162.81 102.47v118.78h-145.72v123.16h145.72v326.28h134.38v-326.28h151.44v-123.16h-151.44v-120.22h-134.38v1 0.4375z"/>
+      <path id="path4207" style="opacity:.90708;fill:#008000" d="m164.25 103.75v118.56h-145.72v120.09h145.72v325.72h131.5v-325.72h151.44v-120.09h-151.44v-120h-131.5v1 0.4375z"/>
+      <path id="rect4202" style="opacity:.90708;fill:url(#linearGradient4992)" d="m25.714 229.51h414.29v105.71h-414.29zm145.71-120h117.14v551.43h-117.14z"/>
+      <path id="path4235" style="opacity:.90708;fill:url(#radialGradient4994)" d="m164.25 103.75v118.56h-145.72v120.09h145.72v325.72h131.5v-325.72h151.44v-120.09h-151.44v-120h-131.5v1 0.4375z"/>
+      <path id="path4362" style="opacity:.90708;fill:url(#linearGradient4996)" d="m173.12 110.59c-0.79085 22.236 0.0994 45.834-0.21875 68.594-0.21066 15.087 0.19491 30.341-0.53125 45.344-3.5427 8.1707-14.26 6.8106-21.5 6.375-41.236 0.0345-82.478 0.059-123.72 0.0312v102.84h145.72v325.72h24.312c47.367-84.876 63.914-184.17 60.89-280.69-2.9261-93.059-25.207-187.82-78.172-265.38-1.6861-1.9022-4.1651-3.1298-6.7812-2.8438z"/>
+      <path id="path4537" style="opacity:.90708;fill:url(#radialGradient4998)" d="m164.25 103.75v118.56h-145.72v120.09h145.72v325.72h131.5v-325.72h151.44v-120.09h-151.44v-120h-131.5v1 0.4375z"/>
+      <path id="path4547" style="opacity:.90708;fill:url(#radialGradient5000)" d="m164.25 103.75v118.56h-145.72v120.09h145.72v325.72h131.5v-325.72h151.44v-120.09h-151.44v-120h-131.5v1 0.4375z"/>
+      <path id="path4551" style="opacity:.90708;fill:url(#radialGradient5002)" d="m164.25 103.75v118.56h-145.72v120.09h145.72v325.72h131.5v-325.72h151.44v-120.09h-151.44v-120h-131.5v1 0.4375z"/>
+      <path id="rect4899" style="opacity:.90708;fill:url(#radialGradient5004)" d="m469.88 76.375c-164.5 1.1937-329.05-1.4404-493.53 1.5-41.86 7.5713-70.393 52.686-63.097 93.969-0.09524 27.813-0.24683 55.629 0.37802 83.438 103.5 51.168 219.03 71.347 333.25 81.031 100.72 8.6515 202.32 5.6384 302.59-6.875-2.053-66.149 4.1806-132.66-3.6875-198.53-10.21-31.83-42.24-55.424-75.9-54.525z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Green 2</dc:title>
+        <dc:date>2010-10-03T17:42:18</dc:date>
+        <dc:description>Green shaded cross.</dc:description>
+        <dc:source>https://openclipart.org/detail/88261/green-2-by-inky2010</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>inky2010</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>3D</rdf:li>
+            <rdf:li>:-)</rdf:li>
+            <rdf:li>Cross</rdf:li>
+            <rdf:li>gloss</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>transparent</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
