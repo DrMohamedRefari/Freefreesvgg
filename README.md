@@ -1923,12 +1923,14 @@
 | Black and white vector drawing of mountain map symbol. Color graphics of map icon for a mountain range. | freesvg_17417.svg |
 | Vector graphics of mountain map element. Black and white clip art of map icon for a mountain. | freesvg_17418.svg |
 | Vector clip art of two-peak mountain map icon. Black and white image of cartography symbol for a double-peak mountain range. | freesvg_17419.svg |
+| Country flag vector button for Congo (with ISO-3166-1 naming convention). | freesvg_1742.svg |
 | Vector image of mystic bear icon. Red and black illustration of bear head logo. | freesvg_17422.svg |
 | Surveillance alert symbol vector image. Color graphics of surveillance protection warning sign. | freesvg_17423.svg |
 | Vector drawing of simple player icons. Black and white graphics of stop, play, pause, skip, rewind, fast forward and eject buttons for a media player. | freesvg_17424.svg |
 | Grayscale gear icon vector clip art. Color image of symbol of two gears turning in pair. | freesvg_17425.svg |
 | Vector clip art of winter snow crystal sign. Red and white image of snowflake symbol. | freesvg_17426.svg |
 | Vector image of rainbow button with wooden texture. Color illustration of rainbow colored circle. | freesvg_17427.svg |
+| Country glossy flag button vector for Switzerland (with ISO-3166-1 naming convention). | freesvg_1743.svg |
 | Vector graphics of twitter bird. Color image of green birdie. | freesvg_17430.svg |
 | Mexican sombrero with red decoration vector clip art. Color image of Mexican hat. | freesvg_17431.svg |
 | Vector image of dove of peace with olive branch. Illustration of white dove on blue background and yellow border with an olive branch in its beak. | freesvg_17432.svg |
@@ -1937,12 +1939,14 @@
 | Green play button icon vector graphics. Color clip art of round website sign for media playing. | freesvg_17435.svg |
 | Star pictogram with white shades vector clip art. Black and white image of 2D star | freesvg_17436.svg |
 | Vector illustration of orange whistle. Color drawing of orange tootle. | freesvg_17437.svg |
+| Country flag vector button for the Republic of Ivory Coast with ISO-3166-1 naming convention. | freesvg_1744.svg |
 | Vector image of battery full and empty status icon. Illustration of colorful battery charge status symbols. | freesvg_17443.svg |
 | Vector illustration of wi-fi symbol. Black and white drawing of wireless hotspot simple sign. | freesvg_17444.svg |
 | Vector drawing of name tag icon. Graphics of yellow sign for name label. | freesvg_17445.svg |
 | Vector graphics of newspaper pictogram. Black and white icon for a newspaper. | freesvg_17446.svg |
 | Vector image of wav file type computer icon. Black and white illustration of operating system symbol for an audio file. | freesvg_17448.svg |
 | Vector illustration of presentation icon. Black and white drawing of female teacher sign. | freesvg_17449.svg |
+| Country flag button vector for Cook Islands (with ISO-3166-1 naming convention). | freesvg_1745.svg |
 | Vector drawing of simple presentation icon. Black and white graphics of sign for a school classroom presentation. | freesvg_17450.svg |
 | Vector graphics of pdf file type computer icon. Black and white clip art of operating system symbol for a portable document format. | freesvg_17451.svg |
 | Vector clip art of simple family members icons.Black and white image of father, mother, son and daughter pictogram. | freesvg_17452.svg |
@@ -1952,6 +1956,7 @@
 | Vector graphics of closed lock in red button. Color clip art of lock sign on red background. | freesvg_17457.svg |
 | Vector clip art of opened lock in green button. Color image of lock sign on green background. | freesvg_17458.svg |
 | Vector image of open and close icons. Red and green illustration of signs for opened and closed. | freesvg_17459.svg |
+| Country glossy vector flag button for Republic of Chile (with ISO-3166-1 naming convention). | freesvg_1746.svg |
 | Vector illustration of modern snowflake on pink background. Color drawing of freezer sign. | freesvg_17460.svg |
 | Vector drawing of open and close buttons. Red and green graphics of icons symbolizing opened and closed. | freesvg_17461.svg |
 | Vector graphics of put rubbish in the bin please sign. Black and white clip art of dispose of trash in rubbish bin icon. | freesvg_17462.svg |
@@ -1959,10 +1964,12 @@
 | Vector image of male rubbish bin sign. Black and white illustration of icon of man throwing trash in can . | freesvg_17464.svg |
 | Vector illustration of memo sign. Black and white drawing of an icon of a memo. | freesvg_17467.svg |
 | Vector drawing of fit man icon. Black and white graphics of sign for a fitness or recreational centre. | freesvg_17468.svg |
+| Country vector flag button for Cameroon (with ISO-3166-1 naming convention). | freesvg_1747.svg |
 | Vector graphics of zoom away symbol. Color clip art of zoom out icon. | freesvg_17470.svg |
 | Vector clip art of zoom closer symbol. Color image of zoom in icon. | freesvg_17471.svg |
 | Vector image of traditional light bulb icon. Black and white illustration of simple lightbulb sign. | freesvg_17478.svg |
 | Vector illustration of traditional light bulb icon in black circle. Drawing of simple lightbulb sign on black background. | freesvg_17479.svg |
+| Country flag button vector for People Republic of China (with ISO-3166-1 naming convention). | freesvg_1748.svg |
 | Vector illustration of fixed telephone symbol. Black and white drawing of a simple phone icon. | freesvg_17480.svg |
 | Vector drawing of classic camera icon. Black and white graphics of recording camera pictogram. | freesvg_17482.svg |
 | Bread icon vector graphics. Color image of reflective yellow symbol for bread. | freesvg_17484.svg |
@@ -1971,17 +1978,20 @@
 | Vector illustration of a camera icon. Black and white manual camera pictogram. | freesvg_17487.svg |
 | Vector illustration of a photo icon. Black and white photo image pictogram. | freesvg_17488.svg |
 | Vector illustration of a framed photo icon. Black and white photo image in frame pictogram. | freesvg_17489.svg |
+| Country flag buttons for the Republic of Colombia (with ISO-3166-1 naming convention). | freesvg_1749.svg |
 | From the eBook, A New Day. Script moves the pendulum and sets the time. SVG code can be inserted into an SVG image then scaled and positioned where desired. | freesvg_17491.svg |
 | From the eBook, Learn SVG Interactively. Script provides a fully functional calculator. SVG code can be inserted into an SVG image then scaled and positioned where desired. | freesvg_17495.svg |
 | Vector illustration of a learning icon. Black and white education pictogram. | freesvg_17497.svg |
 | Vector illustration of a lock icon. Black and white padlock pictogram. | freesvg_17498.svg |
 | Vector illustration of a microphone icon. Black and white mike pictogram. | freesvg_17499.svg |
+| Country vector flag button for Costa Rica (with ISO-3166-1 naming convention). | freesvg_1750.svg |
 | Vector illustration of a text file icon. Black and white textual file pictogram. | freesvg_17500.svg |
 | Vector illustration of audio icon. Black and white sound pictogram | freesvg_17501.svg |
 | Vector illustration of a video icon. Black and white camera pictogram | freesvg_17502.svg |
 | Vector illustration of six hearts joined together. Red and pink hear decoration. | freesvg_17503.svg |
 | Vector image of two hearts. Pink double hearts drawing. | freesvg_17504.svg |
 | Vector image of an alarm symbol. Red and yellow color drawing of an alarm icon. | freesvg_17507.svg |
+| Country flag button of Cuba in vector svg format. (with ISO-3166-1 naming convention) | freesvg_1751.svg |
 | Vector illustration of a selection of computer network icons. Grey drawing of a set of symbols for computer, network, database, server, screen, computer, cloud and laptop. | freesvg_17511.svg |
 | Vector illustration of a profile of a lemon. Yellow color drawing of a fruit. | freesvg_17513.svg |
 | Vector illustration of a three point database. Grayscale drawing of a computer storage device symbol. | freesvg_17514.svg |
@@ -1989,6 +1999,7 @@
 | Vector image of colorful toy train. Color illustration of toy locomotive. | freesvg_17516.svg |
 | Vector illustration of lighted house. Color drawing of house with lights on inside. | freesvg_17518.svg |
 | Vector drawing of heart with square glasses. Color graphics of smiling red heart with glasses and freckles. | freesvg_17519.svg |
+| Country flag button vector for the Republic of Cabo Verde (with ISO-3166-1 naming convention). | freesvg_1752.svg |
 | Vector graphics of smiley face with freckles. Black and white line art illustration of smiling face. | freesvg_17520.svg |
 | Vector clip art of close x button. Black and white image of sign used for a close link on websited. | freesvg_17523.svg |
 | Vector image of purple donkey. Color illustration of smiling animal with a saddle and a pink bridle. | freesvg_17524.svg |
@@ -1997,6 +2008,7 @@
 | Vector clip art of smiling teen profile avatar. Color image of face of a two colored teen. | freesvg_17527.svg |
 | Vector image of brown haired boy avatar. Color illustration of face drawing of a boy smiling. | freesvg_17528.svg |
 | Vector drawing of smiling crocodile drawing. Color graphics of laughing alligator. | freesvg_17529.svg |
+| Country flag button vector for Curacao island (with ISO-3166-1 naming convention). | freesvg_1753.svg |
 | Vector graphics of colorful smileys selection. Color clip art of a group of smiley faces. | freesvg_17530.svg |
 | Vector clip art of frog having a rest on the back. Color image of laid-back frog with smile and big eyes. | freesvg_17531.svg |
 | Vector image of smiling girl with spiky hair. Color illustration of inverted image of a profile of a girl. | freesvg_17532.svg |
@@ -2007,6 +2019,7 @@
 | Vector illustration of side profile lady avatar. Color drawing of head of a young lady pictured from the right side. | freesvg_17537.svg |
 | Vector illustration of huge smile cat face. Drawing of black smiling cat. | freesvg_17538.svg |
 | Vector drawing of swine influenza smiley. Color graphics of yellow emoticon with a strap-on respirator. | freesvg_17539.svg |
+| Country flag button vector for Christmas Island (with ISO-3166-1 naming convention). | freesvg_1754.svg |
 | Vector illustration of a Yevgeny Vaganovich Petrosyan smile smiley. Color drawing of a round emoticon with a smile of a Russian comedian. | freesvg_17540.svg |
 | Vector illustration of a cheeky smile smiley. Color drawing of a round emoticon with a weird smile. | freesvg_17541.svg |
 | Vector illustration of a Baba Vanga smile smiley. Color drawing of a round emoticon with an old woman's smile. | freesvg_17542.svg |
@@ -2016,6 +2029,7 @@
 | Vector illustration of an Apish face. Black and white line drawing of an ape-like head. | freesvg_17547.svg |
 | Vector illustration of a pair of egg-shaped emoticons with different face expressions. Color drawing of drama masks smile and cry. | freesvg_17548.svg |
 | Vector image of five kids joining hands together. Color drawing of children forming a circle and putting hands in the center. | freesvg_17549.svg |
+| Vector monochrome graphics of a saxophone player, traced from a 1965 photo by Wikipedia user Jotasantos. | freesvg_1755.svg |
 | Vector illustration of a smiling mustache man portrait. Black and white pencil drawing image of a middle-aged man grinning. | freesvg_17552.svg |
 | Vector illustration of a simple flat smiley face. Color drawing of a round emoticon with a simple flat smile. | freesvg_17553.svg |
 | Vector illustration of a smiling boy's head. Color cartoon drawing of a male kid portrait. | freesvg_17554.svg |
@@ -2027,11 +2041,13 @@
 | Vector outline illustration of a bald man's head with a huge smile. Black and white outline drawing of a male person with large smile. | freesvg_17567.svg |
 | Vector outline illustration of a young boy's head with a smile. Black and white outline drawing of a young male person with large smile. | freesvg_17568.svg |
 | Vector outline illustration of a blushed man's head with a huge smile. Color drawing of a male person with large smile. | freesvg_17569.svg |
+| Vector illustration of a raised fist, as a classic symbol of resistance. | freesvg_1757.svg |
 | Vector outline illustration of a yellow haired man's head with a huge smile. Color drawing of a male person with yellow hair and a large smile. | freesvg_17570.svg |
 | Vector outline illustration of a man with yellow hair and smiling. Color drawing of a male person with large smile and yellow hair. | freesvg_17571.svg |
 | Vector outline illustration of a long haired woman's head with a huge smile. Color drawing of afe male person with brown hair and a large smile. | freesvg_17572.svg |
 | Vector illustration of a set of Manga eyes. Color drawing of four different eyes for Japanese comics characters. | freesvg_17574.svg |
 | Vector illustration of a part shaded human eye. Color drawing of a ladies green eye. | freesvg_17576.svg |
+| A vector drawing of a jester with a scepter. | freesvg_1758.svg |
 | Vector illustration of a monster eye sticker. Color drawing of a green eye with long eyelashes. | freesvg_17581.svg |
 | Vector image of a monster eye sticker. Color drawing of a green eye with long eyelashes. | freesvg_17582.svg |
 | Vector illustration of a simple two-color eye. Blue and black Hand-drawn human eye. | freesvg_17583.svg |
@@ -2042,6 +2058,7 @@
 | A drawing of flower. | freesvg_175873.svg |
 | A drawing of flower. | freesvg_175874.svg |
 | Vector illustration of a brown human eye. Color drawing of a dark brown eye. | freesvg_17588.svg |
+| A mermaid with bubbles. Traced from an image found at http://www.wpclipart.com/page_frames/. | freesvg_1759.svg |
 | Vector illustration of three human eye pupils and irises. Color drawing of a set of glossy eyes, yellow and blue, one with a slit-shaped pupil. | freesvg_17590.svg |
 | Vector illustration of a square shaped emoticon. Red color drawing of a squarey smiley winking. | freesvg_17591.svg |
 | Vector illustration of a set of computer operating system basic icons. Purple and blue color drawing of a selection of IT pictograms. | freesvg_17598.svg |
@@ -2064,6 +2081,7 @@
 | Vector graphics of sweep icon. Black and white clip art of cleaning broom sign. | freesvg_17617.svg |
 | Vector clip art of newspaper editor at work. Black and white image of media worker at his desk. | freesvg_17618.svg |
 | Vector image of CD-ROM and pencil. Color drawing of DVD disc and a pencil. | freesvg_17619.svg |
+| Vector illustration of a man wearing glasses and making gesture with his right hand. | freesvg_1762.svg |
 | Vector illustration of sheet and pencil. Color drawing of paper and pencil. | freesvg_17620.svg |
 | Vector drawing of time is up. Color drawing of warning time is running out. | freesvg_17621.svg |
 | Vector graphics of two heart icons with reflection. White and red clip art of hearts above each other. | freesvg_17622.svg |
@@ -2072,6 +2090,7 @@
 | DIY man giraffe vector illustration. Color drawing of giraffe cartoon dressed up in a worker's outfit. | freesvg_17627.svg |
 | Pharao giraffe vector drawing. Color graphics of giraffe cartoon dressed up in an Egyptian outfit. | freesvg_17628.svg |
 | Angel giraffe vector graphics. Color clip art of a giraffe cartoon dressed up in a fairy outfit. | freesvg_17629.svg |
+| Monochrome vector illustration of an English lawyer, from early 20th century. | freesvg_1763.svg |
 | Vector clip art of magician giraffe. Color image of a giraffe cartoon dressed up in a fun outfit. | freesvg_17630.svg |
 | Vector illustration of cyclist giraffe.Color drawing of a giraffe cartoon dressed up in a bicycle driver outfit. | freesvg_17631.svg |
 | Vector image of wild tiger giraffe. Color drawing of a giraffe cartoon dressed up in a wild nature outfit. | freesvg_17632.svg |
@@ -2082,6 +2101,7 @@
 | Vector image of party giraffe. Color graphics of giraffe cartoon dressed up in a party outfit. | freesvg_17637.svg |
 | Vector image of giraffe in love. Color drawing of giraffe cartoon dressed up in a fun outfit. | freesvg_17638.svg |
 | Vector image of swimmer giraffe. Vector illustration of giraffe cartoon dressed up in a swimmer's outfit. | freesvg_17639.svg |
+| Monochrome vector portrait of an unknown French lawyer, early 20th century. | freesvg_1764.svg |
 | Vector image of painter giraffe. Color clip art of giraffe cartoon dressed up in a painter's outfit. | freesvg_17640.svg |
 | Vector image of Hawaii giraffe. Color drawing of a giraffe cartoon dressed up in a traditional Hawaii's outfit. | freesvg_17641.svg |
 | Vector image of virtual machine network label.Color illustration of simple symbolic representation of instances under a certain network CIDR block. | freesvg_17642.svg |
@@ -2091,6 +2111,7 @@
 | Vector clip art of internet forum icon. Color image of sign for chat software. | freesvg_17647.svg |
 | Vector image of camera photographs icon. Color illustration of camera and photos sign. | freesvg_17648.svg |
 | Vector illustration of direction map icon. Color drawing of navigation software symbol. | freesvg_17649.svg |
+| Outline vector portrait of a man wearing a barett. | freesvg_1765.svg |
 | Goldfish vector graphics. Color clip art of gold fish. | freesvg_17651.svg |
 | Vector image of orange crab. Color illustration of live crab. | freesvg_17652.svg |
 | Vector image of blue and red compass. Color drawing of navigational tool. | freesvg_17653.svg |
@@ -2098,6 +2119,7 @@
 | Vector image of stars with shade. Black and white illustration of stars in a square. | freesvg_17655.svg |
 | Vector image of white star with black shadow. Color drawing of star icon with shadow. | freesvg_17656.svg |
 | Vector image of gps satellite communication. Color drawing of gps system icon. | freesvg_17659.svg |
+| Karate vector silhouette Performing a Mae Washi Geri. | freesvg_1766.svg |
 | Vector image of photorealistic binoculars. Drawing of black spyglass. | freesvg_17660.svg |
 | Vector illustration of t-shirt stands with shirts on. Color drawing of shop windows shirt display. | freesvg_17661.svg |
 | Vector image of pine cone. Vector drawing of green pinecone. | freesvg_17663.svg |
@@ -2106,12 +2128,14 @@
 | Vector illustration of righteousness tree silhouette. Black and white clip art of puzzle tree. | freesvg_17666.svg |
 | Vector illustration of shirt and a medal. Color drawing of a gold medal for being #1. | freesvg_17668.svg |
 | Vector illustration of retro camera with flash on brown background. Color drawing of camera photos icon. | freesvg_17669.svg |
+| Vector silhouette of a karate fighter performing a Mae Washi Geri. | freesvg_1767.svg |
 | Vector graphics of selection of Indian symbols. Black and white clip art of set of sign used by Indians. | freesvg_17671.svg |
 | Vector clip art of artistic sun icon. Color image of sun logo. | freesvg_17672.svg |
 | Vector image of round grey export icon. Color drawing of circular symbol used for exporting link on websites. | freesvg_17676.svg |
 | Vector illustration of circular grey exit icon. Color graphics of circular symbol used for exiting link on websites. | freesvg_17677.svg |
 | Vector image of take out icon. Color illustration of grey symbol used for taking out documents on websites. | freesvg_17678.svg |
 | Vector image of selection of cartoon horses. Illustration of colorful designs of comic horses. | freesvg_17679.svg |
+| Karate fighter vector silhouette performing a Mae Washi Geri. | freesvg_1768.svg |
 | Vector image of simple share icon. Drawing of black symbol used for a sharing link on websites. | freesvg_17680.svg |
 | Vector clip art of two pencils pictogram. Color image of grey pencil symbol. | freesvg_17681.svg |
 | Vector illustration of encrypted document silver icon. Color drawing of grayscale secure binary data sign. | freesvg_17683.svg |
@@ -2120,6 +2144,7 @@
 | Vector clip art of encrypted document green icon. Image of colorful secure binary data sign. | freesvg_17686.svg |
 | Vector image of encrypted document yellow icon. Color illustration of golden secure binary data sign. | freesvg_17687.svg |
 | Vector illustration of pony desktop computer. Color drawing of pink computer configuration. | freesvg_17688.svg |
+| Vector drawing of a Gamorrean action figure from the Star Wars saga. Traced from the public domain patent document ( http://patft.uspto.gov/netacgi/nph-Parser?patentnumber=D277206 ). | freesvg_1769.svg |
 | Vector illustration of pony desktop computer. Color drawing of black computer configuration. | freesvg_17690.svg |
 | Vector illustration of pony desktop computer. Color drawing of green computer configuration. | freesvg_17691.svg |
 | Vector clip art of set of grayscale e-mail buttons. Color image of selection of mailing links for website design. | freesvg_17693.svg |
@@ -2131,13 +2156,16 @@
 | Vector image of yellow security icon. Color illustration of square padlock symbol. | freesvg_17702.svg |
 | The United Kingdom flag of Cornwall, a unitary authority area of England. | freesvg_17705.svg |
 | Vector illustration featuring world flags mapped to a ball. | freesvg_17708.svg |
+| Neandertal skull so-called Amud-1, in the Carmel Range (Israel). cc. 50,000 BC. Traced from http://commons.wikimedia.org/wiki/Image:Amud_skull.png | freesvg_1771.svg |
 | Tree top view. | freesvg_177103.svg |
 | Tree top view. | freesvg_177106.svg |
 | Tree top view. | freesvg_177109.svg |
 | Vector illustration of gay pride flag with colored stripes. | freesvg_17712.svg |
 | Vector map of the Republic of Italy with regions. | freesvg_17717.svg |
+| A hug between an Arab man and Jewish kid - part of the Forgiveness series by Carlos Latuff. | freesvg_1772.svg |
 | Vector drawing of blank document computer OS icon. Color graphics of blue desktop symbol for a new document. | freesvg_17726.svg |
 | Vector clip art of yellow document binder with documents. Color image of yellow folder with papers. | freesvg_17729.svg |
+| Copyright-free artwork by Brazilian cartoonist Latuff, on behalf of brave Jews, in Israel and worldwide, and their struggle against Israeli oppression of Palestinian people and occupation of their territories. | freesvg_1773.svg |
 | Vector image of black document pictogram. Black and white illustration of symbol for a digital document. | freesvg_17730.svg |
 | Vector illustration of new page symbol. Black and white of new black document icon. | freesvg_17732.svg |
 | Vector graphics of plastic folder with document icon. Color drawing of brown document holder illustration. | freesvg_17733.svg |
@@ -2163,6 +2191,7 @@
 | Vector illustration of Go Green banners. Color drawing of go green and go print icons for documents. | freesvg_17757.svg |
 | Vector illustration of a smartphone icon for a finance document. Pastel color drawing of a spreadsheet symbol. | freesvg_17758.svg |
 | Vector illustration of a combined printer scanner. Color image of a photorealistic computer pripheral. | freesvg_17759.svg |
+| Vector image of a policeman hitting crowd with a baton, as a symbol of police brutality. Traced from an image found at http://www.radicalgraphics.org/. | freesvg_1776.svg |
 | Vector illustration of a simple letter icon. Black and white sign for an A4 document. | freesvg_17760.svg |
 | Vector illustration of a Tango X office document template. Color drawing of a computer operating system symbol for a document template. | freesvg_17761.svg |
 | Vector illustration of a Tango X office document. Color drawing of a computer operating system symbol for a new document. | freesvg_17762.svg |
@@ -2173,6 +2202,7 @@
 | Vector illustration of a "buses and bikes only" information traffic sign. Color drawing of a roadsign allowing buses and bikes only. | freesvg_17767.svg |
 | Vector illustration of a "Bus in opposite lane" information traffic sign. Color drawing of a roadsign informing about buses coming from opposite direction. | freesvg_17768.svg |
 | Vector illustration of a "Bus and bicycle lane" information traffic sign. Color drawing of a roadsign signalling a traffic lane for buses and bicycles only. | freesvg_17769.svg |
+| A raised fist vector illustration as a symbol of resistance. | freesvg_1777.svg |
 | Vector illustration of a "Drive straight on only" information traffic sign. Color drawing of a roadsign informing about obligatory traffic direction. | freesvg_17770.svg |
 | Vector illustration of an AIGA forward left arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17771.svg |
 | Vector illustration of an AIGA forward left arrow sign inverted. White and black drawing of an airport map direction symbol. | freesvg_17772.svg |
@@ -2183,6 +2213,7 @@
 | Vector illustration of an AIGA back or down arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17777.svg |
 | Vector illustration of an AIGA back or down inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17778.svg |
 | Vector illustration of an AIGA backward right arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17779.svg |
+| Black and white profile of the communist leader, Vladimir Lenin in vector svg format. | freesvg_1778.svg |
 | Vector illustration of an AIGA backward right inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17780.svg |
 | Vector illustration of an AIGA right arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17781.svg |
 | Vector illustration of an AIGA right inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17782.svg |
@@ -2191,15 +2222,18 @@
 | Vector illustration of an AIGA up or forward arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17785.svg |
 | Vector illustration of an AIGA up or forward inverted arrow sign. Black and white drawing of an airport map direction symbol. | freesvg_17786.svg |
 | Vector illustration of an AIGA proper litter disposal inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17788.svg |
+| Traced vector illustration of a punk rocker carrying a piece of paper and a Molotov cocktail. | freesvg_1779.svg |
 | Vector illustration of an AIGA fire extinguisher inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17790.svg |
 | Vector illustration of an AIGA exit sign. Black and white drawing of an airport map direction symbol. | freesvg_17791.svg |
 | Vector illustration of an AIGA exit inverted sign. Black and white drawing of an airport map direction symbol. | freesvg_17792.svg |
 | Vector illustration of a blank orange warning sign. Color drawing of a caution sign with space for danger description. | freesvg_17797.svg |
 | Vector illustration of a blank green warning sign. Color drawing of a caution sign with space for danger description. | freesvg_17798.svg |
+| Vector illustration of a person wearing a tuque masked with a handkerchief holding a slingshot. | freesvg_1780.svg |
 | Vector illustration of a blank white danger sign. Color drawing of a caution sign with space for danger description. | freesvg_17800.svg |
 | This grunge pattern is a cleanup of a toaster traced version of a generated thumbnail. | freesvg_178055.svg |
 | Background with a colorful vortex. | freesvg_178061.svg |
 | Vector illustration of a high voltage white danger sign. Color drawing of a caution sign for electricity voltage. | freesvg_17809.svg |
+| Vector illustration of a person in white T-shirt holds a burning Molotov cocktail. | freesvg_1781.svg |
 | Vector illustration of a blank white voltage danger sign. Color drawing of a caution sign with space for adding volts strength. | freesvg_17810.svg |
 | Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 13,200 volts current. | freesvg_17813.svg |
 | Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 10,000 volts current. | freesvg_17814.svg |
@@ -2209,7 +2243,9 @@
 | Vector illustration of a white voltage danger sign. Color drawing of a caution sign for 220 volts current. | freesvg_17818.svg |
 | Vector image of selection of reflective shapes and signs. Color illustration of set of geometrical shapes. | freesvg_17819.svg |
 | Fire fighting warning signs vector illustration. Color drawing of set of caution symbols for fire management. | freesvg_17820.svg |
+| Vector illustration of Uncle Sam pointing finger. | freesvg_1783.svg |
 | Tree top view. | freesvg_178331.svg |
+| Vector trace of a raised fist. A classic symbol of resistance and protest. | freesvg_1784.svg |
 | Vector image of crossed hanging rope. Black and white drawing of no death penalty symbol. | freesvg_17845.svg |
 | Vector illustration of set of signposts with shadows. Color drawing of selection of information signs with shadow. | freesvg_17846.svg |
 | Vector image of selection of blue computer icons. Color drawing of set of different symbol icons. | freesvg_17848.svg |
@@ -2531,8 +2567,10 @@
 | Businessman with shirt and tie silhouette vector drawing. Outline graphics of a business man. | freesvg_18336.svg |
 | Side view of silhouette of man vector illustration. Black and white drawing of middle aged man turned sideways. | freesvg_18337.svg |
 | Male person standing silhouette vector image. Outline illustration of a guy standing up. | freesvg_18338.svg |
+| Vector graphics of a house in blue color inside circle. | freesvg_1834.svg |
 | Vector image of the official chapter seal of the former township of Itoigawa. Black and white illustration of emblem of a town in the Niigata prefecture, Japan. | freesvg_18348.svg |
 | Vector illustration of working class socialist symbol. Color drawing of old Russian communist sign. | freesvg_18349.svg |
+| Vector illustration of a pink house inside yellow circle. | freesvg_1835.svg |
 | Vector drawing of the chapter seal of Kanagi. Blue and white graphics of emblem of a town in Aomori prefecture in Japan. | freesvg_18350.svg |
 | Vector graphics of the chapter seal of the former township of Kanai. black and white emblem of a town in Niigata prefecture, Japan. | freesvg_18351.svg |
 | Vector clip art of flower game characters. Color image of male and female icons for a computer game. | freesvg_18353.svg |
@@ -2541,12 +2579,14 @@
 | Vector graphics of ISS insignia. Color clip art of International Space Station emblem. | freesvg_18357.svg |
 | Vector clip art of rainbow rocket shuttle. Color image of Challenger take-off emblem. | freesvg_18358.svg |
 | Color emblem of the municipality of Santa Lucía in Corrientes Province, Argentina, with a rising sun, eyes, stars, the year 1615 and laurel branches. | freesvg_18359.svg |
+| Vector image of a blue house inside pink circle with blue outline. | freesvg_1836.svg |
 | Vector drawing of official chapter seal of Seiro village. Black and white graphics of emblem of a village in Niigata prefecture, Japan. | freesvg_18361.svg |
 | Vector graphics of official flag of Nasushiobara. Color graphics of sign of a city in Tochigi prefecture, Japan. | freesvg_18362.svg |
 | Vector clip art of official seal of Horinouchi. Color drawing of emblem of a city in Niigata prefecture, Japan. | freesvg_18363.svg |
 | Official flag of Horinouchi vector image. Color illustration of sign of a city in Niigata prefecture, Japan. | freesvg_18364.svg |
 | Official seal of Noh vector drawing. Color graphics of emblem of a city in Niigata prefecture, Japan. | freesvg_18366.svg |
 | Official flag of Noh vector graphics. Color clip art of symbol of a city in Niigata prefecture, Japan. | freesvg_18367.svg |
+| Vector graphics of a red house inside circle. | freesvg_1837.svg |
 | Vector illustration of blue seal of Sakuragawa. Color drawing of emblem of a city in Ibaraki prefecture, Japan. | freesvg_18370.svg |
 | Official seal of Higashiyuri vector drawing. Color graphics of emblem of a city in Akita prefecture, Japan. | freesvg_18371.svg |
 | Official flag of Higashiyuri vector graphics. Color clip art of emblem of a city in Akita prefecture, Japan. | freesvg_18372.svg |
@@ -2567,6 +2607,7 @@
 | Official flag of Sashima vector graphics. Color clip art of emblem of a city in Ibaraki prefecture, Japan. | freesvg_18387.svg |
 | Official seal of Myoko vector clip art. Black and white image of emblem of a village in Niigata prefecture, Japan. | freesvg_18388.svg |
 | Official flag of Myoko village vector image. Color illustration of emblem of a village in Niigata prefecture, Japan. | freesvg_18389.svg |
+| Vector illustration from "Ethels Keepsake" circa 1888 - archive.org. | freesvg_1839.svg |
 | Official seal of Kimobetsu vector illustration. Color illustration of emblem of a city in Hokkaido prefecture, Japan. | freesvg_18390.svg |
 | Vector drawing of hot pie. Black and white graphics of baked dish ready for eating. | freesvg_18394.svg |
 | Hot large pizza vector clip art. Black and white drawing drawing of a whole pizza. | freesvg_18396.svg |
@@ -2580,6 +2621,7 @@
 | Ham icon vector illustration. Clip art of processed pork foodstuff. | freesvg_18406.svg |
 | Vector drawing of pear icon. Color graphics of orange pear with black outline. | freesvg_18407.svg |
 | Vector graphics of simple apple sign. Red cartoon apple with a leaf clip art. | freesvg_18408.svg |
+| Simple vector drawing from Old French Fairy Tales by Comtesse De Segur. | freesvg_1841.svg |
 | Vector illustration of homebrewing airlocks. Color drawing of airlocks for homebrew fermenters. | freesvg_18411.svg |
 | Vector image of vegetarian sandwich. Colorful clip art of a toasted sandwich. | freesvg_18414.svg |
 | Vector graphics of a cartoon broken egg. Color clip art of smiling egg yellow. | freesvg_18415.svg |
@@ -2587,6 +2629,7 @@
 | Vector illustration of a radishes, an edible root vegetables. Color clip art of vegetables. | freesvg_18417.svg |
 | Vector image of slice of pizza. Color illustration of slice of pizza with mushrooms, cheese and salami. | freesvg_18418.svg |
 | Vector drawing of yummy peach. Illustration of fruit. | freesvg_18419.svg |
+| Illustration from THE ADVANCED MACHINIST A PRACTICAL AND EDUCATIONAL TREATISE, WITHILLUSTRATIONS Author: Rogers, William Publisher: Theo. Audel & Co. New York 1903 | freesvg_1842.svg |
 | Photorealistic vector illustration of broccoli. Color drawing of green vegetable. | freesvg_18426.svg |
 | Vector clip art of red raspberry. Color drawing of berry fruit. | freesvg_18427.svg |
 | French fries on tray vector image. Color drawing of French fries in box. | freesvg_18431.svg |
@@ -2595,6 +2638,7 @@
 | Photorealistic vector illustration of apple. Drawing of red apple fruit with shadow. | freesvg_18434.svg |
 | Eating set vector drawing. Color clip art of fork, knife and spoon. | freesvg_18438.svg |
 | Vector graphics of a silhouette of a fish. Black fish pictogram. | freesvg_18439.svg |
+| Vector illustration of an oil rig in a tranquil sea. | freesvg_1844.svg |
 | Picnic scene vector clip art. Color image of a scenery with food and drinks. | freesvg_18440.svg |
 | Ketchup forbidden sign vector image. Color drawing of red forbidden sign. | freesvg_18441.svg |
 | Vector illustration of orange mug of tea. Color drawing of large cup of tea. | freesvg_18442.svg |
@@ -2602,17 +2646,21 @@
 | Vector graphics of bowl with spoon. Color illustration of bowl for food. | freesvg_18446.svg |
 | Vector clip art of orange with blurry effects. Color image of orange fruit. | freesvg_18448.svg |
 | Vector image of long sandwich in color. Illustration of long sandwich. | freesvg_18449.svg |
+| Vector image of three oil tangs in a simple oil field, seen from above. | freesvg_1845.svg |
 | Vector image of slice of capricciosa pizza. Color illustration of slice of pizza with mushrooms, cheese and hum. | freesvg_18453.svg |
 | Vector graphics of half peeled banana. Fresh produce image in color. | freesvg_18459.svg |
+| Vector illustration of an oil tank as seen from the roadside. | freesvg_1846.svg |
 | Simple vector clip art of a single cherry with a stem. Photorealistic image of red berry fruit. | freesvg_18461.svg |
 | Half orange and orange bits vector image. Color drawing of slice of orange. | freesvg_18462.svg |
 | Vector graphics of strawberry with stem. Photorealistic color drawing of fruit. | freesvg_18463.svg |
+| Vector illustration of a group of buildings in a city. | freesvg_1847.svg |
 | Vector illustration of two hip-hop dancers dancing. Grayscale cartoon drawing of two boys doing a hip-hop dance. | freesvg_18470.svg |
 | Vector image of a kid's bike silhouette. Black and white drawing of a children's bicycle. | freesvg_18472.svg |
 | Vector illustration of the Cartmen character from the South Park series. Color drawing of a cartoon character. | freesvg_18473.svg |
 | Vector illustration of a cartoon kid wearing t-shirt with debian logo. Color image of a child in a tee and shorts. | freesvg_18474.svg |
 | Vector illustration of a kids' fight with adults watching over. Black and white drawing of two boys having a brawl in public. | freesvg_18475.svg |
 | Vector image of twin brothers children. Color illustration of two male kids. | freesvg_18478.svg |
+| Black and white vector drawing of a lighthouse. | freesvg_1848.svg |
 | Vector drawing of stick man kids. Black and white graphics of line boy and a girl. | freesvg_18480.svg |
 | The Yellow kid, an American comic strip character. | freesvg_18481.svg |
 | Hip hop kid in a dance move vector clip art. Color image of young trendy boy dancing. | freesvg_18482.svg |
@@ -2629,6 +2677,7 @@
 | Vector clip art of kids sitting by lake. Black and white image of two young girls enjoying the nature. | freesvg_18496.svg |
 | Vector illustration of kids in classroom. Black and white drawing of boy and girl sitting at a lesson. | freesvg_18498.svg |
 | Vector drawing of kids diving at lake. Black and white drawing of young boys jumping into water. | freesvg_18499.svg |
+| Vector image of Atomium, iconic building in Brussels, Belgium. | freesvg_1850.svg |
 | Vector graphics of kid enjoying Statue of Liberty. Black and white clip art of dad holding up his son to see the New York landmark. | freesvg_18500.svg |
 | Vector clip art of kid cartoon penguin. Color image of young penguin with a green hat. | freesvg_18501.svg |
 | Vector image of kids in front of a blackboard. Color illustration of boy and girl at school class. | freesvg_18502.svg |
@@ -2638,26 +2687,32 @@
 | Vector clip art of boy reading a book from his lap. Color image of cartoon kid learning. | freesvg_18506.svg |
 | Vector illustration of an ugly kid. Color drawing of boy profile with spooky eyes. | freesvg_18508.svg |
 | Manga kid head vector drawing. Color graphics of happy Manga cartoon boy. | freesvg_18509.svg |
+| Vector illustration of Eiffel tower in Paris, France. | freesvg_1851.svg |
 | Vector graphics of blue color flower. Image of simple flower with yellow pestle. | freesvg_18510.svg |
 | Vector clip art of annoyed person. Color image of unhappy teenager face. | freesvg_18511.svg |
 | Vector image of boy and turtle about to race. Color illustration of young kid standing next to a turtle. | freesvg_18512.svg |
 | Vector illustration of kids at theme park. Color drawing of boys and girls having a tour of a circus. | freesvg_18514.svg |
+| Clip art vector graphics of a Capitol building in Washington, United States of America. | freesvg_1852.svg |
 | Japanese bully vector drawing. Black and white graphics of mother criticizing her son in public. | freesvg_18521.svg |
 | Vector graphics of boy and girl on a date interrupted by dog. Black and white clip art of friends making a joke on a boy. | freesvg_18522.svg |
 | Vector image of praying kid. Color illustration of zen child. | freesvg_18524.svg |
 | Vector image of praying kid with praying hat. Color illustration of zen child. | freesvg_18525.svg |
 | Evil horse rider and kids vector illustration. Black and white drawing of kids around a man on horse. | freesvg_18528.svg |
+| Vector illustration of a water tower with a gradient blue color in the background. | freesvg_1853.svg |
 | Vector illustration of Indian cartoon character. Color drawing of Indian girl running way. | freesvg_18531.svg |
 | Kids playing by hiding eyes vector image. Color illustration of blindfold children's game. | freesvg_18533.svg |
 | Cartoon characters kids vector drawing. Color illustration of boy and girl actors form a comic. | freesvg_18537.svg |
 | Girl holding notice board vector drawing. Black and white graphics of kid with banner in her hands. | freesvg_18539.svg |
+| Vector illustration of a a grain elevator and surrounding houses. | freesvg_1854.svg |
 | Pirate cartoon icon vector illustration. Color drawing of comic character with one eye blindfold. | freesvg_18540.svg |
 | Vector image of happy cartoon man. Color illustration of comic male character. | freesvg_18541.svg |
+| Simple vector drawing of a school hallway. | freesvg_1855.svg |
 | Vector silhouette illustration of Santa's sleigh. Black and white sledge clip art. | freesvg_18551.svg |
 | Vector image of Santa with three reindeer. Santa Claus driven on sleigh clip art. | freesvg_18552.svg |
 | Vector illustration of a Santa holding a notice board. Color drawing of a Santa Claus with a red hat holding up a blank panel for a message. | freesvg_18554.svg |
 | Vector illustration of a Santa Claus exiting routine. Color drawing of a Santa in a short sleeved shirt on a beach. | freesvg_18555.svg |
 | Vector image of a Santa Claus' red hat. Color drawing of a Santa Claus cap. | freesvg_18557.svg |
+| Illustration from Practical Physics for Nurses by Minnie Goodnow, R.N. 1919 in vector svg file. | freesvg_1856.svg |
 | Vector illustration of Santa Claus holding an announcement board and sounding a bell. | freesvg_18560.svg |
 | Vector illustration of Santa holding a page corner. Black and white drawing of Santa peeking around a newspaper page. | freesvg_18561.svg |
 | Vector illustration of a Santa honey bee. A honey bee dressed as Santa Claus. | freesvg_18562.svg |
@@ -2667,6 +2722,7 @@
 | Vector image of Santa Claus with Rudolph the raindeer. Santa and Rudolph forever in a snow globe posing for a snapshot. | freesvg_18566.svg |
 | Vector image of Santa and Rudolph at the North Pole. Color drawing of a Santa Claus and his raindeer friend. | freesvg_18567.svg |
 | Vector illustration of a laughing Santa's head. Black and white image of a laughing Santa Claus. | freesvg_18569.svg |
+| Professor Knatschke, selected works of the great German scholar and of his daughter Elsa, collected and illustrated by Hansi, 1917, vector svg format. | freesvg_1857.svg |
 | Vector illustration of a Panda Santa Claus. Color drawing of a Santa Panda running with a bag full of toys. | freesvg_18570.svg |
 | Vector illustration of Santa coming to deliver presents by plane. Black and white image of Santa Claus on a rooftop with a small plane parked by. | freesvg_18571.svg |
 | Vector illustration of an airship attacking Santa Claus. Black and white drawing of an old Santa being attacked by a toy. | freesvg_18572.svg |
@@ -2676,6 +2732,7 @@
 | Vector illustration of a Santa welcoming you. Black and white drawing of Santa Claus with his arms wide open. | freesvg_18576.svg |
 | Vector illustration of a Santa with a tannoy. Black and white drawing of Santa Claus holding a megaphone. | freesvg_18578.svg |
 | Vector image of Santa with a very long beard. Black and white drawing of Santa Claus head with a huge, well maintained beard. | freesvg_18579.svg |
+| Professor Knatschke, selected works of the great German scholar and of his daughter Elsa, collected and illustrated by Hansi, 1917. | freesvg_1858.svg |
 | Vector image of Santa on chopper. Color drawing of Santa Claus on a motorbike. | freesvg_18581.svg |
 | Vector illustration of a Santa Claus on a flying sledge. Color image of three raindeers pulling the Santa carriage. | freesvg_18583.svg |
 | Vector illustration of Santa Claus corner decoration. Black and white profile view of Santa Clauss face and a corner border of holly leaves and berries behind him. | freesvg_18584.svg |
@@ -2693,6 +2750,7 @@
 | Santa with too many presents vector illustration. Black and white drawing of Santa Claus carrying two sacks full of toys he cannot manage. | freesvg_18597.svg |
 | Santa Claus cap vector image. Color illustration of Santa's red hat. | freesvg_18598.svg |
 | North Pole Christmas scene vector clip art. Color image of New Year's idyll at the Arctic. | freesvg_18599.svg |
+| A Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington, vector illustration in svg format. | freesvg_1860.svg |
 | Santa running away from toy soldier vector graphics. Black and white image of Santa Claus being attacked by a soldier. | freesvg_18600.svg |
 | Vector image of disturbed Santa Claus. Black and white drawing of upset and worn out Santa. | freesvg_18601.svg |
 | Santa Claus shouts and points vector image. Black and white illustration of Santa calls for kids to come and get their presents. | freesvg_18602.svg |
@@ -2703,6 +2761,7 @@
 | Vector image of walrus with Santa hat. Color drawing of marine mammal. | freesvg_18607.svg |
 | Oldtimer vector image. Santa Claus baddie color clip art. | freesvg_18608.svg |
 | Polar bear in the snow vector clip art. Black and white drawing of winter bear laying outdoors. | freesvg_18609.svg |
+| A Journey in Search of Christmas by Owen Wister, 1904 Illustrated by Frederic Remington in vector svg file. | freesvg_1861.svg |
 | Vector clip art of winter full moon scene. Black and white image of woman and small girl looking at moon over a hillside. | freesvg_18610.svg |
 | Vector graphics of wizard man with a blue hat. Color clip art of old man with white beard and blue hat. | freesvg_18611.svg |
 | Holy Mary holding baby Jesus under stars vector drawing. Color graphics of nativity scene. | freesvg_18612.svg |
@@ -2747,6 +2806,7 @@
 | Vector drawing of dump truck. Color graphics of construction vehicle. | freesvg_18697.svg |
 | Vector illustration of tow truck with snow plow. Color drawing of large tow truck. | freesvg_18698.svg |
 | Vector graphics of box truck. Color clip art of front and rear views of a box truck. | freesvg_18699.svg |
+| Vector graphics of a red mouse cartoon with headphones on. | freesvg_1870.svg |
 | Vector clip art of cargo truck. Color image of industrial delivery vehicle. | freesvg_18700.svg |
 | Vector illustration of container carrying truck. Color drawing delivery vehicle for carrying transport containers. | freesvg_18701.svg |
 | Vector image of flat bed truck. Color graphics of delivery vehicle carrying wood. | freesvg_18702.svg |
@@ -2757,7 +2817,9 @@
 | Vector image of sand mixer truck. Black and white clip art of technical drawing of a construction vehicle. | freesvg_18707.svg |
 | Vector image of utility truck. Black and white illustration of technical drawing of a cleaning utility truck. | freesvg_18708.svg |
 | Vector image of tipper truck. Color drawing of delivery vehicle. | freesvg_18709.svg |
+| Vector illustration of a compact cassette for recording of sound. | freesvg_1871.svg |
 | Vector image of red truck on the road. Color graphics of large delivery vehicle. | freesvg_18710.svg |
+| Vector graphics of a red bass guitar. Image of a string instrument with 4 strings. | freesvg_1872.svg |
 | Vector drawing of cistern truck. Color image of liquid carrying delivery vehicle. | freesvg_18721.svg |
 | Vector graphics of fire truck. Color clip art of fire brigade vehicle. | freesvg_18722.svg |
 | Fire truck in front of fire house vector illustration. Color drawing of a fire truck stands in front of fire brigade building. | freesvg_18723.svg |
@@ -2767,22 +2829,28 @@
 | Vector illustration of dump tipper truck. Color graphics of dump vehicle. | freesvg_18727.svg |
 | Vector image of large mining truck. Color clip art of rock quarry vehicle. | freesvg_18728.svg |
 | Vector image of oil tanker truck. Color graphics of gas transport vehicle. | freesvg_18729.svg |
+| Vector image of a simple drum kit. (Roll on conical gradients so that the cymbal can be done properly). | freesvg_1873.svg |
 | Vector illustration of logging truck. Color drawing of laden transport vehicle. | freesvg_18730.svg |
 | Vector image of drawn tow truck. Black and white illustration of towing vehicle. | freesvg_18731.svg |
 | Vector image of concrete mixer truck. Black and white drawing of construction vehicle. | freesvg_18732.svg |
 | Vector image of box truck from side. White drawing of delivery van without windows. | freesvg_18733.svg |
 | Line art vector image of old truck ZIS 15. Color drawing of small truck. | freesvg_18734.svg |
 | Blue truck icon vector clip art. Color image of delivery vehicle pictogram. | freesvg_18735.svg |
+| Vector graphics of a red electric guitar. | freesvg_1874.svg |
 | Truck icon line art vector image. Black and white drawing of simple sign for a delivery vehicle. | freesvg_18740.svg |
 | Delivery vehicle icon line art vector image. Drawing of simple sign for a truck. | freesvg_18741.svg |
+| Vector graphics of a shiny saxophone musical instrument. | freesvg_1875.svg |
 | Tipping truck icon line art vector illustration. Drawing of simple sign for a delivery vehicle. | freesvg_18751.svg |
+| Simple vector graphics of grand piano, musical instrument. | freesvg_1876.svg |
 | Dump truck icon line art vector clip art. Illustration of simple sign for a delivery vehicle. | freesvg_18761.svg |
+| A simple representation of an audio cassette in vector svg format. | freesvg_1878.svg |
 | Long trailer truck icon line art vector image. Drawing of simple sign for a long delivery vehicle. | freesvg_18789.svg |
 | Trailer truck icon line art vector clip art. Illustration of simple sign for a delivery vehicle. | freesvg_18791.svg |
 | Vector illustration of simple toy car. Colorful drawing of cartoon vehicle. | freesvg_18796.svg |
 | Vector illustration of love nature kid's poster. Color drawing of two girls sitting in a park. | freesvg_18797.svg |
 | Vector image of kids in nature poster. Color drawing of boy and girl under trees . | freesvg_18798.svg |
 | Boy making a snowman line art vector clip art. Black and white image of simple winter scene with a guy and snowman. | freesvg_18799.svg |
+| Vector image of a claru+inet musical instrument. | freesvg_1880.svg |
 | Vector clip art of clubhouse kids. Black and white image of diversity kids playing around table. | freesvg_18800.svg |
 | Vector image of young girl praying. Color graphics of kid with her hands up for a prayer. | freesvg_18801.svg |
 | Vector image of angry father. Black and white drawing of dad criticizing his son. | freesvg_18803.svg |
@@ -2800,6 +2868,7 @@
 | Themepark vector illustration. Color drawing of outdoor circus. | freesvg_18817.svg |
 | Vector illustration of sunny living room scene. Color graphics of clubhouse living room. | freesvg_18818.svg |
 | Vector image of girl with pigtails smiling. Color drawing of face of a young girl with red hair. | freesvg_18819.svg |
+| Vector silhouette of a french horn, musical instrument. | freesvg_1882.svg |
 | Vector illustration of boy in shorts with a balloon. Color drawing of boy holding a balloon. | freesvg_18820.svg |
 | Vector image of gold in apron. Black and white illustration of girls and an old lady in front of gold coins. | freesvg_18824.svg |
 | Vector clip art of lady lost in the woods. Black and white image of girl walking through the woods. | freesvg_18825.svg |
@@ -2807,6 +2876,7 @@
 | Vector drawing of deer stag. Black and white graphics of male reindeer. | freesvg_18827.svg |
 | Black and white drawing of running chicken. | freesvg_18828.svg |
 | Vector image of rooster and hen walking. Black and white illustration of chicken and rooster on grass. | freesvg_18829.svg |
+| Vector graphic silhouette of a harp, musical instrument. | freesvg_1883.svg |
 | Black and white image of running hen. | freesvg_18830.svg |
 | Vector graphics of children playing with ball. Color clip art of boy and girl silhouette playing on the street. | freesvg_18831.svg |
 | Vector drawing of clown jumping over cat. Black and white graphics of a child dressed as a clown jumping over a cat. | freesvg_18832.svg |
@@ -2823,6 +2893,7 @@
 | Vector drawing of present box with silver ribbon. Image of gift box in blue color. | freesvg_18846.svg |
 | I got tired sign Japanese vector illustration. Color drawing of blackboard with Japanese characters. | freesvg_18847.svg |
 | Vector image of dreamy cat. Color drawing of funny cartoon cat. | freesvg_18849.svg |
+| Vector silhouette of a pocket trumpet, musical instrument. | freesvg_1885.svg |
 | Head with wheels inside vector illustration. Color graphics of male thinking head. | freesvg_18850.svg |
 | Vector image of rally tire. Drawing of automotive spare part. | freesvg_18851.svg |
 | Vector illustration of round tire. Drawing of automotive spare part. | freesvg_18852.svg |
@@ -2830,6 +2901,7 @@
 | Classic car wheel vector illustration. Grayscale graphics of equipment for vehicles. | freesvg_18856.svg |
 | Scooter on its front tire vector image. Color drawing of tilted moped. | freesvg_18857.svg |
 | Vector illustration of tired stick man figure. Black and white drawing of thin man bending down from tiredness. | freesvg_18858.svg |
+| Vector silhouette of a tenor trombone, musical instrument. | freesvg_1886.svg |
 | Vector illustration of portrait of tired man. Black and white outline drawing of a male person. | freesvg_18860.svg |
 | Vector clip art of tire marks. Black and white image of car tyres markings. | freesvg_18862.svg |
 | Blue stick man figure vector drawing. Color graphics of thin man-like character. | freesvg_18863.svg |
@@ -2837,10 +2909,12 @@
 | Vector image of lady with bad hair day. Black and white illustration of young woman with a tired look. | freesvg_18865.svg |
 | Vector graphics of the flag of India. | freesvg_18866.svg |
 | Flag of Belarus from 1991 until 1995. | freesvg_18869.svg |
+| Vector silhouette of a trumpet, musical instrument. | freesvg_1887.svg |
 | Vector graphics of a wavy red flag on the pole. | freesvg_18870.svg |
 | Simple clip art of the flag of Finland. | freesvg_18873.svg |
 | This is the star from the Flag of California. Its a standard 5-point star. | freesvg_18878.svg |
 | Flag of the Barra island, off the coast of Scotland. | freesvg_18879.svg |
+| Vector silhouette of a violin, musical instrument. | freesvg_1888.svg |
 | Vector graphics of flag of the Kingdom of Sweden. | freesvg_18880.svg |
 | Vector flag of Finland, a country in Scandinavia. | freesvg_18881.svg |
 | Wavy flag of the Kingdom of Denmark. | freesvg_18882.svg |
@@ -2859,6 +2933,7 @@
 | Vector flag of Satakunta region in Finland. | freesvg_18906.svg |
 | Vector graphics of American Flag in black and white. | freesvg_18907.svg |
 | Vector graphics of colorful flags for party and celebration. | freesvg_18908.svg |
+| Simple vector drum kit in svg format, created in Inkscape. | freesvg_1891.svg |
 | Based on the popular pirates flag, the kitchen pirate flag is a funny version which represents a kingdom of crazy food. | freesvg_18912.svg |
 | International Co-operative Alliance used this flag until 2001. | freesvg_18913.svg |
 | The flag with the Lion of Judah. It remains popular with the Rastafari movement and people loyal to Haile Selassie. This was originally from a public domain image on Wikimedia. | freesvg_18915.svg |
@@ -2882,6 +2957,7 @@
 | Vector clip art of standing skeleton. Color illustration of human bone structure. | freesvg_18947.svg |
 | Anemone Canadensis flower outline vector illustration. Color drawing of flower with petals and leaves. | freesvg_18948.svg |
 | Fawn outline vector image. Black and white drawing of young deer outline ready for coloring-in. | freesvg_18949.svg |
+| Vector graphics of a portable cd player from a U.S. patent illustration. | freesvg_1895.svg |
 | Young boy cartoon face vector image. Black and white illustration of an outline of a boy's face. | freesvg_18950.svg |
 | Young baby cartoon face vector image. Black and white outline illustration of a baby's face. | freesvg_18951.svg |
 | Vector image of light rain with sunny intervals weather color map symbol. Color drawing of weather forecast icon. | freesvg_18952.svg |
@@ -2892,6 +2968,7 @@
 | Color weather forecast icon for cloudy sky Vector image of weather map symbol. | freesvg_18957.svg |
 | Weather forecast icon for light clouds at night. | freesvg_18958.svg |
 | Vector illustration of color weather forecast icon for sunny intervals. Color drawing of weather map symbol. | freesvg_18959.svg |
+| Vector graphics of a late iPod model from a U.S. Patent illustration. | freesvg_1896.svg |
 | Vector drawing of weather forecast icon for clear night sky. | freesvg_18960.svg |
 | Vector image of color weather forecast icon for sunny sky. Color graphics of weather map symbol. | freesvg_18961.svg |
 | Vector image of selection of color weather forecast icons. Color clip art of weather map symbols. | freesvg_18962.svg |
@@ -2912,6 +2989,7 @@
 | Vector image of weather forecast color symbol for overcast sky. Illustration of weather map sign. | freesvg_18976.svg |
 | Thermometer tube red vector clip art. Color image of hot weather icon. | freesvg_18977.svg |
 | Vector image of weather forecast color symbol for heavy showers. Color drawing of weather map sign. | freesvg_18978.svg |
+| This is a small stereo hi-fi I made in Inkscape, vector svg format. | freesvg_1898.svg |
 | Vector image of weather forecast color symbol for full moon. Color drawing of weather map sign. | freesvg_18980.svg |
 | laitahazn an allah maeana Arabic Calligraphy islamic illustration vector free svg | freesvg_189815.svg |
 | Vector image of thermometer tube blue. Color drawing of cold weather icon. | freesvg_18984.svg |
@@ -2949,6 +3027,7 @@
 | Vector illustration of pastel colored cloud sign. Color drawing of simple weather cloud symbol. | freesvg_19026.svg |
 | Indian currency symbol in golden color vector image. Rupee sign illustration. | freesvg_19027.svg |
 | Vector clip art of curly design certificate. Black and white image of decorated diploma template. | freesvg_19028.svg |
+| Vector illustration of two young lovers, in a field, exchanging a Valentines day card. | freesvg_1903.svg |
 | Vector graphics of money exchange sign. Black and white clip art of symbol for a money exchange office. | freesvg_19030.svg |
 | Euro currency symbol in gold vector drawing. Graphics of golden color sign for EUR. | freesvg_19032.svg |
 | Twenty leva bill vector illustration. Color drawing of Bulgarian money note. | freesvg_19033.svg |
@@ -2974,6 +3053,7 @@
 | King of Clubs cartoon vector drawing. Illustration of king for playing card sets. | freesvg_19057.svg |
 | Jack of Clubs cartoon vector image. Color clip art of jack for playing card sets. | freesvg_19058.svg |
 | With the advancement of technology, the accessibility of poker games has also evolved, especially with the rise of mobile gaming platforms. Players can now enjoy their favorite poker variants anytime, anywhere, thanks to mobile poker games, which have revolutionized the way people play by offering unprecedented conveni... | freesvg_19059.svg |
+| Vector image is of a lovely couple holding hands. In the background a red heart, with the words, "I Love You." The man is wearing a formal outfit. The woman is wearing a dress with ribbon and lace. Her top is decorated with stars. A heart pendant decorates her neck. Lots of detail went into this work. Enjoy! | freesvg_1906.svg |
 | Vector drawing of poker cards in a line. Color graphics of set of 8 poker playing cards. | freesvg_19060.svg |
 | Popular mobile poker games have revolutionized how players enjoy the game, offering immersive gameplay and social interactions on smartphones and tablets. | freesvg_19061.svg |
 | Vector image of heart button. Color illustration of love button. | freesvg_19062.svg |
@@ -2991,6 +3071,7 @@
 | Vector drawing of towing vehicle symbol. Black and white graphics of long vehicle sign. | freesvg_19087.svg |
 | Vector graphics of extended towing vehicle symbol. Black and white clip art of long vehicle sign. | freesvg_19088.svg |
 | Long towing truck symbol vector clip art. Black and white image of long transportation vehicle sign. | freesvg_19089.svg |
+| A glossy Valentine Heart.in vector svg format. | freesvg_1909.svg |
 | Truck wit trailer vector image. Illustration of sign for a long trailer vehicle. | freesvg_19090.svg |
 | Simple towing truck clip art. Tow vehicle line art drawing. | freesvg_19091.svg |
 | Vector drawing of hauling truck. Black and white graphics of transportation vehicle for large loads. | freesvg_19092.svg |
@@ -3008,6 +3089,7 @@
 | Web site relocation banner vector clip art. Color image of website redirection sign showing a moving truck on the road at dusk. | freesvg_19106.svg |
 | Vector graphics of garbage truck. Clip art of rubbish collection vehicle. | freesvg_19108.svg |
 | Vector graphics of street repair trucks. Black and white clip art of set of two trucks used in roadworks. | freesvg_19109.svg |
+| Vector image of a red glossy Valentine heart with the words, "I Love You" written across. | freesvg_1911.svg |
 | Ambulance and fire truck line art vector illustration. Basic drawing of emergency assistance vehicles. | freesvg_19110.svg |
 | Vector clip art of large and small truck. Black and white image of set of two trucks. | freesvg_19111.svg |
 | Vector clip art of two different tow trucks. Black and white drawing of large and small tow truck. | freesvg_19112.svg |
@@ -3029,6 +3111,7 @@
 | Vector drawing of street sign in Portland. Color graphics of Oregon, street name board. | freesvg_19136.svg |
 | Vector image of cartoon street with houses. Color drawing of colorful line in houses. | freesvg_19137.svg |
 | Vector image of old style street light. Drawing of classic style street beacon light. | freesvg_19139.svg |
+| Vintage vector illustration of two lovers embrace. | freesvg_1914.svg |
 | Vector illustration of street sketch. Color graphics of simple draft drawing of buildings on a street. | freesvg_19144.svg |
 | Vector image of street lamp. Color drawing of two-sided street lighting. | freesvg_19145.svg |
 | Vector illustration of jingle bells decorations. Color drawing of yellow Christmas tree hanging decorations. | freesvg_19147.svg |
@@ -3039,12 +3122,14 @@
 | Vector drawing of dancing raindeer with drums. Color graphics of blue deer playing a drum. | freesvg_19155.svg |
 | Vector image of golden snowflake. Color drawing of gold colored crystal. | freesvg_19156.svg |
 | Vector illustration of dancing raindeer with guitar. Color drawing of blue deer playing a guitar. | freesvg_19157.svg |
+| Vector illustration of tree of love, with kissing couple, flowers, and heart shaped tree. | freesvg_1916.svg |
 | Snow globe with Christmas tree vector image. Color illustration of decorative Christmas ornament. | freesvg_19160.svg |
 | Vector image of fantastic Santa. Black and white drawing of very happy Santa Claus. | freesvg_19162.svg |
 | Vector image of classic black and white nativity scene. Drawing of Jesus birth scenery. | freesvg_19164.svg |
 | Merry Xmas banner with bell vector image. Black and white drawing of Merry Christmas banner. | freesvg_19165.svg |
 | Gift box with a bow on top vector image. Color graphics of present box with red ribbon. | freesvg_19166.svg |
 | New Year 2015 cubes vector clip art. Color image of Happy New Year color squares. | freesvg_19168.svg |
+| A simple set of vector retro banners with dashed outline edges. | freesvg_1917.svg |
 | Christmas present box with blue ribbon vector image. Image of gift box in silver color. | freesvg_19172.svg |
 | Simple geometric snowflake vector image. Color drawing of a snow crystal. | freesvg_19174.svg |
 | Vector graphics of scribble pattern. Color clip art of red and green lines background. | freesvg_19176.svg |
@@ -3107,6 +3192,7 @@
 | Vector image of a two plastic water bottles. Color drawing of a soda drink containers. | freesvg_19286.svg |
 | Vector illustration of recyclable polyethylene terephthalate sign. Black and white drawing of symbol for recycling. | freesvg_19288.svg |
 | Vector image of recyclable high-density polyethylene sign. Black and white drawing of symbol for recycling. | freesvg_19289.svg |
+| Vector image of a scene of dandelions from http://runeberg.org/ordochbild/. | freesvg_1929.svg |
 | Vector image of recyclable low-density polyethylene sign. Black and white drawing of symbol for recycling. | freesvg_19291.svg |
 | Vector illustration of recyclable polypropylene sign. Black and white drawing of symbol for recycling. | freesvg_19292.svg |
 | Vector illustration of switch on button. Color drawing of power button icon. | freesvg_19294.svg |
@@ -3114,12 +3200,14 @@
 | Vector image of plastic computer button. Color square button vector drawing. | freesvg_19297.svg |
 | Vector clip art of black computer button. Color square button illustration. Can be used for web site design. | freesvg_19298.svg |
 | Vector image of plastic bucket and spade. Color illustration of children's toys for playing in sand. | freesvg_19299.svg |
+| Vector graphics of a chipmunk created in Inkscape. | freesvg_1930.svg |
 | Vector illustration of glamorous doll. Color drawing of model of a human being, often used as a make up doll in cosmetics. | freesvg_19302.svg |
 | Vector clip art of pet bottle. Color clip art of recyclable plastic bottle. | freesvg_19304.svg |
 | Horseshoe vector clip art. Color image of horseshoe. | freesvg_19306.svg |
 | Green tea sachet vector illustration. Color drawing of sachet with the picture of mug of tea. | freesvg_19307.svg |
 | Vector image of a plastic water bottle. Black drawing of a soda drink container. | freesvg_19308.svg |
 | Vector image of Petri plate. Color drawing of cell-culture dish. | freesvg_19309.svg |
+| Vector illustration of a drapery swag with floral detail from a U.S. patent illustration. | freesvg_1931.svg |
 | Vector illustration of babyfish. Color drawing of toy fish. | freesvg_19310.svg |
 | Color vector image of an open sign. Illustration of a grey and black door sign for open for business. | freesvg_19312.svg |
 | Vector illustration of modern plastic vuvuzela. Blue drawing of plastic horn. | freesvg_19314.svg |
@@ -3135,6 +3223,7 @@
 | Computer charger sad eye vector image. Funny computer power supply cable drawing. | freesvg_19327.svg |
 | Comic computer charger vector image. Funny computer power supply cable drawing. | freesvg_19328.svg |
 | Computer charger crying eye vector image. Funny computer power supply cable drawing. | freesvg_19329.svg |
+| Anemone Patens flowering plant vector graphics. | freesvg_1933.svg |
 | Computer charger vector illustration. Computer power supply cable drawing. | freesvg_19330.svg |
 | Vector illustration of simple metallic spoon. Gray-scale graphics of cutlery. | freesvg_19331.svg |
 | Large shaded garden basket vector image. Color illustration of a garden crate. | freesvg_19332.svg |
@@ -3152,6 +3241,7 @@
 | Vector flag of the town of Hioki in Kagoshima prefecture in Japan. | freesvg_19347.svg |
 | Vector flag of the town of Ibusuki in Kagoshima prefecture in Japan. | freesvg_19348.svg |
 | Vector flag of the town of Soo in Kagoshima prefecture in Japan. | freesvg_19349.svg |
+| Vector outline graphics of a flower plant in black and white. | freesvg_1935.svg |
 | Vector flag of the town of Izumi in Kagoshima prefecture in Japan. | freesvg_19350.svg |
 | Vector flag of the town of Kedoin in Kagoshima prefecture in Japan. | freesvg_19351.svg |
 | Vector flag of the town of Toshima in Kagoshima prefecture in Japan. | freesvg_19352.svg |
@@ -3168,6 +3258,7 @@
 | Vector flag of the town of Miyama in Kyoto prefecture in Japan. | freesvg_19363.svg |
 | Vector flag of the town of Hanazono which in 2006 merged into the city of Fukaya. | freesvg_19364.svg |
 | Vector clip art of four leaf designs. Drawing of old typography elements. | freesvg_19366.svg |
+| Vector illustration of a flower. Line drawing of a plant. | freesvg_1938.svg |
 | Vector image of typography diagram. Color graphics of diagram showing various types of typing. | freesvg_19386.svg |
 | Albert Einstein quote vector drawing. Black and white graphics of famous person saying. | freesvg_19387.svg |
 | Vector graphics of letter K remix. Color clip art of calligraphy drawing of letter K. | freesvg_19390.svg |
@@ -3203,6 +3294,7 @@
 | Vector clip art of segmented snowflake. Color image of pale blue snow flake. | freesvg_19437.svg |
 | Vector image of blue straight shaped snowflake. Color illustration of straight lined snow flake. | freesvg_19438.svg |
 | Vector illustration of white snowflakes on black background. Black and white drawing of falling snow flakes of different designs. | freesvg_19439.svg |
+| A flowering tree from a U.S. patent drawing, vector svg file. | freesvg_1944.svg |
 | Vector illustration of funny piglet face. Drawing of small pig face. | freesvg_19442.svg |
 | Vector drawing of pig with a monocle in its right eye. Color graphics of cartoon pig face. | freesvg_19443.svg |
 | Christmas pudding vector graphics. Color clip art of traditional Christmas cake. | freesvg_19444.svg |
@@ -3336,6 +3428,7 @@
 | Blue ladies restroom door sign vector graphics . Color clip art of label for ladies toilet with the silhouette of a woman in antique clothing in art nouveau style. | freesvg_19627.svg |
 | Laundry room door sign vector clip art. Color image of label for laundry room with silhouettes of an antique wash tub, wash board and wash paddle. | freesvg_19628.svg |
 | Blank grey t-shirt outline vector image. Color illustration of unbranded simple tee shirt. | freesvg_19629.svg |
+| Vector illustration of an insect on a summer flower. | freesvg_1963.svg |
 | Sombrero with blue ribbon vector clip art. Color drawing of male black hat. | freesvg_19630.svg |
 | Vector drawing of brown flip flops. Color graphics of man's sandals. | freesvg_19632.svg |
 | Vector graphics of man walking with an umbrella under his arm. Color clip art of guy in suit walking down the street. | freesvg_19635.svg |
@@ -3361,6 +3454,7 @@
 | Kenya Coat of Arms Shield In Black And White in 2D | freesvg_196624.svg |
 | Red cowboy boot vector illustration. Color graphics of decorated boot. | freesvg_19665.svg |
 | Vector image of black cowboy boot. Color illustration of decorated cowboy boot. | freesvg_19666.svg |
+| Green clover plant in vector svg format. | freesvg_1967.svg |
 | Vector image of naked man running in barrel. Black and white drawing of man without clothes running with a wooden cask around him. | freesvg_19673.svg |
 | Bitcoin Cloud Card In 2D black and white | freesvg_196748.svg |
 | Vector drawing of girl reading a book with fairies around her. Black and white graphics of baby girl surrounded by fairies. | freesvg_19675.svg |
@@ -3435,6 +3529,7 @@
 | Odd circle mirror frame vector graphics. Black and white clip art of rounded decorative border. | freesvg_19766.svg |
 | Organic decorative frame vector clip art. Black and white image of T-shaped decorated border. | freesvg_19767.svg |
 | Decorative frame with bows vector image. Black and white illustration of rectangular border with bows on two sides. | freesvg_19768.svg |
+| Vector graphics of a red flower with green leaves created in Inkscape, svg format. | freesvg_1977.svg |
 | Fox decoration frame vector image. Black and white drawing of border with animal theme. | freesvg_19770.svg |
 | Rounded mirror frame with flower decorations vector graphics. Black and white clip art of decorated circular photo frame. | freesvg_19771.svg |
 | Wooden rectangular mirror frame vector image. Color illustration of brown wood border. | freesvg_19772.svg |
@@ -3473,6 +3568,7 @@
 | Vector illustration of a golf shoe. Black and white outline image of a shoe for playing golf. | freesvg_19817.svg |
 | Technical vector drawing of a trekking boot. Black and white of footwear. | freesvg_19818.svg |
 | Yellow horseshoe vector illustration. Color drawing of brown horseshoe. | freesvg_19819.svg |
+| Simple vector drawing of a sunflower plant. | freesvg_1982.svg |
 | Vector illustration of jackboot. Color drawing of a blue boot type of shoe. | freesvg_19820.svg |
 | Bearded miner vector graphics. Black and white clip art of a bearded man holding a pickax. | freesvg_19821.svg |
 | Vector clip art of simple boots for women. Black and white image of women's boots. | freesvg_19824.svg |
@@ -3507,6 +3603,7 @@
 | Vector illustration of blue round web design icons. Color drawing of a set of icons for web, email, internet, arrow, home. | freesvg_19867.svg |
 | Vector illustration of real estate sign. A colorful real estate icon with skyscrapers. | freesvg_19868.svg |
 | Vector illustration of a Sound emitter icon. Blue drawing of a simple audio icon. | freesvg_19869.svg |
+| Vector cartoon of a skunk holding a flower from a U.S. patent drawing. | freesvg_1987.svg |
 | Vector illustration of a glossy audio icon clip art. Color drawing of a button for downloading audio files. | freesvg_19870.svg |
 | Vector illustration of a macro icon clip art. Black and white drawing of an icon used in photography for micro focus. | freesvg_19871.svg |
 | Vector illustration of a filter icon. Black and white funnel sign. | freesvg_19872.svg |
@@ -3515,6 +3612,7 @@
 | Vector image of colorful glossy buttons. Color drawing of round color palette icons. | freesvg_19877.svg |
 | Vector illustration of an exit icon. Green and white color drawing of an emergency exit sign. | freesvg_19878.svg |
 | Vector illustration of a blue multimedia icon for sound OFF. Color drawing of a button for turning volume off. | freesvg_19879.svg |
+| Vector graphics of Cow Parsnip flower plant and flower. | freesvg_1988.svg |
 | Vector illustration of a photocopied pen. Black and white drawing of an icon of a pen used for writing. | freesvg_19880.svg |
 | Vector illustration of a scissors icon. Black and white sign for scissors to use for cutting. | freesvg_19881.svg |
 | Vector illustration of a CD player with earphones icon. Black and white drawing of a sign for a portable music player. | freesvg_19882.svg |
@@ -3547,6 +3645,7 @@
 | Treasure key vector image. Image of color key made from metal. | freesvg_19917.svg |
 | Vector illustration of an old type door key silhouette. Black and white drawing of a traditional key for opening door locks. | freesvg_19918.svg |
 | Vector illustration of a lock key. Color drawing of a yellow standard Yale-type key. | freesvg_19919.svg |
+| Simple vector flower created with blue gradients in Inkscape, svg format. | freesvg_1992.svg |
 | Vector clip art of three simple door keys. Color drawing of a green, orange and blue house door key. | freesvg_19920.svg |
 | Vector image of two locks and a key. Color drawing of a closed and open lock with a key. | freesvg_19934.svg |
 | Vector illustration of silhouette of three keys on a ring. Black and white drawing of keys on a keyring. | freesvg_19935.svg |
@@ -3585,6 +3684,7 @@
 | Vector illustration of a default prompt terminal window. Color drawing of a utilities terminal window. | freesvg_19993.svg |
 | Vector illustration of a Mac like computer configuration. Color drawing of modern design white computer hardware. | freesvg_19996.svg |
 | Vector illustration of a primary gnome terminal. Grayscale drawing of a primary KDE icon. | freesvg_20000.svg |
+| Vector illustration of a green family car in svg format. | freesvg_2006.svg |
 | Envelope and check icon. Background colors easily adjustable (see comments in svg). | freesvg_201907.svg |
 | Envelope and check icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201908.svg |
 | Envelope and bell icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201910.svg |
