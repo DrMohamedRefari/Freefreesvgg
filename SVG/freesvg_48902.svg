@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   width="40.22121"
+   height="53.999969"
+   viewBox="0 0 40.221212 53.999968"
+   id="svg4625"
+   version="1.1">
+  <defs
+     id="defs4627">
+    <pattern
+       y="0"
+       x="0"
+       height="6"
+       width="6"
+       patternUnits="userSpaceOnUse"
+       id="EMFhbasepattern" />
+    <pattern
+       id="EMFhbasepattern-2"
+       patternUnits="userSpaceOnUse"
+       width="6"
+       height="6"
+       x="0"
+       y="0" />
+  </defs>
+  <metadata
+     id="metadata4630">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <path
+     style="fill:#479f00;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 39.413069,10.225576 C 32.225079,5.8642811 22.85632,8.2064576 18.495113,15.475267 c -0.08078,0.08078 -0.161518,0.242296 -0.242296,0.403825 0.323074,0.242295 0.565354,0.403816 0.888416,0.565345 7.18799,4.361276 16.556745,2.019119 20.837189,-5.249691 0.08078,-0.08078 0.161518,-0.242295 0.242296,-0.403824 -0.242296,-0.242296 -0.565354,-0.403828 -0.807649,-0.565346 z"
+     id="path4144" />
+  <path
+     style="fill:#479f00;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 0.56535393,14.263801 C 5.491987,10.14481 12.841552,10.710155 17.04134,15.636796 c 0.08078,0.161518 0.161518,0.242296 0.242296,0.323073 -0.161518,0.242296 -0.403829,0.403813 -0.565358,0.565346 C 11.791603,20.644196 4.4420503,20.078838 0.2422959,15.152217 0.16151804,15.071439 0.08077833,14.909921 4.6813989e-7,14.829143 0.16151804,14.667626 0.40382492,14.425327 0.56535393,14.263798 Z"
+     id="path4146" />
+  <path
+     style="fill:#f8ad32;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 39.170774,34.858741 c 0,10.580126 -8.561,19.141233 -19.060359,19.141233 -10.5802026,0 -19.14124043,-8.561107 -19.14124043,-19.141233 0,-10.580125 8.56103783,-19.141178 19.14124043,-19.141178 10.499359,0 19.060359,8.561053 19.060359,19.141178 z"
+     id="path4148" />
+  <path
+     style="fill:#992500;fill-opacity:1;fill-rule:evenodd;stroke:#9a2400;stroke-width:1.04993916px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 16.637512,32.112725 c 0,0.888416 -0.726886,1.615302 -1.696068,1.615302 -0.888415,0 -1.615302,-0.726886 -1.615302,-1.615302 0,-0.969181 0.726887,-1.696068 1.615302,-1.696068 0.969182,0 1.696068,0.726887 1.696068,1.696068 z"
+     id="path4150" />
+  <path
+     style="fill:#992500;fill-opacity:1;fill-rule:evenodd;stroke:#9a2400;stroke-width:1.04993916px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 26.89458,32.112725 c 0,0.888416 -0.807653,1.615302 -1.696068,1.615302 -0.888419,0 -1.615306,-0.726886 -1.615306,-1.615302 0,-0.969181 0.726887,-1.696068 1.615306,-1.696068 0.888415,0 1.696068,0.726887 1.696068,1.696068 z"
+     id="path4152" />
+  <path
+     style="fill:none;stroke:#9a2400;stroke-width:2.18064284px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 27.863762,44.711981 c -2.180659,-1.615195 -4.845909,-2.584377 -7.753347,-2.584377 -2.907546,0 -5.572795,0.969182 -7.753454,2.584377"
+     id="path4154" />
+  <path
+     style="fill:none;stroke:#9a2400;stroke-width:1.615291px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 13.729967,25.005502 4.52285,3.876727"
+     id="path4156" />
+  <path
+     style="fill:none;stroke:#9a2400;stroke-width:1.615291px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 26.490752,25.005502 -4.603614,3.876727"
+     id="path4158" />
+</svg>
