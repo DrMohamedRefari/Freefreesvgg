@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 709.75 478.16" version="1.0">
+  <defs id="defs5">
+    <linearGradient id="linearGradient3963">
+      <stop id="stop3965" stop-color="#88c600" offset="0"/>
+      <stop id="stop3971" stop-color="#44c600" offset=".1471"/>
+      <stop id="stop3969" stop-color="#00c700" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3204" gradientUnits="userSpaceOnUse" cy="410.38" cx="376.11" gradientTransform="matrix(.46225 5.5045e-8 -4.4165e-8 .37089 181.02 86.872)" r="354.88">
+      <stop id="stop3208" stop-color="#00c600" offset="0"/>
+      <stop id="stop3210" stop-color="#006100" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient3961" xlink:href="#linearGradient3963" gradientUnits="userSpaceOnUse" cy="884.21" cx="303.46" gradientTransform="matrix(1.0036 7.3051e-8 -1.0026e-7 1.3773 36.973 -966.27)" r="259.74"/>
+    <radialGradient id="radialGradient3981" cx="-85.69" xlink:href="#linearGradient3963" gradientUnits="userSpaceOnUse" cy="367.31" r="4.1687"/>
+    <filter id="filter4011">
+      <feGaussianBlur id="feGaussianBlur4013" stdDeviation="9.7857218"/>
+    </filter>
+    <filter id="filter4015" y="-2.8169" width="6.6338" x="-2.8169" height="6.6338">
+      <feGaussianBlur id="feGaussianBlur4017" stdDeviation="9.7857218"/>
+    </filter>
+    <filter id="filter4459" y="-.8976" width="2.7952" x="-.8976" height="2.7952">
+      <feGaussianBlur id="feGaussianBlur4461" stdDeviation="3.1181788"/>
+    </filter>
+    <filter id="filter4531" y="-.18727" width="1.7226" x="-.36131" height="1.3745">
+      <feGaussianBlur id="feGaussianBlur4533" stdDeviation="37.515479"/>
+    </filter>
+    <filter id="filter4549" y="-.11701" width="1.523" x="-.2615" height="1.234">
+      <feGaussianBlur id="feGaussianBlur4551" stdDeviation="23.440462"/>
+    </filter>
+  </defs>
+  <rect id="rect3212" height="479.15" width="712.91" y="-.1784" x="-1.039" fill="#001009"/>
+  <path id="path2396" stroke="url(#radialGradient3204)" fill="none" d="m25.5 0.5v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m25-477.16v477.16m-700-452.16h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75m-708.75 25h708.75"/>
+  <path id="path3953" stroke="url(#radialGradient3961)" stroke-width="2" fill="none" d="m-1.2316 250.94h292.3l7.14-26.65 4.65 46.31 28.83-188.66 9.17 294.77 13.1-151.97 6.55 26.2h313.74"/>
+  <path id="path3973" transform="translate(761.09 -116.19)" fill="url(#radialGradient3981)" d="m-81.521 367.31a4.1687 4.1687 0 1 1 -8.337 0 4.1687 4.1687 0 1 1 8.337 0z"/>
+  <path id="path3983" d="m-1.2316 250.94h292.3l7.14-26.65 4.65 46.31 28.83-188.66 9.17 294.77 13.1-151.97 6.55 26.2h313.74" filter="url(#filter4011)" stroke="url(#radialGradient3961)" stroke-width="2" fill="none"/>
+  <path id="path3985" filter="url(#filter4015)" transform="translate(761.09 -116.19)" fill="url(#radialGradient3981)" d="m-81.521 367.31a4.1687 4.1687 0 1 1 -8.337 0 4.1687 4.1687 0 1 1 8.337 0z"/>
+  <path id="path4019" filter="url(#filter4459)" transform="matrix(4.5355 0 0 4.5355 1064.7 -1414.1)" fill="url(#radialGradient3981)" d="m-81.521 367.31a4.1687 4.1687 0 1 1 -8.337 0 4.1687 4.1687 0 1 1 8.337 0z"/>
+  <path id="path4465" opacity=".3203" d="m-1.7791-0.85275l160.26 479.86h88.94l-172.31-480.79-76.889 0.92725z" fill-rule="evenodd" filter="url(#filter4531)" fill="#fff"/>
+  <path id="path4535" opacity=".3703" d="m222.28-0.85275l152.41 478.55 62.73 1.31-172.31-480.79-42.83 0.92725z" fill-rule="evenodd" filter="url(#filter4549)" fill="#fff"/>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>electrocardiograms</dc:title>
+        <dc:date>2008-11-01T12:12:03</dc:date>
+        <dc:description>A very simple electrocardiogram</dc:description>
+        <dc:source>http://openclipart.org/detail/19883/electrocardiograms-by-maidis</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>maidis</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>crt</rdf:li>
+            <rdf:li>electrocardiogram</rdf:li>
+            <rdf:li>electron</rdf:li>
+            <rdf:li>hospital</rdf:li>
+            <rdf:li>how i did it</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>medical</rdf:li>
+            <rdf:li>osc</rdf:li>
+            <rdf:li>oscilloscope</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

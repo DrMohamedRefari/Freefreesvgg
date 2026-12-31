@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 160 160" version="1.0">
+  <defs id="defs4">
+    <linearGradient id="linearGradient3230">
+      <stop id="stop3232" stop-color="#122f14" offset="0"/>
+      <stop id="stop3234" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3196">
+      <stop id="stop3226" stop-color="#231949" stop-opacity=".33889" offset="0"/>
+      <stop id="stop3200" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <filter id="filter3644" y="-.12207" width="1.236" height="1.2441" x="-.118">
+      <feGaussianBlur id="feGaussianBlur3646" stdDeviation="6.5128994"/>
+    </filter>
+    <linearGradient id="linearGradient2489" y2="44.028" xlink:href="#linearGradient3196" gradientUnits="userSpaceOnUse" x2="228.18" gradientTransform="translate(-.075388 3.7596)" y1="74.176" x1="126.49"/>
+    <linearGradient id="linearGradient2491" y2="44.028" xlink:href="#linearGradient3196" gradientUnits="userSpaceOnUse" x2="228.18" gradientTransform="translate(-.075389 -.3162)" y1="74.176" x1="126.49"/>
+    <linearGradient id="linearGradient2493" y2="44.028" xlink:href="#linearGradient3196" gradientUnits="userSpaceOnUse" x2="228.18" y1="74.176" x1="126.49"/>
+    <linearGradient id="linearGradient2495" y2="44.028" gradientUnits="userSpaceOnUse" x2="228.18" y1="74.176" x1="126.49">
+      <stop id="stop3584" stop-color="#989898" stop-opacity=".62353" offset="0"/>
+      <stop id="stop3586" stop-color="#ccc" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2499" y2="100.77" xlink:href="#linearGradient3230" gradientUnits="userSpaceOnUse" x2="189.7" gradientTransform="matrix(-1,0,0,1,230.492,-5.15113e-6)" y1="85.687" x1="30.734"/>
+    <linearGradient id="linearGradient2501" y2="210.21" xlink:href="#linearGradient3230" gradientUnits="userSpaceOnUse" x2="606.2" gradientTransform="matrix(-1 0 0 1 230.16 5.6211)" y1="-17.04" x1="-184.69"/>
+    <linearGradient id="linearGradient2503" y2="156.68" gradientUnits="userSpaceOnUse" x2="30.35" y1="80.496" x1="132.35">
+      <stop id="stop3632" stop-color="#d72906" offset="0"/>
+      <stop id="stop3636" stop-color="#684342" stop-opacity=".49804" offset="1"/>
+      <stop id="stop3634" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2505" y2="91.569" gradientUnits="userSpaceOnUse" x2="152.76" y1="76.937" x1="119.53">
+      <stop id="stop3615" stop-color="#fefbfe" stop-opacity=".24706" offset="0"/>
+      <stop id="stop3617" stop-color="#d9f0e8" stop-opacity=".12157" offset=".5"/>
+      <stop id="stop3611" stop-color="#ccc" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer2" transform="translate(-49.114 -37.034)">
+    <g id="g2478" transform="translate(14.278 15.102)">
+      <path id="path3638" d="m50.143 50.01c-4.497 51.76 19.899 93.11 64.047 118.16 0.99 0.75 1.42 0.57 2.45-0.07 44.06-25.06 68.4-66.39 63.91-118.09-50.04-11.27-84.86-11.129-130.41 0z" fill-rule="evenodd" filter="url(#filter3644)" stroke="url(#linearGradient2489)" stroke-width="1px" fill="#424242"/>
+      <path id="path3655" d="m50.143 45.934c-4.497 51.755 19.899 93.106 64.047 118.17 0.99 0.74 1.42 0.56 2.45-0.08 44.06-25.06 68.4-66.384 63.91-118.09-50.04-11.266-84.86-11.125-130.41 0.004z" fill-rule="evenodd" stroke="url(#linearGradient2491)" stroke-width="1px" fill="#fafafa"/>
+      <path id="path3665" d="m50.219 46.25c-4.498 51.756 19.898 93.11 64.041 118.16 0.99 0.75 1.42 0.57 2.45-0.07 44.06-25.06 68.41-66.388 63.91-118.09-50.03-11.27-84.855-11.129-130.4 0z" fill-rule="evenodd" stroke="url(#linearGradient2493)" stroke-width="1px" fill="#fafafa"/>
+      <path id="path2391" d="m50.219 46.25c-4.498 51.756 19.898 93.11 64.041 118.16 0.99 0.75 1.42 0.57 2.45-0.07 44.06-25.06 68.41-66.388 63.91-118.09-50.03-11.27-84.855-11.129-130.4 0z" fill-rule="evenodd" stroke="url(#linearGradient2493)" stroke-width="1px" fill="url(#linearGradient2495)"/>
+      <path id="path2400" d="m172.14 52.617c3.92 45.159-17.36 81.243-55.88 103.1-0.87 0.65-1.24 0.49-2.14-0.07-38.443-21.86-59.686-57.921-55.766-103.03 41.786-9.568 74.046-9.713 113.79-0.003z" fill-rule="evenodd" stroke="url(#linearGradient2499)" stroke-width=".87254px" fill="#008000"/>
+      <path id="path3532" opacity=".30556" d="m171.27 52.617c-22.39-5.086-47.89-8.274-78.691-5.621-19.255 0-51.236 61.754 22.501 109.21 28.52-17.08 62-47.31 56.19-103.59z" fill="url(#linearGradient2501)"/>
+      <path id="path3669" d="m103.74 65.665v17.437h-16.939v23.938h16.939v17.75h23.97v-17.75h18.18v-23.938h-18.18v-17.437h-23.97z" fill="#1f1f1f"/>
+      <path id="rect3590" d="m104.5 65.159v17.438h-16.933v23.933h16.933v17.75h23.97v-17.75h18.19v-23.933h-18.19v-17.438h-23.97z" fill="url(#linearGradient2503)"/>
+      <path id="path3676" d="m116.04 151.36c5.89-24.83 9.25-67.011-0.68-99.157 23.33 1.157 45.27 2.819 52.07 6.378-2.15 42.139-35.74 87.139-51.39 92.779z" fill="url(#linearGradient2505)" fill-rule="evenodd"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>shield</dc:title>
+        <dc:date>2009-01-16T21:16:38</dc:date>
+        <dc:description>clip art, clipart, image, media, medical, medical, png, public domain, shield, shield, sign, sign, svg, </dc:description>
+        <dc:source>http://openclipart.org/detail/21185/shield-by-buggi-21185</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>buggi</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>medical</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>shield</rdf:li>
+            <rdf:li>sign</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
