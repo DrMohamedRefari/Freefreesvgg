@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg4423" viewBox="0 0 911.23 307.82" version="1.1">
+  <defs id="defs3">
+    <filter id="filter3946-1" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3948-18" stdDeviation="6.3057345"/>
+    </filter>
+    <linearGradient id="linearGradient4413" y2="582.07" gradientUnits="userSpaceOnUse" x2="626.21" gradientTransform="translate(-1.2676 216.77)" y1="92.758" x1="-7.6058">
+      <stop id="stop4157-2" stop-color="#ff0" offset="0"/>
+      <stop id="stop4159-5" stop-color="#ff0" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4415" y2="352.62" xlink:href="#linearGradient4185-2" gradientUnits="userSpaceOnUse" x2="234.51" gradientTransform="translate(0 266.2)" y1="332.34" x1="-49.438"/>
+    <linearGradient id="linearGradient4185-2">
+      <stop id="stop4187-7" stop-color="#fff" offset="0"/>
+      <stop id="stop4189-6" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4417" y2="352.62" xlink:href="#linearGradient4185-2" gradientUnits="userSpaceOnUse" x2="234.51" gradientTransform="matrix(-1 0 0 1 760.33 266.2)" y1="332.34" x1="-49.438"/>
+    <linearGradient id="linearGradient4419" y2="390.65" gradientUnits="userSpaceOnUse" x2="321.98" gradientTransform="translate(-10.141 263.67)" y1="222.06" x1="328.32">
+      <stop id="stop4216-7" stop-color="#fff" offset="0"/>
+      <stop id="stop4218-3" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4688" gradientUnits="userSpaceOnUse" cy="616.07" cx="380.29" gradientTransform="matrix(1.1212 -.059285 .054353 1.0392 -81.461 -1.4082)" r="337.28">
+      <stop id="stop4360" stop-color="#520" offset="0"/>
+      <stop id="stop4362" stop-color="#520" stop-opacity="0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(98.473 -153.24)">
+    <g id="g4385" transform="matrix(1.2656 0 0 1.2656 -118.98 -494.51)">
+      <path id="path4332" opacity=".55" filter="url(#filter3946-1)" d="m59.554 218.28c238.16-29.156 380.82-27.888 640.2 0v-185.13c-260.56-16.479-402.05-25.353-640.2 0v185.13z" transform="matrix(1 0 0 .88446 0 544.75)"/>
+      <path id="path4334" fill="#520" d="m35.469 703.79c233.25 18.971 461.86 14.719 688.38 0v-185.12c-209.17 13.128-422.72 23.421-688.38 0v185.12z"/>
+      <path id="path4336" fill="#a40" d="m704.59 524.88c-219.21 14.589-439.8 19.43-658.87-0.31365-8.6211-3.2794-3.9974 7.7727-5.1312 12.595v162c225.55 17.934 452.49 14.402 678.12-0.125v-175c-4.7083 0.28125-9.4167 0.5625-14.125 0.84375z"/>
+      <path id="path4338" fill="url(#linearGradient4413)" d="m53.206 524.88c219.21 14.589 439.8 19.43 658.87-0.31365 8.6211-3.2794 3.9974 7.7727 5.1312 12.595v162c-225.55 17.934-452.49 14.402-678.12-0.125v-175c4.7083 0.28125 9.4167 0.5625 14.125 0.84375z"/>
+      <path id="path4340" fill="url(#linearGradient4415)" d="m704.59 523.62c-219.21 14.589-439.8 19.43-658.87-0.31365-8.6211-3.2794-3.9974 7.7727-5.1312 12.595v162c225.55 17.934 452.49 14.402 678.12-0.125v-175c-4.7083 0.28125-9.4167 0.5625-14.125 0.84375z"/>
+      <path id="path4342" fill="url(#linearGradient4417)" d="m709.36 527.3c-181.19 16.693-363.62 15.395-545.25 6.5-39.598-1.9612-79.09-4.362-118.66-7v167.41c223.08 14.182 447.42 17.596 670.44 0.2188 0.0361-55.927-0.0867-111.85 0.0937-167.78-2.2083 0.21875-4.4167 0.4375-6.625 0.65625z"/>
+      <path id="path4344" fill="url(#linearGradient4419)" d="m682.73 534.95c-193.41 19.488-388.94 23.559-612.28 1.1562-10.906 2.1761-12.738 8.038 1.5625 21.812 88.713 63.843 190.97 92.397 287.31 88.223 114.4-5.0187 216.39-38.772 326.4-75.548 7.4988-2.9913 17.266-7.986 17.588-19.278-0.59871-12.588-10.497-16.259-20.583-16.367z"/>
+      <path id="path4346" opacity=".44" d="m699.68 526.13c-216.75 14.194-434.87 18.904-651.48-0.30516-8.5244-3.1907-3.9526 7.5623-5.0737 12.254v157.62c223.02 17.449 447.42 14.012 670.52-0.1217v-170.26c-4.6556 0.27364-9.3111 0.54727-13.967 0.82091z" fill="url(#radialGradient4688)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Glossy banner, bended</dc:title>
+        <dc:date>2010-08-13T14:28:57</dc:date>
+        <dc:description>Glossy bended banner 3</dc:description>
+        <dc:source>http://openclipart.org/detail/79981/glossy-banner-bended-by-inky2010</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>inky2010</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>3D</rdf:li>
+            <rdf:li>Banner</rdf:li>
+            <rdf:li>bended</rdf:li>
+            <rdf:li>border</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>frame</rdf:li>
+            <rdf:li>gloss</rdf:li>
+            <rdf:li>glossy</rdf:li>
+            <rdf:li>inky2010</rdf:li>
+            <rdf:li>internet</rdf:li>
+            <rdf:li>shaded</rdf:li>
+            <rdf:li>vector</rdf:li>
+            <rdf:li>web page</rdf:li>
+            <rdf:li>website</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

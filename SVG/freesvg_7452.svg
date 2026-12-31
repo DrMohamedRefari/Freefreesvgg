@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 744.09 1052.4" version="1.1">
+  <defs id="defs4">
+    <linearGradient id="linearGradient3791" y2="810.93" gradientUnits="userSpaceOnUse" x2="685.71" gradientTransform="translate(0 -105.71)" y1="890.93" x1="551.43">
+      <stop id="stop3785" stop-color="#333" offset="0"/>
+      <stop id="stop3787" stop-color="#333" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3799" y2="386.65" gradientUnits="userSpaceOnUse" x2="600" y1="386.65" x1="185.71">
+      <stop id="stop3795" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop3797" stop-color="#1a1a1a" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3809" y2="480.93" gradientUnits="userSpaceOnUse" x2="731.43" y1="658.08" x1="514.29">
+      <stop id="stop3803" offset="0"/>
+      <stop id="stop3805" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3821" y2="719.51" gradientUnits="userSpaceOnUse" x2="445.71" y1="719.51" x1="328.57">
+      <stop id="stop3815" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop3817" stop-color="#1a1a1a" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3841" gradientUnits="userSpaceOnUse" cy="708.41" cx="388.4" gradientTransform="matrix(1.0778 -1.9571 8.5944 4.7329 -6118.5 -1884.2)" r="31.82">
+      <stop id="stop3829" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop3831" stop-color="#999" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1">
+    <rect id="rect2989" ry="54.286" height="748.57" width="597.14" y="52.362" x="88.571" fill="url(#linearGradient3809)"/>
+    <rect id="rect3007" height="537.14" width="414.29" y="118.08" x="185.71" fill="url(#linearGradient3799)"/>
+    <rect id="rect3781" fill-rule="evenodd" height="94.286" width="600" y="658.08" x="85.714" fill="url(#linearGradient3791)"/>
+    <path id="path3811" d="m445.71 719.51a58.571 52.857 0 1 1 -117.14 0 58.571 52.857 0 1 1 117.14 0z" fill="url(#linearGradient3821)" transform="translate(0 -14.286)" fill-rule="evenodd"/>
+    <rect id="rect3823" fill-rule="evenodd" height="72.731" width="68.69" y="671.53" x="353.55" fill="#ececec"/>
+    <rect id="rect3825" fill-rule="evenodd" height="67.68" width="63.64" y="674.57" x="356.58" fill="url(#radialGradient3841)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>I pad</dc:title>
+        <dc:date>2010-12-31T23:13:14</dc:date>
+        <dc:description>simple drawing of a cellular device.</dc:description>
+        <dc:source>http://openclipart.org/detail/102829/i-pad-by-jake-rodriguez</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Jake Rodriguez</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cartoon</rdf:li>
+            <rdf:li>cellular device</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>technology</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

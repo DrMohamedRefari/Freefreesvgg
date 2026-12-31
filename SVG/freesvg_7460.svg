@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" height="297mm" width="210mm" version="1.1">
+  <defs id="defs4">
+    <linearGradient id="linearGradient607">
+      <stop id="stop608" stop-color="#cfcfcf" offset="0"/>
+      <stop id="stop609" stop-color="#efefef" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient565">
+      <stop id="stop566" stop-color="#9d9d9f" offset="0"/>
+      <stop id="stop567" stop-color="#e5e5e5" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient47949" x1="2.4162" xlink:href="#linearGradient607" gradientUnits="userSpaceOnUse" y1="8.0492" gradientTransform="matrix(22.322 0 0 8.8661 434.78 140.57)" x2="7.1659" y2="2.2273"/>
+    <linearGradient id="linearGradient47952" x1="1.0724" xlink:href="#linearGradient565" gradientUnits="userSpaceOnUse" y1="8.1129" gradientTransform="matrix(20.862 0 0 9.4863 433.56 140.57)" x2="8.5919" y2=".87184"/>
+    <linearGradient id="linearGradient50930" x1="2.4162" xlink:href="#linearGradient607" gradientUnits="userSpaceOnUse" y1="8.0492" gradientTransform="matrix(22.322 0 0 8.8661 264.96 140.57)" x2="7.1659" y2="2.2273"/>
+    <linearGradient id="linearGradient50932" x1="1.0724" xlink:href="#linearGradient565" gradientUnits="userSpaceOnUse" y1="8.1129" gradientTransform="matrix(20.862 0 0 9.4863 263.74 140.57)" x2="8.5919" y2=".87184"/>
+    <linearGradient id="linearGradient50946" x1="1.0724" xlink:href="#linearGradient565" gradientUnits="userSpaceOnUse" y1="8.1129" gradientTransform="matrix(20.862 0 0 9.4863 93.927 140.57)" x2="8.5919" y2=".87184"/>
+    <linearGradient id="linearGradient50948" x1="2.4162" xlink:href="#linearGradient607" gradientUnits="userSpaceOnUse" y1="8.0492" gradientTransform="matrix(22.322 0 0 8.8661 95.149 140.57)" x2="7.1659" y2="2.2273"/>
+  </defs>
+  <g id="layer1">
+    <rect id="rect53488" fill-rule="evenodd" ry="9.8778" height="94.402" width="205.08" y="144.68" x="436.84" fill="#ccc"/>
+    <path id="path52517" fill-rule="evenodd" fill="#ccc" d="m275.67 143.14 135.62 0.43523c5.4707 0 9.8749 4.4585 9.8749 9.9968v75.545c0 5.5382-4.4042 9.9968-9.8749 9.9968l-135.62-0.43522c-5.4708 0-9.875-4.4586-9.875-9.9967v-75.545c0-5.5382 4.4042-9.9968 9.875-9.9968z"/>
+    <path id="path52515" fill-rule="evenodd" fill="#ccc" d="m106.68 144.31 134.8 0.4309c5.4376 0 9.8151 4.4149 9.8151 9.8988v74.804c0 5.4839-4.3776 9.8988-9.8151 9.8988l-134.8-0.4309c-5.4376 0-9.8151-4.4149-9.8151-9.8988v-74.804c0-5.4839 4.3776-9.8987 9.8151-9.8987z"/>
+    <rect id="rect49928" fill-rule="evenodd" ry="9.6842" height="92.552" width="203.54" y="143.14" x="435.61"/>
+    <rect id="rect46613" fill-rule="evenodd" ry="9.6842" height="92.552" width="203.54" y="141.61" x="434.08" fill="url(#linearGradient47952)"/>
+    <rect id="rect46615" fill-rule="evenodd" ry="5.3895" height="71.043" width="178.86" y="151.44" x="446.63" fill="url(#linearGradient47949)"/>
+    <text id="text46617" font-size="33.048px" line-height="100%" y="198.10115" x="520.32104" font-family="Bitstream Vera Sans" font-style="oblique" fill="#000000">
+      <tspan id="tspan46619" y="198.10115" x="520.32104">Shift</tspan>
+    </text>
+    <path id="path47954" stroke="#fff" stroke-width="4.2922" fill="none" d="m480.5 168.17-11.09 10.336-11.09 10.336h13.649v15.527h17.062v-15.527h13.649l-11.09-10.336-11.09-10.336z"/>
+    <path id="rect49920" fill-rule="evenodd" fill="#fff" d="m624.47 153.47v63.517c0.00001 2.7028-2.1823 4.841-4.8851 4.841h-168.86c-0.94699-0.004-1.6462-0.24403-1.9963-0.41672 0.73208 0.52102 1.2727 1.1547 2.7819 1.473h168.07c3.2688 0 5.9413-2.6286 5.9413-5.8973v-60.293c-0.0784-1.0746-0.49126-2.1493-1.0562-3.2239z"/>
+    <path id="rect49934" fill-rule="evenodd" d="m275.48 143.14 133 0.4216c5.365 0 9.6842 4.3192 9.6842 9.6843v73.183c0 5.3651-4.3192 9.6843-9.6842 9.6843l-133-0.42159c-5.3651 0-9.6843-4.3192-9.6843-9.6843v-73.183c0-5.3651 4.3192-9.6843 9.6843-9.6843z"/>
+    <path id="rect49936" fill-rule="evenodd" fill="url(#linearGradient50932)" d="m273.95 141.61h132.66c5.3651 0 9.6843 4.3192 9.6843 9.6842v73.184c0 5.365-4.3192 9.6842-9.6843 9.6842h-132.66c-5.3651 0-9.6842-4.3192-9.6842-9.6842v-73.184c0-5.365 4.3192-9.6842 9.6842-9.6842z"/>
+    <path id="rect49938" fill-rule="evenodd" fill="url(#linearGradient50930)" d="m282.2 151.44h114.09c2.9858 0 5.3894 2.4037 5.3894 5.3895v60.264c0 2.9858-2.4037 5.3894-5.3894 5.3894h-114.09c-2.9858 0-5.3894-2.4037-5.3894-5.3894v-60.264c0-2.9858 2.4037-5.3895 5.3894-5.3895z"/>
+    <text id="text49940" font-size="33.048px" line-height="100%" y="198.10115" x="307.10056" font-family="Bitstream Vera Sans" font-style="oblique" fill="#000000">
+      <tspan id="tspan49942" y="198.10115" x="307.10056">Ctrl</tspan>
+    </text>
+    <path id="path49946" fill-rule="evenodd" fill="#fff" d="m401.53 156.66v60.317c0 2.5221-1.9067 5.2211-4.4288 5.2211h-115.36v1.1058h115.36c3.4494 0 5.8255-2.8775 5.8255-6.3269v-60.317h-1.3966z"/>
+    <path id="path50934" fill-rule="evenodd" d="m105.67 143.14 133 0.4216c5.365 0 9.6842 4.3192 9.6842 9.6843v73.183c0 5.3651-4.3192 9.6843-9.6842 9.6843l-133-0.42159c-5.3651 0-9.6843-4.3192-9.6843-9.6843v-73.183c0-5.3651 4.3192-9.6843 9.6843-9.6843z"/>
+    <path id="path50936" fill-rule="evenodd" fill="url(#linearGradient50946)" d="m104.14 141.61h132.66c5.3651 0 9.6843 4.3192 9.6843 9.6842v73.184c0 5.365-4.3192 9.6842-9.6843 9.6842h-132.66c-5.3651 0-9.6843-4.3192-9.6843-9.6842v-73.184c0-5.365 4.3192-9.6842 9.6843-9.6842z"/>
+    <path id="path50938" fill-rule="evenodd" fill="url(#linearGradient50948)" d="m112.39 151.44h114.09c2.9858 0 5.3894 2.4037 5.3894 5.3895v60.264c0 2.9858-2.4037 5.3894-5.3894 5.3894h-114.09c-2.9858 0-5.3894-2.4037-5.3894-5.3894v-60.264c0-2.9858 2.4037-5.3895 5.3894-5.3895z"/>
+    <text id="text50940" font-size="33.048px" line-height="100%" y="198.10115" x="137.28841" font-family="Bitstream Vera Sans" font-style="oblique" fill="#000000">
+      <tspan id="tspan50942" y="198.10115" x="137.28841">Alt</tspan>
+    </text>
+    <path id="path50944" fill-rule="evenodd" fill="#fff" d="m231.72 156.66v60.317c0 2.5221-1.9067 5.2211-4.4288 5.2211h-115.36c-1.3023 0.34918-2.7796-0.7595-3.5571-1.2267 1.1048 1.0691 1.5099 2.1965 5.4138 2.3326h113.5c3.4494 0 5.8255-2.8775 5.8255-6.3269v-59.456c-0.40715-1.7208-1.3455-2.8043-1.8589-3.4097 0.15406 0.8498 0.30815 1.6995 0.46222 2.5493z"/>
+    <path id="path52513" fill-rule="evenodd" fill="#b3b3b3" d="m106.61 217.2v-60.317c0-2.5221 1.9067-5.2211 4.4288-5.2211h115.36v-1.1058h-115.36c-3.4494 0-5.8255 2.8775-5.8255 6.3269v60.317h1.3966z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>keys</dc:title>
+        <dc:date>2010-04-30T15:42:34</dc:date>
+        <dc:description>Control key, shift key and Alt key</dc:description>
+        <dc:source>http://openclipart.org/detail/58225/keys-by-voyeg3r</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>voyeg3r</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>informatic</rdf:li>
+            <rdf:li>keyboard</rdf:li>
+            <rdf:li>keys</rdf:li>
+            <rdf:li>technology</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
