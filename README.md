@@ -4091,9 +4091,109 @@
 | Vector image of happy Panda dressed in Santa Claus suit. | freesvg_2875.svg |
 | Vector image of green plate with red trim. Decorated plate for Christmas decorations. | freesvg_2876.svg |
 | Decorated Christmas plate. | freesvg_2877.svg |
+| Vector illustration of Christmas plate filled with cookies. | freesvg_2878.svg |
 | Decorated Christmas tree. Vector icon with simple Christmas tree. | freesvg_2879.svg |
 | Vector graphics of Christmas gift. Green present box with yellow ribbon. | freesvg_2880.svg |
 | Flower Christmas decoration in vector format. | freesvg_2881.svg |
+| Christmas vector decoration with flower and berries. | freesvg_2882.svg |
+| Simple green Christmas tree. Decorative element for Christmas backgrounds. | freesvg_2883.svg |
+| Vector illustration of Christmas flower decoration and burning candle. | freesvg_2884.svg |
+| Vector winter Christmas landscape. Background decorated for Christmas holiday. | freesvg_2885.svg |
+| Merry Christmas text with white edges and elf hats in vector format. | freesvg_2886.svg |
+| Colorful vector illustration of Christmas decorations. Image of Christmas ball, tree and bells. | freesvg_2887.svg |
+| Shiny red Christmas balls for your holiday designs. | freesvg_2888.svg |
+| Cartoon vector illustration of 2 happy reindeer animals. | freesvg_2889.svg |
+| Vector graphics of snowman with big, black hat. | freesvg_2913.svg |
+| Vector illustration showing birth of Jesus. Cartoon graphics for Christmas. | freesvg_2914.svg |
+| Red vector ribbon with text "Happy Holidays". | freesvg_2916.svg |
+| Red vector ribbon with text "Season's Greetings". | freesvg_2917.svg |
+| Vector graphics of Happy Holidays message, decorated with stars in the background. | freesvg_2918.svg |
+| Vector background with Christmas trees and gifts. Decorated landscape for Christmas holidays. | freesvg_2919.svg |
+| Christmas decoration with flowers and burning candle. Empty banner for Christmas message. | freesvg_2920.svg |
+| Vector graphics of Christmas decoration with burning candle and text "Merry Christmas". | freesvg_2921.svg |
+| Festive vector illustration. Cheerful background with Christmas ball and stars. | freesvg_2922.svg |
+| Vector stars on gradient yellow background. | freesvg_2923.svg |
+| Christmas setting, decorated with tree and presents. | freesvg_2924.svg |
+| Vector graphics of colorful background with "Merry Christmas" message. | freesvg_2925.svg |
+| Vector illustration with flashy decorated Christmas bells with text "Merry Christmas". | freesvg_2926.svg |
+| Vector graphics of Christmas bell. Decorative element for Christmas designs. | freesvg_2927.svg |
+| Vector graphics of Christmas ball with text "Happy Holidays". | freesvg_2928.svg |
+| Very simple vector graphics of Christmas tree. | freesvg_2929.svg |
+| Vector graphics of a Christmas bowl with tree decoration. | freesvg_2930.svg |
+| A sweet and cheery eyed Santa waving to the viewer whilst holding his magical toy bag. | freesvg_2931.svg |
+| Vector graphics of Santa Claus. Old man in Santa Claus suit. | freesvg_2932.svg |
+| The Advent wreath, or Advent crown, is a Christian tradition that symbolizes the passage of the four weeks of Advent in the liturgical calendar of the Western church. | freesvg_2933.svg |
+| Vector illustration of decorated Christmas tree. | freesvg_2934.svg |
+| Vector graphics of red elf boot with two candy canes on board. | freesvg_2935.svg |
+| Vector illustration of gold bells with holy leaves. Perfect decoration for Christmas holidays. | freesvg_2936.svg |
+| Vector image of a snowflake. | freesvg_2937.svg |
+| A simple decorative wreath to bring some festive cheer. Red and Blue baubles and a bright yellow star decorate a fuzzy green ring. | freesvg_2939.svg |
+| Vector graphics of snowflake. Image of a single ice crystal. | freesvg_2962.svg |
+| Cartoon vector image of Rudolph the Reindeer. | freesvg_2963.svg |
+| Red hat of Santa Claus in vector format. | freesvg_2964.svg |
+| Vector illustration of snowman Frosty spending the holidays in Hawaii. | freesvg_2965.svg |
+| Vector graphics of an old man, wearing blue uniform and gloomy face expression. | freesvg_2968.svg |
+| Vector graphics of an old man with beard and gloomy face expression. | freesvg_2969.svg |
+| Vector illustration of a fireplace decorated for Christmas. | freesvg_2970.svg |
+| Vector illustration of a baby. Cartoon image of an happy infant. | freesvg_2971.svg |
+| Vector graphics of colorful Christmas Candy Stick. | freesvg_2972.svg |
+| Vector illustration of a Christmas Wreath with berries and a bow. | freesvg_2975.svg |
+| Simple vector graphics of snowman for your Christmas designs. | freesvg_2976.svg |
+| Vector illustration of a rabbit in Santa Claus suit. Christmas cartoon vector with animals. | freesvg_2977.svg |
+| Vector graphics of Christmas tree silhouettes in various colors. | freesvg_2978.svg |
+| Vector graphics of the snow maiden aka Ice Princess. | freesvg_2979.svg |
+| Vector graphics of snowman holding a butcher knife and frying pan. | freesvg_2980.svg |
+| Vector illustration of a snowman holding a chain saw. | freesvg_2981.svg |
+| Vector graphics of pink snowman holding black scythe. | freesvg_2982.svg |
+| Vector illustration of snowman in military outfit, wearing a rifle. | freesvg_2983.svg |
+| Vector illustration of snowman acting like a traffic cop. | freesvg_2984.svg |
+| Vector illustration of snowman taking a cat for a walk. | freesvg_2985.svg |
+| Santa Claus in blue Santa suit bringing bag of gifts. | freesvg_2986.svg |
+| Vector cartoon illustration of a girl wearing Christmas clothes. | freesvg_2987.svg |
+| Colorful flags with text "Happy New Year". | freesvg_2988.svg |
+| Outline of a Christmas tree, as depicted in Christmas lights on lampposts throughout villages in Scotland. | freesvg_2990.svg |
+| Christmas present on red vector background. Simple illustration for Christmas designs. | freesvg_3004.svg |
+| Vector illustration of winter landscape with naked trees. | freesvg_3005.svg |
+| Winter landscape with trees covered with snow. | freesvg_3006.svg |
+| Vector outline of a gingerbread man, as depicted in Christmas lights on lampposts throughout villages in Scotland. | freesvg_3007.svg |
+| Vector illustration of snowman wearing hat and scarf. | freesvg_3008.svg |
+| Vector illustration of a smiley wearing Santa Claus hat. | freesvg_3009.svg |
+| Vector graphics of winter Christmas tree covered with snow. | freesvg_3011.svg |
+| Vector illustration of sunset winter setting for your Christmas designs. | freesvg_3012.svg |
+| Vector illustration of a Christmas tree decorated with colorful bulbs. | freesvg_3014.svg |
+| Simple vector illustration of winter landscape with snowfall. | freesvg_3017.svg |
+| Vector graphics of funny giraffe face cartoon with Santa Claus hat. | freesvg_3018.svg |
+| Vector graphics of funny teddy bear face with Santa Claus hat. | freesvg_3019.svg |
+| Vector illustration of funny bunny face with Santa Claus hat. | freesvg_3020.svg |
+| Vector graphics of funny walrus face with Santa Claus hat. | freesvg_3021.svg |
+| Vector graphics fo funny piggy face with Santa Claus hat. | freesvg_3022.svg |
+| Vector illustration of a cat with Santa Claus hat. | freesvg_3023.svg |
+| Vector illustration of funny panda face in black and white with Santa Claus hat. | freesvg_3024.svg |
+| Vector illustration of penguin face with Santa Claus hat. | freesvg_3025.svg |
+| Vector graphics of little red devil head cartoon with Santa Claus hat. | freesvg_3026.svg |
+| Vector graphics of funny fawn face brown cartoon with Santa Claus hat. | freesvg_3027.svg |
+| Vector image of funny lamb face with Santa Claus hat. | freesvg_3028.svg |
+| Vector graphics of funny dog face grey cartoon with Santa Claus hat. | freesvg_3029.svg |
+| Vector illustration of a snowman with a coat and a bonnet. | freesvg_3030.svg |
+| Vector graphics of a Smiling Star created with Inkscape. | freesvg_3031.svg |
+| Vector graphics of abstract Christmas Tree drawn with Inkscape. | freesvg_3032.svg |
+| Abstract Christmas tree on dark blue background. | freesvg_3055.svg |
+| Vector graphics of a Smiling Star with transparency effects. The star will change color depending on what background it is placed on. | freesvg_3057.svg |
+| Vector graphics of three transparent stars with shading to give a 3d metal grunge look. | freesvg_3058.svg |
+| Cartoon vector graphics of Santa Claus. | freesvg_3059.svg |
+| Christmas tree vector image. Decorated Christmas tree. | freesvg_3060.svg |
+| Vector graphics of boy face with Santa Claus hat and curly hair. | freesvg_3061.svg |
+| Vector illustration of a decorative ribbon with a Christmas feel. | freesvg_3062.svg |
+| Vector silhouette of Santa Claus' head. | freesvg_3064.svg |
+| Simple vector graphics of a star with shadows and glows. | freesvg_3065.svg |
+| Vector graphics of decorated Christmas tree. Simple image of a Christmas tree. | freesvg_3067.svg |
+| Very simple vector drawing of a Christmas tree. | freesvg_3068.svg |
+| Vector illustration of Christmas hat. | freesvg_3070.svg |
+| Christmas vector background showing one Santa Claus with empty bag and another Santa Claus with bag full of gifts. | freesvg_3071.svg |
+| Vector graphics of a shiny Christmas tree. Decorative vector image for Christmas designs. | freesvg_3074.svg |
+| Vector illustration of Christmas tree created with ribbon and stars. | freesvg_3075.svg |
+| A Remix of the Reindeer and Santa silhouette from the beautiful Christmas card by ChrisDesign. Original image can be found http://openclipart.org/detail/9280/xmas-card-by-chrisdesign | freesvg_3076.svg |
+| Vector illustration of Christmas tree with colorful decoration. | freesvg_3078.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |

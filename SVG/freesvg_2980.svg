@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg4700" viewBox="0 0 417.29 639.4" version="1.1">
+  <defs id="defs4702">
+    <radialGradient id="radialGradient5267" gradientUnits="userSpaceOnUse" cy="1284.1" cx="1481.1" gradientTransform="matrix(.46493 -1.2644 1.4571 .53578 -1557.8 1837)" r="22.027">
+      <stop id="stop3903-2" stop-color="#00afd6" offset="0"/>
+      <stop id="stop3905-3" stop-color="#b9f2ff" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient5269" gradientUnits="userSpaceOnUse" cy="1653.6" cx="1392.8" gradientTransform="matrix(.16373 -.98651 1.3082 .21712 -1295.7 1846.2)" r="84.358">
+      <stop id="stop4951-4" stop-color="#00b5de" offset="0"/>
+      <stop id="stop4953-1" stop-color="#a7efff" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient5271" gradientUnits="userSpaceOnUse" cy="1389.9" cx="1308.6" gradientTransform="matrix(.21319 -1.2273 1.569 .27254 -1389.4 1932.2)" r="49.209">
+      <stop id="stop4933-3" stop-color="#00c3ed" offset="0"/>
+      <stop id="stop4935-8" stop-color="#a7efff" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient5273" gradientUnits="userSpaceOnUse" cy="1351.2" cx="1275.8" gradientTransform="matrix(.17705 -1.2076 1.481 .21712 -1168.1 1872.6)" r="38.43">
+      <stop id="stop4943-4" stop-color="#21d7ff" offset="0"/>
+      <stop id="stop4945-2" stop-color="#b4f2ff" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient5275" y2="539.74" gradientUnits="userSpaceOnUse" y1="580.36" x2="1040.2" x1="1097.8">
+      <stop id="stop5710-7" stop-color="#f00" offset="0"/>
+      <stop id="stop5718-9" stop-color="#ff8686" offset=".47147"/>
+      <stop id="stop5716-3" stop-color="#ff8686" offset=".65837"/>
+      <stop id="stop5712-1" stop-color="#f00" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient5277" gradientUnits="userSpaceOnUse" cy="1357.4" cx="1465" gradientTransform="matrix(.46493 -1.2644 1.4571 .53578 -1557.8 1837)" r="22.027">
+      <stop id="stop4957-8" stop-color="#00b9e3" offset="0"/>
+      <stop id="stop4959-6" stop-color="#b9f2ff" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-159.92 -121.23)">
+    <g id="g4532" transform="matrix(1.92 0 0 1.92 -1588.5 -891.44)">
+      <path id="path4209" opacity=".66204" transform="matrix(.76083 0 0 .46190 -82.246 460.15)" fill="#00aacf" d="m1582.1 856.29c0 5.7201-44.931 10.357-100.36 10.357-55.426 0-100.36-4.637-100.36-10.357 0-5.7201 44.931-10.357 100.36-10.357 55.426 0 100.36 4.637 100.36 10.357z"/>
+      <path id="path4056" fill="url(#radialGradient5267)" d="m990.34 616.47c-10.61 0-19.215 9.0175-19.215 20.154 0 11.127 8.6045 20.154 19.215 20.154s19.215-9.0269 19.215-20.154c0-11.136-8.6046-20.154-19.215-20.154z"/>
+      <path id="8-3" fill="url(#radialGradient5269)" d="m1045.1 697.76c-45.028 0-81.546 36.035-81.546 80.504s36.518 80.504 81.546 80.504c45.047 0 81.546-36.035 81.546-80.504s-36.499-80.504-81.546-80.504z"/>
+      <path id="16-2" fill="url(#radialGradient5271)" d="m1039.1 625.58c-25.626 0-46.397 20.557-46.397 45.931 0 25.365 20.771 45.931 46.397 45.931s46.397-20.566 46.397-45.931c0-25.375-20.771-45.931-46.397-45.931z"/>
+      <path id="9-6" fill-rule="evenodd" d="m1009.4 572.88c-4.3605 0-7.8852 3.5249-7.8852 7.8856 0 4.3529 3.5247 7.8856 7.8852 7.8856 4.3525 0 7.8851-3.5328 7.8851-7.8856 0-4.3608-3.5326-7.8856-7.8851-7.8856z"/>
+      <path id="12-20" fill="url(#radialGradient5273)" d="m1037.6 562.09c-19.674 0-35.618 15.738-35.618 35.152 0 19.413 15.944 35.152 35.618 35.152s35.618-15.738 35.618-35.152c0-19.413-15.944-35.152-35.618-35.152z"/>
+      <path id="3-35" fill-rule="evenodd" d="m979.91 635.24c-0.94752-0.20898-1.9946 0.11546-2.658 0.82356l-16.853 17.755-0.22965-0.22534-49.511 56.406c29.507-5.326 49.998-19.473 64.693-40.684l-5.6009-5.7895 14.984-14.227c0.94257-0.87467 1.1571-2.432 0.48608-3.5289l-3.5299-9.2297c-0.3864-0.64915-1.045-1.1303-1.7809-1.301z"/>
+      <path id="19-65" fill-rule="evenodd" d="m1027.5 572.09c-4.3605 0-7.8852 3.5249-7.8852 7.8856 0 4.3529 3.5247 7.8856 7.8852 7.8856 4.3525 0 7.8851-3.5328 7.8851-7.8856-0.528-5.0534-3.7169-7.8856-7.8851-7.8856z"/>
+      <path id="21-5" fill-rule="evenodd" fill="url(#linearGradient5275)" d="m1016.6 568.81c27.85-13.723 56.623 5.2736 55.749 34.014l21.379-48.208c-2-15-16.9-26.66-30.9-27.18l-46.197 41.378z"/>
+      <path id="24-0" fill="url(#radialGradient5277)" d="m1091.4 675.43c-10.61 0-19.215 9.0175-19.215 20.154 0 11.127 8.6045 20.154 19.215 20.154s19.215-9.0269 19.215-20.154c0-11.136-8.6046-20.154-19.215-20.154z"/>
+      <path id="26-46" stroke-linejoin="round" d="m1080.7 701.9-14.2 15.16c-6.0972-4.1202-13.596-6.5625-21.719-6.5625-20.396 0-36.937 15.334-36.937 34.25s16.542 34.25 36.937 34.25c20.396 0 36.906-15.334 36.906-34.25 0-8.5714-3.3893-16.401-9-22.406l14.375-15.844-6.3516-4.6016z" stroke="#000" stroke-linecap="round" stroke-width="2.9291px"/>
+      <text id="text4105" font-size="14.997px" xml:space="preserve" y="527.703" x="1127.9967" font-family="Times New Roman" fill="#000000"> </text>
+      <path id="path5704" fill-rule="evenodd" fill="#f00" d="m1003.4 587.15-48.699 9.4274 49.407 7.9839c3.0515 0.49311 6.177 0.78666 7.8625-1.7402 3.0907-4.6335 1.895-10.543-1.6706-14.418-2.1938-2.3846-4.0531-1.8038-6.8997-1.2527z"/>
+      <path id="path5706" transform="matrix(1.2547 -.16077 .14187 1.1072 -375.69 85.537)" fill="#890000" d="m1073.9 753.5c0 13.729-11.13 24.859-24.859 24.859s-24.859-11.13-24.859-24.859 11.13-24.859 24.859-24.859 24.859 11.13 24.859 24.859z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Snowman-Cannibal by Rones</dc:title>
+        <dc:date>2010-12-08T19:54:53</dc:date>
+        <dc:description>Christmas, Newyear, Xmas, clip art, clipart, humor, snow, snowman, &#x41D;&#x43E;&#x432;&#x44B;&#x439; &#x413;&#x43E;&#x434;, &#x421;&#x43D;&#x435;&#x433;&#x43E;&#x432;&#x438;&#x43A;, </dc:description>
+        <dc:source>http://openclipart.org/detail/99895/snowman-cannibal-by-rones-by-rones</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>rones</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Christmas</rdf:li>
+            <rdf:li>Newyear</rdf:li>
+            <rdf:li>Xmas</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>humor</rdf:li>
+            <rdf:li>snow</rdf:li>
+            <rdf:li>snowman</rdf:li>
+            <rdf:li>&#x41D;&#x43E;&#x432;&#x44B;&#x439; &#x413;&#x43E;&#x434;</rdf:li>
+            <rdf:li>&#x421;&#x43D;&#x435;&#x433;&#x43E;&#x432;&#x438;&#x43A;</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

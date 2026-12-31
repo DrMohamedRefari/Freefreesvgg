@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 526.45 415.62" version="1.1">
+  <defs id="defs4">
+    <filter id="filter3849" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3851" in="SourceAlpha" stdDeviation="2" result="result0"/>
+      <feComposite id="feComposite3853" in="SourceGraphic" in2="result0" k3="10" k2="1" k1="0" result="result3" k4="0" operator="arithmetic"/>
+      <feComposite id="feComposite3855" operator="in" in="result3" in2="result3" result="result4"/>
+    </filter>
+    <linearGradient id="linearGradient3857" y2="-480.82" gradientUnits="userSpaceOnUse" y1="-784.6" x2="-192.68" x1="-277.4">
+      <stop id="stop3714" stop-color="#e9eaea" offset="0"/>
+      <stop id="stop3716" stop-color="#e9eaea" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(1483.8 -469.6)">
+    <g id="g3841" filter="url(#filter3849)">
+      <g id="g3626">
+        <g id="g2886" stroke="#000" stroke-width="7.3913px" transform="matrix(.13529 0 0 .13529 -1206.7 705.12)">
+          <path id="path3658" fill="#d40000" d="m-147.08-11.126l939.04-260.22c-94.83-185.59-279.73-297.63-441.9-417.41-194.21-105.4-421.69-94.546-635.45-93.546-143.05-7.6021-304.07 4.8886-409.71 113.99-146.3 117.85-324.25 208.06-427.38 370.56-65.728 149.35-13.412 314.65-34.733 470.95-9.0715 108.43-7.0324 218.31-12.294 326.21-32.951 68.29 46.47 179.59 88.974 73.922 30.533-92.231 27.195-192.48 67.097-282.45 39.537-126.06 131.66-233.55 253.66-286.03 193.32-96.321 410.38-44.302 612.7-15.976z"/>
+          <path id="path3710" fill="url(#linearGradient3857)" d="m-147.08-11.126l939.04-260.22c-94.83-185.59-279.73-297.63-441.9-417.41-194.21-105.4-421.69-94.546-635.45-93.546-143.05-7.6021-304.07 4.8886-409.71 113.99-146.3 117.85-324.25 208.06-427.38 370.56-65.728 149.35-13.412 314.65-34.733 470.95-9.0715 108.43-7.0324 218.31-12.294 326.21-32.951 68.29 46.47 179.59 88.974 73.922 30.533-92.231 27.195-192.48 67.097-282.45 39.537-126.06 131.66-233.55 253.66-286.03 193.32-96.321 410.38-44.302 612.7-15.976z"/>
+          <path id="path2816" fill="#fff" d="m117.96-133.12c-66.359-45.675-129.7 0.92954-163.96 56.906-66.887 5.6624-105.18-59.35-170.33-36.906 4.1799 54.357-77.399 68.484-39.533 123-57.274 35.383-56.32 90.039-8.8591 131.04-21.54 65.419 43.479 120.71 105.72 96.246 56.989-4.0098 72.694-75.838 96.922-95.452 58.129 91.43 169.41 41.11 245.96 10.632 48.587 40.804 105.85 89.711 168.03 31.842 83.159-74.212 164.27 50.737 248.61-13.48 77.104-37.842 164.92-68.09 247.65-102.78 59.344-1.0921 198.65 73.777 166.25-48.295-19.296-89.485-90.5-150.68-159.87-203.22-18.097-47.368-34.239-113.53-105.94-108.39-61.584-3.764-130.12-30.238-187.57 2.5148-38.737 23.898-16.783 102.82-75.23 48.729-80.995-18.373-165.8-34.58-249.72-28.791-62.667 14.473-49.958 153.96-118.15 136.4z"/>
+          <path id="path2818" fill="#fff" d="m-1226.5 463.19c-54.986-0.9089-41.246 68.467-24.766 78.707-48.595 42.064 9.4024 88.495 41.061 116.77 21.505 63.146 93.426 32.141 141.83 50.642 43.92 5.7441 106.43 22.726 124.34-33.705 32.481-45.813 22.398-105.76 8.021-156.49-18.396-48.583-35.012-95.213-77.692-123.97-45.678-18.969-102.73-23.241-149.56-24.773-35.81 19.682-43.31 61.465-63.233 92.819z"/>
+        </g>
+        <rect id="rect2850" height="415.62" width="526.45" y="469.6" x="-1483.8" fill="none"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>red santa claus hat</dc:title>
+        <dc:date>2010-11-29T15:31:14</dc:date>
+        <dc:description>beautiful, cap, carnival, celebrate, celebration, christmas, clip art, clipart, color, colour, culture, december, decoration, holiday, holidays2010, illustration, image, merry outfit, party, red, santa, season, symbol, tradition, white, winter, wrap, </dc:description>
+        <dc:source>http://openclipart.org/detail/98647/red-santa-claus-hat-by-28victorydesign</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>28victorydesign</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>beautiful</rdf:li>
+            <rdf:li>cap</rdf:li>
+            <rdf:li>carnival</rdf:li>
+            <rdf:li>celebrate</rdf:li>
+            <rdf:li>celebration</rdf:li>
+            <rdf:li>christmas</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>color</rdf:li>
+            <rdf:li>colour</rdf:li>
+            <rdf:li>culture</rdf:li>
+            <rdf:li>december</rdf:li>
+            <rdf:li>decoration</rdf:li>
+            <rdf:li>holiday</rdf:li>
+            <rdf:li>holidays2010</rdf:li>
+            <rdf:li>illustration</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>merry outfit</rdf:li>
+            <rdf:li>party</rdf:li>
+            <rdf:li>red</rdf:li>
+            <rdf:li>santa</rdf:li>
+            <rdf:li>season</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>tradition</rdf:li>
+            <rdf:li>white</rdf:li>
+            <rdf:li>winter</rdf:li>
+            <rdf:li>wrap</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
