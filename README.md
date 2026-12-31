@@ -15134,14 +15134,114 @@
 | Vector illustration of a clinical thermometer, used for measuring human body temperature. Graphics of medical equipment. | freesvg_5734.svg |
 | Vector illustration of adhesive strip of material for covering cuts and wounds. | freesvg_5735.svg |
 | Color vector illustration of Greek mythology sign. Drawing of medical caduceus. | freesvg_5737.svg |
+| Vector illustration of caduceus, the traditional symbol of Hermes and features two snakes winding around an often winged staff. Color drawing of Greek mythology sign. | freesvg_5738.svg |
 | Vector illustration of three pills and bottle of water. Color drawing of medicine tablets. | freesvg_5739.svg |
 | Vector illustration of three pills and bottle of water. Black and white drawing of medicine tablets. | freesvg_5740.svg |
 | Vector image of symbol for a heart attack. Color illustration of smoker's heart. Effects of smoking clip art. | freesvg_5742.svg |
 | Vector image of a woman lying in bed because she has a fever. Color graphics of a hospitalized patient with thermometer in mouth. | freesvg_5743.svg |
+| Vector image of man suffering from chronic obstructive lung disease. Color drawing of a person receiving oxygen therapy at home. | freesvg_5744.svg |
 | Vector illustration of a blind woman walking and using her white cane. Color graphics of a visually impaired person walking. | freesvg_5745.svg |
+| Vector illustration of a young girl using her asthma spray. Color graphics of a female child using a breathing pump. | freesvg_5746.svg |
+| Vector illustration of a pill bottle turned over, two pills spilled out. Color graphics of an open medicine container. | freesvg_5748.svg |
+| Vector graphics of a selection of fruits and vegetables, including: strawberries, kiwi, carrots, figs, bananas, cabbage, tomato, artichoke, pepper and watermelon. Healthy eating color illustration. | freesvg_5749.svg |
 | Vector illustration of penguin with a barrel around his neck. Cartoon color drawing of tux with first aid equipment. | freesvg_5751.svg |
+| Vector illustration of blueberry fruit. Color graphics of berry plant. | freesvg_5752.svg |
+| Vector illustration of a manual thermometer. Color graphics of a medical instrument for measuring body temperature. | freesvg_5753.svg |
+| Vector cartoon image of a smiling piglet. Red pig drawing. | freesvg_5754.svg |
+| Vector image of industry air pollution. Color drawing of a factory letting pollutants out into the air, with wording Air? written above. | freesvg_5755.svg |
+| Vector illustration of a plastic bandage. Medical self-adhesive plaster color drawing. | freesvg_5756.svg |
+| Vector illustration of a lemon. Color graphics of citrus fruit. | freesvg_5757.svg |
+| Vector illustration of a parody of propaganda poster promoting vegetarianism. Color drawing of poster for vegetarians. | freesvg_5758.svg |
+| Vector image of a cigarette with a message "Quit smoking, life is beautiful". Color graphics of health message. | freesvg_5759.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
+| Vector illustration of three aspect of being healthy: regular yoga, ying-yang balance and constant smile. Color health graph. | freesvg_5760.svg |
+| Vector illustration of a kanji symbol for health. Modern Japanese writing symbolizing health. | freesvg_5761.svg |
+| Vector image of no smoking sign. Color illustration of international symbol of smoking ban. | freesvg_5762.svg |
+| Vector silhouette illustration of a human embryo. Color image of a fetus in mother's womb. | freesvg_5763.svg |
+| Vector illustration of a human embryo. Color image of a fetus in mother's womb. | freesvg_5764.svg |
+| Vector clip art of an acoustic medical device for auscultation, or listening to the internal sounds of human body. Grey and white image of medicine equipment. | freesvg_5765.svg |
+| Vector silhouette illustration of a young person running. Black graphics of a runner. | freesvg_5766.svg |
+| Vector illustration of a red awareness ribbon. Color graphics of AIDS day symbol. | freesvg_5767.svg |
+| Vector illustration of a woman. Pink silhouette of a female person. | freesvg_5768.svg |
+| Vector illustration of a kidney. Color graphics of a human organ. | freesvg_5769.svg |
+| Vector image of a German philosopher, economist, sociologist, historian, journalist, and revolutionary socialist and Russian communist revolutionary, politician and political theorist. Drawing of politicians lived and made their mark during the same period. | freesvg_5770.svg |
+| Vector illustration of nurse in blue uniform. Clip art of nurse preparing surgical instruments for surgery. | freesvg_5771.svg |
+| Vector clip art of flag with portrait of nurse. Aboriginal flag with nurse at center. | freesvg_5772.svg |
+| Vector illustration of flag with portrait of nurse. Aboriginal flag with nurse at center. | freesvg_5773.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
+| Nurse vector illustration. Color clip art of woman wearing white cap bearing blue lamp insignia of the professional nurse. Drawing of medical staff. | freesvg_5774.svg |
+| Vector image of medical nurse. Drawing of a woman wearing traditional starched cap with blue lamp logo of professional nursing. | freesvg_5775.svg |
+| Vector image of nurse in uniform. Color drawing of medical staff. | freesvg_5776.svg |
+| Vector image of professional medical nurse. Color illustration of nurse with stethoscope hanging around the neck. | freesvg_5777.svg |
+| Vector illustration of medical nurse on white background. Image of nurse holding electric thermometer. | freesvg_5778.svg |
+| Vector graphics of medical nurse holding stethoscope around neck. Photorealistic color illustration of medical staff. | freesvg_5779.svg |
+| Vector image of nurse in uniform. Color drawing of medical staff. Drawing of professional nurse advocates for patient. | freesvg_5781.svg |
+| Vector drawing of can of food. Image of aluminium tin with label and following wording printed on it:''Don't question what is inside.'' | freesvg_5783.svg |
+| Vector image of nurse in uniform. Monochrome image of a woman working in a hospital. | freesvg_5785.svg |
+| Vector drawing of disabled woman. Color image of woman sitting in a wheelchair. | freesvg_5787.svg |
+| Vector clip art of cerebrovascular accident (CVA). Illustration of rapid loss of brain function. | freesvg_5788.svg |
+| Man after amputation vector illustration. Vector drawing of man with an artificial leg. | freesvg_5789.svg |
+| Vector image of dish for party punch cocktail and serving glasses. Illustration of alcoholic drink in black and white. | freesvg_5791.svg |
+| Vector illustration of baked goods. Vector drawing of sliced bread, rolls, and bagels with wheat steams in the background served as meal. | freesvg_5793.svg |
+| Vector image of slice loaf of bread with wheat steams in the background. Black and white image must have ingredients for making bread. | freesvg_5796.svg |
+| Vector illustration of cooking ingredients. Black and white graphics of milk, flour, grains, eggs and dishes. | freesvg_5797.svg |
+| Jar of jam and crackers vector illustration. Black and white drawing of fresh bakery products and dessert. | freesvg_5798.svg |
+| Basket full of bread buns vector illustration. Vector clip art of fresh bakery products. | freesvg_5799.svg |
+| Vector illustration of chocolate ice cream in a half-cone. Color drawing of cold dessert. | freesvg_5800.svg |
+| Vector illustration of vanilla ice cream in a half-cone. Color drawing of cold dessert. | freesvg_5801.svg |
+| Vector image of ice cream in a half-cone. Color drawing of cold dessert. | freesvg_5803.svg |
+| Vector image of two ice cream scoops in a half-cone. Color drawing of cold dessert. | freesvg_5804.svg |
+| Vector illustration of four ice cream scoops in a half-cone. Color drawing of cold dessert. | freesvg_5806.svg |
+| Vector illustration of a cone ice-cream. Black and white image of an icecream. | freesvg_5807.svg |
+| Vector illustration of an ice-cream with two cones. Black and white drawing of a double ice-cream. | freesvg_5808.svg |
+| Vector illustration of three ice cream scoops in a half-cone. Black and white drawing of cold dessert. | freesvg_5809.svg |
+| Vector illustration of four ice cream scoops in a half-cone. Black and white drawing of cold dessert. | freesvg_5810.svg |
+| Vector image of ice cream in a cone. Color drawing of cold dessert. | freesvg_5811.svg |
+| Vector image of two ice cream scoops in a cone. Color drawing of cold dessert. | freesvg_5812.svg |
+| Vector illustration of three ice cream scoops in a cone. Color drawing of cold dessert. | freesvg_5813.svg |
+| Vector illustration of an ice cream scoop in a cone. Black and white drawing of cold dessert. | freesvg_5815.svg |
+| Vector image of three ice cream scoops in a cone. Black and white drawing of cold dessert. | freesvg_5816.svg |
+| Vector illustration of three ice cream scoops in a cone. Black and white drawing of cold dessert. | freesvg_5817.svg |
+| Vector image of citrus fruit. Fresh produce graphics in color. | freesvg_5821.svg |
+| Vector illustration of half of a lime fruit- Color drawing of a green lime cut in half. | freesvg_5822.svg |
+| Vector illustration of sliced lime. Fresh produce drawing in color. | freesvg_5823.svg |
+| Vector clip art of slice of lime. Fresh produce drawing in color. Image of citrus fruit. | freesvg_5824.svg |
+| Selection of cup desserts vector illustration. Black and white drawing of sweets serving in cup. | freesvg_5825.svg |
+| Black and white vector image of seafood. Graphics of shellfish, shell, starfish, crab. | freesvg_5826.svg |
+| Vector image of selection of fruits and vegetables served as a meal. Drawing of healthy food assortment served on a table with cutlery. | freesvg_5827.svg |
+| Vector image of bunch of black grapes. Fresh produce drawing in color. | freesvg_5828.svg |
+| Vector illustration of slice of watermelon. Color drawing of fresh fruit. | freesvg_5830.svg |
+| Vector graphics of strawberry. Photorealistic color drawing of fruit. | freesvg_5831.svg |
+| Vector image of ripe pear with freckles. Colored drawing of fresh produce. | freesvg_5832.svg |
+| Vector image of citrus fruit. Color illustration of orange with green leaf. | freesvg_5834.svg |
+| Illustration of a red apple fruit with green leaf. Image of a fresh produce. | freesvg_5835.svg |
+| Vector illustration of hanging grapes. Black and white image of fruit. | freesvg_5836.svg |
+| Vector drawing of yummy peach. Black and white illustration of delicious fruit. | freesvg_5837.svg |
+| Vector illustration of a sliced watermelon. Black and white drawing of a fresh fruit. | freesvg_5838.svg |
+| Vector image of strawberry. Black and white illustration of fruit. | freesvg_5839.svg |
+| Vector illustration of lemon or lime. Color image of citrus fruit. | freesvg_5841.svg |
+| Vector illustration of orange. Black and white drawing of fruit. | freesvg_5842.svg |
+| Vector clip art of apple fruit with leaf. Fresh produce drawing in black and white. | freesvg_5843.svg |
+| Vector image of glass with ice cold water. Photo-realistic illustration of cold drink with lemon and straw. | freesvg_5845.svg |
+| A cork stopper for a wine bottle vector illustration. Color image of bottle stopper. | freesvg_5846.svg |
+| Vector image of pitcher with straw and glass of punch. Illustration of alcoholic drink in black and white. | freesvg_5847.svg |
+| Vector illustration of mug of beer and pretzels. Black and white drawing of beer with foam and beer nuts. | freesvg_5848.svg |
+| Ice hockey stick, cap and puck vector illustration. White and black drawing of cap, stick and puck used to play baseball. | freesvg_5874.svg |
+| Photo-realistic vector image of badminton ball and racket with shadow. Drawing of sports equipment. | freesvg_5876.svg |
+| Cricket equipment vector illustration. Drawing of wooden cricket bat and red ball. | freesvg_5877.svg |
+| Photo-realistic vector illustration of tennis ball and tennis racket. Drawing of tennis equipment. | freesvg_5878.svg |
+| Golf ball vector illustration. Image of white golf ball on golf court. | freesvg_5879.svg |
+| Rugby helmet and ball vector image. Color drawing of helmet, part of the traditional rugby uniform and ball used to play American football. | freesvg_5880.svg |
+| Vector illustration of volleyball ball and volleyball net. Black and white drawing of a ball used to play sports. | freesvg_5881.svg |
+| Vector illustration of dart arrow. Color drawing of arrow with British flag on the feather. | freesvg_5883.svg |
+| Vector image of football equipment. Color drawing of soccer boot and ball. Black and white drawing of a ball used to play sports. | freesvg_5884.svg |
+| Vector image of one white bowling pins and bowling ball with shadow. Illustration of bowling pins, target of the bowling ball in various bowling games. | freesvg_5885.svg |
+| Photo-realistic vector illustration of sports balls. Drawing of balls, balls designed for the sport. | freesvg_5886.svg |
+| Vector illustration of soccer ball with reflection. Black and white drawing of a ball used to play sports. | freesvg_5888.svg |
+| Vector image of blue towel with white bubbles and red fish. | freesvg_5889.svg |
+| A simple vector illustration of a tennis ball. Color drawing of a green ball for playing tennis. | freesvg_5893.svg |
+| Vector illustration of a sporty vegetable comic character. Color drawing of a running veggie. | freesvg_5894.svg |
+| Vector drawing of a bicycle. Red and black two-wheeler bike graphics. | freesvg_5897.svg |
 | Blue image of font symbol. | freesvg_59448.svg |
 | Gold fish with big mouth. | freesvg_64779.svg |
 | Vector image of red train. | freesvg_68873.svg |
