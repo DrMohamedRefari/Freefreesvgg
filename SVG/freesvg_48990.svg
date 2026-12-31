@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2447"
+    sodipodi:docname="flugzeug1.svg"
+    viewBox="0 0 628.59 519.64"
+    sodipodi:version="0.32"
+    version="1.1"
+    inkscape:output_extension="org.inkscape.output.svg.inkscape"
+    inkscape:version="0.48.3.1 r9886"
+  >
+  <sodipodi:namedview
+      id="base"
+      fit-margin-left="0"
+      inkscape:zoom="1.979899"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="413.97553"
+      inkscape:cy="166.67479"
+      inkscape:window-maximized="0"
+      showgrid="false"
+      fit-margin-right="0"
+      inkscape:document-units="px"
+      bordercolor="#666666"
+      inkscape:window-x="0"
+      guidetolerance="10"
+      objecttolerance="10"
+      inkscape:window-y="31"
+      fit-margin-bottom="0"
+      inkscape:window-width="1278"
+      inkscape:pageopacity="0.0"
+      inkscape:pageshadow="2"
+      pagecolor="#ffffff"
+      gridtolerance="10000"
+      inkscape:window-height="1005"
+      fit-margin-top="0"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(-54.277 1.7435)"
+    >
+    <path
+        id="path3256"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:11.574;fill:#ffffff"
+        d="m513.56 123.19c-88.19-47.129-160.4 2.66-46.76 58.16"
+        sodipodi:nodetypes="cc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#leitwerklinksframe"
+    />
+    <path
+        id="path3264"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:11.574;fill:#ffffff"
+        d="m344.79 205.29c-52.07-99.96-173.7-142.91-245.16-128.85-20.059 40.23-0.988 91.22 57.02 132.27"
+        sodipodi:nodetypes="ccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#flaechelinksframe"
+    />
+    <path
+        id="path3266"
+        style="stroke:#000000;stroke-linecap:round;stroke-width:11.574;fill:none"
+        d="m344.79 205.29c-47.12-90.47-151.22-134.24-223.54-131.31 72.909 23.6 152.23 67.567 180.22 97.107"
+        sodipodi:nodetypes="ccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#querruderlinksframe"
+    />
+    <path
+        id="path3184"
+        sodipodi:nodetypes="cc"
+        style="stroke-linejoin:round;stroke:#000000;stroke-linecap:round;stroke-width:3.671;fill:none"
+        inkscape:connector-curvature="0"
+        d="m303.38 170.17c-40.58-33.59-131.96-76.863-180.61-92.721"
+    />
+    <path
+        id="path3258"
+        style="stroke-linejoin:round;stroke:#000000;stroke-linecap:round;stroke-width:5.574;fill:none"
+        d="m513.56 123.19c-37.767-20.186-72.606-22.593-91.169-14.388 1.9754 3.9909 42.505 14.251 79.326 22.138"
+        sodipodi:nodetypes="ccs"
+        inkscape:connector-curvature="0"
+        inkscape:label="#hoehenruderlinksframe"
+    />
+    <path
+        id="path2476"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:12.691;fill:#ffffff"
+        d="m146.39 200.73c-32.608 8.4269-63.098 44.931-70.02 78.873-38.513 26.789-5.0453 77.7 85.984 62.521 144.81-16.34 342.08-93.12 441.29-158.49 25.84-69.18-32.69-171.42-52.46-176.75-28.12-8.7384-73.35 6.465-57.01 66.14 14.824 42.951 12.543 87.041-20.525 94.643-57.281 14.751-113.13 38.306-166.64 28.014-54.67-10.515-106.51-6.1147-160.62 5.0537z"
+        sodipodi:nodetypes="cccccccsc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#rumpfframe"
+    />
+    <path
+        id="path3254"
+        style="stroke-linejoin:round;stroke:#000000;stroke-width:12.691;fill:none"
+        d="m146.39 200.73c-31.48 8.1353-60.985 42.439-69.218 75.342 72.821 5.1401 120.2-17.187 171.53-83.311-41.646-3.2946-60.325-0.69914-102.32 7.9689z"
+        sodipodi:nodetypes="cccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#haubeframe"
+    />
+    <path
+        id="path3321"
+        style="fill-rule:evenodd;fill:#ffffff"
+        d="m143.97 200.33c-31.48 11.36-52.116 39.617-60.349 72.52 72.821 5.1401 108.34-11.64 156.05-77.361-46.533-5.1636-54.632-4.4372-95.699 4.8415z"
+        sodipodi:nodetypes="cccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#haubebody"
+    />
+    <path
+        id="path3260"
+        style="stroke-linejoin:round;fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:11.973;fill:#ffffff"
+        d="m388.12 220.12c113.27 53.21 195.75 205.63 175.61 289.63-97.31 21.66-330.3-123.15-329.54-266.83"
+        sodipodi:nodetypes="ccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#flaecherechtsframe"
+    />
+    <path
+        id="path3262"
+        style="stroke:#000000;stroke-linecap:round;stroke-width:5.986;fill:none"
+        d="m388.12 220.12c97.49 45.8 172.17 165.09 178.25 250.99-50.4-102.39-114.54-180.01-193.07-238.45"
+        sodipodi:nodetypes="ccc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#querruderrechtsframe"
+    />
+    <path
+        id="path2412"
+        sodipodi:nodetypes="cc"
+        style="stroke-linejoin:round;stroke:#000000;stroke-linecap:round;stroke-width:9.4985;fill:none"
+        inkscape:connector-curvature="0"
+        d="m373.66 233.88c64.05 45.8 158.98 159.1 184.51 233.01"
+    />
+    <path
+        id="path3250"
+        style="fill-rule:evenodd;stroke:#000000;stroke-linecap:round;stroke-width:12.212;fill:#ffffff"
+        d="m587.67 143.72c191.57-6.8417 28.507 135.69-64.996 44.471"
+        sodipodi:nodetypes="cc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#leitwerkrechtsframe"
+    />
+    <path
+        id="path3252"
+        style="stroke:#000000;stroke-linecap:round;stroke-width:5.212;fill:none"
+        d="m587.67 143.72c72.692-2.5962 93.314 15.309 87.057 34.796-12.126-6.545-21.312-11.126-30.894-13.724-54.206-14.7-34.688-19.39-53.869-20.496"
+        sodipodi:nodetypes="ccsc"
+        inkscape:connector-curvature="0"
+        inkscape:label="#leitwerkrechtsframe"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >Cartoon glider</dc:title
+        >
+        <dc:date
+          >2012-11-26T10:45:57</dc:date
+        >
+        <dc:description
+          >A cartoon style glider</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/173364/cartoon-glider-by-lhabc-173364</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >lhabc</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >cartoon</rdf:li
+            >
+            <rdf:li
+              >glider</rdf:li
+            >
+            <rdf:li
+              >plane</rdf:li
+            >
+            <rdf:li
+              >sailplane</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
