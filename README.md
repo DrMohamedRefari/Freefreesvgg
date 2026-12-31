@@ -3223,11 +3223,111 @@
 | Vector illustration of feet in sandals. Color drawing of male legs in brown sandals. | freesvg_19812.svg |
 | Vector illustration of a boots protection sign. Color drawing of a round blue sign telling people to wear special shoes. | freesvg_19816.svg |
 | Vector illustration of a golf shoe. Black and white outline image of a shoe for playing golf. | freesvg_19817.svg |
+| Technical vector drawing of a trekking boot. Black and white of footwear. | freesvg_19818.svg |
+| Yellow horseshoe vector illustration. Color drawing of brown horseshoe. | freesvg_19819.svg |
 | Vector illustration of jackboot. Color drawing of a blue boot type of shoe. | freesvg_19820.svg |
+| Bearded miner vector graphics. Black and white clip art of a bearded man holding a pickax. | freesvg_19821.svg |
 | Vector clip art of simple boots for women. Black and white image of women's boots. | freesvg_19824.svg |
 | Boy and his dog walking into house vector illustration. Black and white drawing of lady being surprised by a muddy dog entering her house. | freesvg_19825.svg |
+| Jumping girl dressed in red vector illustration. Color drawing of smiling woman. | freesvg_19826.svg |
 | Vector illustration of high-heel shoe. | freesvg_19828.svg |
+| Orange flip flops vector drawing. Color clip art of Hawaiian sandals. | freesvg_19829.svg |
+| Vector illustration of light blue flip flops. Color drawing of light blue thongs with footprint. | freesvg_19830.svg |
+| Flip flops with grass and flowers vector graphics. | freesvg_19831.svg |
+| Vector illustration of flip flops with "I Love Foot" sign. Color drawing of Hawaiian sandals. | freesvg_19832.svg |
+| Vector image of thongs with "I Love You" sign. Color illustration of Hawaiian sandals. | freesvg_19833.svg |
+| Male shoe footprint vector clip art. Black and white image of shoe print. | freesvg_19834.svg |
+| Male shoe print symbol vector illustration. | freesvg_19835.svg |
+| Shoe footprint vector graphics. Black and white image of male shoe footprint. | freesvg_19837.svg |
+| Cartoon vector illustration of man in a fool's suit. Color drawing of boy in comic style. | freesvg_19838.svg |
 | Completely redrawn, but as close to the original as possible. | freesvg_198387.svg |
+| Vector drawing of smiling girl in red dress. Color drawing of jumping woman with shadow. | freesvg_19839.svg |
+| Vector clip art of a male boots. Black line drawing of leather boots. | freesvg_19840.svg |
+| Vector graphics of two boxers. Black and white image of punchers in fight. | freesvg_19841.svg |
+| Vector illustration of flip flops trimmed with star and glitter. Color image of Hawaiian sandals. | freesvg_19842.svg |
+| Vector illustration of video camera icon. Black and white graphics of recording camera pictogram. | freesvg_19853.svg |
+| Web design icons in vector format. | freesvg_19854.svg |
+| Vector image of two flying objects. | freesvg_19855.svg |
+| Vector illustration of a lined paper icon. Color clip art of notepaper. | freesvg_19858.svg |
+| Vector illustration of a grayscale text file icon. Drawing of a computer desktop software icon. | freesvg_19859.svg |
+| Vector illustration of a grayscale delete file icon. Drawing of a computer desktop software icon. | freesvg_19860.svg |
+| Vector illustration of a grayscale add file icon. Drawing of a computer desktop software icon. | freesvg_19861.svg |
+| Vector illustration of a grayscale file icon. Drawing of a computer desktop software icon. | freesvg_19862.svg |
+| Vector illustration of a grayscale touchpad disable icon. Drawing of a computer desktop hardware control icon. | freesvg_19863.svg |
+| Vector illustration of a grayscale touchpad enable icon. Drawing of a computer desktop hardware control icon. | freesvg_19864.svg |
+| Vector illustration of a grayscale touchpad icon. Drawing of a computer desktop hardware control icon. | freesvg_19865.svg |
+| Vector illustration of blue round web design icons. Color drawing of a set of icons for web, email, internet, arrow, home. | freesvg_19867.svg |
+| Vector illustration of real estate sign. A colorful real estate icon with skyscrapers. | freesvg_19868.svg |
+| Vector illustration of a Sound emitter icon. Blue drawing of a simple audio icon. | freesvg_19869.svg |
+| Vector illustration of a glossy audio icon clip art. Color drawing of a button for downloading audio files. | freesvg_19870.svg |
+| Vector illustration of a macro icon clip art. Black and white drawing of an icon used in photography for micro focus. | freesvg_19871.svg |
+| Vector illustration of a filter icon. Black and white funnel sign. | freesvg_19872.svg |
+| Vector illustration of a reload icon. Black and white recycle sign. | freesvg_19873.svg |
+| Vector illustration of a camera with flash icon. Grayscale drawing of a simple camera sign with a circle background. | freesvg_19876.svg |
+| Vector image of colorful glossy buttons. Color drawing of round color palette icons. | freesvg_19877.svg |
+| Vector illustration of an exit icon. Green and white color drawing of an emergency exit sign. | freesvg_19878.svg |
+| Vector illustration of a blue multimedia icon for sound OFF. Color drawing of a button for turning volume off. | freesvg_19879.svg |
+| Vector illustration of a photocopied pen. Black and white drawing of an icon of a pen used for writing. | freesvg_19880.svg |
+| Vector illustration of a scissors icon. Black and white sign for scissors to use for cutting. | freesvg_19881.svg |
+| Vector illustration of a CD player with earphones icon. Black and white drawing of a sign for a portable music player. | freesvg_19882.svg |
+| Vector illustration of a download icon for downloading to HDD. Color drawing of a hard drive with a green arrow pointing down. | freesvg_19883.svg |
+| Vector illustration of a satellite icon. Black and white sign for an orbiting satellite. | freesvg_19884.svg |
+| Vector illustration of a friends icon. Grayscale drawing of three silhouettes of human profile images. | freesvg_19885.svg |
+| Vector image of rectangular color icons for file extensions. Color drawing of computer desktop icons used for different files. | freesvg_19886.svg |
+| Windows 8 like file icons vector image. Color illustration of file extension symbols. | freesvg_19887.svg |
+| DIY tools vector clip art. Color image of repair tools icon. | freesvg_19889.svg |
+| Black and white KDE icon vector clip art. Illustration of symbol for a GNOME front-end for the Snes9X SNES emulator. | freesvg_19891.svg |
+| Blue and glossy e-mail and internet icons vector image. Color illustration of set of web design icons for internet. | freesvg_19892.svg |
+| Vector illustration of tilted printer icon. Color drawing of printing symbol. | freesvg_19893.svg |
+| 300 points for 100USD sign vector clip art. Black and white image of 100 dollars for 300 points icon. | freesvg_19895.svg |
+| Vector illustration of bill icon. Black and white drawing of invoice sign. | freesvg_19896.svg |
+| Mobile phone and camera icon vector image. Black and white illustration of smartphone and cam. | freesvg_19897.svg |
+| SIM cards vector clip art. Black and white drawing of Subscriber Identity Module card symbol. | freesvg_19898.svg |
+| Green recycle sign vector drawing. Color graphics of recycling symbol. | freesvg_19899.svg |
+| Vector graphics of freestanding wooden frame. Color clip art of a hanging frame made out of wood pieces. | freesvg_19900.svg |
+| Self-standing mirror with brown frame vector image. Color drawing of baroque mirror. | freesvg_19902.svg |
+| Vector illustration of artist's board on wooden stand. Color drawing of painter's board on a wood tripod. | freesvg_19903.svg |
+| Vector graphics of painter's board on a wood tripod. Color clip art of artist's board on wooden stand. | freesvg_19905.svg |
+| Vector clip art of wood framed mirror. Color image of imrpovised mirror frame. | freesvg_19906.svg |
+| Vector illustration of brown colored cupboard open. Color drawing of glossy locker with its door open. | freesvg_19907.svg |
+| Vector drawing of brown mansized mirror. Color graphics of self standing mirror holder. | freesvg_19908.svg |
+| Vector illustration of a letter A in a pink colored square. Color drawing of a letter in a box, | freesvg_19912.svg |
+| Vector illustration of a low battery icon. Black and white sign for no battery. | freesvg_19913.svg |
+| Vector illustration of no battery power icon. Black and white sign for low battery. | freesvg_19914.svg |
+| Vector illustration of a cylinder lock key. Color drawing of a yellow standard Yale-type key. | freesvg_19915.svg |
+| Vector illustration of a door key silhouette. Black and white drawing of a key used for opening doors and locks. | freesvg_19916.svg |
+| Treasure key vector image. Image of color key made from metal. | freesvg_19917.svg |
+| Vector illustration of an old type door key silhouette. Black and white drawing of a traditional key for opening door locks. | freesvg_19918.svg |
+| Vector illustration of a lock key. Color drawing of a yellow standard Yale-type key. | freesvg_19919.svg |
+| Vector clip art of three simple door keys. Color drawing of a green, orange and blue house door key. | freesvg_19920.svg |
+| Vector image of two locks and a key. Color drawing of a closed and open lock with a key. | freesvg_19934.svg |
+| Vector illustration of silhouette of three keys on a ring. Black and white drawing of keys on a keyring. | freesvg_19935.svg |
+| Vector illustration of Greek key art. Blue and white drawing of a decorative border constructed from a continuous blue line. | freesvg_19936.svg |
+| Vector illustration of an old style hollow door key. Color drawing of a metal key to open a lock. | freesvg_19940.svg |
+| Vector illustration of a red and blue medal of achievement. Color drawing of two gold medals with a star and decorated with blue and red ribbon. | freesvg_19941.svg |
+| Vector illustration of a blank award of achievement badge. Color drawing of red and yellow medal with writing on it. | freesvg_19943.svg |
+| Vector illustration of a tie shaped medal. Color drawing of a military style award badge. | freesvg_19944.svg |
+| Color drawing of a medal for best bright idea. | freesvg_19945.svg |
+| Vector illustration of a shooting achievement reward medal. Color drawing of a blue gun shooting competition achievement ribbon. | freesvg_19947.svg |
+| Vector illustration of gold and red ribbon medal. Color drawing of a shiny achievement reward decoration. | freesvg_19948.svg |
+| Vector illustration of a star shaped military medal. Color drawing of a gold military achievement reward decoration. | freesvg_19949.svg |
+| Vector image of a first place contest award medal. Color drawing of a gold medal with a matching ribbon. | freesvg_19951.svg |
+| Vector illustration of a hexagonal nut. Grayscale drawing of a nut to be used with a bolt. | freesvg_19955.svg |
+| Men running logo vectorimage. Color drawing of running competition logo. | freesvg_19956.svg |
+| Vector illustration of lightning bolt on dark background. Color drawing of electricity sign. | freesvg_19960.svg |
+| Hexagonal nut for bolts technical vector drawing. Black and white illustration of hex nut. | freesvg_19961.svg |
+| Vector clip art of photorealistic nut and bolt. Color image of screw with a nut. | freesvg_19963.svg |
+| Vector image of wingnut. Grayscale illustration of wing nut. | freesvg_19965.svg |
+| Vector illustration of netalloy fastener. Black and white drawing of special screw. | freesvg_19969.svg |
+| Orange lightning icon vector drawing. | freesvg_19970.svg |
+| Bolthead from above vector graphics. Color clip art of head of bolt or screw. | freesvg_19971.svg |
+| DIY repairwoman symbol vector clip art. Color image of technical working woman. | freesvg_19977.svg |
+| Vector image of space platform sing in computer game. Grey illustration of bolted surface. | freesvg_19978.svg |
+| Blue square repair logo vector illustration. Color drawing of sign with a wrench on it. | freesvg_19979.svg |
+| Vector drawing of toxic dump bin. Color graphics of radioactive can full of waste. | freesvg_19982.svg |
+| Terminal window icon vector illustration. Color drawing of terminal screen on PC. | freesvg_19986.svg |
+| Vector illustration of a computer terminal. Color drawing of diagram of the screen, keyboard and mouse connected to a computer behind a wall. | freesvg_19987.svg |
+| Vector illustration of Linux terminal window. Color clip art of a computer terminal screen. | freesvg_19988.svg |
 | Envelope and check icon. Background colors easily adjustable (see comments in svg). | freesvg_201907.svg |
 | Envelope and check icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201908.svg |
 | Envelope and bell icon. If you would like to add/edit the background color, choose the colored version of this icon instead. | freesvg_201910.svg |
