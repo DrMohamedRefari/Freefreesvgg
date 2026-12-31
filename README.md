@@ -2408,8 +2408,108 @@
 | Vector silhouette illustration of Santa's sleigh. Black and white sledge clip art. | freesvg_18551.svg |
 | Vector image of Santa with three reindeer. Santa Claus driven on sleigh clip art. | freesvg_18552.svg |
 | Vector illustration of a Santa holding a notice board. Color drawing of a Santa Claus with a red hat holding up a blank panel for a message. | freesvg_18554.svg |
+| Vector illustration of a Santa Claus exiting routine. Color drawing of a Santa in a short sleeved shirt on a beach. | freesvg_18555.svg |
 | Vector image of a Santa Claus' red hat. Color drawing of a Santa Claus cap. | freesvg_18557.svg |
+| Vector illustration of Santa Claus holding an announcement board and sounding a bell. | freesvg_18560.svg |
 | Vector illustration of Santa holding a page corner. Black and white drawing of Santa peeking around a newspaper page. | freesvg_18561.svg |
+| Vector illustration of a Santa honey bee. A honey bee dressed as Santa Claus. | freesvg_18562.svg |
+| Vector image of Santa with eight reindeer. Santa Claus driven on sleigh clip art. | freesvg_18563.svg |
+| Vector image of Attack the Tower game Santa Claus. Color drawing of a Santa with blue eyes. | freesvg_18564.svg |
+| Vector illustration of Santa holding a baby. Santa Claus carrying presents on his back and a baby in his arms. | freesvg_18565.svg |
+| Vector image of Santa Claus with Rudolph the raindeer. Santa and Rudolph forever in a snow globe posing for a snapshot. | freesvg_18566.svg |
+| Vector image of Santa and Rudolph at the North Pole. Color drawing of a Santa Claus and his raindeer friend. | freesvg_18567.svg |
+| Vector illustration of a laughing Santa's head. Black and white image of a laughing Santa Claus. | freesvg_18569.svg |
+| Vector illustration of a Panda Santa Claus. Color drawing of a Santa Panda running with a bag full of toys. | freesvg_18570.svg |
+| Vector illustration of Santa coming to deliver presents by plane. Black and white image of Santa Claus on a rooftop with a small plane parked by. | freesvg_18571.svg |
+| Vector illustration of an airship attacking Santa Claus. Black and white drawing of an old Santa being attacked by a toy. | freesvg_18572.svg |
+| Vector illustration of Overweight cartoon Santa Claus. Black and white image of Santa standing with a sack full of resents. | freesvg_18573.svg |
+| Vector image of Santa Claus with Rudolph the raindeer. Santa and Rudolph forever friends clip art for coloring page. | freesvg_18574.svg |
+| Vector illustration of Santa Panda from a coloring book. Black and white drawing of Panda in a Santa costume delivering presents. | freesvg_18575.svg |
+| Vector illustration of a Santa welcoming you. Black and white drawing of Santa Claus with his arms wide open. | freesvg_18576.svg |
+| Vector illustration of a Santa with a tannoy. Black and white drawing of Santa Claus holding a megaphone. | freesvg_18578.svg |
+| Vector image of Santa with a very long beard. Black and white drawing of Santa Claus head with a huge, well maintained beard. | freesvg_18579.svg |
+| Vector image of Santa on chopper. Color drawing of Santa Claus on a motorbike. | freesvg_18581.svg |
+| Vector illustration of a Santa Claus on a flying sledge. Color image of three raindeers pulling the Santa carriage. | freesvg_18583.svg |
+| Vector illustration of Santa Claus corner decoration. Black and white profile view of Santa Clauss face and a corner border of holly leaves and berries behind him. | freesvg_18584.svg |
+| Vector illustration of a black transparent Santa. Line art Santa Claus drawing. | freesvg_18585.svg |
+| Holiday Santa Claus vector image. Black and white clip art of profile image of Santa. | freesvg_18586.svg |
+| Santa writing into a notebook vector illustration. Black and white drawing of Santa Claus taking notes. | freesvg_18587.svg |
+| Santa penguin vector illustration. Color drawing of Santa Claus tux. | freesvg_18588.svg |
+| Santa the King vector clip art. Color image of cartoon king in a Santa Claus coat. | freesvg_18590.svg |
+| Vector graphics of woman with face painted mask. Color clip art of lady with scary mask. | freesvg_18591.svg |
+| Vector drawing of egg-shaped Santa delivering presents. Color graphics of pixel art Santa. | freesvg_18592.svg |
+| Map of regions in Santa Fe Provence in color vector illustration. Color drawing of regional map of Santa Fe Province in Argentina. | freesvg_18593.svg |
+| Vector image of map of regions in Santa Fe, Argentina. Black and white illustration of regional map of Santa Fe Province. | freesvg_18594.svg |
+| Santa's face in a frame vector clip art. Black and white image of Santa Claus profile picture. | freesvg_18595.svg |
+| Santa Claus side profile in color vector graphics. Color clip art of Santa's head from the left side. | freesvg_18596.svg |
+| Santa with too many presents vector illustration. Black and white drawing of Santa Claus carrying two sacks full of toys he cannot manage. | freesvg_18597.svg |
+| Santa Claus cap vector image. Color illustration of Santa's red hat. | freesvg_18598.svg |
+| North Pole Christmas scene vector clip art. Color image of New Year's idyll at the Arctic. | freesvg_18599.svg |
+| Santa running away from toy soldier vector graphics. Black and white image of Santa Claus being attacked by a soldier. | freesvg_18600.svg |
+| Vector image of disturbed Santa Claus. Black and white drawing of upset and worn out Santa. | freesvg_18601.svg |
+| Santa Claus shouts and points vector image. Black and white illustration of Santa calls for kids to come and get their presents. | freesvg_18602.svg |
+| Santa Claus profile line vector drawing. Black and white image of side profile image of a Santa. | freesvg_18603.svg |
+| Vector image of Santa Claus and raindeer as friends. Color clip art of Santa Claus in green coat and Rudolph the Raindeer. | freesvg_18604.svg |
+| Santa arriving to a German house vector graphics. Black and white image of Merry Christmas card in Germany. | freesvg_18605.svg |
+| Santa bunny coloring page vector image. Colouring-in illustration of two bunnies ridden in a carriage by a raindeer. | freesvg_18606.svg |
+| Vector image of walrus with Santa hat. Color drawing of marine mammal. | freesvg_18607.svg |
+| Oldtimer vector image. Santa Claus baddie color clip art. | freesvg_18608.svg |
+| Polar bear in the snow vector clip art. Black and white drawing of winter bear laying outdoors. | freesvg_18609.svg |
+| Vector clip art of winter full moon scene. Black and white image of woman and small girl looking at moon over a hillside. | freesvg_18610.svg |
+| Vector graphics of wizard man with a blue hat. Color clip art of old man with white beard and blue hat. | freesvg_18611.svg |
+| Holy Mary holding baby Jesus under stars vector drawing. Color graphics of nativity scene. | freesvg_18612.svg |
+| St Nicholas with his cross vector illustration. Color drawing of European version of the Santa Claus. | freesvg_18613.svg |
+| Vector image rag doll Christmas stocking. Color illustration of stocking filled with goodies. | freesvg_18614.svg |
+| Santa and raindeer in the sun vector graphics. Color clip art of Santa Claus and Rudolph the Raindeer hugging each other. | freesvg_18617.svg |
+| Santa and raindeer color vector drawing. Graphics of Santa Claus and Rudolph the Raindeer. | freesvg_18618.svg |
+| Merry Christmas Santa in French vector illustration. Black and white drawing of greeting card with Santa Claus holding a small mirror. | freesvg_18619.svg |
+| Holiday teddy bear with gift vector image. Color drawing of a seated teddy bear toy with a green scarf. | freesvg_18625.svg |
+| Christmas wreath vector image. Red and green illustration of Christmas garland. | freesvg_18628.svg |
+| Winter idyll with snow vector image. Color drawing of lone house in a snowy landscape. | freesvg_18629.svg |
+| Vector illustration of hauling the Yule log. Black and white clip art of girls pulling a wood log. | freesvg_18630.svg |
+| Vector clip art of festive Christmas tree outline. Illustration of green color pine tree shape. | freesvg_18633.svg |
+| Happy Valentines's sign in a winding font vector image. Color clip art of banner for Valentine's day. | freesvg_18636.svg |
+| Vector image of candy cane with a green ribbon. Color drawing of children's sweet. | freesvg_18637.svg |
+| Vector clip art of grey Koinobori. Color image of carp streamer for Children's day in Japan. | freesvg_18643.svg |
+| Vector drawing of red Koinobori. Color graphics of carp streamer for Children's day in Japan. | freesvg_18644.svg |
+| vector illustration of purple Koinobori. Color drawing of carp streamer for Children's day in Japan. | freesvg_18645.svg |
+| Vector image of dark blue Koinobori. Color illustration of carp streamer for Children's day in Japan. | freesvg_18646.svg |
+| Vector clip art of green Koinobori. Color image of carp streamer for Children's day in Japan. | freesvg_18647.svg |
+| Vector graphics of light blue Koinobori. Color clip art of carp streamer for Children's day in Japan. | freesvg_18648.svg |
+| Pink Koinobori vector drawing. Color graphics of carp streamer for Children's day in Japan. | freesvg_18649.svg |
+| Koinobori on a pole vector illustration. Color drawing of carp streamer for Children's day in Japan. | freesvg_18650.svg |
+| Christmas window home scene vector clip art. Color clip art of decorated house window and some gifts on the inside. | freesvg_18653.svg |
+| Vector graphics of turkey holding a round frame. Black and white clip art of bird with a blank board. | freesvg_18654.svg |
+| Christmas season tree background vector drawing. Color graphics of tree pattern with green and red trees. | freesvg_18655.svg |
+| Vector illustration of mouse playing in shamrocks. Color drawing of laughing mouse in grass. | freesvg_18657.svg |
+| Crossed pipes and a shamrock vector image. Color illustration of two pipes and a green shamrock. | freesvg_18658.svg |
+| Vector clip art of children's spade and bucket. Color image of kid's toys for playing in sand. | freesvg_18659.svg |
+| Vector graphics of sandcastle with bucket and spade. Color clip art of children's toys for playing in beach sand. | freesvg_18660.svg |
+| Gorge Washington black and white profile vector drawing. Image of one of US Presidents. | freesvg_18661.svg |
+| Vector illustration of man in a fool's suit. Black and white drawing of fool boy. | freesvg_18665.svg |
+| Vector image of gracious girl dancing. Color illustration of young lady in a dress for dancing. | freesvg_18666.svg |
+| Jester child costume vector clip art. Color image of kid in an Evil Jester costume. | freesvg_18669.svg |
+| Old man leaving crumbles as he walks vector illustration. Color drawing of street beggar. | freesvg_18670.svg |
+| Vector drawing of afternoon tea scene. Black and white graphics of posh man and woman having a tea on a seatee. | freesvg_18671.svg |
+| Bacchus playing a flute vector illustration. Black and white illustration of Roman god of agriculture and wine sitting in nature. | freesvg_18672.svg |
+| Food delivery truck vector image. Color illustration of green delivery vehicle. | freesvg_18691.svg |
+| Vector illustration of green semi-truck. Color drawing of large delivery vehicle. | freesvg_18692.svg |
+| Vector drawing of semi and pickup trucks. Color graphics of a semi trailer truck and a pickup truck. | freesvg_18693.svg |
+| Vector clip art of old truck camper. Color image of 1930s truck with body for camping overnight. | freesvg_18695.svg |
+| Vector drawing of dump truck. Color graphics of construction vehicle. | freesvg_18697.svg |
+| Vector graphics of box truck. Color clip art of front and rear views of a box truck. | freesvg_18699.svg |
+| Vector clip art of cargo truck. Color image of industrial delivery vehicle. | freesvg_18700.svg |
+| Vector illustration of container carrying truck. Color drawing delivery vehicle for carrying transport containers. | freesvg_18701.svg |
+| Vector image of flat bed truck. Color graphics of delivery vehicle carrying wood. | freesvg_18702.svg |
+| Vector image of truck key. Color drawing of vehicle opening key. | freesvg_18703.svg |
+| Vector image of cistern truck. Color illustration of vehicle for delivering liquid. | freesvg_18704.svg |
+| Vector illustration of mobile refuel container truck. Color drawing of large container transport vehicle. | freesvg_18706.svg |
+| Vector image of sand mixer truck. Black and white clip art of technical drawing of a construction vehicle. | freesvg_18707.svg |
+| Vector image of tipper truck. Color drawing of delivery vehicle. | freesvg_18709.svg |
+| Vector image of red truck on the road. Color graphics of large delivery vehicle. | freesvg_18710.svg |
+| Vector drawing of cistern truck. Color image of liquid carrying delivery vehicle. | freesvg_18721.svg |
+| Vector image of opened moving truck. Removals company vehicle clip art. | freesvg_18725.svg |
+| Vector image of large mining truck. Color clip art of rock quarry vehicle. | freesvg_18728.svg |
 | Vector pack in SVG format. | freesvg_189439.svg |
 | quran Surat Al-Kawthar Arabic Calligraphy islamic illustration vector free svg | freesvg_189688.svg |
 | laitahazn an allah maeana Arabic Calligraphy islamic illustration vector free svg | freesvg_189815.svg |
