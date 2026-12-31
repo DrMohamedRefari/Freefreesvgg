@@ -1,0 +1,161 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3039" viewBox="0 0 441.09 445.47" version="1.1">
+  <defs id="defs3043">
+    <linearGradient id="linearGradient3990" y2="-381.72" gradientUnits="userSpaceOnUse" x2="329.5" gradientTransform="matrix(.72744 .68617 -.68617 .72744 -284.66 46)" y1="-49.766" x1="640.61">
+      <stop id="stop3904" stop-color="#783c00" offset="0"/>
+      <stop id="stop3936" stop-color="#d4a41c" offset=".075635"/>
+      <stop id="stop3934" stop-color="#743800" offset=".14044"/>
+      <stop id="stop3932" stop-color="#fcf87c" offset=".20431"/>
+      <stop id="stop3930" stop-color="#a86c00" offset=".26901"/>
+      <stop id="stop3928" stop-color="#9c6000" offset=".34171"/>
+      <stop id="stop3926" stop-color="#fcfc80" offset=".41261"/>
+      <stop id="stop3924" stop-color="#8c5000" offset=".485"/>
+      <stop id="stop3922" stop-color="#fcfc80" offset=".54587"/>
+      <stop id="stop3920" stop-color="#d09c14" offset=".62692"/>
+      <stop id="stop3918" stop-color="#804400" offset=".68774"/>
+      <stop id="stop3916" stop-color="#d0a014" stop-opacity=".93725" offset=".75043"/>
+      <stop id="stop3914" stop-color="#743800" offset=".81777"/>
+      <stop id="stop3912" stop-color="#d0a014" stop-opacity=".74902" offset=".87813"/>
+      <stop id="stop3910" stop-color="#743800" offset=".941"/>
+      <stop id="stop3906" stop-color="#fcfc80" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4187" y2="74.396" gradientUnits="userSpaceOnUse" x2="-3.3961" y1="30.119" x1="106.57">
+      <stop id="stop4431" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop4433" stop-color="#ccc" offset=".26548"/>
+      <stop id="stop4435" stop-color="#fff" offset=".33289"/>
+      <stop id="stop4437" stop-color="#fff" offset=".40262"/>
+      <stop id="stop4439" stop-color="#fff" offset=".47321"/>
+      <stop id="stop4441" stop-color="#ccc" offset=".55721"/>
+      <stop id="stop4443" stop-color="#fff" offset=".67121"/>
+      <stop id="stop4445" stop-color="#dfdfdf" offset=".74722"/>
+      <stop id="stop4447" stop-color="#ccc" offset=".82593"/>
+      <stop id="stop4449" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4230" y2="334.69" gradientUnits="userSpaceOnUse" x2="56.398" y1="143.34" x1="163.82">
+      <stop id="stop4194" stop-color="#d60021" offset="0"/>
+      <stop id="stop4196" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4238" y2="278.03" gradientUnits="userSpaceOnUse" x2="341" y1="-31.776" x1="177.49">
+      <stop id="stop3383" stop-color="#00f" offset="0"/>
+      <stop id="stop3385" stop-color="#000094" offset=".048881"/>
+      <stop id="stop3387" stop-color="#00f" stop-opacity=".99216" offset=".13608"/>
+      <stop id="stop3389" stop-color="#000094" offset=".17943"/>
+      <stop id="stop3391" stop-color="#00f" stop-opacity=".96863" offset=".28005"/>
+      <stop id="stop3393" stop-color="#0068e0" offset=".36827"/>
+      <stop id="stop3395" stop-color="#000080" offset=".59109"/>
+      <stop id="stop3397" stop-color="#000098" offset=".6894"/>
+      <stop id="stop3399" stop-color="#0070e4" offset=".77906"/>
+      <stop id="stop3401" stop-color="#00f" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4246" y2="191.72" gradientUnits="userSpaceOnUse" x2="241.85" y1="441.47" x1="355.21">
+      <stop id="stop4312" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop4338" stop-color="#ccc" offset=".069397"/>
+      <stop id="stop4336" stop-color="#fff" offset=".16192"/>
+      <stop id="stop4334" stop-color="#fff" offset=".26174"/>
+      <stop id="stop4332" stop-color="#fff" offset=".388"/>
+      <stop id="stop4330" stop-color="#ccc" offset=".52202"/>
+      <stop id="stop4328" stop-color="#fff" offset=".6808"/>
+      <stop id="stop4326" stop-color="#dfdfdf" offset=".78534"/>
+      <stop id="stop4324" stop-color="#ccc" offset=".90089"/>
+      <stop id="stop4298" stop-color="#fff" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path id="rect3861" d="m212.06 0.0001592c-8.94-0.02791-18 3.6142-24.72 10.75l-176.72 187.66c-13.662 14.507-14.504 37.933-0.4375 51.469l190.09 182.94c12.947 12.458 33.831 11.473 46.438-2l180.28-192.62c9.6315-10.293 14.427-27.564-7.6875-49.062l-185.52-180.36c-6.04-5.8692-13.83-8.7552-21.72-8.7798zm0.28 11.281c7.4858 0.02336 14.897 2.7714 20.625 8.3438l176.1 171.32c20.976 20.406 16.358 36.577 7.2188 46.344l-171.03 182.78c-11.961 12.783-31.81 13.696-44.094 1.875l-180.35-173.53c-13.346-12.85-12.588-35.08 0.375-48.85l167.68-178.06c6.3764-6.7707 14.985-10.245 23.469-10.219z" fill="url(#linearGradient3990)"/>
+  <path id="path4000" d="m230.69 6.5682c0.5956 0.49801 1.1839 1.0121 1.75 1.5625l185.53 180.34c22.115 21.498 17.319 38.769 7.6875 49.062l-2.7812 2.9688c-0.2007 0.22623-0.3883 0.46792-0.5938 0.6875l-171.03 182.78c-0.3738 0.39948-0.7676 0.77998-1.1563 1.1562l-0.062 0.0625-4.6562 4.9688c-9.9675 10.653-25.104 13.496-37.406 8.0625 13.014 10.836 32.68 9.3999 44.75-3.5l180.28-192.62c9.6314-10.293 14.427-27.564-7.6876-49.062l-185.53-180.35c-2.7196-2.6438-5.8147-4.6806-9.0938-6.125z"/>
+  <path id="path4218" d="m256.84 408.75c-14.853 15.624-31.413 33.52-54.548 14.393l-183.99-176.75c-12.677-13.35-8.6295-33.48 1.587-45.65l139.97-148.46c17.277 54.265 35.465 112.91 32.42 182.04-3.0446 69.125 49.802 113.74 64.554 174.43z" fill="url(#linearGradient4230)"/>
+  <path id="path4220" d="m159.79 52.286c18.33 58.614 32.22 104.31 32.73 164.86l175.41-67.1-135.59-131.13c-13.87-12.145-30.98-10.316-43.39 2.224z" fill="url(#linearGradient4238)"/>
+  <path id="path4222" d="m192.52 216.79c-2.9897 59.82 9.3911 76.643 26.399 110.48 15.488 24.125 28.513 50.234 37.8 81.158l160.58-172.03c11.898-13.973 5.1562-31.113-0.0507-37.44l-49.402-49.031z" fill="url(#linearGradient4246)"/>
+  <path id="path4179" d="m72.775 99.745-33.389-18.882-34.484 16.801 7.64-37.59-26.634-27.603 38.111-4.351 18.022-33.86 15.914 34.901 37.773 6.676-28.276 25.921z" fill="url(#linearGradient4187)" transform="matrix(.30378 .75685 -.75685 .30378 275.08 58.907)"/>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Chilean Pin</dc:title>
+        <dc:date>2011-01-25T20:52:11</dc:date>
+        <dc:description>A Chilean Pin designed with Inkscape.</dc:description>
+        <dc:source>http://openclipart.org/detail/109993/chilean-pin-by-merlin2525</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Merlin2525</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>bandera</rdf:li>
+            <rdf:li>banderas</rdf:li>
+            <rdf:li>banderin</rdf:li>
+            <rdf:li>broche</rdf:li>
+            <rdf:li>broches</rdf:li>
+            <rdf:li>chile</rdf:li>
+            <rdf:li>chilean</rdf:li>
+            <rdf:li>chilena</rdf:li>
+            <rdf:li>chileno</rdf:li>
+            <rdf:li>chili</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>country</rdf:li>
+            <rdf:li>drapeau</rdf:li>
+            <rdf:li>drapeaus</rdf:li>
+            <rdf:li>emblem</rdf:li>
+            <rdf:li>emblema</rdf:li>
+            <rdf:li>embleme</rdf:li>
+            <rdf:li>estado</rdf:li>
+            <rdf:li>estate</rdf:li>
+            <rdf:li>estrella</rdf:li>
+            <rdf:li>etat</rdf:li>
+            <rdf:li>etoile</rdf:li>
+            <rdf:li>flag</rdf:li>
+            <rdf:li>flags</rdf:li>
+            <rdf:li>insigne</rdf:li>
+            <rdf:li>insignia</rdf:li>
+            <rdf:li>monde</rdf:li>
+            <rdf:li>mundo</rdf:li>
+            <rdf:li>pais</rdf:li>
+            <rdf:li>patria</rdf:li>
+            <rdf:li>patrie</rdf:li>
+            <rdf:li>pays</rdf:li>
+            <rdf:li>pin</rdf:li>
+            <rdf:li>broche</rdf:li>
+            <rdf:li>button</rdf:li>
+            <rdf:li>bouton</rdf:li>
+            <rdf:li>bot&#xC3;&#xB3;n</rdf:li>
+            <rdf:li>boton</rdf:li>
+            <rdf:li>region</rdf:li>
+            <rdf:li>simbolo</rdf:li>
+            <rdf:li>star</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>symbole</rdf:li>
+            <rdf:li>world</rdf:li>
+            <rdf:li>south</rdf:li>
+            <rdf:li>america</rdf:li>
+            <rdf:li>am&#xC3;&#xA9;rica</rdf:li>
+            <rdf:li>del</rdf:li>
+            <rdf:li>sur</rdf:li>
+            <rdf:li>sudamerica</rdf:li>
+            <rdf:li>amerique</rdf:li>
+            <rdf:li>am&#xC3;&#xA9;rique</rdf:li>
+            <rdf:li>du</rdf:li>
+            <rdf:li>sud</rdf:li>
+            <rdf:li>l'amerique</rdf:li>
+            <rdf:li>gouvernement</rdf:li>
+            <rdf:li>govierno</rdf:li>
+            <rdf:li>goverment</rdf:li>
+            <rdf:li>government</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

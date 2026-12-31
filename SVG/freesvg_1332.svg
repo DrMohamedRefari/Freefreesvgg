@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3039" viewBox="0 0 565.55 348.88" version="1.1">
+  <defs id="defs3043">
+    <linearGradient id="linearGradient4561" y2="338.55" gradientUnits="userSpaceOnUse" x2="-53.266" y1="-59.422" x1="1074.1">
+      <stop id="stop3349" stop-color="#800000" offset="0"/>
+      <stop id="stop3351" stop-color="#d60021" offset=".066519"/>
+      <stop id="stop3353" stop-color="#800000" offset=".1522"/>
+      <stop id="stop3355" stop-color="#d60021" offset=".17641"/>
+      <stop id="stop3357" stop-color="#800000" offset=".51365"/>
+      <stop id="stop3359" stop-color="#f00" offset=".56149"/>
+      <stop id="stop3361" stop-color="#800000" offset=".60972"/>
+      <stop id="stop3363" stop-color="#f00" offset=".65025"/>
+      <stop id="stop3365" stop-color="#800000" offset=".69839"/>
+      <stop id="stop3367" stop-color="#800000" offset=".74798"/>
+      <stop id="stop3369" stop-color="#f00" offset=".8054"/>
+      <stop id="stop3371" stop-color="#a00" offset=".86731"/>
+      <stop id="stop3373" stop-color="#f00" offset=".90151"/>
+      <stop id="stop3375" stop-color="#f00" offset=".92581"/>
+      <stop id="stop3377" stop-color="#800000" offset=".9643"/>
+      <stop id="stop3379" stop-color="#800000" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4563" y2="144.07" gradientUnits="userSpaceOnUse" x2="-117.68" y1="14.027" x1="201.16">
+      <stop id="stop3383" stop-color="#00f" offset="0"/>
+      <stop id="stop3385" stop-color="#000094" offset=".048881"/>
+      <stop id="stop3387" stop-color="#00f" stop-opacity=".99216" offset=".13608"/>
+      <stop id="stop3389" stop-color="#000094" offset=".17943"/>
+      <stop id="stop3391" stop-color="#00f" stop-opacity=".96863" offset=".28005"/>
+      <stop id="stop3393" stop-color="#0068e0" offset=".36827"/>
+      <stop id="stop3395" stop-color="#000080" offset=".59109"/>
+      <stop id="stop3397" stop-color="#000098" offset=".6894"/>
+      <stop id="stop3399" stop-color="#0070e4" offset=".77906"/>
+      <stop id="stop3401" stop-color="#00f" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4565" y2="-12.097" gradientUnits="userSpaceOnUse" x2="653.19" gradientTransform="translate(-.81359 2.4408)" y1="157.23" x1="178.49">
+      <stop id="stop3327" stop-color="#999" offset="0"/>
+      <stop id="stop3329" stop-color="#808080" offset=".035351"/>
+      <stop id="stop3331" stop-color="#fff" offset=".16808"/>
+      <stop id="stop3333" stop-color="#fff" offset=".23855"/>
+      <stop id="stop3335" stop-color="#fff" offset=".26874"/>
+      <stop id="stop3337" stop-color="#ccc" offset=".38236"/>
+      <stop id="stop3339" stop-color="#fff" offset=".4977"/>
+      <stop id="stop3341" stop-color="#dfdfdf" offset=".6153"/>
+      <stop id="stop3343" stop-color="#999" offset=".70045"/>
+      <stop id="stop3345" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4567" y2="74.396" gradientUnits="userSpaceOnUse" x2="-3.3961" y1="30.119" x1="106.57">
+      <stop id="stop4431" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop4433" stop-color="#ccc" offset=".26548"/>
+      <stop id="stop4435" stop-color="#fff" offset=".33289"/>
+      <stop id="stop4437" stop-color="#fff" offset=".40262"/>
+      <stop id="stop4439" stop-color="#fff" offset=".47321"/>
+      <stop id="stop4441" stop-color="#ccc" offset=".55721"/>
+      <stop id="stop4443" stop-color="#fff" offset=".67121"/>
+      <stop id="stop4445" stop-color="#dfdfdf" offset=".74722"/>
+      <stop id="stop4447" stop-color="#ccc" offset=".82593"/>
+      <stop id="stop4449" stop-color="#fff" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="g4555" transform="translate(53.213 5.5951)">
+    <path id="path4371" d="m-50.617 170.66c46.507 7.9842 93.015 13.169 139.52 0.64894 54.408-9.7157 104.12-11.209 144.71 3.2447 47.689 9.7031 93.762 12.941 136.28 1.9468 40.885-5.266 74.026-15.86 142.44 4.7815l-0.96951 153.56c-48.259-14.556-94.907-8.1528-141.47-0.64894-45.746 12.888-95.092 10.177-146.01 0.64894-44.998-9.2343-90.22-15.327-136.93-0.64894-47.755 14.443-94.131 9.5707-140.17 0z" fill="url(#linearGradient4561)"/>
+    <path id="path4373" d="m-50.617 170.99c47.911 11.991 94.42 14.163 138.87 1.9468 48.838-6.3595 59.96-7.2373 88.256-7.1383l-0.00001-169.37c-40.49-2.8065-42.06-0.1572-89.552 6.4824-49.987 10.446-95.289 5.272-140.17-1.2979z" fill="url(#linearGradient4563)"/>
+    <path id="path4375" d="m176.35-4.0613c24.839 1.3511 52.185 6.4616 80.469 12.979 34.885 6.0981 72.191 4.9323 112.27-4.5426 52.59-15.863 97.388-9.9101 141.47-1.9468l1.7654 179.08c-28.311-8.747-68.304-17.253-144.53-1.9189-34.052 7.9004-76 7.238-108.37 1.9468-32.373-5.2911-54.555-12.472-83.713-15.575z" fill="url(#linearGradient4565)"/>
+    <path id="path4379" d="m72.775 99.745-33.389-18.882-34.484 16.801 7.64-37.59-26.634-27.603 38.111-4.351 18.022-33.86 15.914 34.901 37.773 6.676-28.276 25.921z" fill="url(#linearGradient4567)" transform="matrix(.99969 -.024698 .024698 .99969 18 41.569)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Chilean Flag</dc:title>
+        <dc:date>2011-01-25T20:44:19</dc:date>
+        <dc:description>Chilean Flag drawn with Inkscape. Lesson I learned to always resize drawing in the document properties in Inkscape. The 1st upload had the bottom cut off.</dc:description>
+        <dc:source>http://openclipart.org/detail/109981/chilean-flag-by-merlin2525</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Merlin2525</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>bandera</rdf:li>
+            <rdf:li>banderas</rdf:li>
+            <rdf:li>chile</rdf:li>
+            <rdf:li>chilean</rdf:li>
+            <rdf:li>chilena</rdf:li>
+            <rdf:li>chileno</rdf:li>
+            <rdf:li>chili</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>country</rdf:li>
+            <rdf:li>drapeau</rdf:li>
+            <rdf:li>drapeaus</rdf:li>
+            <rdf:li>emblem</rdf:li>
+            <rdf:li>emblema</rdf:li>
+            <rdf:li>embleme</rdf:li>
+            <rdf:li>estado</rdf:li>
+            <rdf:li>estate</rdf:li>
+            <rdf:li>estrella</rdf:li>
+            <rdf:li>etat</rdf:li>
+            <rdf:li>etoile</rdf:li>
+            <rdf:li>flag</rdf:li>
+            <rdf:li>flags</rdf:li>
+            <rdf:li>insigne</rdf:li>
+            <rdf:li>insignia</rdf:li>
+            <rdf:li>monde</rdf:li>
+            <rdf:li>mundo</rdf:li>
+            <rdf:li>pais</rdf:li>
+            <rdf:li>patria</rdf:li>
+            <rdf:li>patrie</rdf:li>
+            <rdf:li>pays</rdf:li>
+            <rdf:li>region</rdf:li>
+            <rdf:li>simbolo</rdf:li>
+            <rdf:li>star</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>symbole</rdf:li>
+            <rdf:li>world</rdf:li>
+            <rdf:li>south</rdf:li>
+            <rdf:li>america</rdf:li>
+            <rdf:li>am&#xC3;&#xA9;rica</rdf:li>
+            <rdf:li>del</rdf:li>
+            <rdf:li>sur</rdf:li>
+            <rdf:li>am&#xC3;&#xA9;rique</rdf:li>
+            <rdf:li>amerique</rdf:li>
+            <rdf:li>du sud</rdf:li>
+            <rdf:li>sudamerica</rdf:li>
+            <rdf:li>l'amerique</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
