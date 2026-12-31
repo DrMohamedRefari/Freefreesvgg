@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    id="svg18080"
+    sodipodi:docbase="/root/img/download/openclipart-0.12/computer/connectors"
+    inkscape:export-ydpi="9.6800003"
+    viewBox="0 0 471.97 467.89"
+    inkscape:export-xdpi="9.6800003"
+    version="1.0"
+    inkscape:output_extension="org.inkscape.output.svg.inkscape"
+    sodipodi:docname="connector-ps2.svg"
+    inkscape:export-filename="/root/img/download/openclipart-0.12/computer/connectors/connector-ps2.png"
+    inkscape:version="0.46"
+    sodipodi:version="0.32"
+    y="0"
+    x="0"
+  >
+  <sodipodi:namedview
+      id="base"
+      bordercolor="#666666"
+      inkscape:pageshadow="2"
+      inkscape:window-width="640"
+      pagecolor="#ffffff"
+      inkscape:zoom="0.43415836"
+      inkscape:window-x="96"
+      showgrid="false"
+      borderopacity="1.0"
+      inkscape:current-layer="svg18080"
+      inkscape:cx="314.83198"
+      inkscape:cy="347.81180"
+      inkscape:window-y="128"
+      inkscape:window-height="536"
+      inkscape:pageopacity="0.0"
+  />
+  <defs
+      id="defs18082"
+    >
+    <linearGradient
+        id="linearGradient14055"
+        y2="725.93"
+        y1="697.82"
+        xlink:href="#linearGradient12800"
+        gradientUnits="userSpaceOnUse"
+        collect="always"
+        gradientTransform="scale(1.3093 .76379)"
+        x2="309.34"
+        x1="218.74"
+    />
+    <linearGradient
+        id="linearGradient14056"
+        y2="381.84"
+        y1="326.79"
+        xlink:href="#linearGradient12800"
+        gradientUnits="userSpaceOnUse"
+        collect="always"
+        gradientTransform="scale(.99990 1.0001)"
+        x2="856.24"
+        x1="162.49"
+    />
+    <linearGradient
+        id="linearGradient12800"
+      >
+      <stop
+          id="stop12801"
+          style="stop-color:#000000;stop-opacity:.19588"
+          offset="0"
+      />
+      <stop
+          id="stop12802"
+          style="stop-color:#ffffff"
+          offset="1"
+      />
+    </linearGradient
+    >
+    <linearGradient
+        id="linearGradient2008"
+        y2="36.141"
+        xlink:href="#linearGradient12800"
+        gradientUnits="userSpaceOnUse"
+        y1="31.319"
+        gradientTransform="scale(.68749 1.4546)"
+        x2="61.74"
+        x1="46.198"
+        inkscape:collect="always"
+    />
+    <linearGradient
+        id="linearGradient2009"
+        y2="238.01"
+        xlink:href="#linearGradient12800"
+        gradientUnits="userSpaceOnUse"
+        y1="227.8"
+        gradientTransform="scale(.99978 1.0002)"
+        x2="187.76"
+        x1="154.85"
+        inkscape:collect="always"
+    />
+  </defs
+  >
+  <g
+      id="g19397"
+      transform="matrix(13.934 0 0 13.934 -354.24 -311.8)"
+    >
+    <path
+        id="path2829"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:14.799;fill:url(#linearGradient14056)"
+        transform="matrix(.072127 0 0 .071468 13.702 15.811)"
+        d="m624.77 326.82c0.03-125.64-101.81-227.5-227.45-227.5-125.64 0.001-227.48 101.86-227.45 227.5-0.03 125.64 101.81 227.5 227.45 227.5s227.48-101.86 227.45-227.5z"
+    />
+    <rect
+        id="rect2831"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:.81925;fill:url(#linearGradient2008)"
+        transform="matrix(.62557 0 0 .62557 20.234 14.722)"
+        height="13.433"
+        width="5.9171"
+        y="38.839"
+        x="32.17"
+    />
+    <path
+        id="path2832"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 19.95 22.408)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path2833"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 23.527 31.437)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path2834"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 38.033 31.387)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path2835"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 41.734 22.383)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path2836"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 35.332 13.33)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path2837"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:5.6261;fill:url(#linearGradient2009)"
+        transform="matrix(.069494 0 0 .069494 26.328 13.33)"
+        d="m172.75 227.85c0-4.18-3.38-7.56-7.56-7.56s-7.56 3.38-7.56 7.56 3.38 7.56 7.56 7.56 7.56-3.38 7.56-7.56z"
+    />
+    <path
+        id="path4084"
+        style="fill-rule:evenodd;stroke:#000000;stroke-width:7.3747;fill:url(#linearGradient14055)"
+        transform="matrix(.069494 0 0 .069494 19.863 17.023)"
+        d="m290.07 548.71c1.2-19.27 16.24-34.15 34.21-33.84 17.97 0.3 32.57 15.68 33.2 34.98l-33.73 1.26-33.68-2.4z"
+    />
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >connector ps2</dc:title
+        >
+        <dc:date
+          >2009-04-02T15:07:10</dc:date
+        >
+        <dc:description
+        />
+        <dc:source
+          >https://openclipart.org/detail/23793/connector-ps2-by-anonymous-23793</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >Anonymous</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >computer</rdf:li
+            >
+            <rdf:li
+              >connector</rdf:li
+            >
+            <rdf:li
+              >electronics</rdf:li
+            >
+            <rdf:li
+              >ps2</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>

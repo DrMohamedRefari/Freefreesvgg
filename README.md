@@ -2318,6 +2318,7 @@
 | Vector illustration of a keyring USB memory stick. Photorealistic color drawing of a portable data storage device. | freesvg_13249.svg |
 | Vector illustration of a PCI WIFI card module. Color drawing of a PC computer internal WIFI antenna. | freesvg_13250.svg |
 | Vector illustration of a WLAN access point icon. Black and white drawing of a small sign for a wireless internet access area. | freesvg_13251.svg |
+| Vector illustration of the Sandisk Cruzer Micro 4GB flash drive. Grayscale drawing of a USB memory stick. | freesvg_13252.svg |
 | Vector image of Sandisk Cruzer Micro flash drive. Gray illustration of USB memory stick. | freesvg_13253.svg |
 | Vector image of Sandisk Cruzer Micro flash drive. Grayscale illustration of USB memory stick. | freesvg_13254.svg |
 | Vector clip art of information architecture icons. Color image of icon used to represent and website information architecture. | freesvg_13256.svg |
@@ -2327,7 +2328,106 @@
 | Vector image of red computer button. Color square button vector illustration. Photorealistic color square button. | freesvg_13262.svg |
 | Vector image of a computer diskette. Color illustration of a floppy disk. Grayscale illustration of an icon for an external storage media. | freesvg_13264.svg |
 | Net server with blue button vector illustration. Black and white icon for network PC equipment. | freesvg_13265.svg |
+| Vector illustration of a computer mouse. Photorealistic drawing of a gray PC peripheral with shadow. | freesvg_13266.svg |
 | Color vector clip art of computer monitor. Gray and blue drawing of computer screen. | freesvg_13267.svg |
+| Vector illustration of connector for USB type B. Color drawing of connection slot for USB devices. | freesvg_13268.svg |
+| Vector clip art of connector for USB type A. Grayscale drawing of connection slot for USB devices. | freesvg_13269.svg |
+| Vector illustration of connector for PlayStation 2. Gray drawing of connection slot for PlayStation. | freesvg_13270.svg |
+| Vector illustration of connector for printer. Color drawing of connection slot for PC printer. | freesvg_13271.svg |
+| Vector illustration of connector for PC monitor. Color drawing of connection slot for computer screen. | freesvg_13272.svg |
+| Vector illustration of a computer keyboard icon. Black and white drawing of PC peripheral. Line art graphics of typing input device. | freesvg_13273.svg |
+| Vector illustration of a magnifying glass icon. Black and white drawing of a reading lens. | freesvg_13274.svg |
+| Vector illustration of a magnifying glass with handle. Black and white drawing of a hand lens that can be used as a search icon in website design. | freesvg_13275.svg |
+| Vector illustration of a computer floppy disk icon. Black and white drawing of external data storage media. | freesvg_13276.svg |
+| Vector illustration of a new page. Grayscale drawing of a blank page. Gray image of a blank piece of paper. | freesvg_13277.svg |
+| Computer network icon vector image. Color illustration of networking diagram symbol. Color clip art of web network icon. | freesvg_13278.svg |
+| Vector image of an open blue document folder with shadow . Color icon for a computer folder. | freesvg_13279.svg |
+| Beige folder with blank paper inside. Office stationery color graphics. Color icon for a computer folder. | freesvg_13280.svg |
+| Vector image of an open beige document folder with shadow . Color icon for a computer folder. | freesvg_13281.svg |
+| Beige folder with paper inside. Office stationery color graphics. Color icon for a computer folder. | freesvg_13282.svg |
+| Hard disk with shadow vector illustration. Color drawing of a PC computer hard disk. | freesvg_13283.svg |
+| Vector illustration of compact disc. Silver image of DVD disc. | freesvg_13284.svg |
+| Vector illustration of a closed document folder. Blue icon for a computer folder. | freesvg_13285.svg |
+| Vector illustration of a computer flatbed scanner icon viewed from top. Grayscale drawing of half-open imaging device. | freesvg_13286.svg |
+| Vector image of "Back Button" by Andrew Fitzsimon from Etiquette Icon set. | freesvg_13287.svg |
+| Vector illustration of world wide web icon. Color image of computer server next to globe. | freesvg_13288.svg |
+| Vector illustration of a magnifying glass. Black and white drawing of a hand lens that can be used as a search icon in website design | freesvg_13289.svg |
+| Vector illustration of a magnifying glass with handle. Black and white drawing of a hand lens that can be used as a search icon in website design. Graphics of a reading lens. | freesvg_13290.svg |
+| Vector graphics of connector for USB dual type A. Grayscale drawing of connection slot for USB devices. | freesvg_13291.svg |
+| Vector illustration of a computer mouse with two buttons and a scroll wheel. Color drawing of mice with explanation for the use. | freesvg_13292.svg |
+| Photorealistic color round button vector drawing. Color graphics of computer button - down. Grayscale image of web design icon. | freesvg_13293.svg |
+| Photorealistic color round button vector drawing. Color graphics of computer button - minus. Grayscale illustration of web design icon. | freesvg_13294.svg |
+| Photorealistic color round button vector drawing. Color graphics of computer button - plus. Grayscale illustration of web design icon. | freesvg_13295.svg |
+| Photorealistic color round button vector image. Color graphics of computer button - stop. Grayscale illustration of web design icon. | freesvg_13296.svg |
+| Vector illustration of a computer mouse. Black and white line art drawing of a simple PC mouse. | freesvg_13298.svg |
+| Vector illustration of an icon for a blank sheet of paper. Black and white line drawing of a page. | freesvg_13299.svg |
+| Vector illustration of an icon for a sheet of paper with text on it. Black and white line drawing of a page. | freesvg_13300.svg |
+| Vector illustration of an icon for a set of sheets of paper with text on them. Black and white line drawing of document pages. | freesvg_13301.svg |
+| Vector illustration of an icon showing how to turn paper on a printer or fax machine. Black and white drawing of document page icon. | freesvg_13302.svg |
+| vector illustration of blank sheets of paper icon. Black and white line drawing of document pages. | freesvg_13303.svg |
+| Vector illustration of a gray inkjet printer. Color image of a printing machine. | freesvg_13305.svg |
+| Vector illustration of a black and white inkjet printer icon. Line drawing of a printing machine symbol. | freesvg_13306.svg |
+| Vector illustration of a liquid-crystal display. White and blue drawing of computer screen. | freesvg_13307.svg |
+| Photorealistic color round button vector drawing. Color illustration of computer button - next. Grayscale image of web design icon. | freesvg_13312.svg |
+| Vector illustration of cartoon frog. Cartoon drawing of a colorful frog. | freesvg_13313.svg |
+| Vector illustration of desktop terminal. Color drawing of a personal computer monitor with a prompt. | freesvg_13314.svg |
+| Vector illustration of JAVA logo. Color drawing of a computer platform sign.clip art clipart svg | freesvg_13315.svg |
+| Vector clip art of document with signature and seal. Color drawing of a signed letter with a red seal. | freesvg_13316.svg |
+| Vector illustration of a document with three gold stars in header. Color drawing of three stars letter | freesvg_13317.svg |
+| Vector illustration of an internet symbol with globe and computer mouse. Color image of HTML web language symbol. | freesvg_13318.svg |
+| Vector illustration of spreadsheet icon. Color drawing of an icon representing a spreadsheet file. Clip art of a symbol for a spread sheet. | freesvg_13320.svg |
+| Vector image of an icon representing an eXperimental Computing Facility file. Color drawing of XCF file icon. | freesvg_13321.svg |
+| Vector drawing of an image document. Color clip art of photo document. | freesvg_13323.svg |
+| Vector image of music link icon. Color illustration of an Audio file icon representing OGG format. Grayscale drawing of a symbol for computer audio files. | freesvg_13325.svg |
+| Vector illustration of compact disc. Gray image of DVD disc. | freesvg_13326.svg |
+| Vector illustration of an audio file icon. Grayscale drawing of a symbol for audio files. Color clip art of a symbol for computer audio files. | freesvg_13327.svg |
+| Vector image of TAR file icon. Grayscale drawing of tape archive icon. | freesvg_13328.svg |
+| Vector illustration of SVG file symbol. Color drawing of computer image file sign. | freesvg_13329.svg |
+| Vector image of RPM Package Manager application. Color illustration of Red Hat Package Manager. | freesvg_13330.svg |
+| Vector illustration of business presentation. Color drawing of team meeting icon. | freesvg_13331.svg |
+| Vector image of boat rescue float. Drawing of a piece of sports equipment designed to protect the people. | freesvg_13332.svg |
+| Vector image of green and blue world globe. Color drawing of planet Earth. | freesvg_13333.svg |
+| Vector illustration of an empty trash can. Silver image of a rubbish bin. | freesvg_13335.svg |
+| Vector illustration of an art computer file. Color drawing of an icon used for PC folder containing art. | freesvg_13336.svg |
+| Electronic form vector image. Color drawing of online questionnaire. | freesvg_13339.svg |
+| Vector image of a computer diskette. Color illustration of a floppy disk. Gray illustration of an icon for an external storage media. Illustration of a color computer floppy disk with label. | freesvg_13341.svg |
+| Vector image of two computer diskettes. Color illustration of floppy disks. Grayscale illustration of an icon for an external storage media. | freesvg_13342.svg |
+| Vector illustration for cascaded computer windows icon. Color drawing of sign used for PC windows arrangement. | freesvg_13344.svg |
+| Vector illustration for maximized computer windows icon. Color drawing of sign used for PC windows arrangement. | freesvg_13345.svg |
+| Vector illustration for side by side computer windows icon. Color drawing of sign used for PC windows arrangement. | freesvg_13346.svg |
+| Vector illustration of a mail icon. Blue and white color drawing of an e-mail symbol. | freesvg_13349.svg |
+| Vector illustration of H.D.D. LED plug. Color drawing of audio wire plug. | freesvg_13350.svg |
+| vector illustration of reset switch plug. Color drawing of audio wire plug. | freesvg_13351.svg |
+| Vector image of power switch plug. Color drawing of audio wire plug. | freesvg_13352.svg |
+| Vector clip art of speaker plug. Color drawing of audio wire plug. | freesvg_13353.svg |
+| Vector illustration of loudspeaker. Drawing of computer loud speaker, used for music. | freesvg_13354.svg |
+| Vector illustration of a keyboard ABNT PT BR. Black and white drawing of a computer keyboard. | freesvg_13356.svg |
+| Vector clip art of an old style PC monitor. Color image of an old CRT PC screen. | freesvg_13357.svg |
+| Grayscale vector drawing of computer screen. Image of a flat screen monitor. Color drawing of a computer display with a white casing. | freesvg_13358.svg |
+| Vector illustration of the Inscape color selection window in Italian language. Color drawing of a menu in image drawing software. | freesvg_13359.svg |
+| Vector illustration of a PC CPU box. Color drawing of a desktop computer main unit. | freesvg_13360.svg |
+| Vector illustration of a PC folder menu containing files. Color drawing of a computer window showing subfolders with files. | freesvg_13361.svg |
+| Vector illustration of a Linux laptop. Grayscale drawing of a portable PC with Linux operating system. | freesvg_13362.svg |
+| Vector illustration of a PC floppy disk. Color drawing of a computer diskette. | freesvg_13363.svg |
+| Vector illustration of a Wi-Fi router Linksys WRT54GC. Color drawing of a simple wireless network router. | freesvg_13364.svg |
+| Vector illustration of two elf hats. Red and green elfhat color drawing. | freesvg_13366.svg |
+| Vector illustration of an elf hat. Red and green striped elfhat color drawing. | freesvg_13367.svg |
+| Vector illustration of a transparent computer folder icon. Yellow PC desktop icon drawing. | freesvg_13369.svg |
+| Vector illustration of a PC floppy disk with a blank label. Color drawing of a blank computer diskette. | freesvg_13370.svg |
+| Vector illustration of a red symbol to label potential sources of malware. Color drawing of a biohazard sign. | freesvg_13371.svg |
+| Vector illustration of a hard drive with full capacity. Grayscale drawing illustrating computer disk space. | freesvg_13373.svg |
+| Vector image of a hard drive with 2/3 capacity. Grayscale drawing illustrating computer disk space. | freesvg_13374.svg |
+| Vector illustration of a sleeping computer processor character. Color drawing of a funny computer processor. | freesvg_13377.svg |
+| Vector illustration of an icon for the QGit Graphical User Interface to GIT decentralized version control system. Color drawing of a sign used in computing. | freesvg_13381.svg |
+| Vector illustration of a computer keyboard. Purple colored PC keyboard drawing. | freesvg_13382.svg |
+| Vector illustrationo fan isometric LCD screen. Color drawing of a PC monitor icon. | freesvg_13383.svg |
+| Vector image of square stamp frame. Black and white illustration of blank background of toothed stamp. | freesvg_13384.svg |
+| Vector image of rectangular stamp frame. Black and white illustration of blank background of toothed stamp. | freesvg_13386.svg |
+| Vector image of rectangular stamp frame with inner frame. Black and white illustration of blank background of toothed stamp. | freesvg_13387.svg |
+| Vector illustration of a USB pendrive icon. Blue drawing of portable data storage device. | freesvg_13388.svg |
+| Vector illustration of a laptop. Grayscale drawing of a portable PC. Color clip art of notebook. | freesvg_13390.svg |
+| Control key,K key,E key, Y key and S key vector illustration. Grayscale drawing of computer keyboard keys. | freesvg_13391.svg |
+| Plug ins on the back of the simple desktop computer vector illustration. Color drawing of a desktop computer. | freesvg_13393.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1344.svg |
 | Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1345.svg |
