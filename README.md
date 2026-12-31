@@ -6128,6 +6128,7 @@
 | Silhouette of standard female symbol. | freesvg_45321.svg |
 | Blue icon for baby. | freesvg_45323.svg |
 | Vector image of telephone icon. | freesvg_45324.svg |
+| Old Jesus Christ's image. | freesvg_45325.svg |
 | Vector image of two flames and a match. | freesvg_45328.svg |
 | Vector image of carrot drawing. | freesvg_45329.svg |
 | Simple image of pencil and checklist. | freesvg_45330.svg |
@@ -6139,6 +6140,105 @@
 | Settings icon in white and blue. | freesvg_45336.svg |
 | Floppy disk on blue background. | freesvg_45337.svg |
 | List symbol in white and blue. | freesvg_45338.svg |
+| History icon with blue background. | freesvg_45339.svg |
+| White graph icon on blue background. | freesvg_45340.svg |
+| Cancel icon on blue background. | freesvg_45341.svg |
+| Backup icon in white on blue background. | freesvg_45342.svg |
+| Add icon in white and blue. | freesvg_45343.svg |
+| White question mark on blue background. | freesvg_45344.svg |
+| Vector image of package icon. | freesvg_45345.svg |
+| Icons for weather forecast. | freesvg_45347.svg |
+| Generic document icon. | freesvg_45349.svg |
+| Gray hard drive icon. | freesvg_45350.svg |
+| Simple laptop computer icon. | freesvg_45351.svg |
+| Simple mobile phone icon. | freesvg_45352.svg |
+| An envelope icon. | freesvg_45354.svg |
+| Fork and knife in a square frame. | freesvg_45355.svg |
+| Simple symbol in black and white. | freesvg_45356.svg |
+| Vector image of bingo icon. | freesvg_45357.svg |
+| Simple cloud silhouette. | freesvg_45360.svg |
+| Simple cloud icon. | freesvg_45361.svg |
+| Vector image of wizard emblem. | freesvg_45362.svg |
+| Flat, round weather icons. | freesvg_45364.svg |
+| Icon of a bag with money. | freesvg_45377.svg |
+| Eco-aware people in green frame. | freesvg_45378.svg |
+| Female icon designed for a user. | freesvg_45379.svg |
+| An outline of a fish to color in. | freesvg_45380.svg |
+| Colorful wireless signal icon. | freesvg_45383.svg |
+| Blue icon of wireless signal. | freesvg_45384.svg |
+| Red icon of wireless signal. | freesvg_45385.svg |
+| Wireless signal icon in blue color. | freesvg_45386.svg |
+| Wireless signal icon in yellow. | freesvg_45387.svg |
+| Standard icon for wireless signal. | freesvg_45391.svg |
+| Symbol of ideas incoming. | freesvg_45392.svg |
+| Vector image of five cartoon icons. | freesvg_45393.svg |
+| Simple Sun icon. | freesvg_45420.svg |
+| Icon of three people. | freesvg_45421.svg |
+| Icon of a big light bulb. | freesvg_45422.svg |
+| Simple image of paint brush. | freesvg_45423.svg |
+| Silhouette of camera icon. | freesvg_45424.svg |
+| Black icon for web links. | freesvg_45425.svg |
+| Vector image of two random pictures. | freesvg_45426.svg |
+| Symbol for voice communication. | freesvg_45427.svg |
+| Blue image of download symbol. | freesvg_45428.svg |
+| Blue image of download icon. | freesvg_45429.svg |
+| Simple download icon with arrow and cloud. | freesvg_45430.svg |
+| Black silhouette of download symbol. | freesvg_45433.svg |
+| Silhouette of a cloud icon. | freesvg_45434.svg |
+| Silhouette of power cable symbol. | freesvg_45435.svg |
+| Vector image of tree sort. | freesvg_45444.svg |
+| Purple to green shaded double arrow as play button. | freesvg_45445.svg |
+| Purple to green rewind button. | freesvg_45446.svg |
+| Stylized letter B. | freesvg_45447.svg |
+| Purple to green fast forward button. | freesvg_45448.svg |
+| Purple to green, rounded edge play button. | freesvg_45449.svg |
+| Purple to green background with arrow showing forward action. | freesvg_45450.svg |
+| Purple to green circle with white arrow showing ''to the left''. | freesvg_45451.svg |
+| Purple to green circle with white question mark inside. | freesvg_45452.svg |
+| Purple to green refresh or restart button. | freesvg_45453.svg |
+| Purple to green bell-topped alarm clock. | freesvg_45454.svg |
+| Ocean landscape seen through window. | freesvg_45480.svg |
+| Vector image of restore view icon. | freesvg_45481.svg |
+| Full screen icon. | freesvg_45482.svg |
+| Icon for restore view. | freesvg_45483.svg |
+| Vector icon for refresh action. | freesvg_45484.svg |
+| A bee from the top view. | freesvg_45486.svg |
+| The image of a runner which is depicted as a back-view. | freesvg_45487.svg |
+| Vector image of three skewers. | freesvg_45492.svg |
+| Various meat types in a basket. | freesvg_45493.svg |
+| Loaf of meat. | freesvg_45494.svg |
+| Simple illustration of meat corner at the supermarket. | freesvg_45495.svg |
+| Vector illustration of meat collector. | freesvg_45496.svg |
+| Braised meat in bowls. | freesvg_45497.svg |
+| Vector image of bean bowl. | freesvg_45498.svg |
+| Simple steak illustration. | freesvg_45499.svg |
+| Simple drawing of a golden folded dish with melted yellow cheese, meat and mushroom pieces, labelled as tetrazzini, an American dish. | freesvg_45500.svg |
+| Vector image of meat piece. | freesvg_45501.svg |
+| Vector image of tux's profile. | freesvg_45502.svg |
+| Skeletal muscle diagram. | freesvg_45503.svg |
+| Vector image of two sausage rows. | freesvg_45504.svg |
+| Vector image of black and white sheep. | freesvg_45505.svg |
+| Sausages and steaks smoking on a barbecue. | freesvg_45506.svg |
+| Sandwich with many components. | freesvg_45507.svg |
+| Simple image of meat piece. | freesvg_45508.svg |
+| Black and white image of butcher working. | freesvg_45509.svg |
+| Old drawing of a butcher preparing meat. | freesvg_45510.svg |
+| Simple image of steak. | freesvg_45511.svg |
+| Vector image of Tokyo train on the Yamanote line | freesvg_45512.svg |
+| Simple image of grilled sausage. | freesvg_45513.svg |
+| Salami maker with meat and his equipment. | freesvg_45514.svg |
+| A drawing of a fried shaslick. | freesvg_45515.svg |
+| A big mangal, the metal charcoal barbecue grill used for shashlik in Russia and the Caucasus, with a skewer lying beneath it. | freesvg_45517.svg |
+| Fried bacon image. | freesvg_45518.svg |
+| Cartoon image of a hamburger telling you to eat it. | freesvg_45519.svg |
+| Vector image of barbecue meat. | freesvg_45520.svg |
+| Sausage and egg in simple wok. | freesvg_45523.svg |
+| Salami sliced on a wooden board. | freesvg_45525.svg |
+| Sausage sliced on a plate. | freesvg_45526.svg |
+| Owl cooking a sausage. | freesvg_45527.svg |
+| A round slice of mortadella, the typical Italian sausage from Bologna, pink with white fat spots. | freesvg_45528.svg |
+| Vector image of sausage in bagel. | freesvg_45529.svg |
+| Hot dog with a pickle. | freesvg_45531.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
