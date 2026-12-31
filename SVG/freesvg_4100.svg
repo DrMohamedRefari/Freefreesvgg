@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" style="shape-rendering:geometricPrecision;text-rendering:geometricPrecision;image-rendering:optimizeQuality" fill-rule="evenodd" xml:space="preserve" version="1.1" clip-rule="evenodd" viewBox="0 0 2637 4953">
+ <defs>
+  <style type="text/css">
+    .str1 {stroke:#333333;stroke-width:5.5251}
+    .str3 {stroke:black;stroke-width:5.75681}
+    .str4 {stroke:black;stroke-width:8.28602}
+    .str2 {stroke:black;stroke-width:11.0502}
+    .str0 {stroke:black;stroke-width:22.1037}
+    .fil5 {fill:none}
+    .fil4 {fill:black}
+    .fil1 {fill:#999999}
+    .fil0 {fill:#CCCCCC}
+    .fil3 {fill:white}
+    .fil2 {fill:black;fill-rule:nonzero}
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <g id="_736949024">
+   <path class="fil0 str0" d="m734 14c197 19 378 124 523 281 146 158 257 375 299 618 13 74 18 148 18 219h-22c1-71-4-144-17-219-40-236-148-447-290-601-141-152-317-255-508-272s-368 57-494 197c-132 147-214 369-205 632 9 276 116 538 282 730-4 10-9 20-13 30-2-2-3-4-5-6-172-199-281-470-290-755-9-271 76-500 213-651 130-144 312-221 509-202z"/>
+   <path class="fil0 str1" d="m737 39c191 17 368 120 508 272 142 154 250 365 290 601 13 75 18 148 17 219-104-2-210-3-318-5-206-3-419-5-639-8-108 153-200 313-275 480-166-192-273-454-282-730-9-263 73-484 205-632 126-140 303-215 494-197z"/>
+   <path class="fil1" d="m878 4952c285-76 558-149 821-218 252-67 495-132 728-194l14-71-46 12c-226 59-462 120-705 183-254 66-518 135-793 207l-20 81zm1550-412l14-71c17-62 33-124 48-185-18 84-39 169-62 256zm-1530 331c-522-713-787-1422-809-2097-7-231 14-454 62-668-38 129-87 255-87 674 23 696 289 1431 815 2172l20-81zm-720-2877z"/>
+   <path class="fil2" d="m853 1281c-30 14-58 23-85 28-34 6-65 5-92-4-5-8-9-16-14-24-3-37-7-74-10-110 10-13 19-26 29-39 12 5 25 8 38 10 14 2 29 3 44 2s31-3 45-6c8-2 16-4 24-7-9-68-19-134-27-198-9-61-17-121-25-179-26-10-49-22-70-35-24-16-44-33-59-53s-28-44-37-71c-9-26-15-56-18-87-3-32-2-61 4-88 5-26 14-49 27-69 12-20 27-35 44-47 13-9 27-15 43-18-4-31-9-60-13-90l12-15c13 1 25 3 38 4 5 6 11 12 16 17 4 27 9 55 13 83 18 2 34 6 51 12 20 7 40 16 59 28 3 7 7 14 10 21-2 15-4 31-6 47l-15 9c-18-10-35-17-52-23-11-4-22-6-33-8 7 45 15 91 23 139 8 49 16 100 25 152 24 10 45 21 63 33 21 14 38 30 52 47 14 18 27 39 37 63s18 51 24 82c7 33 10 66 10 98 0 33-5 65-13 97s-20 62-36 88c-13 22-28 41-46 58 12 72 24 147 36 225-4 15-8 29-12 43-16 11-32 22-49 33-8-7-16-14-23-21-11-79-21-155-31-228zm93-366c-4-20-8-38-14-52-6-15-12-27-20-37-8-11-18-20-30-29-6-5-13-8-21-12 15 94 31 193 48 297 5-6 9-12 13-18 8-14 15-29 19-46 5-17 7-34 8-51s-1-34-4-51zm-259-417c2 20 6 37 11 53 5 15 11 27 19 37s17 20 29 29c5 4 10 8 16 11-12-87-24-170-35-248-3 2-7 4-10 7-8 7-14 16-20 27-5 11-9 24-11 38s-2 29 0 46z"/>
+   <path class="fil3 str2" d="m898 4871c284-74 556-145 818-213 251-65 493-128 726-189 212-768 240-1400 117-1944-113-502-362-959-743-1390-188-3-382-6-581-9-206-3-419-5-639-8-344 488-526 1044-506 1656 22 675 287 1384 809 2097m448-1264c148-26 292-51 433-75-114 19-230 39-348 60h-2c-27 5-54 9-81 14h-2zm433-75v2c21 141 43 286 65 432 10 187-63 347-175 373-114 27-230-94-270-281-18-154-36-305-53-452l83-14h2c118-20 234-40 348-60zm65 434c-22-146-44-291-65-432v-2c-114 19-230 39-348 60h-2l-83 14c17 148 35 298 53 452 41 187 156 307 270 281 112-26 185-186 175-373zm35-1263c60-7 120-13 179-19-52-284-102-556-151-816-56 2-113 4-169 7 45 264 92 539 141 828zm-1066 247c72-9 143-17 213-26-40-387-77-752-113-1097-65 3-131 5-197 8 31 350 63 722 97 1115z"/>
+   <path class="fil4 str3" d="m813 2951c72-9 143-17 213-26-40-387-77-752-113-1097-65 3-131 5-197 8 31 350 63 722 97 1115z"/>
+   <path class="fil4 str3" d="m1879 2704c60-7 120-13 179-19-52-284-102-556-151-816-56 2-113 4-169 7 45 264 92 539 141 828z"/>
+   <path class="fil4 str3" d="m1345 3607c148-26 292-51 433-75-140 24-284 49-431 74h-2zm433-75v2c21 141 43 286 65 432-22-146-44-291-65-432zm0-2c-141 24-285 49-433 75 17 148 35 298 53 452 41 187 156 307 270 281 112-26 185-186 175-373"/>
+   <line y1="4871" x2="878" x1="898" y2="4952" class="fil5 str3"/>
+   <line y1="4469" x2="2428" x1="2441" y2="4540" class="fil5 str3"/>
+   <polyline points="913 1829 900 1859 1011 2933" class="fil5 str4"/>
+  </g>
+ </g>
+<metadata><rdf:RDF><cc:Work><dc:format>image/svg+xml</dc:format><dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/><cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/><dc:publisher><cc:Agent rdf:about="http://openclipart.org/"><dc:title>Openclipart</dc:title></cc:Agent></dc:publisher><dc:title>Happy Electrical Outlet</dc:title><dc:date>2012-12-30T17:47:21</dc:date><dc:description>A happy US style electrical outlet receiving a coin from the top.</dc:description><dc:source>http://openclipart.org/detail/173985/happy-electrial-outlet-by-barrettward-173985</dc:source><dc:creator><cc:Agent><dc:title>barrettward</dc:title></cc:Agent></dc:creator><dc:subject><rdf:Bag><rdf:li>clip art</rdf:li><rdf:li>clipart</rdf:li><rdf:li>coin</rdf:li><rdf:li>electrical</rdf:li><rdf:li>money</rdf:li><rdf:li>outlet</rdf:li><rdf:li>plug</rdf:li><rdf:li>utility</rdf:li></rdf:Bag></dc:subject></cc:Work><cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/"><cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/><cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/><cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/></cc:License></rdf:RDF></metadata></svg>

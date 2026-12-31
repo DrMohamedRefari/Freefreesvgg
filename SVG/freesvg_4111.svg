@@ -1,0 +1,686 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg13669" viewBox="0 0 642.54 739.66" version="1.0">
+  <defs id="defs3">
+    <linearGradient id="linearGradient3567">
+      <stop id="stop3568" stop-color="#806f37" offset="0"/>
+      <stop id="stop3569" stop-color="#bea451" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient7629">
+      <stop id="stop7630" offset="0"/>
+      <stop id="stop7631" stop-color="#806f37" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient1683">
+      <stop id="stop1684" stop-color="#806f37" offset="0"/>
+      <stop id="stop1685" stop-color="#574b25" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient1700">
+      <stop id="stop1701" stop-color="#6d3e8f" offset="0"/>
+      <stop id="stop1702" stop-color="#ad6be6" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient1717">
+      <stop id="stop1718" stop-color="#c6ac72" offset="0"/>
+      <stop id="stop1719" stop-color="#e9cf95" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2618" y2="602.39" xlink:href="#linearGradient1717" spreadMethod="reflect" gradientUnits="userSpaceOnUse" y1="593.44" gradientTransform="matrix(-.0029294 3.5842 -2.6582 -.0021703 1839.2 -813.47)" x2="268.66" x1="294.98"/>
+    <linearGradient id="linearGradient2619" y2="439.53" xlink:href="#linearGradient1717" gradientUnits="userSpaceOnUse" y1="462.83" gradientTransform="matrix(2.9258 0 0 3.2564 -760.82 -1310.6)" x2="413.79" x1="425.93"/>
+    <linearGradient id="linearGradient2620" y2="513.97" xlink:href="#linearGradient1700" gradientUnits="userSpaceOnUse" y1="582.44" gradientTransform="matrix(3.1002 0 0 3.0732 -760.82 -1310.6)" x2="350.65" x1="457.48"/>
+    <linearGradient id="linearGradient2621" y2="740.87" gradientUnits="userSpaceOnUse" y1="723.19" gradientTransform="matrix(4.192 0 0 2.2728 -760.82 -1310.6)" x2="302.14" x1="295.45">
+      <stop id="stop1710" stop-color="#8d0045" offset="0"/>
+      <stop id="stop1711" stop-color="#b7002c" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient2622" xlink:href="#linearGradient1717" gradientUnits="userSpaceOnUse" cy="420.11" cx="426.61" gradientTransform="scale(.94168 1.0619)" r="25.516"/>
+    <linearGradient id="linearGradient2623" y2="349.25" gradientUnits="userSpaceOnUse" y1="349.04" gradientTransform="scale(.77076 1.2974)" x2="512.52" x1="518.57">
+      <stop id="stop7492" stop-color="#e4c681" offset="0"/>
+      <stop id="stop7493" stop-color="#ccb072" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2624" y2="504.45" gradientUnits="userSpaceOnUse" y1="504.05" gradientTransform="scale(1.0865 .92038)" x2="354.89" x1="352.66">
+      <stop id="stop16900" stop-color="#d1855a" offset="0"/>
+      <stop id="stop16901" stop-color="#e9a57f" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2631" y2="67.241" xlink:href="#linearGradient7629" gradientUnits="userSpaceOnUse" y1="40.627" gradientTransform="scale(.68735 1.4549)" x2="297.27" x1="315.94"/>
+    <linearGradient id="linearGradient2632" y2="58.542" xlink:href="#linearGradient7629" gradientUnits="userSpaceOnUse" y1="33.946" gradientTransform="scale(.59544 1.6794)" x2="489.24" x1="453.02"/>
+    <linearGradient id="linearGradient2633" y2="78.716" xlink:href="#linearGradient7629" gradientUnits="userSpaceOnUse" y1="58.941" gradientTransform="matrix(.76732 0 0 1.3032 0 .99829)" x2="90.161" x1="97.389"/>
+    <linearGradient id="linearGradient2634" y2="1173.5" xlink:href="#linearGradient3567" gradientUnits="userSpaceOnUse" y1="1031.1" gradientTransform="matrix(5.5096 0 0 .94404 -351.02 -850.87)" x2="178.21" x1="146.82"/>
+    <linearGradient id="linearGradient2635" y2="143.26" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="143.26" gradientTransform="matrix(.21703 0 0 3.0713 -174.54 -354.34)" x2="873.07" x1="836.71"/>
+    <linearGradient id="linearGradient2636" y2="166.34" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="166.34" gradientTransform="matrix(.64702 0 0 7.0239 -440.81 -905.62)" x2="756.83" x1="797.6"/>
+    <linearGradient id="linearGradient2637" y2="48.069" xlink:href="#linearGradient7629" gradientUnits="userSpaceOnUse" y1="24.863" gradientTransform="scale(.60707 1.6472)" x2="12.328" x1="35.831"/>
+    <linearGradient id="linearGradient2638" y2="487.14" xlink:href="#linearGradient3567" gradientUnits="userSpaceOnUse" y1="542.16" gradientTransform="matrix(2.619 0 0 1.986 -350.83 -852.55)" x2="203.39" x1="145.42"/>
+    <linearGradient id="linearGradient2639" y2="839.43" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="839.43" gradientTransform="matrix(1.7093 0 0 .44630 -139.86 -333.71)" x2="252.18" x1="84.413"/>
+    <linearGradient id="linearGradient2640" y2="74.922" gradientUnits="userSpaceOnUse" y1="35.868" gradientTransform="scale(1.4281 .70023)" x2="69.609" x1="19.275">
+      <stop id="stop7621" stop-color="#fafafa" offset="0"/>
+      <stop id="stop7622" stop-color="#806f37" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3075" y2="1251.6" spreadMethod="reflect" gradientUnits="userSpaceOnUse" y1="1251.6" gradientTransform="scale(2.2605 .44238)" x2="137.13" x1="134.78">
+      <stop id="stop13629" stop-color="#f3d727" offset="0"/>
+      <stop id="stop13630" stop-color="#e0b524" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3076" gradientUnits="userSpaceOnUse" cy="1005.8" cx="170.2" gradientTransform="scale(1.819 .54975)" r="2.6937">
+      <stop id="stop14419" stop-color="#e0b524" offset="0"/>
+      <stop id="stop14420" stop-color="#f3d727" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3161" y2="312.04" xlink:href="#linearGradient1700" gradientUnits="userSpaceOnUse" y1="317.28" gradientTransform="matrix(1.9163 0 0 4.9718 -644.99 -1270.5)" x2="590.95" x1="643.62"/>
+    <linearGradient id="linearGradient3162" y2="602.39" xlink:href="#linearGradient1717" spreadMethod="reflect" gradientUnits="userSpaceOnUse" y1="593.44" gradientTransform="matrix(2.6885 -2.3704 1.758 1.9939 -1301.1 -152.62)" x2="268.66" x1="294.98"/>
+    <linearGradient id="linearGradient3317" y2="143.26" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="143.26" gradientTransform="matrix(.62244 0 0 8.3562 -348.16 -853.66)" x2="873.07" x1="836.71"/>
+    <linearGradient id="linearGradient3318" y2="166.34" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="166.34" gradientTransform="matrix(.71067 0 0 7.3188 -347.97 -853.44)" x2="756.83" x1="797.6"/>
+    <linearGradient id="linearGradient3319" y2="143.26" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="143.26" gradientTransform="matrix(.55276 0 0 7.8324 75.809 -946.7)" x2="873.07" x1="836.71"/>
+    <linearGradient id="linearGradient3320" y2="166.34" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="166.34" gradientTransform="matrix(.63111 0 0 6.8601 76.186 -946.48)" x2="756.83" x1="797.6"/>
+    <linearGradient id="linearGradient3321" y2="143.26" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="143.26" gradientTransform="matrix(.56670 0 0 8.0195 247.71 -881.41)" x2="873.07" x1="836.71"/>
+    <linearGradient id="linearGradient3322" y2="166.34" xlink:href="#linearGradient1683" gradientUnits="userSpaceOnUse" y1="166.34" gradientTransform="matrix(.64702 0 0 7.0239 248.09 -881.19)" x2="756.83" x1="797.6"/>
+  </defs>
+  <g id="layer1" transform="translate(-39.996 -14.383)">
+    <path id="path13301" d="m280.91 234.72c-7.38-12.86-12.72-21.98-20.11-34.84 0.21-7.07 1.8-14.72 0.64-21.55-0.56-3.31-2.46-8.1-4.59-13.31-1.06-2.6-2.18-5.3-3.22-7.97s-0.55-8.44-2.74-7.77c-4.62 1.19-5.34 5.91-5.04 8.4 0.53 4.5 4.49 10.71 4.16 13.13-6.25-5.35-8.51-11.6-10.46-16.37-1.87-4.59 1.23-7.16 3.56-10.82 0.85-1.35 1.82-2.97-0.24-5.4-1.72-2.02-6.39 0.65-8.58 2.6-2 1.79-5.14 9.78-3.91 13.13 2.31 6.3 3.96 7.87 4.13 10.71-3.18-3.97-1.15-11.11-9.06-4.5-3.63 3.02-1.49 4.71 0.19 8.25-2.29-2.25-3.16-5.87-6.89-2.17-3.82 3.8-2.48 3.77 0.01 6.88-2.54-2.98-3.73-2.78-4.57-0.86-0.76 1.74-3.47 3.38 2.23 9.78 6.81 18.08 28.96 38.56 38.15 61.42" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient2618)"/>
+    <path id="path1712" d="m425.59 163.07l16.66-39.99 42.21-7.22 28.89 32.77-58.88 54.43-28.88-39.99z" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient2619)"/>
+    <g id="g13507" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -752.97 -1335.8)">
+      <g id="g13500">
+        <path id="path13358" d="m371.45 651.8c-2.01 0.44-3.55 1.75-3.37 2.65 0.28 1.39 2.48 3.38 4.2 3.87 2.77 0.78 5.49-0.19 8.95-0.23 2.72-0.03 3.58-2.54 7.95-3.09 3.13-0.39 6.49 0.63 9.67 0.44 1.71-0.1 4.02-0.56 5.03-1.32 0.39-0.29-0.55-1.22-0.83-1.83" stroke-width=".25pt" fill="#5d3909" fill-rule="evenodd"/>
+        <path id="path13337" d="m391.5 599.42c-0.16 13.06 0.89 26.67 0.84 40.29-0.05 0.93-6.76 5.21-10.86 9.53-1.01 1.07-4.22 0.51-5.7 0.86-1.14 0.27-2.14 0.58-3.12 0.98-0.13 0.05-1.7 0.5-1.83 0.9-0.14 0.4-0.16 0.8 1.9 0.17-1.99 0.4-2.56 0.8-2.78 1.39-0.22 0.6 0.16 1.29 1.34 1.64-1.56 0.37-0.66 0.02-0.68 0.64 0.16 1.04 0.41 1.62 1.89 1.54 1.36-0.07 2.36-0.16 3.7-0.14 1.05 0.03 2.5 0.73 3.49 0.3 0 0 6.95-3.36 10-3.52 2.88-0.15 10.62 0.55 10.62 0.55 4.2-0.1 4.2-2.17 3.91-4.06-0.34-2.25-1.14-4.48-1.1-6.72 0.06-2.81 0.94-5.63 1.41-8.44 1.46-11.66 1.27-22.66-0.48-35.42" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+        <g id="g13355">
+          <path id="path13352" d="m371.07 657.03c-0.6-0.91-0.83-2.03-0.68-2.72 0.4-1.84 2.58-1.04 3.91-1.41 1.5-0.42 3.07-0.63 4.61-0.94" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+          <path id="path13354" d="m370.65 653.7c0.78 0.2 1.79 0.42 2.6 0.5 0.25-0.3 0.38-0.75 0.25-1.13" stroke-width=".125" fill="none"/>
+        </g>
+        <path id="path13359" d="m375.82 649.97c2.24 0.72 3.08 1.02 2.92 1.99 1.87 1.1 2.69 2.36 3.04 4.53l1.71-0.72c-0.12-1.6-0.25-3.09-2.04-4.47 0.98-0.85 1.95-1.69 2.93-2.54 2.41 1.2 2.89 3.44 2.93 5.58 0.75-0.13 1.51-0.26 2.26-0.39 0.3-2.48-1.07-5.25-3.42-6.79 1.32-1.02 2.65-2.03 3.97-3.04 2.18 3.17 3.47 6.39 4.53 9.83 0.76 0.09 1.51 0.19 2.27 0.28-0.98-4.38-2.56-7.5-4.75-11.49 2.8 1.64 5.65 1.67 8.56 1.77-1.91 3.22-3.28 6.44-4.92 9.66 0.94 0.04 1.88 0.08 2.82 0.11 1.47-3.42 2.95-6.85 4.42-10.27 0.06-0.66 0.11-1.33 0.17-1.99-3.87 0.09-7.63-0.2-11.27-1.88-3.67 3.13-7.33 6.26-11 9.39-1.71 0.15-3.42 0.3-5.13 0.44z" stroke-width=".25pt" fill="#5d3909"/>
+      </g>
+      <g id="g13437" transform="matrix(.99996 -.0084515 .0084515 .99996 -8.7392 -1.1456)">
+        <path id="path13373" d="m401.65 658.12c-3.88 0.55-5.49 2.52-5.36 3.42 0.45 3.1 2.48 3.38 4.2 3.87 2.77 0.78 5.5-0.19 8.95-0.22 2.72-0.03 4.08-1.23 8.45-1.77 3.13-0.39 5.99-0.69 9.17-0.89 1.72-0.1 4.02-0.56 5.03-1.32 0.39-0.29-0.55-1.22-0.83-1.82" stroke-width=".25pt" fill="#5d3909" fill-rule="evenodd"/>
+        <path id="path13374" d="m419.71 606.51c-0.78 13.06 1.05 26.67 0.85 40.29-0.06 0.93-6.77 5.21-10.86 9.53-1.02 1.07-4.23 0.51-5.71 0.86-1.13 0.27 2.92 7.85 3.91 7.42 0 0 6.62-1.15 9.94-1.91 2.82-0.65 10.68-1.06 10.68-1.06 4.2-0.1 4.2-2.16 3.91-4.06-0.34-2.24-1.14-4.48-1.09-6.72 0.06-2.81 0.93-5.63 1.4-8.44 0.68-11.81 1.27-22.66-0.47-35.42" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+        <g id="g13421">
+          <g id="g13418">
+            <path id="path13403" d="m405.28 657.03c-1.12 0.11-2.25 0.19-3.37 0.33-0.65 0.08-1.18 0.3-1.95 0.35-1.24 0.09-3.23 0.32-3.24 1.18-0.01 1.25 0.95 2.68 2.15 2.42 3.79-0.83 5.95-1.7 9.29-2.15" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+            <path id="path13417" d="m396.71 659.39c1.08-0.01 2.11-0.23 3.15-0.58 0.23-0.26 0.32-0.63 0.28-1.07" stroke-width=".14375" fill="none"/>
+          </g>
+          <g id="g13414">
+            <path id="path13404" d="m406.69 661.76c-2.47 0.38-4.71 1.47-6.91 1.35-1.44-0.08-2.19-2.1-1.55-2.33 2.03-0.75 5.59-1.64 9.24-1.98" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+            <path id="path13413" d="m398.06 661.19c0.58-0.01 1.27-0.12 1.88-0.3 0.28-0.09 0.39-0.33 0.38-0.61" stroke-width=".125" fill="none"/>
+          </g>
+          <g id="g13410">
+            <path id="path13402" d="m407.24 662.66c-2.47 0.37-4.71 1.47-6.91 1.35-1.44-0.09-2.19-2.1-1.55-2.33 2.03-0.75 5.59-1.64 9.24-1.99" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+            <path id="path13409" d="m398.68 662.23c0.57-0.08 1.24-0.26 1.83-0.52 0.27-0.12 0.34-0.36 0.31-0.65" stroke-width=".125" fill="none"/>
+          </g>
+          <g id="g13406">
+            <path id="path13398" d="m410.92 664.13c-2.47 0.37-4.71 1.47-6.91 1.34-1.44-0.08-2.19-2.09-1.55-2.33 2.03-0.74 5.59-1.63 9.24-1.98" fill-rule="evenodd" transform="translate(-2.4278 -.86474)" stroke-width=".25pt" fill="#c6ac72"/>
+            <path id="path13405" d="m399.95 662.93c0.58-0.08 1.25-0.26 1.83-0.52 0.27-0.12 0.35-0.36 0.31-0.65" stroke-width=".125" fill="none"/>
+          </g>
+          <g id="g13394">
+            <path id="path13391" d="m410.92 664.13c-2.47 0.37-5.21 1.25-7.4 1.12-1.45-0.08-1.98-1.87-1.33-2.11 2.03-0.74 4.98-1.52 8.63-1.87" stroke-width=".25pt" fill="#c6ac72" fill-rule="evenodd"/>
+            <path id="path13392" d="m402.06 663.4l1.87-0.17 0.39-0.61" stroke-width=".125" fill="none"/>
+          </g>
+        </g>
+        <path id="path13378" d="m404.03 657.07c1.44 0.42 1.67 0.91 2.06 1.82 3.25 0.55 4.05 3.24 4.13 5.52 0.57-0.24 0.92-0.14 1.49-0.38 0.42-2.38-0.26-4.26-2.05-5.64 0.98-0.85 1.96-1.69 2.93-2.54 2.41 1.2 3.61 4.94 3.65 7.07 0.75-0.13 1.51-0.26 2.26-0.39 0.3-2.48-1.78-6.73-4.14-8.28 1.32-1.01 2.65-2.03 3.98-3.04 2.17 3.17 3.46 7.22 4.53 10.66 0.75 0.09 1.73-0.03 2.48 0.06-0.97-4.39-2.78-8.11-4.97-12.1 2.8 1.64 5.65 1.67 8.56 1.77-1.91 3.22-3.11 6.88-4.75 10.11 0.94 0.03 1.94 0.13 2.87 0.16 1.48-3.42 2.73-7.35 4.2-10.77 0.06-0.66 0.11-1.33 0.17-1.99-3.87 0.09-7.62-0.2-11.27-1.88-3.67 3.13-7.33 6.26-10.99 9.39-1.72 0.15-3.43 0.3-5.14 0.45z" stroke-width=".25pt" fill="#5d3909"/>
+      </g>
+    </g>
+    <path id="path1078" d="m427.81 158.07c26.29 20.74 74.8-1.85 81.09-14.44 10.74 3.42 19.5 9.68 29.55 24.29 31.99 46.51 15.31 84.48 17.89 170.3 11.11 60.73 26.99 166.81 38.1 227.54-67.39 3.33-105.9 1.11-173.3 4.44 7.41-65.17 3.71-154.78 11.11-219.95-0.37-18.51-9.37-39.9-16.08-95.88-12.61 34.5-45.94 52.12-67.69 51.18-21.6-0.95-77.5-24.98-108.37-60.75 6.83-17.7 11.82-33.92 25.89-39.25 23.3 22.42 58.18 34.3 88.96 35.93 7.21-22.73 4.82-11.72 12.5-27.18 15.37-30.92 33.31-48.32 60.35-56.23z" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient2620)"/>
+    <path id="path1704" d="m424.75 311.43l6.39 35.49 135.53 47.77-5.56-35.55-136.36-47.71z" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient2621)"/>
+    <g id="g2167" transform="matrix(3.0867 0 0 3.0867 -644.99 -1270.5)">
+      <path id="path16917" d="m378.25 466.95l0.54 2.25 7.78-3.06-1.8-3.19-6.52 4z" fill-rule="evenodd" transform="translate(-37.526 -12.995)" stroke="#000" stroke-width=".25pt" fill="#fff"/>
+      <path id="path1720" d="m383.54 465.23c0.52 1.35 0.64 4.45 4.33 3.98 7.19-0.93 11.04-3.44 16.47-6.71 1.86-6.66 4.32-15.63 1.8-19.79-2.52-4.17-12.87-5.61-18-4.68s-9.41 6-8.27 9.53c1.08 1.14 1.78 3.11 1.62 4.32-0.26 1.96-2.41 4.28-1.8 6.6 0.27 1.34 4.29-1.24 3.31 1.72-0.78 2.39 0.26 3.16 0.38 3.89 2.4-0.34 3.3-1.82 4.45-1.97 1.04-0.14 0.15 0.76-0.57 1.43-0.98 0.91-2.33 1.08-3.72 1.68z" fill-rule="evenodd" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" stroke="#000" stroke-width=".25pt" fill="url(#radialGradient2622)"/>
+      <path id="path1725" d="m379.51 447.92c4.61-2.7 9.11-5.92 12.05-4.85 1.55 0.55 2.91 3.14 3.69 5.48 1.19-1.87 4.22-0.46 4.63 1.76 0.53 2.78 0.07 4.07 0.86 7.33 0.99 4.11 4.32 3.67 5.22 1.8 1.68-3.47 3.99-12.09 2.52-15.47-1.47-3.39-6.56-6.67-10.44-7.56-4.22-0.97-9.83 0.33-13.86 1.98-1.85 0.75-6.29 5.1-4.67 9.53z" fill-rule="evenodd" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" stroke="#000" stroke-width=".25pt" fill="#83620a"/>
+      <path id="path1726" d="m385.34 447.17c0.29-0.15-0.33-0.58-0.68-0.51-1.31 0.27-2.67 0.29-4.45 1.34-0.94 0.56 3.98-0.26 5.13-0.83z" fill="#83620a" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" fill-rule="evenodd"/>
+      <g id="g7481" fill-rule="evenodd" stroke="#000" stroke-width="3.75" transform="matrix(.13039 -.043382 .042409 .12747 315.16 417.93)">
+        <path id="path553" stroke-linejoin="bevel" d="m126.19 170.64s12.04 4.85 17.09 9.41c5.04 6.9 3.49 10.87 3.2 15.92-0.29 6.6-18.54 16.6-27.86 12.52-5.43-35.92 12.62-36.59 7.57-37.85z" fill="#fff" transform="translate(1.5536 3.884)"/>
+        <path id="path552" d="m126.19 161.8s-6.31 8.84-7.57 18.93c-1.26 10.1-2.52 20.19 2.53 18.93 5.04-1.26 8.83 0 11.35-10.1 2.53-10.09-1.26-27.76-6.31-27.76z" fill="#00f" transform="translate(1.5536 12.718)"/>
+        <path id="path554" d="m118.85 185.39h3.89c2.33 0 3.1 2.33 3.1 5.44s-2.33 8.54-6.21 8.54c-3.89 1.56-0.78-11.65-0.78-13.98z" transform="translate(1.5536 3.884)"/>
+      </g>
+      <path id="path7490" d="m396.49 452.05c-0.34 0.21-0.73 0.96-1.3 0.26-0.37-0.44-0.57-2.01-0.3-2.75 0.59-1.62 1.87-1.99 2.59-1.74 1.8 0.61 2.63 2.08 2.55 3.3-0.14 2.02-1.05 3.72-1.72 4.85-0.83 1.4-2.51 0.98-2.51-0.69 0-0.81 0.37-0.7 0.79-1.13" fill-rule="evenodd" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" stroke="#000" stroke-width=".23244pt" fill="url(#linearGradient2623)"/>
+      <path id="path7496" d="m396.04 450.58c-0.02-0.85 0.82-1.44 1.27-1.4 0.57 0.04 1.76 0.91 1.65 1.97" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" stroke="#000" stroke-width=".25pt" fill="none"/>
+      <path id="path16898" d="m383.19 464.25c2.85-0.47 4.01-2.42 5.18-2.13-1.38 2.08-3.75 2.34-5.05 2.93 0.25 0.59 0.66 0.36 1.16 0.19 1.37-0.46 3.52-1.82 4.24-3.21-1.21-0.44-3.79 0.9-5.02 1.26-0.41 0.12-0.54 0.48-0.51 0.96z" fill-rule="evenodd" transform="matrix(1.3942 0 0 1.363 -194.53 -177.87)" stroke="#000" stroke-width=".125" fill="url(#linearGradient2624)"/>
+    </g>
+    <g id="g14269" fill-rule="evenodd" transform="matrix(-2.2278 0 0 2.2278 690.41 354.74)">
+      <path id="path1689" d="m172.97 205.85v267.09l20.37 14.29v-276.02l-20.37-5.36z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".57016pt" fill="url(#linearGradient3317)"/>
+      <path id="path2315" d="m193.75 213.33l-0.32 273.92 26.71-4.82v-272.67l-26.39 3.57z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".57016pt" fill="url(#linearGradient3318)"/>
+      <path id="path4821" d="m538.6 46.4l0.19 251.02 17.89 12.72v-258.72l-18.08-5.02z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".52018pt" fill="url(#linearGradient3319)"/>
+      <path id="path4822" d="m557.26 53.423l-0.28 256.75 23.72-4.33v-255.77l-23.44 3.353z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".52018pt" fill="url(#linearGradient3320)"/>
+      <path id="path4825" d="m722.17 135.41v257l18.54 13.04v-264.9l-18.54-5.14z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".53295pt" fill="url(#linearGradient3321)"/>
+      <path id="path4826" d="m741.29 142.6l-0.29 262.88 24.32-4.51v-261.8l-24.03 3.43z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".53295pt" fill="url(#linearGradient3322)"/>
+      <path id="path7639" opacity=".8" d="m201.08 59.996l-0.14 9.27s-0.57-1.569 1.71-3.28c2.28-1.712-0.28 11.694-0.28 11.694s2.71-10.268 3.56-6.988c0.86 3.28 1.57 15.117 1.57 15.117s3.42-11.124 4.99-7.273c1.57 3.85 4.28 14.261 4.28 14.261l0.14-33.942-15.83 1.141z" stroke-width="0" fill="url(#linearGradient2631)"/>
+      <path id="path8276" opacity=".49765" d="m270.96 50.441l0.15 46.492c0.14 0 0.57-7.559 2.28-7.416 1.85-0.428 4.28 1.283 4.28 1.426 0 0-5.71-13.691-2.71-12.693 2.85 0.999 5.7 3.851 5.42 3.708 0.14 0-4.14-18.254-1.29-16.4s3.43 5.562 3.85 5.99c0.57-0.428-1.85-8.985-0.14-9.841 2-0.855 4.42 8.272 4.42 8.272l0.43-21.82-16.69 2.282z" stroke-width="0" fill="url(#linearGradient2632)"/>
+      <path id="path8282" opacity=".6" d="m60.895 76.682l-0.142 6.275s0.142-2.425 2.282-1.427c2.139 0.999 5.562 8.557 5.562 8.557s0.57-5.99 2.139-3.565c1.568 2.424 1.711 9.27 1.711 9.27s2.425-11.124 3.851-5.134c1.426 5.989 2.424 16.542 2.424 16.542v-27.524l-10.125 1.569-7.702-4.563z" stroke-width="0" fill="url(#linearGradient2633)"/>
+      <path id="path2941" d="m190.8 224.37v11.69l584.47-88.12v-11.37l-584.35 87.69" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".57016pt" fill="url(#linearGradient2634)"/>
+      <path id="path5455" d="m7.1689 35.081l0.0722 98.509 7.0279 4.91v-101.45l-7.1001-1.969z" stroke="#000" stroke-width=".20411pt" fill="url(#linearGradient2635)"/>
+      <path id="path5456" d="m52.387 118.16l-0.284 262.88 24.127-4.73 0.189-261.58-24.032 3.43z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".53295pt" fill="url(#linearGradient2636)"/>
+      <path id="path8908" opacity=".5" d="m7.1598 38.296v6.151s1.4118-1.714 2.8236-0.403c1.4116 1.311 0.7336 6.517 0.7336 6.517s1.591-3.06 2.931-2.713c1.398 0.362 2.564 4.134 2.529 5.258-0.032 1.113-1.252 11.308-1.252 11.308s2.009-4.891 3.32-4.488-2.695 12.493-2.796 12.594c0.109-0.032 2.838-5.574 4.048-2.75 1.21 2.823-2.584 10.623-2.542 10.623 0.142 0.101 2.98-4.823 3.888-3.21 0.907 1.614 2.427 17.111 2.427 17.111l0.428-43.897-16.538-12.101z" stroke-width="0" fill="url(#linearGradient2637)"/>
+      <path id="path4191" d="m190.65 235.89l-166.12-116.86-0.132-9.7 166.27 115.05-0.02 11.51z" transform="matrix(.38298 0 0 .38298 -5.5718 -7.5054)" stroke="#000" stroke-width=".57016pt" fill="url(#linearGradient2638)"/>
+      <path id="path4829" stroke-linejoin="round" d="m3.8345 34.427l63.688 43.789 224.13-33.526-80.87-41.052-206.95 30.789z" stroke="#000" stroke-width=".60048" fill="url(#linearGradient2639)"/>
+      <path id="path7634" opacity=".23474" d="m51.228 66.33c0.202 0.201-47.396-32.068-47.396-32.068s15.328-1.614 22.589-3.227c7.26-1.613 70.388-12.908 73.211-10.891 2.828 2.017-17.345 10.286-17.345 10.286s-7.26-2.017-12.101 1.21c-4.84 3.227-4.034 8.874-4.034 8.874s-5.647-6.454-12.907-5.244c-7.261 1.21 4.84 9.681 4.84 9.681s-14.118-8.471-20.975-4.033c-6.857 4.437 14.32 25.008 14.118 25.412z" stroke-width="0" fill="url(#linearGradient2640)"/>
+    </g>
+    <g id="g2085" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -992.69 -1250)">
+      <g id="g1995" transform="matrix(-1 0 0 1 745.59 -15.592)">
+        <path id="path1996" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1997" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1998" transform="matrix(-1 0 0 1 745.85 -17.132)">
+        <path id="path1999" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2000" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2001" transform="matrix(-1 0 0 1 755.75 -14.88)">
+        <path id="path2002" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2003" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2004" transform="matrix(-1 0 0 1 748.83 -12.501)">
+        <path id="path2005" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2006" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2007" transform="matrix(-1 0 0 1 755.69 -16.272)">
+        <path id="path2008" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2009" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2010" transform="matrix(-1 0 0 1 749.27 -14.111)">
+        <path id="path2011" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2012" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2013" transform="matrix(-1 0 0 1 745.68 -18.67)">
+        <path id="path2014" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2015" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2016" transform="matrix(-1 0 0 1 745.76 -20.03)">
+        <path id="path2017" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2018" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2019" transform="matrix(-1 0 0 1 756.56 -17.778)">
+        <path id="path2020" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2021" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2022" transform="matrix(-1 0 0 1 748.74 -15.219)">
+        <path id="path2023" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2024" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2025" transform="matrix(-1 0 0 1 755.96 -19.53)">
+        <path id="path2026" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2027" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2028" transform="matrix(-1 0 0 1 749.18 -16.469)">
+        <path id="path2029" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2030" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2031" transform="matrix(-1 0 0 1 745.5 -21.369)">
+        <path id="path2032" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2033" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2034" transform="matrix(-1 0 0 1 745.94 -23.089)">
+        <path id="path2035" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2036" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2037" transform="matrix(-1 0 0 1 756.38 -20.657)">
+        <path id="path2038" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2039" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2040" transform="matrix(-1 0 0 1 749.64 -18.098)">
+        <path id="path2041" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2042" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2043" transform="matrix(-1 0 0 1 756.86 -22.229)">
+        <path id="path2044" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2045" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g2046" transform="matrix(-1 0 0 1 749 -19.348)">
+        <path id="path2047" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path2048" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g1389" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -628.25 -1288)">
+      <g id="g1390" transform="translate(37.75 3.4436)">
+        <path id="path1391" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1392" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1393" transform="translate(38.367 1.962)">
+        <path id="path1394" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1395" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1396" transform="translate(37.985 .56234)">
+        <path id="path1397" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1398" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1399" transform="translate(38.112 -.83732)">
+        <path id="path1400" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1401" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1402" transform="translate(38.112 -2.3642)">
+        <path id="path1403" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1404" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1405" transform="translate(38.367 -3.7639)">
+        <path id="path1406" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1407" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1408" transform="matrix(-1 0 0 1 658.1 -5.1938)">
+        <path id="path1409" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1410" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1411" transform="matrix(-1 0 0 1 657.48 -6.6754)">
+        <path id="path1412" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1413" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1414" transform="matrix(-1 0 0 1 657.87 -8.0751)">
+        <path id="path1415" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1416" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1417" transform="matrix(-1 0 0 1 657.74 -9.4747)">
+        <path id="path1418" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1419" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1420" transform="matrix(-1 0 0 1 657.74 -11.002)">
+        <path id="path1421" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1422" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1423" transform="matrix(-1 0 0 1 657.48 -12.401)">
+        <path id="path1424" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1425" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g14628" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1541.5 -1278.8)">
+      <g id="g14629" transform="translate(37.75 3.4436)">
+        <path id="path14630" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14631" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14632" transform="translate(38.367 1.962)">
+        <path id="path14633" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14634" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14635" transform="translate(37.985 .56234)">
+        <path id="path14636" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14637" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14638" transform="translate(38.112 -.83732)">
+        <path id="path14639" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14640" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14641" transform="translate(38.112 -2.3642)">
+        <path id="path14642" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14643" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14644" transform="translate(38.367 -3.7639)">
+        <path id="path14645" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14646" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14647" transform="matrix(-1 0 0 1 658.1 -5.1938)">
+        <path id="path14648" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14649" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14650" transform="matrix(-1 0 0 1 657.48 -6.6754)">
+        <path id="path14651" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14652" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14653" transform="matrix(-1 0 0 1 657.87 -8.0751)">
+        <path id="path14654" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14655" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14656" transform="matrix(-1 0 0 1 657.74 -9.4747)">
+        <path id="path14657" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14658" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14659" transform="matrix(-1 0 0 1 657.74 -11.002)">
+        <path id="path14660" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14661" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14662" transform="matrix(-1 0 0 1 657.48 -12.401)">
+        <path id="path14663" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14664" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g1623" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -602.15 -1225.1)">
+      <g id="g1624" transform="matrix(-1 0 0 1 639.09 -20.025)">
+        <path id="path1625" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1626" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1627" transform="matrix(-1 0 0 1 638.86 -21.38)">
+        <path id="path1628" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1629" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1630" transform="matrix(-1 0 0 1 638.6 -22.907)">
+        <path id="path1631" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1632" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1633" transform="matrix(-1 0 0 1 638.48 -24.306)">
+        <path id="path1634" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1635" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1636" transform="matrix(-1 0 0 1 638.73 -25.833)">
+        <path id="path1637" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1638" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1639" transform="matrix(-1 0 0 1 638.35 -27.233)">
+        <path id="path1640" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1641" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1642" transform="translate(19.124 -28.663)">
+        <path id="path1643" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1644" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1645" transform="translate(18.977 -30.144)">
+        <path id="path1646" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1647" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1648" transform="translate(19.105 -31.544)">
+        <path id="path1649" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1650" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1651" transform="translate(19.105 -32.944)">
+        <path id="path1652" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1653" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1654" transform="translate(19.105 -34.216)">
+        <path id="path1655" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1656" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g14591" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -639.99 -1271.6)">
+      <g id="g14531" transform="translate(37.75 3.4436)">
+        <path id="path14532" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14533" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14534" transform="translate(38.367 1.962)">
+        <path id="path14535" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14536" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14537" transform="translate(37.985 .56234)">
+        <path id="path14538" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14539" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14540" transform="translate(38.112 -.83732)">
+        <path id="path14541" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14542" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14543" transform="translate(38.112 -2.3642)">
+        <path id="path14544" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14545" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14546" transform="translate(38.367 -3.7639)">
+        <path id="path14547" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14548" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14561" transform="matrix(-1 0 0 1 658.1 -5.1938)">
+        <path id="path14562" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14563" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14564" transform="matrix(-1 0 0 1 657.48 -6.6754)">
+        <path id="path14565" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14566" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14567" transform="matrix(-1 0 0 1 657.87 -8.0751)">
+        <path id="path14568" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14569" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14570" transform="matrix(-1 0 0 1 657.74 -9.4747)">
+        <path id="path14571" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14572" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14573" transform="matrix(-1 0 0 1 657.74 -11.002)">
+        <path id="path14574" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14575" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14576" transform="matrix(-1 0 0 1 657.48 -12.401)">
+        <path id="path14577" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14578" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g14500" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -644.99 -1270.5)">
+      <g id="g14421" transform="translate(47.079 5.7258)">
+        <path id="path14409" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14408" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14426" transform="translate(47.696 4.2442)">
+        <path id="path14427" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14428" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14431" transform="translate(47.314 2.8446)">
+        <path id="path14432" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14433" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14436" transform="translate(47.441 1.4449)">
+        <path id="path14437" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14438" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14441" transform="translate(47.441 -.081974)">
+        <path id="path14442" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14443" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14446" transform="translate(47.696 -1.4816)">
+        <path id="path14447" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14448" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g14481" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1515.5 -1298.8)">
+      <g id="g14451" transform="translate(33.518 6.3211)">
+        <path id="path14452" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14453" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14454" transform="translate(34.135 4.8394)">
+        <path id="path14455" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14456" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14457" transform="translate(33.753 3.4398)">
+        <path id="path14458" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14459" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14460" transform="translate(33.88 2.0401)">
+        <path id="path14461" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14462" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14463" transform="translate(33.88 .51325)">
+        <path id="path14464" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14465" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g14466" transform="translate(34.135 -.88640)">
+        <path id="path14467" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path14468" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <path id="path14398" d="m516.1 321.5c-4.76 14.06-8.05 24.09-12.81 38.15-5.44 4.52-12.22 8.39-16.57 13.78-2.11 2.61-4.45 7.21-6.94 12.25-1.24 2.52-2.53 5.15-3.84 7.69-1.31 2.55-5.96 6-4.01 7.19 3.95 2.68 7.96 0.1 9.63-1.77 3.02-3.38 5.06-10.46 7.09-11.81 0.12 8.22-3.47 13.89-6.47 23.33-3.01 9.44-9.29 15.34-3.55 17.75 5.55 2.32 11.63-21.38 15.67-25.4 1.15 6.11-14.87 34.07-7.61 35.11 7.44 1.08 13.12-28 16.29-30.94 1.02 4.25-10.64 29.74-4.2 31.74 6.24 1.93 9.48-27.3 12.32-30.26 0.54 4.22-4.74 22.6 0.03 24.58 4.63 1.91 6.42-16.93 8.17-28.17 9.05-17.07 9.74-47.23 20.79-69.25" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient3162)"/>
+    <path id="path14393" d="m513.63 157c11.09-20.45 52.42 15.81 54.98 31.42 12.63 77.05 5.5 137.2-33.78 190.09-17.54-4.19-35.08-8.38-52.62-12.57 32.2-65.46 20.39-188.61 31.42-208.94z" fill-rule="evenodd" stroke="#000" stroke-width=".77167pt" fill="url(#linearGradient3161)"/>
+    <g id="g1843" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -671.31 -1289)">
+      <g id="g1844" transform="translate(33.518 6.3211)">
+        <path id="path1845" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1846" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1847" transform="translate(34.135 4.8394)">
+        <path id="path1848" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1849" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1850" transform="translate(33.753 3.4398)">
+        <path id="path1851" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1852" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1853" transform="translate(33.88 2.0401)">
+        <path id="path1854" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1855" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1856" transform="translate(33.88 .51325)">
+        <path id="path1857" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1858" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1859" transform="translate(34.135 -.88640)">
+        <path id="path1860" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1861" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g1812" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1459 -1275.6)">
+      <g id="g1813" transform="translate(33.518 6.3211)">
+        <path id="path1814" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1815" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1816" transform="translate(34.135 4.8394)">
+        <path id="path1817" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1818" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1819" transform="translate(33.753 3.4398)">
+        <path id="path1820" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1821" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1822" transform="translate(33.88 2.0401)">
+        <path id="path1823" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1824" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1825" transform="translate(33.88 .51325)">
+        <path id="path1826" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1827" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1828" transform="translate(34.135 -.88640)">
+        <path id="path1829" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1830" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g1567" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -590.01 -1186.1)">
+      <g id="g1451" transform="matrix(-1 0 0 1 639.09 -20.025)">
+        <path id="path1452" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1453" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1454" transform="matrix(-1 0 0 1 638.86 -21.38)">
+        <path id="path1455" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1456" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1457" transform="matrix(-1 0 0 1 638.6 -22.907)">
+        <path id="path1458" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1459" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1460" transform="matrix(-1 0 0 1 638.48 -24.306)">
+        <path id="path1461" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1462" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1463" transform="matrix(-1 0 0 1 638.73 -25.833)">
+        <path id="path1464" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1465" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1466" transform="matrix(-1 0 0 1 638.35 -27.233)">
+        <path id="path1467" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1468" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1469" transform="translate(19.124 -28.663)">
+        <path id="path1470" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1471" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1472" transform="translate(18.977 -30.144)">
+        <path id="path1473" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1474" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1475" transform="translate(19.105 -31.544)">
+        <path id="path1476" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1477" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1478" transform="translate(19.105 -32.944)">
+        <path id="path1479" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1480" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+      <g id="g1481" transform="translate(19.105 -34.216)">
+        <path id="path1482" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+        <path id="path1483" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+      </g>
+    </g>
+    <g id="g1484" stroke="#000" transform="matrix(3.0867 0 0 3.0867 -509.83 -1331.3)">
+      <path id="path1485" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1486" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1878" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1508.9 -1276.1)">
+      <path id="path1879" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1880" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1884" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1509.7 -1280.9)">
+      <path id="path1885" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1886" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1887" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1540.2 -1273.9)">
+      <path id="path1888" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1889" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1890" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1518.9 -1266.6)">
+      <path id="path1891" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1892" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1881" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1540 -1278.2)">
+      <path id="path1882" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1883" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1875" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1520.2 -1271.5)">
+      <path id="path1876" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1877" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1935" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1509.1 -1285.6)">
+      <path id="path1936" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1937" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1938" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1509.4 -1289.8)">
+      <path id="path1939" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1940" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1941" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1542.7 -1282.9)">
+      <path id="path1942" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1943" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1944" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1518.6 -1275)">
+      <path id="path1945" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1946" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1947" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1540.9 -1288.3)">
+      <path id="path1948" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1949" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1950" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1519.9 -1278.8)">
+      <path id="path1951" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1952" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1965" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1508.6 -1293.9)">
+      <path id="path1966" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1967" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1968" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1509.9 -1299.3)">
+      <path id="path1969" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1970" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1971" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1542.1 -1291.8)">
+      <path id="path1972" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1973" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1974" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1521.4 -1283.9)">
+      <path id="path1975" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1976" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1977" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1543.7 -1296.6)">
+      <path id="path1978" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1979" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g1980" stroke="#000" transform="matrix(-3.0867 0 0 3.0867 1519.4 -1287.7)">
+      <path id="path1981" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path1982" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+    <g id="g2179" stroke="#000" transform="matrix(-2.543 1.7494 1.7494 2.543 72.152 -1806.5)">
+      <path id="path2180" d="m304.83 552.94l0.04 1.56c2.25 1.25 6.65 1.35 9.47-0.07l0.03-1.55" stroke-width=".25pt" fill="url(#linearGradient3075)" fill-rule="evenodd"/>
+      <path id="path2181" stroke-linejoin="round" d="m314.37 552.92a4.7686 1.3496 0 1 1 -9.54 0 4.7686 1.3496 0 1 1 9.54 0z" stroke-width=".2625" fill="url(#radialGradient3076)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Anonymous_d410e5e9</dc:title>
+        <dc:date>2007-12-09T04:05:06</dc:date>
+        <dc:description>clip art, clipart, </dc:description>
+        <dc:source>http://openclipart.org/detail/175726/Clipart-by-Anonymous</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>coin</rdf:li>
+            <rdf:li>gold</rdf:li>
+            <rdf:li>history</rdf:li>
+            <rdf:li>money</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

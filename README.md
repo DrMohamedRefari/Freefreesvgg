@@ -4790,10 +4790,25 @@
 | Vector image of beige or brown cup of coffee next to sack of coffee beans. Coffeecup and coffeebeans bag illustration. | freesvg_3975.svg |
 | Vector image of baby bottle with a teat. Icon illustration of baby feeding utensil with a nipple. | freesvg_3977.svg |
 | Vector image of tea pot or kettle. Red graphics of teapot with shadow. | freesvg_3978.svg |
+| Vector image of baby bottle with a teat. Color illustration of baby feeding utensil with a nipple. | freesvg_3979.svg |
 | Simple tumbler glass with ice cubes vector image. Pale blue and grey illustration of glass. | freesvg_3980.svg |
+| Simple vector icon for soft drinks. Black and white graphics illustration of fuzzy drink. | freesvg_3981.svg |
 | Vector image of bottle and glass of red wine. Illustration of alcoholic drink with reflections. | freesvg_3982.svg |
 | Simple vector image of transparent glass half filled with water. Greyscale graphics of drinkware. | freesvg_3983.svg |
+| Colorful vector image of cocktail in glass with straw and lemon. Green aperitif illustration in rounded square. | freesvg_3985.svg |
+| Vector image of tilted glass of red wine. Graphics of red wineglass with shadows and reflections. | freesvg_3986.svg |
 | Simple vector icon used as international symbol for coffee. Black and white silhouette icon illustration of coffee shop. | freesvg_3987.svg |
+| Simple vector icon used as international symbol for cocktail. Black and white silhouette icon illustration of cocktail bar. | freesvg_3988.svg |
+| Simple vector icon used as international symbol for cocktail. Inverted black and white silhouette icon of cocktail bar. | freesvg_3989.svg |
+| Soda can with a fictional soft drink "Swill" and tagline "Its Awfully Good!". Orange and green drawing of alluminium can. | freesvg_3991.svg |
+| Black and white vector drawing of cheese board. Illustration of kitchen utensils. | freesvg_3992.svg |
+| Vector drawing of simple wine glass. Black and white goblet outline graphics. | freesvg_3993.svg |
+| Vector drawing of simple wine glass. Black and white goblet outline trace graphics. | freesvg_3994.svg |
+| Vector drawing illustrating hotel service. Image of waiter delivering a drink to guest in hotel. | freesvg_3995.svg |
+| Vector illustration of juice in tetrapak box with straw. Yellow image of beverage in box container. | freesvg_3996.svg |
+| Image of 6 cans of drink of juice or beer. Illustration of green and yellow can of beverage. | freesvg_3997.svg |
+| Vector image of a half-full mug of beer. Beer pint drawing in yellow and gray. | freesvg_3998.svg |
+| Vector drawing of bottle of grape wine. Illustration of red wine with shadow. | freesvg_4000.svg |
 | German poster with abstract human figure. | freesvg_40001.svg |
 | German poster with text and pictures. | freesvg_40002.svg |
 | German poster with names of participating artists. | freesvg_40003.svg |
@@ -4802,6 +4817,7 @@
 | Abstract graphic art from gallery exhibit. | freesvg_40007.svg |
 | Announcement poster for art gallery in the city of Cottbus. | freesvg_40008.svg |
 | Abstract graphic art promoting exhibition in the city of Cottbus. | freesvg_40009.svg |
+| Vector illustration of red soda drink. Simple image of glass bottle with red label. | freesvg_4001.svg |
 | Abstract poster for art exhibition held in the city of Cottbus. | freesvg_40010.svg |
 | German promotional poster from the 80s. | freesvg_40011.svg |
 | Promotional poster for graphic fair held in Leipzig. | freesvg_40012.svg |
@@ -4812,6 +4828,7 @@
 | Vector image of announcement poster for art exhibition. | freesvg_40017.svg |
 | Vector image of gray advertising poster. | freesvg_40018.svg |
 | Vector image of announcement poster for gallery exhibit in Berlin. | freesvg_40019.svg |
+| Vector drawing of a tea pot or beaker. Grey-scale graphics of teapot with shadow effects. | freesvg_4002.svg |
 | Vector image of contemporary art poster. | freesvg_40020.svg |
 | Vector image of gallery ad. | freesvg_40021.svg |
 | Vector image of unusual poster graphics. | freesvg_40022.svg |
@@ -4822,6 +4839,7 @@
 | Vector image of gallery exhibit announcement. | freesvg_40027.svg |
 | Vector image of graphics exhibit ad. | freesvg_40028.svg |
 | Vector image of black and red abstract poster. | freesvg_40029.svg |
+| Vector image of roundabout traffic sign warning. Color graphics of international sign in transport. | freesvg_4003.svg |
 | Vector image of visual arts exhibit announcement. | freesvg_40030.svg |
 | Vector drawing of gallery exhibit poster. | freesvg_40031.svg |
 | Vector image of black and white poster. | freesvg_40032.svg |
@@ -4829,9 +4847,11 @@
 | Vector image of art poster. | freesvg_40034.svg |
 | Vector image of exhibit announcement poster. | freesvg_40035.svg |
 | Vector image of an abstract poster in black and pink. | freesvg_40036.svg |
+| Vector image of crossroad traffic sign warning. Color graphics of international sign in transport. | freesvg_4004.svg |
 | Vector image of portable computer. | freesvg_40047.svg |
 | A laptop computer with a bright pink screen. | freesvg_40048.svg |
 | Vector image of laptop charger. | freesvg_40049.svg |
+| Road traffic sign for traffic merging from left and right. | freesvg_4005.svg |
 | A laptop keyboard template with key mapping entries. | freesvg_40051.svg |
 | Vector image of laptop computer with operating system. | freesvg_40052.svg |
 | Boy working on a laptop. | freesvg_40053.svg |
@@ -4839,6 +4859,7 @@
 | A simple laptop with an error message. | freesvg_40055.svg |
 | Vector image of computer's hard disk. | freesvg_40057.svg |
 | Vector image of power supply for a laptop. | freesvg_40058.svg |
+| Vector image of intersection traffic sign warning. Color graphics of international road sign in transport. | freesvg_4006.svg |
 | A man working on a computer. | freesvg_40061.svg |
 | Cartoon image of a woman using portable computer. | freesvg_40062.svg |
 | An illustration of a rolling desk for computers. | freesvg_40063.svg |
@@ -4847,6 +4868,7 @@
 | Vector image of "at" sign. | freesvg_40067.svg |
 | Diagram of global Internet network. | freesvg_40068.svg |
 | All aspects of human life in the heart of the Internet. | freesvg_40069.svg |
+| Vector image of intersection road sign warning. | freesvg_4007.svg |
 | Simple vector chart of Internet network. | freesvg_40070.svg |
 | Vector image of Internet connection diagram. | freesvg_40071.svg |
 | Graphic diagram of Internet network. | freesvg_40072.svg |
@@ -4855,22 +4877,30 @@
 | Vector image of acronym for Internet of things. | freesvg_40077.svg |
 | Vector image of symbols related to Internet. | freesvg_40078.svg |
 | Vector image of Internet icons. | freesvg_40079.svg |
+| Vector image of intersection side road junction road sign. | freesvg_4008.svg |
 | Vector image of things connected through Internet. | freesvg_40080.svg |
 | Simple icons for creativity and ideas. | freesvg_40081.svg |
 | Diagram of of things connected through the Internet. | freesvg_40084.svg |
 | Vector silhouette of a different symbols inside human silhouette. | freesvg_40089.svg |
+| Vector road sign showing traffic merging from left. | freesvg_4009.svg |
 | Vector silhouettes of different things and objects, with Internet sign. | freesvg_40090.svg |
 | Vector image of black and white frame with an elk's head as a decoration. | freesvg_40093.svg |
 | Vector image of simple Internet browser. | freesvg_40094.svg |
 | Vector symbol for cloud computing. | freesvg_40096.svg |
 | Vector image of white envelope. | freesvg_40098.svg |
 | Wireless Internet connection icon. | freesvg_40099.svg |
+| Vector image of intersection traffic sign warning. Color graphics of a sign showing traffic merging from right ahead. | freesvg_4010.svg |
 | Vector image of a smiling bear. | freesvg_40101.svg |
 | Vector image of "Free Wi-fi Inside" sign. | freesvg_40104.svg |
+| Traffic vector sign showing road narrows on both sides. | freesvg_4011.svg |
+| Vector image of intersection traffic sign warning. | freesvg_4012.svg |
+| Road narrows on left traffic vector sign. Color graphics of international road sign in transport. | freesvg_4013.svg |
+| Vector image of retractable traffic sign warning. Color graphics of international road sign in transport. | freesvg_4014.svg |
 | Vector image of socks with wings. | freesvg_40144.svg |
 | Vector image of four eggs. | freesvg_40146.svg |
 | Vector illustration of black and white light bulb with human face. | freesvg_40148.svg |
 | Vector image of smiling light bulb. | freesvg_40149.svg |
+| Vector image of intersection traffic sign warning. Color graphics of international road sign in transport. Illustration of yield traffic sign. | freesvg_4015.svg |
 | Anthropomorphic slice of watermelon. | freesvg_40150.svg |
 | Cartoon image of four owls wearing bow ties and ties. | freesvg_40151.svg |
 | Vector image of four owls dressed as humans. | freesvg_40152.svg |
@@ -4880,6 +4910,7 @@
 | Vector image of four flames. | freesvg_40156.svg |
 | Vector image of four water drops. | freesvg_40157.svg |
 | Vector image of three dogs. | freesvg_40158.svg |
+| Road vector sign for traffic lights ahead. | freesvg_4016.svg |
 | Vector illustration of red and black and white apple. | freesvg_40160.svg |
 | Vector image of an apple tree with happy, red apples. | freesvg_40162.svg |
 | Cartoon image of colorful kite. | freesvg_40163.svg |
@@ -4887,6 +4918,7 @@
 | Vector image of cup of coffee with eyes and mouth. | freesvg_40165.svg |
 | Vector image of a happy metal can. | freesvg_40166.svg |
 | Black and white image of an elephant standing as a gentleman in a suit. | freesvg_40167.svg |
+| Traffic vector symbol for gate ahead. | freesvg_4017.svg |
 | Vector image of smiling emoticon. | freesvg_40175.svg |
 | Vector illustration of a girl sitting on the Moon. | freesvg_40176.svg |
 | Insect on a vacation. | freesvg_40177.svg |
@@ -4902,6 +4934,7 @@
 | Vector image of notes on yellow, city background. | freesvg_40187.svg |
 | Cartoon image of a honey bee. | freesvg_40188.svg |
 | Cartoonish image of a rabbit and a girl. | freesvg_40189.svg |
+| Road vector symbol for tram crossing. International traffic symbol for tram crossing. | freesvg_4019.svg |
 | Comic image of a woman marrying an animal in the woods. | freesvg_40190.svg |
 | Vector image of a scene from a Japanese folk story. | freesvg_40191.svg |
 | Bunny and turtle camping in nature. | freesvg_40192.svg |
@@ -4912,13 +4945,16 @@
 | Cartoon image of a cute crocodile. | freesvg_40197.svg |
 | Abstract snowman wallpaper. | freesvg_40198.svg |
 | Snowman wearing scarf and gloves. | freesvg_40199.svg |
+| Road vector symbol for train crossing. International traffic symbol for railway crossing. | freesvg_4020.svg |
 | Vector image of an animal playing sports. | freesvg_40200.svg |
 | Vector illustration of a dog in the spotlight. | freesvg_40201.svg |
 | Vector illustration of a farm. | freesvg_40202.svg |
 | Vector image of a snowman with a broom. | freesvg_40203.svg |
 | Vector image of a cat playing an instrument. | freesvg_40204.svg |
 | Vector image of two rabbits. | freesvg_40205.svg |
+| Vector image of train crossing road sign. Traffic symbol for intersection. | freesvg_4021.svg |
 | Easter Bunny with a basket full of eggs. | freesvg_40219.svg |
+| Vector image of pedestrian crossing traffic sign warning. Color graphics of international road sign in transport. | freesvg_4022.svg |
 | A cartoon character with arrows in his back. | freesvg_40221.svg |
 | Vector image of a girl daydreaming. | freesvg_40222.svg |
 | Silhouette of mythical creature. | freesvg_40223.svg |
@@ -4928,6 +4964,7 @@
 | Cartoon image of female and male elephant. | freesvg_40227.svg |
 | Vector drawing of a wolf disguised as grandma. | freesvg_40228.svg |
 | Vector image of four colorful snails. | freesvg_40229.svg |
+| Vector image of intersection traffic sign warning. Color graphics of international road sign in transport. Children crossing road signal. | freesvg_4023.svg |
 | Cartoon illustration of peas in a pod. | freesvg_40230.svg |
 | Vector image of two cute peas in a pod. | freesvg_40231.svg |
 | Vector image of baby pea. | freesvg_40232.svg |
@@ -4936,6 +4973,7 @@
 | Vector image of a cartoon snowman. | freesvg_40235.svg |
 | Cartoon image of bunny girl in love. | freesvg_40236.svg |
 | Silhouette of an armoire. | freesvg_40238.svg |
+| Vector image of traffic sign warning. Color graphics of international road sign in transport. Warning moose sign. | freesvg_4024.svg |
 | Vector image of a crying emoji. | freesvg_40240.svg |
 | Vector image of yawning emoticon. | freesvg_40241.svg |
 | Vector image of a horrified emoticon. | freesvg_40242.svg |
@@ -4946,6 +4984,7 @@
 | Vector silhouette of a laughing emoticon. | freesvg_40247.svg |
 | Silhouette of a decorative crown. | freesvg_40248.svg |
 | Silhouette of a manual blender. | freesvg_40249.svg |
+| Warning vector sign for deer on the road. Color graphics of international road sign in transport. | freesvg_4025.svg |
 | Vector image of team symbol. | freesvg_40250.svg |
 | Silhouette of professional video camera. | freesvg_40251.svg |
 | Silhouette of a sea creature. | freesvg_40252.svg |
@@ -4954,6 +4993,7 @@
 | Vector image of side profile of a bicycle. | freesvg_40257.svg |
 | Vector image of a storybook scene. | freesvg_40258.svg |
 | Vector silhouette of decorative leaves. | freesvg_40259.svg |
+| Vector warning sign for cattle on the road. Color graphics of international road sign in transport. | freesvg_4026.svg |
 | Vector image of retro icon set. | freesvg_40260.svg |
 | Vector illustration of a woman applying make-up. | freesvg_40261.svg |
 | Vector silhouette of a horse with one horn | freesvg_40262.svg |
@@ -4972,6 +5012,7 @@
 | Vector image of red heart. | freesvg_40277.svg |
 | Vector image of a black, human silhouette. | freesvg_40278.svg |
 | Vector image of a flying bird. | freesvg_40279.svg |
+| Vector image of wild animal traffic sign warning. Warning sign for reindeer road. | freesvg_4028.svg |
 | Vector image of head of Jesus Christ. | freesvg_40282.svg |
 | Black silhouette of a bird with spread wings. | freesvg_40283.svg |
 | Vector image of ballet dancer. | freesvg_40284.svg |
@@ -4979,9 +5020,15 @@
 | Vector image of a weighing scale. | freesvg_40286.svg |
 | Howling wolf silhouette. | freesvg_40287.svg |
 | Silhouette of a boy and a girl hugging and kissing. | freesvg_40288.svg |
+| Vector image of sheep traffic sign warning. Color graphics of international road sign in transport. Warning sheep road sign. | freesvg_4029.svg |
 | A stylized black silhouette of a swan with a curved neck and a raised wing formed by sweeping white gaps between the feathers. | freesvg_40293.svg |
+| Vector traffic sign showing no vehicles with width over 2.2 meters. Color graphics of international road sign. | freesvg_4030.svg |
+| No vehicles over height vector traffic symbol. Color graphics of international road sign in transport. | freesvg_4031.svg |
+| Vector image of traffic sign. Color graphics of international road sign in transport. | freesvg_4032.svg |
+| Vector illustration of a yin-yang sign. Simple drawing of a traditional Chinese symbol. | freesvg_4033.svg |
 | Vector image of flower wallpaper. | freesvg_40338.svg |
 | Vector image of Dharma wheel. | freesvg_40339.svg |
+| Vector image of atmosphere inside church. Drawing of churchgoers. | freesvg_4034.svg |
 | Vector image of spring flowers. | freesvg_40341.svg |
 | Silhouette of a secret agent. | freesvg_40343.svg |
 | Silhouette of an ocean creature. | freesvg_40345.svg |
@@ -4998,6 +5045,7 @@
 | Vector illustration of blossoms. | freesvg_40357.svg |
 | Silhouette of a wild animal. | freesvg_40358.svg |
 | Silhouette of peace hand sign. | freesvg_40359.svg |
+| Vector illustration of creation scene from Bible. Color drawing of of Genesis the creation of the world. | freesvg_4036.svg |
 | Vector illustration of a female dancer. | freesvg_40360.svg |
 | Vector image of a man rolling the stone uphill. | freesvg_40361.svg |
 | Silhouette of a beautiful bird. | freesvg_40362.svg |
@@ -5014,6 +5062,7 @@
 | Woman eating ice-cream on a beach. | freesvg_40387.svg |
 | Silhouette of a branch. | freesvg_40388.svg |
 | Silhouette of a lotus. | freesvg_40389.svg |
+| Vector graphics of camel with rider. Color illustration of ungulate animal in desert. | freesvg_4039.svg |
 | Vector image of a simple flower silhouette. | freesvg_40390.svg |
 | Black flower image. | freesvg_40391.svg |
 | Vector image of a lotus flower. | freesvg_40392.svg |
@@ -5022,6 +5071,7 @@
 | Silhouette of a mom and a boy. | freesvg_40397.svg |
 | Vector image of gender signs. | freesvg_40398.svg |
 | Vector image of unusual egg. | freesvg_40399.svg |
+| Vector drawing of camel with rider. Black and white illustration of ungulate animal in desert. | freesvg_4040.svg |
 | Vector image of a lady's face. | freesvg_40400.svg |
 | Vector image of astronaut's helmet. | freesvg_40401.svg |
 | Birds, butterfly, ladybug and flowers on black background. | freesvg_40402.svg |
@@ -5031,6 +5081,7 @@
 | Vector image of God statue. | freesvg_40406.svg |
 | Cartoon image of a woman giving massage. | freesvg_40408.svg |
 | Vector image of colorful Christmas gifts underneath the Christmas tree. | freesvg_40409.svg |
+| Vector image of silhouette of sitting Buddha. Black and white figure from Buddhism. | freesvg_4041.svg |
 | Vector image of wallpaper with flowers. | freesvg_40410.svg |
 | Vector image of a desert scene. | freesvg_40411.svg |
 | Silhouette of family holding hands. | freesvg_40414.svg |
@@ -5048,6 +5099,7 @@
 | Silhouette of a peace sign. | freesvg_40427.svg |
 | Silhouette of a weigh scale with gender symbols. | freesvg_40428.svg |
 | Vector image of gender equality scale. | freesvg_40429.svg |
+| Grayscale vector outline drawing of Christian bishop. Black and white image of religious leader. | freesvg_4043.svg |
 | Silhouette of a device used for crushing food ingredients. | freesvg_40430.svg |
 | Vector image of spiritual and ritual symbol. | freesvg_40431.svg |
 | Vector image of red heart consisting of many small hearts. | freesvg_40432.svg |
@@ -5056,6 +5108,7 @@
 | Vector image of video reproduction. | freesvg_40436.svg |
 | Vector image of black and white video banner. | freesvg_40437.svg |
 | Vector image of a phone with screen. | freesvg_40439.svg |
+| Grayscale vector outline drawing of Christian deacon. Black and white image of religious leader. | freesvg_4044.svg |
 | Icon of a video tape. | freesvg_40440.svg |
 | Vector image of a cable for electronic device. | freesvg_40441.svg |
 | Vector image of simple electronic plug. | freesvg_40442.svg |
@@ -5066,21 +5119,25 @@
 | Vector image of a black camera icon. | freesvg_40447.svg |
 | Vector image of gray video poster. | freesvg_40448.svg |
 | Vector image of a monitor. | freesvg_40449.svg |
+| Grayscale vector outline drawing of Christian Pope with cross. Black and white image of religious leader. | freesvg_4045.svg |
 | Vector image of video surveillance message and sign. | freesvg_40450.svg |
 | Vector graphics of red folder with image of video tape. | freesvg_40452.svg |
 | Highway parking with video surveillance. | freesvg_40453.svg |
 | Vector image of video game. | freesvg_40454.svg |
+| Grayscale vector outline drawing of Christian priest. Black and white image of religious cleric. | freesvg_4046.svg |
 | An old style joystick from video games. | freesvg_40460.svg |
 | Vector image of racing car seen from above. | freesvg_40461.svg |
 | Vector image of a sports car with dragon drawing on top. | freesvg_40463.svg |
 | A retro-styled video game character. | freesvg_40464.svg |
 | Vector image of play symbol. | freesvg_40466.svg |
 | Purple icon of play button. | freesvg_40467.svg |
+| Vector image of Moses and the burning bush. Color drawing of scenery from narrative from Bible. | freesvg_4047.svg |
 | The rear connection jacks on a DVD player. | freesvg_40470.svg |
 | Illustration of 8-bit pixel element. | freesvg_40472.svg |
 | Vector image of a cherry with big pixels. | freesvg_40473.svg |
 | An 8-bit styled gold coin. | freesvg_40474.svg |
 | Vector icon of vintage television set. | freesvg_40477.svg |
+| Vector image of grieving Angel. Black and white illustration of Angel in grief. | freesvg_4048.svg |
 | Vector image of abstract video tape. | freesvg_40480.svg |
 | Vector image of colorful water drops. | freesvg_40481.svg |
 | Vector image of television screen. | freesvg_40482.svg |
@@ -5089,8 +5146,10 @@
 | Score bar for a game or video overlay. | freesvg_40487.svg |
 | Vector image of video tape icon. | freesvg_40488.svg |
 | Vector image of grey electronic device. | freesvg_40489.svg |
+| Vector graphics of Indra the king of Heaven in Hindu religion. Black and white drawing of Åšakra in the Vedas. | freesvg_4049.svg |
 | Vector image of hand drawn camera icon. | freesvg_40490.svg |
 | Speech bubble without text. | freesvg_40497.svg |
+| Vector graphics of Surya the Sun God in Hindu religion. Black and white drawing of religious figure in Hinduism. | freesvg_4050.svg |
 | Vector image of a white thinking cloud. | freesvg_40501.svg |
 | Vector image of a blue bubble. | freesvg_40502.svg |
 | Vector image of green speech bubble. | freesvg_40503.svg |
@@ -5099,6 +5158,7 @@
 | Vector image of red, talk cloud. | freesvg_40506.svg |
 | Three rounded cartoon bubbles. | freesvg_40508.svg |
 | Vector image of simple speech cloud. | freesvg_40509.svg |
+| Vector graphics of Agni, a Hindu deity. Black and white drawing of God of fire and sacrifice in Hinduism. | freesvg_4051.svg |
 | Vector graphics of speech balloon. | freesvg_40510.svg |
 | Vector image of a bubbling test tube. | freesvg_40511.svg |
 | Cartoon of a child blowing bubble gum. | freesvg_40512.svg |
@@ -5107,6 +5167,7 @@
 | Vector image of blue bubble icon. | freesvg_40515.svg |
 | Vector image of pink, glossy bubbles. | freesvg_40517.svg |
 | Vector image of a witch sitting in her home. | freesvg_40518.svg |
+| Vector graphics of Ganesha the God of success in Hindu religion. Black and white drawing of Ganesa deity in Hinduism. | freesvg_4052.svg |
 | Vector image of horned God of witches. | freesvg_40521.svg |
 | Vector silhouette of a witch's mirror reflection. | freesvg_40523.svg |
 | Witch's house with a crow on a tree. | freesvg_40524.svg |
@@ -5115,6 +5176,7 @@
 | Witch riding a broomstick on Halloween night. | freesvg_40527.svg |
 | Halloween pumpkin wearing a hat. | freesvg_40528.svg |
 | Vector image of a witch with pattern made of skulls. | freesvg_40529.svg |
+| Vector graphics of Siva the Destroyer deity in Hindu religion. Black and white drawing of a Supreme God in Hinduism | freesvg_4053.svg |
 | Retro, black and white text frame. | freesvg_40530.svg |
 | Vector image of a witch flying on a broom. | freesvg_40531.svg |
 | Witch with white hat, broom and a cat. | freesvg_40532.svg |
@@ -5133,6 +5195,7 @@
 | Vector image of red liquid. | freesvg_40547.svg |
 | Cartoon image of a wicked lady. | freesvg_40548.svg |
 | Vector illustration of a woman wearing a crown. | freesvg_40549.svg |
+| Vector graphics of Vishnu Supreme God of Vaishnavism in Hindu religion. Black and white drawing of religious figure in Hinduism. | freesvg_4055.svg |
 | Vector image of a woman sweeping the street. | freesvg_40550.svg |
 | Image of large metal pot on fire. | freesvg_40551.svg |
 | Vector image of flower with leaves. | freesvg_40552.svg |
@@ -5143,6 +5206,11 @@
 | Cauldron with green bubbling potion. | freesvg_40557.svg |
 | Vector image of a scary ghost. | freesvg_40558.svg |
 | Vector image of Halloween symbol. | freesvg_40559.svg |
+| Vector graphics of Lakshmi Goddess of prosperity in Hindu religion. Black and white drawing of Goddess of good luck. | freesvg_4056.svg |
+| A vector image of the Christ the Redeemer Statue from Rio de Janeiro (Brazil). Grayscale drawing of famous landmark in Brasil. | freesvg_4057.svg |
+| Vector graphics of Artemis, the ancient Greek goddess. Black and white drawing of Mistress of Animals. | freesvg_4058.svg |
+| Vector graphics of Athena, Goddess of war. Black and white drawing of the Ancient Greek mythology figure | freesvg_4060.svg |
+| Vector graphics of Hades, Greek God of underworld. Black and white drawing of religious figure from ancient Greek mythology. | freesvg_4061.svg |
 | Shadow of a man standing with hands in his pockets. | freesvg_40616.svg |
 | Vector drawing of a wanderer with hands in his pockets. | freesvg_40617.svg |
 | Vector image of a white paper in a back pocket. | freesvg_40620.svg |
@@ -5277,6 +5345,7 @@
 | Vector illustration of a couch. | freesvg_40777.svg |
 | Vector illustration of red armchair. | freesvg_40778.svg |
 | Vector image of retro armchair. | freesvg_40779.svg |
+| Vector illustration of a king lighting his cigar by burning dollar bills. | freesvg_4078.svg |
 | Vector image of a key. | freesvg_40780.svg |
 | Vector image of pine cone. | freesvg_40781.svg |
 | Vector drawing of wild animal. | freesvg_40782.svg |
@@ -5295,6 +5364,7 @@
 | Vector image of clipboard with paper. | freesvg_40797.svg |
 | Vector image of yellow street sign warning for school crossing. | freesvg_40798.svg |
 | Little girl graduating from school. | freesvg_40799.svg |
+| Caricature of American leader Abraham Lincoln, the great emancipator based on the $5 bill portrait. | freesvg_4080.svg |
 | Girl sitting at a school table and thinking. | freesvg_40800.svg |
 | Image of a boy sitting at a school table and thinking. | freesvg_40801.svg |
 | Yellow warning sign with text "School". | freesvg_40802.svg |
@@ -5304,6 +5374,7 @@
 | Cartoon image of a girl in school uniform. | freesvg_40807.svg |
 | Cartoon image of school building and school bus. | freesvg_40808.svg |
 | Picture of an old American house used as a school. | freesvg_40809.svg |
+| Caricature of the first American president, George Washington, based on the $1 bill portrait. | freesvg_4081.svg |
 | Redhead girl with bunch of school stuff. | freesvg_40811.svg |
 | Vector image of American school. | freesvg_40812.svg |
 | Vector illustration of pupil's bus. | freesvg_40813.svg |
@@ -5313,6 +5384,7 @@
 | Vector silhouette of a pupil at school consultation. | freesvg_40823.svg |
 | A girl holding a protractor, ready for school. | freesvg_40824.svg |
 | History is the only true teacher, the revolution the best school for the proletariat. | freesvg_40825.svg |
+| Vector illustration of a hand holding a bag of money. | freesvg_4083.svg |
 | Vector image of a school book for Chinese language. | freesvg_40830.svg |
 | Silhouette of things needed for school. | freesvg_40831.svg |
 | Vector image of classroom blackboard. | freesvg_40832.svg |
@@ -5323,12 +5395,14 @@
 | A desk with a test, bubble sheet, and pencil. | freesvg_40837.svg |
 | An empty desk with a worksheet and pencil. | freesvg_40838.svg |
 | Vector image of a sign for clubs. | freesvg_40839.svg |
+| Vector illustration of a hand holding a bag with Euro sign. | freesvg_4084.svg |
 | Vector icon for a package. | freesvg_40841.svg |
 | Black and white package. | freesvg_40842.svg |
 | Vector illustration of a computer chip symbol. | freesvg_40844.svg |
 | Vector image of a cardboard box. | freesvg_40845.svg |
 | Vector image of card box. | freesvg_40846.svg |
 | Vector image of a colorful cube. | freesvg_40849.svg |
+| Black and white vector illustration of a house with chimney and dollar symbols. | freesvg_4085.svg |
 | Vegetarian and non-vegetarian symbols for food package. | freesvg_40850.svg |
 | Download icon with green arrow. | freesvg_40851.svg |
 | Vector image of a wooden toolbox. | freesvg_40853.svg |
@@ -5338,6 +5412,7 @@
 | Vector image of a big brown bag. | freesvg_40857.svg |
 | Vector image of toy made of cloth. | freesvg_40858.svg |
 | Vector image of a simple brown bag. | freesvg_40859.svg |
+| Vector icon of a house and a dollar sign. | freesvg_4086.svg |
 | Vector image of a simple pouch. | freesvg_40860.svg |
 | Vector image of an old bag. | freesvg_40861.svg |
 | Vector image of a simple green bag. | freesvg_40862.svg |
@@ -5348,6 +5423,7 @@
 | Vector image of wooden spice keeper. | freesvg_40867.svg |
 | Vector image of a metal toolbox. | freesvg_40868.svg |
 | Vector image of classic toolbox. | freesvg_40869.svg |
+| Vector illustration of two wads of money one half on the top of the other. | freesvg_4087.svg |
 | Vector image of a toolbox with lock. | freesvg_40870.svg |
 | Vector image of a sea creature. | freesvg_40871.svg |
 | Vector image of a white powder. | freesvg_40872.svg |
@@ -5355,6 +5431,9 @@
 | Vector image of simple beam. | freesvg_40874.svg |
 | Vector image of beryl. | freesvg_40875.svg |
 | Vector image of a cartoon doll. | freesvg_40876.svg |
+| Cartoon vector graphics of piggy bank. Illustration of a savings box. | freesvg_4088.svg |
+| Vector icon for a neoclasical bank building with marble columns. | freesvg_4089.svg |
+| Simple vector graphics of banknotes and coins. | freesvg_4090.svg |
 | Digital single-lens reflex camera with metallic shutter. | freesvg_40901.svg |
 | Camera with colorful shutter around the lens. | freesvg_40902.svg |
 | Vector image of camera lens with zoom. | freesvg_40903.svg |
@@ -5371,18 +5450,25 @@
 | Vector image of gray digital lens. | freesvg_40927.svg |
 | Vector silhouette of glasses frame. | freesvg_40928.svg |
 | Vector image of colorful aperture symbol. | freesvg_40929.svg |
+| Vector graphics of a Filipino currency, peso. Illustration of 5 pesos coin. | freesvg_4093.svg |
 | Silhouette of a camera shutter. | freesvg_40931.svg |
+| Vector illustration of gold bars. | freesvg_4094.svg |
 | Vector image of photography shutter. | freesvg_40951.svg |
 | Vector silhouette of a shutter symbol. | freesvg_40959.svg |
+| Vector retro sport car with a distinguished gentleman driver. Based on a work from http://openclipart.org/detail/122575/old-man-2-by-ricardomaia. | freesvg_4096.svg |
 | Vector image of simple eye wear. | freesvg_40973.svg |
+| Vector graphics of distinguished gentleman dancing. He is wearing formal wear and holding a glass of champagne. | freesvg_4098.svg |
+| Vector graphics of Philippine coin without text. | freesvg_4099.svg |
 | Black dots making a round shape. | freesvg_40992.svg |
 | Vector drawing of a puzzled man on his knees. | freesvg_40998.svg |
+| Vector illustration of a happy US-style electrical outlet receiving a coin from the top. | freesvg_4100.svg |
 | Puzzle template for laser cutting. | freesvg_41004.svg |
 | Jigsaw Puzzle template for laser cutting. | freesvg_41005.svg |
 | Vector image of a standard jigsaw puzzle. | freesvg_41006.svg |
 | Vector image of a simple puzzle. | freesvg_41007.svg |
 | Contour image of jigsaw puzzle. | freesvg_41008.svg |
 | Vector drawing of completed jigsaw puzzle. | freesvg_41009.svg |
+| This image is inspired by Dead Cyborg games pay page (http://deadcyborg.com/pay_if_you_like_icon_public.png) | freesvg_4101.svg |
 | Another version of jigsaw puzzle. | freesvg_41011.svg |
 | Four puzzle pieces in different color. | freesvg_41012.svg |
 | Vector image of colorful jigsaw puzzle pieces. | freesvg_41013.svg |
@@ -5397,7 +5483,9 @@
 | Vector image of a simple school task. | freesvg_41024.svg |
 | Vector image of a maze puzzle solution. | freesvg_41025.svg |
 | Vector image of a big maze puzzle. | freesvg_41026.svg |
+| Vector image of a payment sticker with text "Pay what you want". | freesvg_4103.svg |
 | Vector illustration of colorful heart shape made of puzzle pieces. | freesvg_41031.svg |
+| Vector sticker with text "Pay if you like". Image of a heart symbol and dollar currency symbol. | freesvg_4104.svg |
 | A green puzzle piece. | freesvg_41041.svg |
 | Image of red puzzle piece. | freesvg_41042.svg |
 | One piece of a puzzle in yellow color. | freesvg_41043.svg |
@@ -5407,6 +5495,7 @@
 | Jigsaw puzzle in spherical shape. | freesvg_41047.svg |
 | Heart-shaped puzzle in various colors. | freesvg_41048.svg |
 | Vector image of two women pushing two puzzle pieces. | freesvg_41049.svg |
+| Vector illustration of a sticker with text "Pay what you want". | freesvg_4105.svg |
 | Image of a man on his knees holding the hat. | freesvg_41050.svg |
 | Heart made of jigsaw puzzle in red color. | freesvg_41051.svg |
 | Vector image of a simple chalkboard. | freesvg_41052.svg |
@@ -5417,6 +5506,7 @@
 | Cartoon image of a kid with surprised face. | freesvg_41057.svg |
 | Kid in an orange T-shirt. | freesvg_41058.svg |
 | Simple image of a kid. | freesvg_41059.svg |
+| Vector graphics of pay if you like button. | freesvg_4106.svg |
 | Cartoon image of a very sad boy. | freesvg_41060.svg |
 | Cartoon image of a sad kid. | freesvg_41061.svg |
 | Vector image of a girl with sad look on her face. | freesvg_41062.svg |
@@ -5427,6 +5517,7 @@
 | Cartoon image of as girl with angry look on her face. | freesvg_41067.svg |
 | Vector image of an angry girl. | freesvg_41068.svg |
 | Cartoon illustration of a toddler girl laughing. | freesvg_41069.svg |
+| Vector Image of one euro cent. Black and white drawing of coin. | freesvg_4107.svg |
 | A drawing of a happy looking girl. | freesvg_41070.svg |
 | Angry looking girl in purple shirt. | freesvg_41071.svg |
 | Picture of a girl looking mean at someone. | freesvg_41072.svg |
@@ -5437,6 +5528,7 @@
 | Vector image of a girl in pink clothes. | freesvg_41077.svg |
 | Vector image of a little girl in pink clothes. | freesvg_41078.svg |
 | Comic image of a smiling girl. | freesvg_41079.svg |
+| Illustration of scales of justice with dollar sign. Black and white drawing of scales of justice. | freesvg_4108.svg |
 | A young girl with smile on her face. | freesvg_41080.svg |
 | Illustration of a little girl with smile on her face. | freesvg_41081.svg |
 | Image of a kid with suspicious look on his face. | freesvg_41082.svg |
@@ -5444,6 +5536,7 @@
 | Cartoon character with angry face. | freesvg_41084.svg |
 | Vector image of a happy brunette. | freesvg_41087.svg |
 | Image of a boy with dyed hair. | freesvg_41088.svg |
+| Vector image of lady sitting on bags of money with dollar sign and her husband reading newspapers. | freesvg_4109.svg |
 | Vector image of a boy with blond hair. | freesvg_41091.svg |
 | Curly boy looking suspiciously at something. | freesvg_41092.svg |
 | Vector image of a boy with blond, curly hair. | freesvg_41093.svg |
@@ -5453,14 +5546,18 @@
 | Vector image of a boy in white clothes. | freesvg_41097.svg |
 | Illustration of a kid wearing blue clothes. | freesvg_41098.svg |
 | Vector image of a kid with his eyes closed. | freesvg_41099.svg |
+| Cupid hates lovers vector illustration. Black and white drawing of cupid with dollar sign. | freesvg_4110.svg |
 | Cartoon image of a kid in orange clothes. | freesvg_41101.svg |
 | Illustration of a boy laughing. | freesvg_41103.svg |
 | Cartoon image of a boy in orange T-shirt. | freesvg_41104.svg |
 | A young boy with a big smile. | freesvg_41105.svg |
 | A kid with curly, brown hair. | freesvg_41106.svg |
 | Vector image of a kid with suspicious look on his face. | freesvg_41108.svg |
+| Man with coins vector illustration. Colorful drawing of man with a coin in his hand. | freesvg_4111.svg |
 | Cartoon image of sad, curly boy. | freesvg_41110.svg |
 | Vector image of a boy with irritated look on his face. | freesvg_41111.svg |
+| Vector image of small bunch of coins. Grafics of small heap of golden coins. | freesvg_4112.svg |
+| Colorful vector illustration of casino chips. Graphics of various chips values. | freesvg_4115.svg |
 | Vector image of California flag and outline map of the state. | freesvg_41162.svg |
 | Vector image of a business bag. | freesvg_41163.svg |
 | Vector image of an outlined comic sound. | freesvg_41164.svg |
@@ -5483,6 +5580,7 @@
 | Image of colored graphic element. | freesvg_41197.svg |
 | Vector image of a brightly-colored flower design. | freesvg_41198.svg |
 | Illustration of colorful abstract ornament. | freesvg_41199.svg |
+| Black and white vector illustration of man holding compensation sign. | freesvg_4120.svg |
 | Vector image of pink and blue button. | freesvg_41201.svg |
 | Silhouette of a desk lamp. | freesvg_41203.svg |
 | Image of a pencil pot with colorful pencils. | freesvg_41204.svg |
@@ -5490,6 +5588,7 @@
 | Colourful design elements. | freesvg_41206.svg |
 | Design of cadence tangle. | freesvg_41207.svg |
 | Ten different spiral designs. | freesvg_41209.svg |
+| Retro black and white image of a woman holding money. | freesvg_4121.svg |
 | An abstract background design with white wavy lines. | freesvg_41211.svg |
 | Contour image of a floral border. | freesvg_41213.svg |
 | Floral design used as border or ornament. | freesvg_41215.svg |
@@ -5497,6 +5596,7 @@
 | Round, floral design made for decoration. | freesvg_41217.svg |
 | Poison ivy silhouette used as decorative border. | freesvg_41218.svg |
 | Decorative element made of flower leaves. | freesvg_41219.svg |
+| Black and white vector illustration of businesswoman. | freesvg_4122.svg |
 | Silhouette of decorative floral frame. | freesvg_41220.svg |
 | Poison Ivy used as floral frame. | freesvg_41221.svg |
 | Woman with detailed hair design. | freesvg_41224.svg |
