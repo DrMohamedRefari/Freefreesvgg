@@ -3930,13 +3930,113 @@
 | Black dots making a round shape. | freesvg_40992.svg |
 | Vector drawing of a puzzled man on his knees. | freesvg_40998.svg |
 | Puzzle template for laser cutting. | freesvg_41004.svg |
+| Jigsaw Puzzle template for laser cutting. | freesvg_41005.svg |
 | Vector image of a standard jigsaw puzzle. | freesvg_41006.svg |
+| Vector image of a simple puzzle. | freesvg_41007.svg |
 | Contour image of jigsaw puzzle. | freesvg_41008.svg |
+| Vector drawing of completed jigsaw puzzle. | freesvg_41009.svg |
 | Another version of jigsaw puzzle. | freesvg_41011.svg |
 | Four puzzle pieces in different color. | freesvg_41012.svg |
 | Vector image of colorful jigsaw puzzle pieces. | freesvg_41013.svg |
 | Vector image of a completed puzzle. | freesvg_41014.svg |
+| A symmetric puzzle piece. | freesvg_41016.svg |
+| Vector image of colorful puzzle. | freesvg_41017.svg |
 | Vector image of colorful puzzle pieces. | freesvg_41018.svg |
+| Illustration of a completed jigsaw puzzle. | freesvg_41019.svg |
+| Four puzzle pieces in various colors. | freesvg_41020.svg |
+| Jigsaw puzzle with four pieces. | freesvg_41021.svg |
+| Solution of a maze puzzle. | freesvg_41023.svg |
+| Vector image of a simple school task. | freesvg_41024.svg |
+| Vector image of a maze puzzle solution. | freesvg_41025.svg |
+| Vector image of a big maze puzzle. | freesvg_41026.svg |
+| Vector illustration of colorful heart shape made of puzzle pieces. | freesvg_41031.svg |
+| A green puzzle piece. | freesvg_41041.svg |
+| Image of red puzzle piece. | freesvg_41042.svg |
+| One piece of a puzzle in yellow color. | freesvg_41043.svg |
+| One piece of a puzzle in blue color. | freesvg_41044.svg |
+| American flag made with jigsaw puzzle. | freesvg_41045.svg |
+| Image of large puzzle. | freesvg_41046.svg |
+| Jigsaw puzzle in spherical shape. | freesvg_41047.svg |
+| Heart-shaped puzzle in various colors. | freesvg_41048.svg |
+| Vector image of two women pushing two puzzle pieces. | freesvg_41049.svg |
+| Image of a man on his knees holding the hat. | freesvg_41050.svg |
+| Heart made of jigsaw puzzle in red color. | freesvg_41051.svg |
+| Vector image of a simple chalkboard. | freesvg_41052.svg |
+| Vector image of a kid with big smile on his face. | freesvg_41053.svg |
+| Drawing of an angry looking kid. | freesvg_41054.svg |
+| Vector image of an angry boy in orange T-shirt. | freesvg_41055.svg |
+| Image of a boy with surprised look on his face. | freesvg_41056.svg |
+| Cartoon image of a kid with surprised face. | freesvg_41057.svg |
+| Kid in an orange T-shirt. | freesvg_41058.svg |
+| Simple image of a kid. | freesvg_41059.svg |
+| Cartoon image of a very sad boy. | freesvg_41060.svg |
+| Cartoon image of a sad kid. | freesvg_41061.svg |
+| Vector image of a girl with sad look on her face. | freesvg_41062.svg |
+| Vector profile of a sad girl. | freesvg_41063.svg |
+| Cartoon image of a girl with suspicious look on her face. | freesvg_41064.svg |
+| Cartoon image of a girl with suspicious look at her face. | freesvg_41065.svg |
+| Cartoon image of a baby girl with smile on her face. | freesvg_41066.svg |
+| Cartoon image of as girl with angry look on her face. | freesvg_41067.svg |
+| Vector image of an angry girl. | freesvg_41068.svg |
+| Cartoon illustration of a toddler girl laughing. | freesvg_41069.svg |
+| A drawing of a happy looking girl. | freesvg_41070.svg |
+| Angry looking girl in purple shirt. | freesvg_41071.svg |
+| Picture of a girl looking mean at someone. | freesvg_41072.svg |
+| Drawing of a girl keeping her eyes closed. | freesvg_41073.svg |
+| Vector image of a girl ignoring someone. | freesvg_41074.svg |
+| Vector image of a girl looking surprised. | freesvg_41075.svg |
+| Drawing of a girl stunned by something she saw. | freesvg_41076.svg |
+| Vector image of a girl in pink clothes. | freesvg_41077.svg |
+| Vector image of a little girl in pink clothes. | freesvg_41078.svg |
+| Comic image of a smiling girl. | freesvg_41079.svg |
+| A young girl with smile on her face. | freesvg_41080.svg |
+| Illustration of a little girl with smile on her face. | freesvg_41081.svg |
+| Image of a kid with suspicious look on his face. | freesvg_41082.svg |
+| Cartoon image of a young boy wearing a coat. | freesvg_41083.svg |
+| Cartoon character with angry face. | freesvg_41084.svg |
+| Vector image of a happy brunette. | freesvg_41087.svg |
+| Image of a boy with dyed hair. | freesvg_41088.svg |
+| Vector image of a boy with blond hair. | freesvg_41091.svg |
+| Curly boy looking suspiciously at something. | freesvg_41092.svg |
+| Vector image of a boy with blond, curly hair. | freesvg_41093.svg |
+| Vector image of a baby girl with long hair. | freesvg_41094.svg |
+| Illustration of a little girl with brunette hair. | freesvg_41095.svg |
+| Vector image of a boy laughing. | freesvg_41096.svg |
+| Vector image of a boy in white clothes. | freesvg_41097.svg |
+| Illustration of a kid wearing blue clothes. | freesvg_41098.svg |
+| Vector image of a kid with his eyes closed. | freesvg_41099.svg |
+| Cartoon image of a kid in orange clothes. | freesvg_41101.svg |
+| Illustration of a boy laughing. | freesvg_41103.svg |
+| Cartoon image of a boy in orange T-shirt. | freesvg_41104.svg |
+| A young boy with a big smile. | freesvg_41105.svg |
+| A kid with curly, brown hair. | freesvg_41106.svg |
+| Vector image of a kid with suspicious look on his face. | freesvg_41108.svg |
+| Cartoon image of sad, curly boy. | freesvg_41110.svg |
+| Vector image of a boy with irritated look on his face. | freesvg_41111.svg |
+| Vector image of California flag and outline map of the state. | freesvg_41162.svg |
+| Vector image of a business bag. | freesvg_41163.svg |
+| Vector image of an outlined comic sound. | freesvg_41164.svg |
+| Vector illustration of children's toy horse. | freesvg_41165.svg |
+| Vector illustration of a simple cartoon duck. | freesvg_41167.svg |
+| Vector image of a device that measures temperature. | freesvg_41168.svg |
+| Gray and black floral design. | freesvg_41172.svg |
+| Embroidery design in black and white. | freesvg_41174.svg |
+| Vector image of a headstone inscription. | freesvg_41176.svg |
+| Comic image of purple monster. | freesvg_41181.svg |
+| Vector image of a blue cartoon creature. | freesvg_41182.svg |
+| Image of oriental carpet design. | freesvg_41186.svg |
+| Flower-shaped design silhouettes. | freesvg_41187.svg |
+| Contour image of oleander flower. | freesvg_41188.svg |
+| Black and white decorative element with floral design. | freesvg_41189.svg |
+| Shiny, round element for decoration. | freesvg_41191.svg |
+| Colorful abstract flower shape in bright colors. | freesvg_41193.svg |
+| Colorful geometric design element. | freesvg_41194.svg |
+| Image of colored graphic element. | freesvg_41197.svg |
+| Vector image of a brightly-colored flower design. | freesvg_41198.svg |
+| Illustration of colorful abstract ornament. | freesvg_41199.svg |
+| Silhouette of a desk lamp. | freesvg_41203.svg |
+| Illustration of a desk fan. | freesvg_41205.svg |
+| Colourful design elements. | freesvg_41206.svg |
 | A Trio of Monstera leafs. | freesvg_42678.svg |
 | Simple symbol of Indian engineers. | freesvg_42890.svg |
 | Retro profile of skull. | freesvg_56016.svg |
