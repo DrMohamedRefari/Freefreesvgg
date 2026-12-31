@@ -3,10 +3,24 @@
 | Vector illustration of a pirate flag with skull and bones. Black and white graphics of a pirates flag. | freesvg_10376.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
+| Tree top view | freesvg_135690.svg |
+| Tree top view | freesvg_135692.svg |
+| A drawing of plant. | freesvg_137520.svg |
 | Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
+| A clipart of a Arundina graminifolia. | freesvg_144766.svg |
+| A clipart of a Arundina graminifolia. | freesvg_144769.svg |
+| Just old man | freesvg_147368.svg |
 | Floral decoration in red paper. | freesvg_151848.svg |
 | Vector image of Halloween vampire. Green illustration of scary Halloween face. | freesvg_15253.svg |
 | Happy Eid vector image. Color illustration of Happy Ramadan. | freesvg_15417.svg |
+| A drawing of flower. | freesvg_158376.svg |
+| Cross Templar - free use of for your job | freesvg_160435.svg |
+| Cross Templar - free use of for your job | freesvg_160436.svg |
+| A drawing of flower. | freesvg_163049.svg |
+| Futurama Fray in vector svg. | freesvg_164895.svg |
+| bonsai-05 remix+246921 | freesvg_165136.svg |
+| A realistic chronometer | freesvg_165918.svg |
+| Open this in your favorite SVG editor and use it as the guides to creating a classical mandala, which typically uses powers of two for the number of repetitions of various design elements. This guide allows you to properly position two, four, eight, sixteen, thirty-two and sixty-four elements. That is because we have 3... | freesvg_166367.svg |
 | Yellow crescenr moon in the dark night. | freesvg_167427.svg |
 | Female alien in tights and high heels. | freesvg_167669.svg |
 | A drawing of Delonix regia. | freesvg_167758.svg |
@@ -29,6 +43,7 @@
 | Tree top view. | freesvg_178331.svg |
 | Tree top view | freesvg_179510.svg |
 | A drawing of plant. | freesvg_179747.svg |
+| Vector pack in SVG format. | freesvg_189439.svg |
 | quran Surat Al-Kawthar Arabic Calligraphy islamic illustration vector free svg | freesvg_189688.svg |
 | laitahazn an allah maeana Arabic Calligraphy islamic illustration vector free svg | freesvg_189815.svg |
 | https://freesvg.org | freesvg_190153.svg |

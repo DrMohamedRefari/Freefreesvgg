@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-500 -500 1000 1000">
+	<g id="Mandala-Guides">
+		<title>Guides to Creating a Mandala, by Adam Stanislav</title>
+		<desc>Open this in your favorite SVG editor and use it as the guides to creating a classical mandala, which typically uses powers of two for the number of repetitions of various design elements. This guide allows you to properly position two, four, eight, sixteen, thirty-two and sixty-four elements. That is because we have 32 diametric lines dividing the circles into 64 segments. Please note that if 64 is too many, you can ask your editor to hide the id called “Thirty-Two-Guides”. In addition, if you also hide the id “Sixteen-Guides,” you will only see 16 segments, etc. If your software allows it, you can hide and un-hide the various guide groups as is helpful. When you’re finished designing your mandala, simply hide or delete the entire Mandala-Guides layer. The “Guide-Box” is useful for Affinity Designer 1.5 (and presumably later) users. It may or may not be of any use to fans of other vector graphic editors. If it means nothing to you, just delete the last polygon line, the one with the id of “Guide-Box” (near the end of the file), and the little gray box will be gone. By the way, don’t be deceived by optical illusions. The sides of the octagons inside the circles look like curved lines but they are straight. They only appear curved because your brain is inadvertently comparing them to the circular lines which, of course, are curved.</desc>
+
+		<g id="Guides" fill="none" stroke="#000" stroke-width="1">
+			<g id="Circular-Guides">
+				<polygon points="0-500-353.55339-353.55339-500 0-353.55339 353.55339 0 500 353.55339 353.55339 500 0 353.55339-353.55339"/>
+				<circle r="500"/>
+			</g>
+			<use xlink:href="#Circular-Guides" transform="scale(0.875)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.75)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.625)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.5)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.375)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.25)"/>
+			<use xlink:href="#Circular-Guides" transform="scale(0.125)"/>
+			<g id="Sixteen-Guides">
+				<g id="Eight-Guides">
+					<g id="Four-Guides">
+						<g id="Two-Guides">
+							<line id="Guide" x1="0" x2="0" y1="-500" y2="500"/>
+							<use xlink:href="#Guide" transform="rotate(90)"/>
+						</g>
+						<use xlink:href="#Two-Guides" transform="rotate(45)"/>
+					</g>
+					<use xlink:href="#Four-Guides" transform="rotate(22.5)"/>
+				</g>
+				<use xlink:href="#Eight-Guides" transform="rotate(11.25)"/>
+			</g>
+			<use id="Thirty-Two-Guides" xlink:href="#Sixteen-Guides" transform="rotate(5.625)"/>
+		</g>
+
+		<polygon id="Guide-Box" points="0-500-50-500-50-450 0-450" stroke="none" stroke-width="0" fill-opacity="0.25"/>
+	</g>
+</svg>
