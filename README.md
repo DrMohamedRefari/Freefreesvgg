@@ -713,14 +713,114 @@
 | Vector clip art of ace of diamonds playing card. Color illustration of ace of diamonds cards. Photorealistic color drawings of a gambling card. | freesvg_11022.svg |
 | Vector image of ten of diamonds playing card. Color graphics of 10 of diamonds cards. Photorealistic color drawing of a gambling card. | freesvg_11023.svg |
 | Vector clip art of nine of diamonds playing card. Color image of 9 of diamonds cards. Photorealistic color drawing of a gambling card. | freesvg_11024.svg |
+| Vector image of eight of diamonds playing card. Color clip art of 8 of diamonds cards. Photorealistic color illustration of a gambling card. | freesvg_11025.svg |
 | Vector graphics of seven of diamonds playing card. Color clip art of 7 of diamonds cards. Photorealistic color image of a gambling card. | freesvg_11026.svg |
 | Vector clip art of six of diamonds playing card. Color illustration of 6 of diamonds cards. Photorealistic color graphics of a gambling card. | freesvg_11027.svg |
+| Vector illustration of five of diamonds playing card. Color image of 5 of diamonds cards. Photorealistic color drawing of a gambling card. | freesvg_11028.svg |
+| Vector clip art of four of diamonds playing card. Color image of 4 of diamonds cards. Photorealistic color drawing of a gambling card. | freesvg_11029.svg |
 | Vector image of three of diamonds playing card. Color clip art of 3 of diamonds cards. Photorealistic color illustration of a gambling card. | freesvg_11030.svg |
+| Vector clip art of two of diamonds playing card. Color illustration of 2 of diamonds cards. Photorealistic color drawing of a gambling card. | freesvg_11031.svg |
 | Vector illustration of queen of clubs playing card. Color image of queen of clubs cards. Photorealistic color drawing of a gambling card. | freesvg_11032.svg |
+| Vector image of king of clubs playing card. Color illustration of king of clubs cards. Photorealistic color drawing of a gambling card. | freesvg_11033.svg |
 | Vector illustration of joker of clubs playing card. Color graphics of joker of clubs cards. | freesvg_11034.svg |
+| Vector image of ace of clubs playing card. Color clip art of joker of clubs cards. | freesvg_11035.svg |
+| Vector illustration of ten of clubs playing card. Color drawing of 10 of clubs cards. | freesvg_11036.svg |
+| Vector image of nine of clubs playing card. Color illustration of 9 of clubs cards. | freesvg_11037.svg |
+| Vector image of a bear toy . Brown cartoon drawing of a huggy teddy bear. | freesvg_11041.svg |
+| Vector illustration of Xiangqi board and starting setup. Color drawing of Chinese chess, a strategy board game for two players. | freesvg_11042.svg |
+| Photo-realistic vector image of Rubik's cube. | freesvg_11043.svg |
+| Black and white line art vector illustration of Rubik's cube. Image of learning toy. | freesvg_11044.svg |
+| Vector illustration of an army helicopter. Drawing of a military chopper. | freesvg_11045.svg |
+| Vector image of koala bear head with shadow. Cartoon graphics of bear toy for children. | freesvg_11046.svg |
+| Vector clip art of teddy bear head. Cartoon illustration of bear toy for children. | freesvg_11047.svg |
+| Vector image of giraffe head with shadow. Cartoon color drawing of giraffe toy for children. | freesvg_11048.svg |
+| Vector graphics of dog head with shadow. Cartoon illustration of dog toy for children. | freesvg_11049.svg |
+| Vector graphics of Rubik's Revenge with a tilted side. Photo-realistic vector illustration of Rubik's cube. Drawing of educational and learning toy for children that engage and entertain. | freesvg_11050.svg |
+| Photo-realistic vector image of Rubik's cube. Drawing of educational and learning toy for children that engage and entertain. | freesvg_11051.svg |
+| Vector illustration of funny lamb face. Cartoon black and white drawing of sheep head. | freesvg_11052.svg |
+| Vector clip art of cartoon fawn face. Color image of deer head. | freesvg_11053.svg |
+| Vector image of cute tux toy. Cartoon color drawing of a sea bird. | freesvg_11054.svg |
+| Vector graphics of cute panda toy. Cartoon image of bear. | freesvg_11055.svg |
+| Vector clip art of cute cat head with black eyes. Cartoon image of cat toy for children. | freesvg_11056.svg |
+| Vector illustration of walrus with big black eyes. Cartoon image of bear toy for children. | freesvg_11057.svg |
+| Vector illustration of a cartoon pink pig. Color drawing of a funny piglet. | freesvg_11058.svg |
+| Bear toy vector image. Drawing of brown teddy bear toy for children. | freesvg_11059.svg |
+| Color vector illustration of Lego minifigure with moving arms and legs. Cartoon drawing of toy for children. | freesvg_11060.svg |
+| Vector illustration of a toy robot. Color drawing of online game character. | freesvg_11061.svg |
+| Color image of a green duck. Kids rubber toy vector graphics. | freesvg_11062.svg |
+| Vector clip art of an light green toy balloon. Color drawing of balloon often used as party decor. | freesvg_11064.svg |
+| Vector illustration of clown toy in the box. Color drawing of a grinning figure. | freesvg_11065.svg |
 | A drawing of flower. | freesvg_110651.svg |
+| Vector image of a child playing with a kite. Black silhouette drawing of a kid holding a kite. | freesvg_11068.svg |
 | A drawing of flower. | freesvg_110681.svg |
+| Vector image of red plastic whistle, an instrument which produces sound from a stream of forced air. Clip art of toy for children. | freesvg_11069.svg |
+| Color illustration of playground seesaw. Drawing of a seesaw or teeter-totter in a children's playground. | freesvg_11070.svg |
+| Vector illustration of a children's doll. Color drawing of a toy doll. | freesvg_11071.svg |
+| Vector drawing of doll,a model of a human being, often used as a toy for children. | freesvg_11072.svg |
+| Vector image of finger gestures. Drawing of selection finger signs. Black and white line drawing of a fingers gesture. | freesvg_11074.svg |
+| Vector illustration of hand gestures. Drawing of selection hand signs. Black and white line drawing of a hand gesture. | freesvg_11075.svg |
+| Vector image of finger gestures. Drawing of selection finger signs. Black and white line drawing of a fingers gesture. | freesvg_11076.svg |
+| Vector illustration of hand gestures. Drawing of selection hand signs. Black and white line drawing of a hand gesture. | freesvg_11077.svg |
+| Vector image of finger gestures. Drawing of selection finger signs. Black and white line drawing of a fingers gesture. | freesvg_11078.svg |
+| Vector image of fist gestures. Drawing of selection finger signs. Black and white line drawing of a fingers gesture. | freesvg_11079.svg |
+| Vector image of finger joints gestures. Drawing of selection finger signs. Black and white line drawing of a fingers joints gesture. | freesvg_11080.svg |
+| Vector image of fist gestures. Drawing of selection finger signs. Black and white line drawing of a fingers gesture. | freesvg_11081.svg |
+| Vector illustration of hand gestures. Drawing of selection hand signs. Black and white line drawing of a hand gesture. | freesvg_11082.svg |
+| Vector illustration of hand and foot gestures. Drawing of selection hand and foot signs. Black and white line drawing of a hand and leg gesture. | freesvg_11083.svg |
+| Vector image of clenched fist gestures. Drawing of selection finger signs. Black and white line drawing of a clenched fist gesture. | freesvg_11084.svg |
+| Vector image of anatomy of male or female body. Black and white illustration of man or woman figure. | freesvg_11085.svg |
+| Vector image of anatomy of male body. Black and white illustration of man figure. | freesvg_11087.svg |
+| Vector illustration of a happy cloud. Black and white cloud drawing. | freesvg_11088.svg |
+| Vector illustration of a cute cloud. Black and white cloud drawing. | freesvg_11089.svg |
+| Hot spring mark in Japan vector clip art. Black and white illustration of Japanese hot spring symbol. | freesvg_11090.svg |
+| Vector illustration of a thick hard back book. Drawing of a black dictionary. | freesvg_11091.svg |
+| Mother with baby in cot vector illustration. Mother nursing a baby in cot looking up to a book. | freesvg_11092.svg |
+| Vector image of a man reading a book. Historical drawing of a male person in an office. | freesvg_11093.svg |
+| Vector illustration of a book pack. Color drawing of a textbooks. | freesvg_11094.svg |
+| Vector illustration of a jester carrying a book. Black and white drawing of a man walking with a book. | freesvg_11096.svg |
+| Vector illustration of two images with 10 differences to find. Color drawing of a fun task for a boring day. | freesvg_11097.svg |
+| Vector image of instructions for folding a paper grasshopper. Color drawing of step-by-step manual on how to make a paper grass hopper. | freesvg_11098.svg |
+| Vector illustration of a memory card game. Black and white drawing of a memory card puzzle. | freesvg_11099.svg |
 | A drawing of philodendron. | freesvg_110992.svg |
+| Vector illustration of a children's maze. Black and white labyrinth riddle for kids. | freesvg_11100.svg |
+| Vector image of a kid's maze. Black and white labyrinth riddle for kids. | freesvg_11101.svg |
+| Vector illustration of a connect dots drawing for kids. Color image of a drawing activity for kids, | freesvg_11102.svg |
+| Vector image of a connect dots drawing for kids. Color image of a drawing activity for kids. | freesvg_11103.svg |
+| Vector illustration of a statistics book. Color drawing of a book with a bar chart on it. | freesvg_11104.svg |
+| Vector drawing of a pair of smiling scissors holding a pen. Black and white line graphic of scissor and a pen. | freesvg_11105.svg |
+| Vector illustration of Alice and the Cheshire Cat connect the dots image. Color drawing book for children graphics. | freesvg_11106.svg |
+| Vector illustration of witch in the sky connect the dots image. Color drawing book for children graphics. | freesvg_11107.svg |
+| Vector illustration of connect the dots image of a girl walking a dog. Children's drawing book image. | freesvg_11109.svg |
+| Vector illustration of an open book page. Color drawing of a book wide open. | freesvg_11111.svg |
+| Vector image of a closed diary. Color graphics of an agenda. | freesvg_11112.svg |
+| Vector image of a circular frame. Black and white drawing of a decorated oval frame. | freesvg_11113.svg |
+| Vector illustration of a Sinterklaas with presents. Color drawing of a Saint Nicholas in front of gifts. | freesvg_11117.svg |
+| Vector illustration of a young boy profile portrait. Black and white line drawing of a boy's head. | freesvg_11118.svg |
+| Vector illustration of an ant. Grayscale drawing of an insect. | freesvg_11120.svg |
+| Vector illustration of a boy sitting on an armchair and reading a book. Black and white line drawing of a young man reading a bible. | freesvg_11123.svg |
+| Grayscale line drawing of a boy and girl sitting and reading a book. Vector graphics of children reading a bible. | freesvg_11124.svg |
+| Vector image of a boy sharing his red pen with a girl. Color graphics of a boy and girl talking to each other. | freesvg_11125.svg |
+| Vector image of a student sitting in an armchair surrounded by books. Black and white drawing of a young man studying from books. | freesvg_11127.svg |
+| vector illustration of a Sinterklaas reading from a Bible. Color drawing of Saint Nicholas standing with a Bible in hand. | freesvg_11128.svg |
+| Vector illustration of an open Bible. Color drawing of the Holy book. | freesvg_11129.svg |
+| Vector illustration of a Bible. Color drawing of the Holy book. | freesvg_11130.svg |
+| Vector illustration of a jelly fish with sleepy eyes. Black and white line image of a fish. | freesvg_11131.svg |
+| Vector illustration of a monster shape made out of connect the dots drawing. Black and white children's drawing book image, | freesvg_11134.svg |
+| Vector illustration of a building rooftop from top view. Black and white drawing of a roof of a building. | freesvg_11135.svg |
+| Vector illustration of an L-shaped building rooftop from top view. Black and white drawing of a roof of a building. | freesvg_11136.svg |
+| Vector illustration of a smoking skull on a book with rats. Black and white drawing of a death sign with a book and a rat. | freesvg_11137.svg |
+| Vector illustration of girl sunbathing shape made out of connect the dots drawing. Black and white children's drawing book image, | freesvg_11138.svg |
+| Vector image of a cloaked man reading a book. Black and white graphics of a man with a large book. | freesvg_11139.svg |
+| Vector illustration of a dolphin shape made out of connect the dots drawing. Black and white children's drawing book image, | freesvg_11140.svg |
+| Vector illustration of a lion shape made out of connect the dots drawing. Black and white children's drawing book image. | freesvg_11141.svg |
+| Vector illustration of a paperboat drawn by numbers. Black and white line image of a boat for children's drawing book. | freesvg_11142.svg |
+| Vector illustration of a plane drawn by numbers. Black and white line image of an airplane for children's drawing book. | freesvg_11143.svg |
+| Vector illustration of a paperback book. | freesvg_11149.svg |
+| Vector illustration of an e-book in a tablet frame for use as an icon on a web page. Color drawing of a web design icon for electronic books. | freesvg_11150.svg |
+| Vector illustration of a book. Color icon drawing for a paper publication. | freesvg_11151.svg |
+| Vector illustration of an Oni, a Japanese Demon. Brown line drawing of a Japanese troll. | freesvg_11152.svg |
+| Vector graphics of woman with two children in nature. Black and white image of family enjoying at the park. | freesvg_11155.svg |
+| Vector illustration of a screwdriver in black and white. Simple image of a DIY tool for removing screws. | freesvg_11159.svg |
 | Uses the OpenClipArt API to load images and display them in a frame with an aspect ratio of 16:9. Mirror computer, tablet, or phone to your TV via AppleTV, Chromecast, etc and turn the TV into a Digital Art Frame. Works full screen with Apple iphone 6 and apple tv. The SVG image accepts passed parameters to query Open... | freesvg_113257.svg |
 | Revised to allow colored backgrounds. Black background was requested - add bg=black to the url query string. Any color can be provided by name, rgb(r,g,b), or hex - hex must be preceded by %23 instead of #. Also added the ability to limit the number of images to something less than 20 by adding the amount to the query... | freesvg_113357.svg |
 | V3 - Added ability to remove frame by passing f=0 in the query string of the url. If the frame is not displayed, the credits are not displayed. Added ability to remove credits by passing c=0 in the query string of the url - not required if f=0 is passed. Can turn credits on by adding c=1 after f=0 i.e. ?f=0&c=1 Added t... | freesvg_113416.svg |

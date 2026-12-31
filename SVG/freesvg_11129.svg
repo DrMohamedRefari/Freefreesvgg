@@ -1,0 +1,94 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2440" viewBox="0 0 389.56 195.32" version="1.0">
+  <defs id="defs2443">
+    <linearGradient id="linearGradient4725">
+      <stop id="stop4727" stop-color="#860500" offset="0"/>
+      <stop id="stop4729" stop-color="#b70700" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3803">
+      <stop id="stop3805" stop-color="#d98f26" offset="0"/>
+      <stop id="stop3815" stop-color="#c69b5e" offset=".25"/>
+      <stop id="stop3811" stop-color="#e7bb7b" offset=".48033"/>
+      <stop id="stop3813" stop-color="#d28b26" offset=".75"/>
+      <stop id="stop3807" stop-color="#e8be80" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3611" x1="212.45" gradientUnits="userSpaceOnUse" y1="253.46" gradientTransform="translate(16.326 -147.59)" x2="220.98" y2="253.46">
+      <stop id="stop4699" stop-color="#895d12" offset="0"/>
+      <stop id="stop4701" stop-color="#bca876" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3613" y2="103.78" gradientUnits="userSpaceOnUse" y1="103.78" x2="289.26" x1="175.79">
+      <stop id="stop4715" stop-color="#de9e44" offset="0"/>
+      <stop id="stop4717" stop-color="#c69b5e" offset=".25"/>
+      <stop id="stop4719" stop-color="#e7bb7b" offset=".48033"/>
+      <stop id="stop4721" stop-color="#d28b26" offset=".75"/>
+      <stop id="stop4723" stop-color="#e8be80" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3615" x1="219.55" xlink:href="#linearGradient3803" gradientUnits="userSpaceOnUse" x2="251.26" y1="142.95" y2="142.95"/>
+    <linearGradient id="linearGradient3617" x1="229.01" xlink:href="#linearGradient3803" gradientUnits="userSpaceOnUse" x2="259.45" y1="127.29" y2="140.67"/>
+    <linearGradient id="linearGradient3619" x1="122.38" xlink:href="#linearGradient4725" gradientUnits="userSpaceOnUse" x2="244.81" y1="143.98" y2="158.21"/>
+    <linearGradient id="linearGradient3623" x1="178.47" xlink:href="#linearGradient4725" gradientUnits="userSpaceOnUse" x2="291.53" y1="144.65" y2="144.65"/>
+  </defs>
+  <g id="layer2" transform="translate(-37.941 -307.8)">
+    <g id="g3594" transform="matrix(2.2443 0 0 2.2443 -230.47 97.115)">
+      <path id="path4695" fill="url(#linearGradient3611)" d="m228.77 108.8 6.3409-8.1187 2.1926 9.6594c-7.4094 4.5524-6.3988-0.008-8.5335-1.5408z"/>
+      <path id="path4681" fill-rule="evenodd" fill="#dea656" d="m183.76 95.067-58.29 72.271c-0.32468 6.2273-2.2592 7.6249-3.6453 10.668l98.186-66.903z"/>
+      <path id="path2933" fill-rule="evenodd" fill="url(#linearGradient3613)" d="m210.8 93.88c-9.0173-0.091-18.521 1.1875-27.031 1.1875 0.39855 6.2162-1.315 12.409-7.5312 18.625l51.902-4.9657c2.8695-0.59894 5.5888-1.5043 6.754-7.7843l1.5312 9.3125 52.406 3.4375c-6.2162-6.2162-7.961-12.409-7.5625-18.625-15.442 1.942-32.687-5.2156-46.312 5.8125-6.5932-5.4619-15.139-6.909-24.156-7z"/>
+      <path id="path4420" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill-rule="evenodd" fill="#890500" d="m236.06 109.41a0.50005 0.50005 0 0 0 -0.28125 0.1875l-0.125 0.15625-57.938 68.5-0.72 0.8a0.50005 0.50005 0 0 0 0.375 0.84375h1.0938c17.803 0 32.897-0.81649 51.406-0.4375h0.21875a0.50005 0.50005 0 0 0 0.375 -0.15625l0.15625-0.15625 61.656-67.875 0.75-0.84375a0.50005 0.50005 0 0 0 -0.375 -0.84375h-1.125c-19.664 0-38.477-0.22752-55.125-0.1875h-0.25a0.50005 0.50005 0 0 0 -0.0937 0z"/>
+      <path id="path4404" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill-rule="evenodd" fill="url(#linearGradient3623)" d="m236.38 110.41h0.0312c16.637-0.04 35.453 0.1875 55.125 0.1875l-61.625 67.875h-0.0312c-18.535-0.37815-33.645 0.4375-51.406 0.4375l57.906-68.5z"/>
+      <path id="path4308" d="m176.1 164.93c-0.45005 1.0724 0.86375-1.7005 0.0774-0.14577l-0.0774 0.14577z"/>
+      <path id="path4306" d="m175.35 166.64c-0.17931 0.58374 0.33894-0.82535 0 0z"/>
+      <path id="path4304" d="m175.06 167.55c-0.14268 0.69171 0.33216-1.0641 0 0z"/>
+      <path id="path3256" fill-rule="evenodd" fill="#f60" d="m135.61 147.71c0.0125 0.0234 0.0318 0.0431 0.0443 0.0664 0.001 0.0376-0.001 0.0733 0 0.1107-0.0157-0.059-0.0271-0.12122-0.0443-0.17712z"/>
+      <g id="g4688">
+        <path id="path6077" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="url(#linearGradient3615)" d="m248.81 124.56a2.1932 2.1932 0 0 0 -1.4375 0.78125l-27.31 32.41a2.1966 2.1966 0 1 0 3.375 2.8125l27.281-32.375a2.1932 2.1932 0 0 0 -1.9062 -3.625z"/>
+        <path id="path6699" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="url(#linearGradient3617)" d="m227.53 132.66c-1.1048 0.11271-2.0233 1.1822-1.9678 2.2914s1.0761 2.0817 2.1866 2.0836h9.8103l4.9331-2.2521 0.96518 2.2521h14.073c1.1978 0.0863 2.3507-0.98661 2.3507-2.1875s-1.1529-2.2738-2.3507-2.1875h-10.963l-3.968 1.9304-1.8231-1.9304h-13.028c-0.0729-0.004-0.14589-0.004-0.21875 0z"/>
+      </g>
+      <path id="path4685" fill="#860500" d="m170.19 178.87c19.69-23.235 34.064-43.565 59.282-70.117 3.3498 2.8539 6.252 0.22052 8.312 0.72049l-59.826 70.259c-5.0145 2.7498-6.6256-0.0928-7.7679-0.8631z"/>
+      <path id="path4432" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="#890500" d="m175.41 108.56c-18.136 23.168-36.309 46.316-54.469 69.469l-0.53125 0.71875-0.8125 1.0938h2.2812c18.249-1.0894 30.957-0.52121 48.75-0.6875h0.3125l0.1875-0.21875c20.208-22.677 38.361-47.166 58.781-69.531 0.8102-1.0701 0.1215-0.89114-0.0343-1.1562-20.893-0.2188-36.15 0.36507-53.466-0.0937-0.36713 0.0807-0.64088-0.11071-1 0.4062z"/>
+      <path id="path3845" style="block-progression:tb;color:#000000;text-transform:none;text-indent:0" fill="url(#linearGradient3619)" d="m176.44 109.53c16.872 0.44471 31.507-0.0777 51.469 0.0937-19.99 22.043-37.867 45.989-57.594 68.156-17.383 0.15466-30.08-0.37844-47.938 0.65625l54.062-68.906z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Sinterklaas book open</dc:title>
+        <dc:date>2013-08-10T10:50:49</dc:date>
+        <dc:description>Sinterklaas book open</dc:description>
+        <dc:source>http://openclipart.org/detail/181738/sinterklaasboek-opengeslagen-by-rdevries-181738</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>rdevries</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>5 december</rdf:li>
+            <rdf:li>Book</rdf:li>
+            <rdf:li>celebrate</rdf:li>
+            <rdf:li>celebration</rdf:li>
+            <rdf:li>december</rdf:li>
+            <rdf:li>event</rdf:li>
+            <rdf:li>pakjesavond</rdf:li>
+            <rdf:li>read</rdf:li>
+            <rdf:li>reading</rdf:li>
+            <rdf:li>sinterklaas</rdf:li>
+            <rdf:li>sinterklaasfeest</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
