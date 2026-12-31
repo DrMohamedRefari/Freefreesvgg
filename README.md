@@ -576,8 +576,108 @@
 | Yo Halloween pumpkin vector clip art. Color image of happy Jack-o-lantern. | freesvg_15641.svg |
 | Giraffe ghost vector graphics. Color clip art of the tallest animal ghost . | freesvg_15642.svg |
 | Pretty witch with cat vector illustration. Black and white drawing of girl in witch costume. | freesvg_15643.svg |
+| Vector drawing human skull with bones names. Black and white graphics of human skull. | freesvg_15644.svg |
 | Vector clip art of spiderweb scroll. Black and white image of thin spider web. | freesvg_15646.svg |
+| Owl and skull border vector illustration. Black and white drawing of a spooky frame for Halloween decoration. | freesvg_15648.svg |
 | Poems of sorrow and death vector drawing. Black and white graphics of graveyard scenery. | freesvg_15649.svg |
+| Vector graphics of bats at full moon. Color illustration of Halloween bats flying with Moon in background. | freesvg_15650.svg |
+| Black witch hat vector clip art. Color image of part of Halloween costume. | freesvg_15651.svg |
+| Purple witch hat vector image. Color Halloween witchcraft vector image. | freesvg_15652.svg |
+| Vector illustration of of an old witch and scary cat. Black and white drawing of spooky Halloween scenery. | freesvg_15653.svg |
+| Cartoon vector graphics of flying witch. Color vector clip art of witch on a broom with color scenery in the background. | freesvg_15654.svg |
+| Vector clip art of orange satisfied Halloween pumpkin. Color image of carved pumpkin for Halloween celebration. | freesvg_15655.svg |
+| Vector image of Halloween monster plant. Vector image of a comic monster vegetables. | freesvg_15656.svg |
+| Cartoon red Halloween monster vector illustration. Green clip art of scary Halloween animal. | freesvg_15657.svg |
+| Vector image of old witch with stick. Black and white illustration of witch holding a stick. | freesvg_15658.svg |
+| Background with scales vector clip art . Color illustration of scales pattern wallpaper. | freesvg_15659.svg |
+| Vector drawing of punk skull. Black and white graphics of skull and crossbones. | freesvg_15661.svg |
+| Vector image of reclining skeleton. Color graphics of skeleton without hands and feet. | freesvg_15662.svg |
+| Vector image of slime border. Color illustration of green slime frame. | freesvg_15663.svg |
+| Vector drawing of clown Halloween pumpkin. Color illustration of carved pumpkin for Halloween celebration. | freesvg_15665.svg |
+| Vector graphics of zombie portrait. Color clip art of scary face. | freesvg_15666.svg |
+| Vector clip art of vampire with sward and shield. | freesvg_15668.svg |
+| Vector drawing of spooky ghost holding bloody bag. Color graphics of a scary ghost with a brown paper bag. | freesvg_15669.svg |
+| Vector drawing of witch with pink crystal ball. Color graphics of prophetess with a big ball. | freesvg_15670.svg |
+| Vector illustration of a ghost with a brown bag in his hands with shadow. Color drawing of a scary ghost with a paper bag. | freesvg_15671.svg |
+| Vector illustration of a blue ghost with pink bag in its hands. Color drawing of a scary ghost with a paper bag. | freesvg_15673.svg |
+| Vector illustration of yellow outlined text that says "NEW!" Color sign for NEW announcement. | freesvg_15675.svg |
+| Vector illustration of flag of New Brunswick, Canada's Maritime province. | freesvg_15676.svg |
+| Vector illustration of a document folder. Color icon for a Tango computer folder. | freesvg_15677.svg |
+| Vector drawing of a news reader. Color image of computer icon. | freesvg_15678.svg |
+| Vector illustration of a new tab icon. Color icon for a Tango computer new tab. | freesvg_15684.svg |
+| Vector drawing of a news feed web icon. Color image of computer icon. | freesvg_15685.svg |
+| Vector illustration of Tango compact disc icon. Color graphics of DVD disc symbol. | freesvg_15686.svg |
+| Vector illustration of a available document icon. Color image of tango operating desktop icons. | freesvg_15687.svg |
+| Black blackletter gothic lettering spelling The News, in the style of a classic newspaper masthead. | freesvg_15689.svg |
+| Vector illustration of a boy taking a walk with his mother and father in rural scenery. Green color pencil drawing of a village scene | freesvg_15690.svg |
+| Vector image of a Chinese New Year red poster with dragon. Red and yellow banner with Chinese writing for New Year celebration. | freesvg_15693.svg |
+| Vector illustration of a New Year's poster with an old man holding a young baby. Black and white image of a New Year greeting card. | freesvg_15695.svg |
+| Vector image of an old man waling away and a young boy walking towards us. Black and white drawing depicting departure and arrival of a New Year. | freesvg_15696.svg |
+| Happy New Year in Japanese vector illustration. Modern Japanese writing symbolizing New Year celebration. | freesvg_15697.svg |
+| Vector image of Happy New Year toast. Color illustration of people standing and toasting to each other. | freesvg_15698.svg |
+| Vector drawing of Kagami mochi rice cake. Color graphics of traditional Japanese New Year's cake. | freesvg_15699.svg |
+| Vector clip art of an old men reading a newspaper. Black and white illustration of a two men kindly standing next to a grumpy man holding a newspaper. | freesvg_15700.svg |
+| Black and white vector illustration of a lighthouse. Image of a tower used as navigational aid for ships. | freesvg_15702.svg |
+| Vector drawing of newspaper web icon. Image of stack of newspapers. | freesvg_15703.svg |
+| Vector illustration of a mango fruit. Green drawing of a tropical fruit. | freesvg_15704.svg |
+| Vector image of photographer holding camera with a zoom. Black and white illustration of male taking a photo. | freesvg_15705.svg |
+| Vector graphics of flag of New South Wales in Australia. Color image of flag of New South Wales with coat of arms. | freesvg_15706.svg |
+| Eight sided geometrical shapes vector illustration. Drawing of selection of round geometrical shapes. | freesvg_15707.svg |
+| "Happy New Year" written in Japanese hiragana. Black and white clip art of Happy New Year sign. | freesvg_15708.svg |
+| Vector illustration of a city skyline and bridge. Black and white drawing of skyscrapers, road, clouds, boats and bridge. | freesvg_15709.svg |
+| Name of American newspaper vector clip art. Image of stack of newspapers. | freesvg_15710.svg |
+| Vector illustration of the Goethes color wheel. Color drawing of the Goethe's colorwheel. | freesvg_15712.svg |
+| Vector image of New Jersey city skyline. Color cartoon drawing of a city panorama. | freesvg_15713.svg |
+| Vector illustration of decorative writing wishing a happy New Year. New Year season wishes written in handwritten red letters. | freesvg_15714.svg |
+| Vector illustration of a new file icon. Black and white image for "New file" in software applications. | freesvg_15715.svg |
+| Vector illustration of the front page of a large format newspaper. Color photorealistic drawing of a copy of the Birmingham Post Herald daily paper. | freesvg_15716.svg |
+| Vector illustration of a banner wishing a welcome to the New Year. Black and white drawing of a New Year's celebration decoration. | freesvg_15718.svg |
+| Vector drawing of a baby boy symbolizing the new year being taken over from the old. Blak and white image of old and new year impersonifications. | freesvg_15719.svg |
+| Vector illustration of a stork flying, carrying a baby. Black and white drawing of a bird delivering a child. | freesvg_15720.svg |
+| Vector image of a New Year handover: the old man is shaking hands with the young boy, symbolizing one year giving way to the next. New Year's celebration greeting card vector drawing. | freesvg_15721.svg |
+| Vector image of a baby boy sitting on a flying paper, delivering New Year's greetings. Black and white drawing of an angel on a New Year greeting card. | freesvg_15722.svg |
+| Vector image of number 1 painted on a wall with grey paint with paint roller next to it. Color drawing of No1 graffiti. | freesvg_15725.svg |
+| Vector illustration of a shiny golden button for downloas. Gold color drawing of a webicon for downloads. | freesvg_15727.svg |
+| Vector illustration of a NASA Mark 3 Astronaut space suit. Color drawing of a space suit worn by United States NASA Astronauts. | freesvg_15728.svg |
+| Vector illustration of a Remington 1858 New Model Army revolver. Black and white image of a gun. | freesvg_15738.svg |
+| Vector illustration of a Chinese New Year decoration ball. Color drawing of a China latern. | freesvg_15739.svg |
+| Vector cartoon image of a kadomatsu. Color drawing of a traditional Japanese New Year's decoration. | freesvg_15740.svg |
+| Vector illustration of a full body Chinese dragon. Black and white line drawing of a Chinese new year sign. | freesvg_15741.svg |
+| Vector illustration of an NPS pictogram for an angling area. Black and white icon or symbol for a fishing area in US National Park Service. | freesvg_15743.svg |
+| Vector illustration of a National Park Service pictogram for a fishing area. Black and white icon or symbol for an angling area in NPS. | freesvg_15744.svg |
+| Vector illustration of an NPS pictogram for place serving food traffic. Black and white icon or symbol for a restaurant in US National Park Service. | freesvg_15745.svg |
+| Vector illustration of a National Park Service pictogram for a restaurant. Black and white icon or symbol for a food service place in NPS. | freesvg_15746.svg |
+| Vector illustration of an NPS pictogram for open roof car tour. Black and white icon or symbol for a tour in US National Park Service. | freesvg_15747.svg |
+| Vector illustration of an NPS pictogram for airfield. Black and white icon or symbol for an airport in US National Park Service. | freesvg_15748.svg |
+| Vector illustration of a National Park Service pictogram for airport. Black and white icon or symbol for an airfield in NPS. | freesvg_15749.svg |
+| Vector illustration of an NPS pictogram for an amphitheatre. Black and white icon or symbol for amphitheater in US National Park Service. | freesvg_15750.svg |
+| Vector illustration of a National Park Service pictogram for amphitheater. Black and white icon or symbol for an amphitheatre in NPS. | freesvg_15751.svg |
+| Vector illustration of an NPS pictogram for a boat trailer area. Black and white icon or symbol for boat trailer in US National Park Service. | freesvg_15752.svg |
+| Vector illustration of a National Park Service pictogram for boat trailer. Black and white icon or symbol for a boat trailer area in NPS. | freesvg_15753.svg |
+| Vector illustration of an NPS pictogram for a boat port. Black and white icon or symbol for boat dock in US National Park Service. | freesvg_15754.svg |
+| Vector illustration of a National Park Service pictogram for a boat dock. Black and white icon or symbol for a boat terminal in NPS. | freesvg_15755.svg |
+| Vector illustration of an NPS pictogram for a bicycle lane. Black and white icon or symbol for biking path in US National Park Service. | freesvg_15756.svg |
+| Vector illustration of a National Park Service pictogram for biking area. Black and white icon or symbol for a bicycle lane in NPS. | freesvg_15757.svg |
+| Vector illustration of an NPS pictogram for bus stop. Black and white icon or symbol for bus station in US National Park Service. | freesvg_15758.svg |
+| Vector illustration of a National Park Service pictogram for a bus stop. Black and white icon or symbol for bus station in NPS. | freesvg_15759.svg |
+| Vector illustration of an NPS pictogram for open fire area. Black and white icon or symbol for designated fire area in US National Park Service. | freesvg_15760.svg |
+| Vector illustration of a National Park camp fire areamotorbikes only. Black and white icon or symbol for an open fire area traffic in NPS. | freesvg_15761.svg |
+| Vector illustration of an NPS pictogram for kayaking. Black and white icon or symbol for canoeing in US National Park Service. | freesvg_15762.svg |
+| Vector illustration of a National Park Service pictogram for kayaking. Black and white icon or symbol for canoeing traffic in NPS. | freesvg_15763.svg |
+| Vector illustration of an NPS pictogram for ski walking. Black and white icon or symbol for Nordic skiing sport in US National Park Service. | freesvg_15764.svg |
+| Vector illustration of a National Park Service pictogram for Nordic skiing. Black and white icon or symbol for walking on skies in NPS. | freesvg_15765.svg |
+| Vector illustration of an NPS pictogram for ski ground. Black and white icon or symbol for skiing rank in US National Park Service. | freesvg_15766.svg |
+| Vector illustration of a National Park Service pictogram for skiing ground. Black and white icon or symbol for ski course in NPS. | freesvg_15767.svg |
+| Vector illustration of an NPS pictogram for safe to drink water. Black and white icon or symbol for drinking water in US National Park Service. | freesvg_15768.svg |
+| Vector illustration of a National Park Service pictogram for drinking water. Black and white icon or symbol for safe water in NPS. | freesvg_15769.svg |
+| Vector illustration of an NPS pictogram for medical assistance traffic. Black and white icon or symbol for first aid in US National Park Service. | freesvg_15770.svg |
+| NPS pictogram for medical assistance vector image. Vector illustration of a National Park Service pictogram for medical assistance. | freesvg_15771.svg |
+| Vector illustration of an NPS pictogram for a car parl. Black and white icon or symbol for a parking in US National Park Service. | freesvg_15772.svg |
+| Vector illustration of a National Park Service pictogram for a parking area. Black and white icon or symbol for a car park in NPS. | freesvg_15773.svg |
+| Vector illustration of an NPS pictogram allowing dog walks on lead only. Black and white icon or symbol for dogs on lead in US National Park Service. | freesvg_15774.svg |
+| Vector illustration of a National Park Service pictogram for dogs on lead only. Black and white icon or symbol allowing dog walks on lead only in NPS. | freesvg_15775.svg |
+| Vector illustration of an NPS pictogram for an outdoor eating spot. Black and white icon or symbol for a picnic area in US National Park Service. | freesvg_15776.svg |
+| Vector illustration of an NPS pictogram for a postal service. Black and white icon or symbol for a post office in US National Park Service. | freesvg_15778.svg |
 | A drawing of flower. | freesvg_158376.svg |
 | Cross Templar - free use of for your job | freesvg_160435.svg |
 | Cross Templar - free use of for your job | freesvg_160436.svg |
