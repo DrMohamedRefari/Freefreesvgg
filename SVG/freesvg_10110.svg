@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 128 128" version="1.1">
+  <defs id="defs4">
+    <filter id="filter3825" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3827" stdDeviation="0.63820312"/>
+    </filter>
+    <linearGradient id="linearGradient3946" y2="140.36" gradientUnits="userSpaceOnUse" x2="187" y1="426.36" x1="134">
+      <stop id="stop3894" stop-color="#242326" offset="0"/>
+      <stop id="stop3896" stop-color="#262629" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3948" y2="263.86" gradientUnits="userSpaceOnUse" x2="-105.5" y1="401.86" x1="62">
+      <stop id="stop3035" stop-color="#999" offset="0"/>
+      <stop id="stop3037" stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3950" y2="408.86" gradientUnits="userSpaceOnUse" x2="56.75" y1="436.61" x1="42.25">
+      <stop id="stop3888" stop-color="#4f5e2f" offset="0"/>
+      <stop id="stop3890" stop-color="#505f34" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3952" y2="250.49" gradientUnits="userSpaceOnUse" x2="441.12" gradientTransform="translate(-340)" y1="238.36" x1="448.75">
+      <stop id="stop3925" stop-color="#121214" offset="0"/>
+      <stop id="stop3927" stop-color="#2b2b2e" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3954" fx="431.41" fy="239.33" gradientUnits="userSpaceOnUse" cy="239.14" cx="433.79" gradientTransform="matrix(1.3084 -.75538 .99884 1.73 -712.47 152.71)" r="3.3204">
+      <stop id="stop3917" stop-color="#58585a" offset="0"/>
+      <stop id="stop3919" stop-color="#58585a" stop-opacity="0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(0 -924.36)">
+    <g id="g3931" transform="matrix(.34013 0 0 .34013 60.372 888.32)">
+      <path id="path3832" d="m88.031 411.44-26.031-8.06l-118.12 31.75 0.40625 0.0937h0.625l18.125-0.4375-1.375 1.7812 160.66-8.125-1.25-1.25 12.844-0.65625-45.875-15.094z" fill="#070707"/>
+      <path id="path3028" d="m32.844 141.66-186.4 92.84v180l97.438 20.625 118.12-31.74 1.283 0.31 0.219-0.31-30-261.22z"/>
+      <path id="path2996" fill="url(#linearGradient3946)" d="m33.5 142.16 30 261.22 70.406 23.156 1.4375-0.0625 47.875-25.875-30.062-166.69l-119.66-91.75z"/>
+      <path id="path2998" opacity=".51" d="m31.783 143.42-183.89 92.055-1.4571 179.02 3.375 0.71875v-179.09l185.66-92.469zm-68.471 293.04-1.625 0.0625-0.0312 0.0312 1.6562-0.0937z" fill="#fff"/>
+      <path id="path3009" opacity=".21" d="m32.844 141.66-2.375 1.1875l31.531 258.03-113 29-102.56-20.5v5.125l97.844 20.719 1.4062-0.0312 115.31-32.31 7 1.5-30.844-259.41-4.3125-3.3125z" fill="#fff"/>
+      <path id="path3030" opacity=".37" filter="url(#filter3825)" d="m32.844 141.66-82.688 41.188-103.72 191.81v39.844l97.844 20.719 119.15-32.31-29.934-260.75z" fill="url(#linearGradient3948)"/>
+      <path id="path3846" d="m60.25 408.62-98.5 26.188 1.2812-0.0312-1.375 1.7812 160.66-8.125-1.25-1.25 0.5-0.0312l-61.32-18.54z" fill="url(#linearGradient3950)"/>
+      <path id="path3878" d="m60.5 408.69-0.25-0.0625-98.5 26.188 1.2812-0.0312-1.375 1.7812 1.375-0.5625 96.625-25.062 0.84375-2.25z" fill="#909c7c"/>
+      <path id="path3864" d="m60.5 408.69 1.5312 2 0.21875-0.0625 59.094 17.875 0.96875-0.0625-1.25-1.25 0.5-0.0312z" fill="#505743"/>
+      <path id="path3900" d="m93.25 227.86c-4.75-2.625-9.75 7.875-1 16 6.625 4.625 28.75 20 28.75 20s5.75 1.75 7-4.5 2.75-4.5-4.5-11z" fill="url(#linearGradient3952)"/>
+      <path id="path3902" d="m106.19 232.17 8.25 5.3125" stroke="#48484b" stroke-width="5.8801" fill="none"/>
+      <path id="path3908" d="m91.875 234.74 29.125 19.875s4.125 2.875 1.5 3.75-3.5 0.625-5.875-1.875-22.625-14-22.625-14-6.25-6-2.125-7.75z"/>
+      <path id="path3910" opacity=".97" d="m91.875 234.75c-4.125 1.75 2.125 7.75 2.125 7.75s1.1175 0.61538 1.8438 1.0312c-1.295-1.8536-2.2997-4.1674 0.0312-5.1562 1.6424 0.62965 2.7047-0.37646-4-3.625z" fill="url(#radialGradient3954)"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Boxee</dc:title>
+        <dc:date>2010-11-20T17:37:41</dc:date>
+        <dc:description>Boxee. This did not include the logo.</dc:description>
+        <dc:source>http://openclipart.org/detail/97231/boxee-by-jhnri4</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>jhnri4</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>black</rdf:li>
+            <rdf:li>boxee</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>how i did it</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>set top box</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>television</rdf:li>
+            <rdf:li>tv</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

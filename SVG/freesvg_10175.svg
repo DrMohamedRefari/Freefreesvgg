@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg1" viewBox="0 0 48 48" version="1.1">
+  <defs id="defs3">
+    <linearGradient id="linearGradient3764">
+      <stop id="stop3766" stop-color="#7ed249" offset="0"/>
+      <stop id="stop3768" stop-color="#286325" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2911">
+      <stop id="stop2913" stop-color="#9a5723" offset="0"/>
+      <stop id="stop2915" stop-color="#db9762" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3658" x1="6.2475" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="27.811" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="30.305" y2="30.843"/>
+    <linearGradient id="linearGradient3660" x1="23.4" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" x2="17.965" y1="30.184" y2="34.598"/>
+    <linearGradient id="linearGradient3662" x1="35.976" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="25.779" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="22.587" y2="19.494"/>
+    <linearGradient id="linearGradient3664" x1="38.484" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="22.484" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="29.979" y2="17.263"/>
+    <linearGradient id="linearGradient3666" x1="41.406" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="28.314" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="29.742" y2="18.886"/>
+    <linearGradient id="linearGradient3668" x1="23.675" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="19.115" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="34.081" y2="26.568"/>
+    <linearGradient id="linearGradient3670" x1="34.462" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="13.51" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="44.928" y2="16.754"/>
+    <linearGradient id="linearGradient3672" x1="17.429" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" x2="20.692" y1="8.6759" y2="7.6577"/>
+    <linearGradient id="linearGradient3674" x1="18.32" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" x2="20.692" y1="9.2007" y2="7.6577"/>
+    <linearGradient id="linearGradient3676" x1="17.325" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" x2="20.692" y1="9.4932" y2="7.6577"/>
+    <linearGradient id="linearGradient3678" x1="21.171" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" x2="18.4" y1="9.3179" y2="7.5256"/>
+    <linearGradient id="linearGradient3700" x1="40.389" xlink:href="#linearGradient2911" gradientUnits="userSpaceOnUse" y1="2.864" gradientTransform="translate(-1.0419 5.2601)" x2="31.943" y2="3.7311"/>
+    <linearGradient id="linearGradient3736" x1="24.03" xlink:href="#linearGradient3764" gradientUnits="userSpaceOnUse" y1="20" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="37.406" y2="27.906"/>
+    <linearGradient id="linearGradient3738" x1="33.347" xlink:href="#linearGradient3764" gradientUnits="userSpaceOnUse" y1="38.137" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="32.326" y2="27.308"/>
+    <linearGradient id="linearGradient3740" x1="41.543" gradientUnits="userSpaceOnUse" y1="29.707" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="32.478" y2="18.594">
+      <stop id="stop3803" stop-color="#a20000" offset="0"/>
+      <stop id="stop3805" stop-color="#d40000" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3855" x1="33.322" gradientUnits="userSpaceOnUse" y1="22.18" gradientTransform="matrix(.98677 -.16210 .16210 .98677 -4.7149 2.5541)" x2="38.933" y2="29.801">
+      <stop id="stop3639" stop-color="#f9f9f9" stop-opacity=".98519" offset="0"/>
+      <stop id="stop3641" stop-color="#d5d5d5" offset="1"/>
+    </linearGradient>
+    <filter id="filter3877" y="-.089267" width="1.2378" x="-.1189" height="1.1785">
+      <feGaussianBlur id="feGaussianBlur3879" stdDeviation="0.29896546"/>
+    </filter>
+    <filter id="filter3881" y="-.20048" width="1.2794" x="-.13968" height="1.401">
+      <feGaussianBlur id="feGaussianBlur3883" stdDeviation="0.29896546"/>
+    </filter>
+    <filter id="filter3903" y="-.12283" width="1.3771" x="-.18857" height="1.2457">
+      <feGaussianBlur id="feGaussianBlur3905" stdDeviation="0.064646394"/>
+    </filter>
+    <filter id="filter3925" y="-.11733" width="1.2628" x="-.13141" height="1.2347">
+      <feGaussianBlur id="feGaussianBlur3927" stdDeviation="0.086450646"/>
+    </filter>
+    <filter id="filter3939" y="-.11268" width="1.3616" x="-.18082" height="1.2254">
+      <feGaussianBlur id="feGaussianBlur3941" stdDeviation="0.13640715"/>
+    </filter>
+    <filter id="filter3664" y="-.58391" width="1.204" x="-.102" height="2.1678">
+      <feGaussianBlur id="feGaussianBlur3666" stdDeviation="1.413673"/>
+    </filter>
+  </defs>
+  <path id="path3724" style="color:#000000" fill="url(#linearGradient3738)" d="m28.26 22.186c1.8652 1.4881 3.0769 4.1189 3.3185 8.4461 0 0 5.7827-3.0017 5.6072-3.3349-0.17543-0.33324-4.471-9.5843-4.471-9.5843l-4.4547 4.4731z"/>
+  <path id="path3692" d="m40.674 39.116a16.632 2.9053 0 1 1 -33.263 0 16.632 2.9053 0 1 1 33.263 0z" fill-opacity=".7686" fill-rule="evenodd" transform="matrix(.50011 0 0 .55494 4.1591 17.987)" filter="url(#filter3664)"/>
+  <path id="path2853" fill-rule="evenodd" fill="url(#linearGradient3658)" d="m27.854 21.634c-2.5703-2.7497-6.6714-3.279-9.1579-1.1841-1.0879 0.91651-1.7379 2.1409-2.4537 2.7792-1.8081 1.6123-5.2438 0.146-7.415 1.9752-3.3817 2.849-3.2894 8.1901 0.20621 11.93 3.4956 3.7395 9.0707 4.4615 12.452 1.6124 2.0737-1.7471 1.911-5.2227 2.9472-6.7548 0.83941-1.2412 2.4115-0.60776 3.5707-1.5843 2.4865-2.0949 2.4204-6.0236-0.1499-8.7733z"/>
+  <path id="rect2858" fill="url(#linearGradient3668)" d="m36.668 12.739 1.5649 1.5266-12.303 11.329c-1.8785-0.07185-1.8867-1.3236-2.3473-2.2898l13.085-10.566z"/>
+  <path id="rect3633" fill="url(#linearGradient3670)" d="m39.418 8.9952 2.9785 3.1864c-1.9908 0.79645-3.3083 2.0728-4.2735 3.6003l-2.9785-3.1864c2.3668-1.2819 3.0838-2.4206 4.2735-3.6003z"/>
+  <path id="path3636" fill-rule="evenodd" fill="url(#linearGradient3660)" transform="matrix(.85918 .91915 -.85469 .72007 25.759 -14.828)" d="m26 30.184a2.6 2.8158 0 1 1 -5.2 0 2.6 2.8158 0 1 1 5.2 0z"/>
+  <path id="path3638" style="color:#000000" fill="url(#linearGradient3662)" d="m35.783 13.895-11.682 9.4078 0.37001 0.58066 11.595-9.8273-0.2833-0.16118z"/>
+  <path id="path3640" style="color:#000000" fill="url(#linearGradient3666)" d="m36.787 14.875-11.435 9.8232 0.46546 0.50628 11.184-10.108-0.21433-0.22144z"/>
+  <path id="path3642" style="color:#000000" fill="url(#linearGradient3664)" d="m36.325 14.374-12.134 9.95 0.503 0.513 11.791-10.197-0.16-0.266z"/>
+  <path id="path3646" fill-rule="evenodd" fill="url(#linearGradient3676)" transform="matrix(.63512 .67945 -.729 .61417 31.319 -9.3869)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <path id="path3648" fill-rule="evenodd" fill="url(#linearGradient3674)" transform="matrix(.63512 .67945 -.729 .61417 29.801 -7.8963)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <path id="path3650" fill-rule="evenodd" fill="url(#linearGradient3672)" transform="matrix(.63512 .67945 -.729 .61417 28.014 -6.6451)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <path id="path3684" fill-rule="evenodd" fill="url(#linearGradient3678)" transform="matrix(-.63512 -.67945 -.729 .61417 57.44 24.932)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <path id="path3688" fill-rule="evenodd" fill="url(#linearGradient3678)" transform="matrix(-.63512 -.67945 -.729 .61417 58.821 23.211)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <path id="path3656" fill-rule="evenodd" fill="url(#linearGradient3678)" transform="matrix(-.63512 -.67945 -.729 .61417 60.644 22.101)" d="m20.692 7.6577a1.0123 1.0123 0 1 1 -2.0246 0 1.0123 1.0123 0 1 1 2.0246 0z"/>
+  <rect id="rect3698" transform="rotate(50.352)" height="1.7684" width="6.9053" y="7.6734" x="31.672" fill="url(#linearGradient3700)"/>
+  <path id="path3722" style="color:#000000" fill="url(#linearGradient3855)" d="m26.775 20.631c7.2696 0.51003 3.8941 6.5263 8.83 11.578 1.3789-6.1904 7.0352-2.8131 7.5195-7.4435-5.5187-0.42512-4.8867-9.9769-11.015-9.4286-1.5921 3.375-5.1276 0.20109-5.3342 5.294z"/>
+  <path id="path3726" style="color:#000000" fill="url(#linearGradient3736)" d="m28.768 17.492c-1.0944 0.23978-1.7372 0.22297-1.9807 3.1316 7.2696 0.51003 3.8736 6.5485 8.8095 11.6 0.37919-1.7024 1.0994-2.673 1.9291-3.2938-5.9859-5.8259-3.0129-9.505-8.7578-11.438z"/>
+  <path id="path3731" style="color:#000000" fill="url(#linearGradient3740)" d="m32.096 15.35c-0.21279 0.45108-0.45195 0.75279-0.72159 1.0053 5.1406 0.49926 1.8259 6.6072 9.319 11.232 1.2307-0.41377 2.2289-0.96698 2.4211-2.8046-5.5187-0.42512-4.8899-9.9807-11.019-9.4324z"/>
+  <path id="path3857" style="color:#000000" d="m6.7368 32.379c-0.2575-3.561 3.1772-8.06 5.8952-7.916-0.759-0.66-7.0441 1.267-5.8952 7.916z" fill-opacity=".54911" filter="url(#filter3877)" fill="#fff"/>
+  <path id="path3859" style="color:#000000" d="m17.347 22.905c1.4473-1.988 3.2439-2.9279 5.1368-3.5789 0 0-4.1684 0.04211-5.1368 3.5789z" fill-opacity=".54911" filter="url(#filter3881)" fill="#fff"/>
+  <path id="path3885" style="color:#000000" d="m34.147 11.874c0.08726-0.36613 0.17241-0.95316 0.8-1.2632-0.60351 0.21053-0.91228 0.37895-0.8 1.2632z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3909" style="color:#000000" d="m35.874 10.695c0.08726-0.36613 0.17241-0.95316 0.8-1.2632-0.60351 0.21053-0.91228 0.37895-0.8 1.2632z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3911" style="color:#000000" d="m37.474 9.0737c0.087-0.3661 0.172-0.9532 0.8-1.2632-0.604 0.2106-0.913 0.379-0.8 1.2632z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3913" style="color:#000000" d="m38.589 16.674c0.08726-0.36613 0.17241-0.95316 0.8-1.2632-0.60351 0.21053-0.91228 0.37895-0.8 1.2632z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3915" style="color:#000000" d="m40 14.947c0.087-0.366 0.172-0.953 0.8-1.263-0.604 0.211-0.912 0.379-0.8 1.263z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3917" style="color:#000000" d="m41.832 13.811c0.08726-0.36613 0.17241-0.95316 0.8-1.2632-0.60351 0.21053-0.91228 0.37895-0.8 1.2632z" fill-opacity=".91071" filter="url(#filter3903)" fill="#fff"/>
+  <path id="path3919" style="color:#000000" d="m36.905 11.684-1.5789 0.90526 0.77895 0.86316c-1.0703-1.1243 0.36277-1.2472 0.8-1.7684z" fill-opacity=".82589" filter="url(#filter3925)" fill="#fff"/>
+  <path id="path3929" style="color:#000000" d="m26.926 20.547c0.4347-1.8378 1.3787-2.5879 1.8105-2.9053-1.3479 0.04348-1.5532 0.96018-1.8105 2.9053z" fill-opacity=".84821" filter="url(#filter3939)" fill="#fff"/>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Cinco de Mayo Icon</dc:title>
+        <dc:date>2010-11-05T11:21:32</dc:date>
+        <dc:description>Cinco de Mayo - guitar\n\nPart of the "Events" set made for WorldLabel.com</dc:description>
+        <dc:source>http://openclipart.org/detail/93967/cinco-de-mayo-icon-by-nicubunu-93967</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>nicubunu</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Cinco de Mayo</rdf:li>
+            <rdf:li>Mexico</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>color</rdf:li>
+            <rdf:li>event</rdf:li>
+            <rdf:li>events</rdf:li>
+            <rdf:li>guitar</rdf:li>
+            <rdf:li>holiday</rdf:li>
+            <rdf:li>holidays</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>music</rdf:li>
+            <rdf:li>occasion</rdf:li>
+            <rdf:li>occasions</rdf:li>
+            <rdf:li>worldlabel</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

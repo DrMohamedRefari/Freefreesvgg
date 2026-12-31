@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 1150 900" version="1.1">
+  <defs id="defs4">
+    <filter id="filter4538" width="2.0611" y="-.11533" x="-.53053" height="1.2307" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4540" stdDeviation="13.46127"/>
+    </filter>
+    <filter id="filter4566" width="1.2241" y="-.34688" x="-.11203" height="1.6938" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4568" stdDeviation="16.084325"/>
+    </filter>
+    <linearGradient id="linearGradient4595" x1="-38.541" gradientUnits="userSpaceOnUse" y1="384.33" gradientTransform="translate(662.55 80.383)" x2="274.91" y2="-99.557">
+      <stop id="stop4495" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop4497" stop-color="#666" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4602" x1="120.45" gradientUnits="userSpaceOnUse" y1="526.08" gradientTransform="translate(662.55 80.383)" x2="874.99" y2="-180.31">
+      <stop id="stop4544" stop-color="#b3b3b3" offset="0"/>
+      <stop id="stop4546" stop-color="#b3b3b3" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(0 -152.36)">
+    <rect id="rect2985" style="color:#000000" height="809.17" width="1085.7" stroke="#fff" stroke-linecap="round" y="192.14" x="42.563" stroke-width=".12096" fill="url(#linearGradient4602)"/>
+    <path id="rect3761" style="color:#000000" d="m42.481 192.75h1085.8s-52.34 4.3989-78.347 7.9685c-16.56 2.273-49.411 8.5556-49.411 8.5556l-833.32 2.6198s-32.731-8.2267-49.361-10.968c-24.925-4.1086-75.341-8.1758-75.341-8.1758z" stroke="#b3b3b3" stroke-linecap="round" stroke-width=".13505" fill="#b7c8b7"/>
+    <path id="rect4489" style="color:#000000" d="m130.72 966.51c10.058-8.5548 20.096-34.136 20.096-34.136h861.95s13.521 23.624 24.039 31.7c25.699 19.734 89.989 36.751 89.989 36.751h-1084.3s64.2-13.869 88.239-34.315z" stroke="#b3b3b3" stroke-linecap="round" stroke-width=".12181" fill="#b7c8b7"/>
+    <rect id="rect3759" style="color:#000000" height="743.61" width="857.38" stroke="#fff" stroke-linecap="round" y="197.7" x="153.84" stroke-width=".10304" fill="#b7c8b7"/>
+    <rect id="rect3713" opacity=".90535" stroke-linejoin="round" height="67.258" width="460" stroke="#6c6c6c" stroke-linecap="round" y="932.75" x="357.95" stroke-width="2.4759" fill="#b3b3b3"/>
+    <rect id="rect2987" style="color:#000000" height="721.5" width="831.47" stroke="#b3b3b3" stroke-linecap="round" y="211.24" x="168.27" stroke-width=".099955" fill="url(#linearGradient4595)"/>
+    <rect id="rect2989" style="color:#000000" height="594.3" width="714.34" stroke="#b3b3b3" stroke-linecap="round" y="267.54" x="229.27" stroke-width=".084085"/>
+    <rect id="rect4483" opacity=".90535" stroke-linejoin="round" fill-opacity="0" height="34.748" width="38.431" stroke="#999" stroke-linecap="round" y="948.41" x="252.32" stroke-width="2.127"/>
+    <rect id="rect4485" stroke-linejoin="round" height="19.765" width="19.765" stroke="#1a1a1a" stroke-linecap="round" y="955.29" x="327.95" stroke-width="1.1504" fill="#1a1a1a"/>
+    <path id="path4487" stroke-linejoin="round" d="m575.78 625.13a3.0692 3.683 0 1 1 -6.1384 0 3.0692 3.683 0 1 1 6.1384 0z" transform="translate(-258.21 340.65)" stroke="#1a1a1a" stroke-linecap="round" stroke-width="2.5" fill="#f00"/>
+    <path id="path4501" opacity=".25514" stroke-linejoin="round" d="m229.14 410.22c0 79.093 42.779 145.06 20.327 145.06s-40.653-64.118-40.653-143.21c0-79.093 18.201-143.21 40.653-143.21s-20.327 62.27-20.327 141.36z" transform="matrix(.89279 -.85603 1.2914 .41982 -20.762 397.81)" filter="url(#filter4566)" stroke="#e6e6e6" stroke-linecap="round" stroke-width="2.5" fill="#f2f2f2"/>
+    <path id="path4524" opacity=".4856" stroke-linejoin="round" d="m443.32 296.03a30.448 140.06 0 1 1 -60.896 0 30.448 140.06 0 1 1 60.896 0z" transform="matrix(.71670 0 0 .51530 792.92 134.96)" filter="url(#filter4538)" stroke="#f9f9f9" stroke-linecap="round" stroke-width="2.5" fill="#f9f9f9"/>
+    <text id="text4604" style="word-spacing:0px;letter-spacing:0px;text-anchor:middle;text-align:center" line-height="125%" xml:space="preserve" font-size="54.877px" transform="scale(1.1474 .87155)" y="1040.3733" x="510.87793" font-family="Comic Sans MS" fill="#ffff00">
+      <tspan id="tspan4606" y="1040.3733" x="510.87793" font-family="DejaVu Sans">Superview</tspan>
+    </text>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Indirect Teleporter</dc:title>
+        <dc:date>2012-10-07T02:43:19</dc:date>
+        <dc:description>A Television. Created by bala swecha developer Prabhat</dc:description>
+        <dc:source>http://openclipart.org/detail/172632/indirect-teleporter-by-lpr577-172632</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>lpr577</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>TV</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>hd</rdf:li>
+            <rdf:li>high definition</rdf:li>
+            <rdf:li>superview</rdf:li>
+            <rdf:li>television</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

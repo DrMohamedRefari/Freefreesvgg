@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 250 70" version="1.1">
+  <defs id="defs4">
+    <filter id="filter4037" height="1.5792" width="1.0822" y="-.28961" x="-.04111" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4039" stdDeviation="4.0425"/>
+    </filter>
+    <linearGradient id="linearGradient4055" y2="254.76" gradientUnits="userSpaceOnUse" x2="-88.464" y1="226.78" x1="108.62">
+      <stop id="stop3002" stop-color="#bbbcb6" offset="0"/>
+      <stop id="stop3008" stop-color="#a3a3a5" offset=".50526"/>
+      <stop id="stop3004" stop-color="#78797b" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4057" gradientUnits="userSpaceOnUse" cy="361.9" cx="64.154" gradientTransform="matrix(1.7731 1.5812e-7 -2.9661e-8 .33261 -49.597 124.94)" r="101.39">
+      <stop id="stop3012" stop-color="#525252" offset="0"/>
+      <stop id="stop3018" stop-color="#59595b" offset=".68297"/>
+      <stop id="stop3014" stop-color="#5c5c5c" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4059" gradientUnits="userSpaceOnUse" cy="273.5" cx="21.668" gradientTransform="matrix(1.5743 0 0 1.3718 -12.445 -101.7)" r="99.914">
+      <stop id="stop3798" stop-color="#787878" offset="0"/>
+      <stop id="stop3800" stop-color="#787878" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4061" gradientUnits="userSpaceOnUse" cy="259.27" cx="-77.063" gradientTransform="matrix(14.054 -.000050851 .000040090 11.08 1005.9 -2613.3)" r="1.1874">
+      <stop id="stop3821" stop-color="#3c3c3c" offset="0"/>
+      <stop id="stop3827" stop-color="#4a4a4a" offset=".64845"/>
+      <stop id="stop3823" stop-color="#7d7d7d" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4063" gradientUnits="userSpaceOnUse" cy="259.27" cx="120.44" gradientTransform="matrix(11.739 0 0 11.08 -1293.4 -2613.3)" r="1.1874">
+      <stop id="stop3811" stop-color="#212121" offset="0"/>
+      <stop id="stop3817" stop-color="#252525" offset=".82051"/>
+      <stop id="stop3813" stop-color="#656565" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4065" gradientUnits="userSpaceOnUse" cy="302.92" cx="103.56" gradientTransform="matrix(.85958 -.511 .68125 1.146 -191.82 8.6971)" r="6.422">
+      <stop id="stop3849" stop-color="#8e8e8e" offset="0"/>
+      <stop id="stop3851" stop-color="#0e0e0e" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4067" gradientUnits="userSpaceOnUse" cy="302.61" cx="95.121" gradientTransform="matrix(2.1948 -3.7028e-7 3.3742e-7 2.0001 -113.65 -302.64)" r="6.422">
+      <stop id="stop3833" stop-color="#515151" offset="0"/>
+      <stop id="stop3845" stop-color="#5b5b5b" offset=".27142"/>
+      <stop id="stop3843" stop-color="#a5a5a5" offset=".39761"/>
+      <stop id="stop3841" stop-color="#2a2a2a" offset=".60149"/>
+      <stop id="stop3839" stop-color="#b8b8b8" offset=".78063"/>
+      <stop id="stop3835" stop-color="#343434" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient4077" gradientUnits="userSpaceOnUse" cy="299.92" cx="10.688" gradientTransform="matrix(1 0 0 .071786 0 278.39)" r="37.438">
+      <stop id="stop3879" stop-color="#00f" offset="0"/>
+      <stop id="stop3881" stop-color="#00f" stop-opacity="0" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(0 -982.36)">
+    <g id="g4091">
+      <path id="rect4014" opacity=".53812" d="m-77 252.89 199.5 1 5.9789 26.468h-211.96z" fill-rule="evenodd" transform="matrix(.99476 0 0 .99476 104.41 762.35)" filter="url(#filter4037)"/>
+      <g id="g3885" transform="matrix(.99476 0 0 .99476 104.41 762.35)">
+        <path id="path2996" d="m-66.882 226.06-13.044 18.825h202.78l-14.23-18.825z" fill="url(#linearGradient4055)"/>
+        <path id="path2998" d="m-76.644 240.05-3.2815 4.8323h202.78l-3.7067-4.8323z" fill="url(#radialGradient4057)"/>
+        <rect id="rect3790" fill-rule="evenodd" height="31.781" width="202.78" y="244.88" x="-79.926" fill="#0d0d0d"/>
+        <path id="path3794" opacity=".5426" d="m-78.15 272.45c66.028 0.21558 132.57-0.0248 198.9 0 0 0 3.6484 1.3649-4.2968 1.2464-5.0927-0.076-84.7 0.54174-140.58 0.49011-31.3-0.0289-55.849 1.5626-54.017-1.7365z" fill="url(#radialGradient4059)"/>
+        <path id="path3804" d="m-77.312 259.02c0 7.266 2.5319 13.406 0.875 13.406s-1.8125-5.8902-1.8125-13.156c0-7.266 0.15565-13.156 1.8125-13.156 1.6569 0-0.875 5.6403-0.875 12.906z" fill="url(#radialGradient4061)" fill-rule="evenodd"/>
+        <path id="path3807" d="m120.69 259.02c0 7.266-2.5319 13.406-0.875 13.406 1.6568 0 1.8125-5.8902 1.8125-13.156 0-7.266-0.15565-13.156-1.8125-13.156-1.6569 0 0.875 5.6403 0.875 12.906z" fill="url(#radialGradient4063)" fill-rule="evenodd"/>
+        <path id="path3829" d="m107.48 299.29c0 3.2706-2.6514 5.922-5.922 5.922s-5.922-2.6514-5.922-5.922 2.6514-5.922 5.922-5.922 5.922 2.6514 5.922 5.922z" fill-rule="evenodd" transform="translate(0,-40)" stroke="url(#radialGradient4067)" stroke-width="1.0053px" fill="url(#radialGradient4065)"/>
+        <path id="path3855" d="m107.48 299.29c0 3.2706-2.6514 5.922-5.922 5.922s-5.922-2.6514-5.922-5.922 2.6514-5.922 5.922-5.922 5.922 2.6514 5.922 5.922z" fill-rule="evenodd" transform="matrix(.56729 0 0 .56729 27.507 89.506)" stroke="url(#radialGradient4067)" stroke-width="1.772px" fill="url(#radialGradient4065)"/>
+        <path id="path3861" d="m107.48 299.29c0 3.2706-2.6514 5.922-5.922 5.922s-5.922-2.6514-5.922-5.922 2.6514-5.922 5.922-5.922 5.922 2.6514 5.922 5.922z" fill-rule="evenodd" transform="matrix(.56729 0 0 .56729 12.82 89.506)" stroke="url(#radialGradient4067)" stroke-width="1.772px" fill="url(#radialGradient4065)"/>
+        <path id="path3867" d="m48.125 299.92c0 1.4843-16.761 2.6875-37.438 2.6875-20.676 0-37.438-1.2032-37.438-2.6875s16.761-2.6875 37.438-2.6875c20.676 0 37.438 1.2032 37.438 2.6875z" fill="url(#radialGradient4077)" transform="matrix(1 0 0 .81395 -1.5 14.925)" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Converter box</dc:title>
+        <dc:date>2010-10-20T11:03:39</dc:date>
+        <dc:description>Converter box</dc:description>
+        <dc:source>http://openclipart.org/detail/91633/converter-box-by-jhnri4</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>jhnri4</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>converter box</rdf:li>
+            <rdf:li>digital</rdf:li>
+            <rdf:li>how i did it</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>television</rdf:li>
+            <rdf:li>tv</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

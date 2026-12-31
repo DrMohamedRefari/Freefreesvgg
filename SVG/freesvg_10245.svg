@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3355" viewBox="0 0 744.09 1052.4" version="1.1">
+  <g id="layer1">
+    <g id="g4485">
+      <path id="path3363" stroke-linejoin="round" d="m342.86 203.79-217.15 745.72" stroke="#000" stroke-linecap="round" stroke-width="5" fill="none"/>
+      <use id="use4481" stroke-linejoin="round" xlink:href="#path3363" stroke-linecap="round" y="0" x="0" stroke-width="5" fill="none"/>
+    </g>
+    <path id="path4496" stroke-linejoin="round" d="m324.16 267.99 50.578 44.939-80.922 59.27 123.82 84.804-183.33 119.56 272.66 189.67" stroke="#000" stroke-linecap="round" stroke-width="5" fill="none"/>
+    <use id="use4494" xlink:href="#g4485" transform="matrix(-1 0 0 1 686.71 0)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <use id="use4498" xlink:href="#path4496" transform="matrix(-1 0 0 1 686.85 .0000026172)" height="1052.3622" width="744.09448" y="0" x="0"/>
+    <path id="path5294" stroke-linejoin="round" d="m91.147 169.34a46.496 46.496 0 1 1 87.384 0.00001" stroke-opacity=".49412" transform="translate(208.52 49.854)" stroke="#000" stroke-linecap="round" stroke-miterlimit="2" stroke-width="5" fill="none"/>
+    <path id="path5296" stroke-linejoin="round" d="m244.24 181.1a92.217 92.217 0 1 1 173.31 0.00001" stroke-opacity=".49412" transform="translate(12.46 53.728)" stroke="#000" stroke-linecap="round" stroke-miterlimit="2" stroke-width="5" fill="none"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Antenna 2D</dc:title>
+        <dc:date>2013-05-02T16:35:38</dc:date>
+        <dc:description>simple antenna tower in 2D</dc:description>
+        <dc:source>http://openclipart.org/detail/177645/antenna-2d-by-jonadem-177645</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>jonadem</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>antenna</rdf:li>
+            <rdf:li>radio</rdf:li>
+            <rdf:li>tower</rdf:li>
+            <rdf:li>wireless</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
