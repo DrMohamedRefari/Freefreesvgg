@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 250.73 248.32" version="1.1">
+  <defs id="defs4">
+    <filter id="filter3799" height="1.0379" width="4.3461" y="-.018963" x="-1.6731" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3801" stdDeviation="6.4525137"/>
+    </filter>
+    <filter id="filter3905" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3907" stdDeviation="16.772675"/>
+    </filter>
+    <linearGradient id="linearGradient3928" y2="490.97" gradientUnits="userSpaceOnUse" x2="279.85" y1="494.34" x1="48.89">
+      <stop id="stop3807" stop-color="#800000" offset="0"/>
+      <stop id="stop3809" stop-color="#800000" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3930" y2="996.73" gradientUnits="userSpaceOnUse" x2="262.99" y1="996.73" x1="151.73">
+      <stop id="stop3821" stop-color="#f60" offset="0"/>
+      <stop id="stop3823" stop-color="#f60" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-119.12 -33.987)">
+    <g id="g3909" transform="matrix(.27258 0 0 .27258 462.67 -14.087)">
+      <path id="rect3850" filter="url(#filter3905)" d="m-427.33 216.62c-10.955-0.0964-21.943 4.0192-30.406 12.344l-46.844 46.062v0.0312l29.656 30.094-0.0312 0.0312-29.625-30.125-29.156 28.688c-2.2739-1.1259-5.0841-0.7595-7 1.125l-1.6875 1.625c-1.9134 1.8817-2.3324 4.7092-1.25 7l-4.2188 4.1562-5.0938 5.0312c-2.2746-1.1278-5.0831-0.7603-7 1.125l-1.6875 1.625c-1.9159 1.8845-2.3378 4.7078-1.25 7l-2.7812 2.75-6.5312 6.4376c-2.2746-1.1281-5.0831-0.7606-7 1.125l-1.6875 1.625c-1.9159 1.8842-2.3378 4.7075-1.25 7l-509.06 500.69 0.7814 0.7813-113.5 154.69 3.2186 3.2812-19.344 36.313 36.625-18.75 3 3.0624 152.62-114.91 0.7186 0.7188 508.06-499.69 9.0625 9.2188-131.28 129.12-15.844 2.75-3.7188 16.5-0.65625 0.625 6.8125 6.9375 201.19-197.88-6.3438-6.4687-9.5312-9.6876 28.906-28.437v-0.0313l46.844-46.062c16.927-16.649 17.149-43.666 0.5-60.594l-4-4.0624c-8.3245-8.4638-19.263-12.779-30.219-12.875z" fill="#666"/>
+      <g id="g3827" transform="matrix(.70122 .71295 -.71295 .70122 -562.79 63.794)">
+        <rect id="rect2985" height="822.86" width="91.429" y="106.65" x="191.43" fill="#d40000"/>
+        <rect id="rect3803" height="822.86" width="91.429" y="106.65" x="191.43" fill="url(#linearGradient3928)"/>
+        <rect id="rect3793" height="816.67" filter="url(#filter3799)" width="9.256" y="109.27" x="233.66" fill="#ff2a2a"/>
+        <path id="path3779" fill="#999" transform="matrix(.19171 0 0 .35238 317.45 1040.5)" d="m-403.23 333.79-78.348-135.7h156.7z"/>
+        <path id="path3001" d="m191.99 926.14 31.219 192.75h33.553l25.54-192.75z" fill="#ffa640"/>
+        <path id="path3817" d="m191.99 926.14 31.219 192.75h33.553l25.54-192.75z" fill="url(#linearGradient3930)"/>
+        <path id="rect3006" fill="#ffa640" d="m234.29-1.9241c-23.743 0-42.875 19.101-42.875 42.844v65.719h91.437v-65.719c0-23.743-19.101-42.844-42.844-42.844h-5.7187z"/>
+        <rect id="rect3781" height="282.2" width="9.731" y="147.2" x="295.81" fill="#ffa640"/>
+        <rect id="rect3783" ry="6.1305" height="14.597" width="102.18" y="174.21" x="187.32" fill="#ffa640"/>
+        <rect id="rect3785" ry="6.1305" height="14.597" width="102.18" y="201.21" x="187.32" fill="#ffa640"/>
+        <rect id="rect3787" ry="6.1305" height="14.597" width="102.18" y="147.21" x="187.32" fill="#ffa640"/>
+        <rect id="rect3789" height="69.691" width="15.24" y="147.2" x="281.22" fill="#ffa640"/>
+        <path id="path3791" fill="#ffa640" transform="matrix(-.14410 -.53666 .20613 -.37516 312.7 755.24)" d="m481.69 256.64-35.115-25.376 39.534-17.722z"/>
+        <rect id="rect3813" transform="matrix(1 0 0 .12248 -2.5288 -5.9288)" height="816.67" filter="url(#filter3799)" width="9.256" y="109.27" x="236.19" fill="#ffb380"/>
+        <rect id="rect3815" transform="matrix(1 0 0 .20963 -.84293 903.34)" height="816.67" filter="url(#filter3799)" width="9.256" y="109.27" x="236.19" fill="#ffb380"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Ballpoint Pen</dc:title>
+        <dc:date>2012-01-16T11:22:46</dc:date>
+        <dc:description>Ball point pen</dc:description>
+        <dc:source>http://openclipart.org/detail/167134/ballpoint-pen-by-gsagri04</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Pen</rdf:li>
+            <rdf:li>ball</rdf:li>
+            <rdf:li>book</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>ink</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>point</rdf:li>
+            <rdf:li>red</rdf:li>
+            <rdf:li>school. collage</rdf:li>
+            <rdf:li>student</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>write</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

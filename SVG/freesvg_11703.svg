@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 182.53 251.34" version="1.1">
+  <defs id="defs4">
+    <filter id="filter3895" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3897" stdDeviation="1.2965467"/>
+    </filter>
+    <filter id="filter3903" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur3905" stdDeviation="4.8422334"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(-6.8431 -9.7434)">
+    <g id="g3907" transform="translate(-274.55 -258.08)">
+      <path id="path3901" filter="url(#filter3903)" d="m293.01 279.44v228.09h143.24c8.8908 0 16.046-7.441 16.046-16.688v-194.72c0-9.2465-7.1548-16.688-16.046-16.688h-143.24z" fill-rule="evenodd"/>
+      <path id="path2990" d="m294.38 276.34v228.09h145.5c9.0312 0 16.299-7.441 16.299-16.688v-194.72c0-9.2465-7.2678-16.688-16.299-16.688h-145.5z" fill="#1a1a1a" fill-rule="evenodd"/>
+      <path id="path3843" d="m294.38 278.24v226.19h143.43c8.9029 0 16.067-7.379 16.067-16.548v-193.1c0-9.1694-7.1646-16.548-16.067-16.548h-143.43z" fill="#ac9d93" fill-rule="evenodd"/>
+      <path id="path3885" d="m304.52 280.84v222.06h132.99c8.2548 0 14.898-7.2441 14.898-16.246v-189.57c0-9.0018-6.643-16.246-14.898-16.246h-132.99z" filter="url(#filter3895)" stroke="#1a1a1a" stroke-width=".98672" fill="none"/>
+      <path id="rect2985" d="m290.53 281.44v228.09h143.24c8.8908 0 16.046-7.441 16.046-16.688v-194.72c0-9.2465-7.1548-16.688-16.046-16.688h-143.24z" fill="#520" fill-rule="evenodd"/>
+      <path id="path3899" opacity=".16667" d="m290.53 281.44v228.09c33.8-51.47 197.52-221.95 147.61-228.09z" fill="#b3b3b3" fill-rule="evenodd"/>
+      <path id="path3762" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 100.78)" fill-rule="evenodd"/>
+      <path id="path3764" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 117.96)" fill-rule="evenodd"/>
+      <path id="path3766" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 135.14)" fill-rule="evenodd"/>
+      <path id="path3768" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 152.31)" fill-rule="evenodd"/>
+      <path id="path3770" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 169.49)" fill-rule="evenodd"/>
+      <path id="path3772" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 186.67)" fill-rule="evenodd"/>
+      <path id="path3774" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 203.85)" fill-rule="evenodd"/>
+      <path id="path3776" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 221.03)" fill-rule="evenodd"/>
+      <path id="path3778" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 238.2)" fill-rule="evenodd"/>
+      <path id="path3780" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 255.38)" fill-rule="evenodd"/>
+      <path id="path3782" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 272.56)" fill-rule="evenodd"/>
+      <path id="path3784" d="m215.04 282.61c0 2.561-2.0761 4.637-4.637 4.637-2.561 0-4.637-2.0761-4.637-4.637 0-2.561 2.0761-4.637 4.637-4.637 2.561 0 4.637 2.0761 4.637 4.637z" fill="#fff" transform="matrix(.68750 0 0 .68750 154.72 289.74)" fill-rule="evenodd"/>
+      <g id="g3829" stroke-linejoin="round" stroke="#666" stroke-linecap="round" stroke-width="5.3079" fill="none">
+        <path id="path3786" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 269.11)"/>
+        <path id="path3796" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 389.64)"/>
+        <path id="path3798" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 372.42)"/>
+        <path id="path3800" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 355.2)"/>
+        <path id="path3802" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 337.99)"/>
+        <path id="path3804" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 320.77)"/>
+        <path id="path3806" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 303.55)"/>
+        <path id="path3808" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 286.33)"/>
+        <path id="path3810" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 406.86)"/>
+        <path id="path3812" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 424.08)"/>
+        <path id="path3814" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 441.3)"/>
+        <path id="path3827" d="m287.98 284.76c-0.90749 8.4212-7.6971 14.418-15.165 13.395-6.8371-0.93689-11.978-7.4814-11.978-15.248" transform="matrix(-.36191 .36026 -.54608 -.23876 548.96 458.52)"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Spiral Bound Book</dc:title>
+        <dc:date>2011-06-05T16:43:29</dc:date>
+        <dc:description>Spiral Bound note book drawn by Inkscape</dc:description>
+        <dc:source>http://openclipart.org/detail/142567/spiral-bound-book-by-gsagri04</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Spiral</rdf:li>
+            <rdf:li>book</rdf:li>
+            <rdf:li>bound</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>domain</rdf:li>
+            <rdf:li>help</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>illustration</rdf:li>
+            <rdf:li>inkscape</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>note</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public</rdf:li>
+            <rdf:li>school</rdf:li>
+            <rdf:li>student</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>web</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

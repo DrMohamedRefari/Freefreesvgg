@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 744.09 1052.4">
+  <defs id="defs4">
+    <linearGradient id="linearGradient4332" y2="715.97" gradientUnits="userSpaceOnUse" x2="606.33" gradientTransform="matrix(.86780 .49691 -.49691 .86780 430.94 -190.07)" y1="774.42" x1="502.85">
+      <stop id="stop4299" stop-color="#009418" offset="0"/>
+      <stop id="stop4301" stop-color="#b7ffc3" offset=".496"/>
+      <stop id="stop4303" stop-color="#009418" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1">
+    <g id="g4320" transform="translate(-65.917 -5.5605)">
+      <g id="g3309" transform="matrix(1.202 0 0 1.202 -87.903 -134.77)">
+        <path id="path2419" d="m235.8 500.18l94.29-294.28 65.71 294.28" stroke="#009418" stroke-width="24" fill="none"/>
+        <g id="g3300">
+          <path id="path2421" d="m274.65 378.77l93.96-0.03" stroke="#009418" stroke-width="24" fill="none"/>
+        </g>
+      </g>
+      <g id="g4311" transform="matrix(.89009 -.45578 .45578 .89009 -301.68 304.69)">
+        <g id="g4305">
+          <path id="rect2413" d="m493.34 573.62h93.11c0.33 159.35 0 309.27 0 467.48l-93.11 0.1v-467.58z" fill="url(#linearGradient4332)"/>
+          <path id="path3254" d="m493.34 573.62l22.28-37.57 24.26-41 25.7 41.56 20.88 37.01h-93.12z" fill="#007112"/>
+          <path id="rect3237" d="m538.66 473.85l15.32-13.72-0.02 30.6-28.01-0.15 0.05-4.79 12.66-11.94z" fill="#009418"/>
+          <path id="rect3296" d="m523.23 489.79l34.13 0.03v42.7h-34.1l-0.03-42.73z" fill="#007112"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>grade marker</dc:title>
+        <dc:date>2011-08-11T04:38:32</dc:date>
+        <dc:description>The letter grade, A</dc:description>
+        <dc:source>http://openclipart.org/detail/154663/grade-marker-by-artmaker</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Artmaker</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>grade</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>honor roll</rdf:li>
+            <rdf:li>magic marker</rdf:li>
+            <rdf:li>performance</rdf:li>
+            <rdf:li>school</rdf:li>
+            <rdf:li>success</rdf:li>
+            <rdf:li>test</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

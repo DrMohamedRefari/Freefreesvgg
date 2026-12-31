@@ -1218,14 +1218,114 @@
 | Vector illustration of a ladies skirt. Color image of a red girl's skirt. | freesvg_11677.svg |
 | Sewing pattern pieces for a boxy jacket with yoke and split sleeve, drawn as light grey outlines, made with the Valentina pattern software. | freesvg_11679.svg |
 | Vector illustration of the making of a continental US marine uniform. Black and white drawing of a USA marine men. | freesvg_11680.svg |
+| Vector illustration of the US Department of Navy badge. Black and white image of USA Navy Dept sign. | freesvg_11681.svg |
 | Vector image of a black top hat. Drawing of a traditional top hat. Color graphics of male headwear. | freesvg_11682.svg |
 | Vector image of a male polo shirt. Red illustration of front men's polo shirt. | freesvg_11684.svg |
 | Vector image of a male polo shirt template. Blue illustration of men's polo shirt. | freesvg_11685.svg |
+| Color drawing of Statue of Liberty, an iconic symbol of American independence. | freesvg_11686.svg |
 | Vector image of an old worn out sweater. Color drawing of a "Hot dog" sweater. | freesvg_11688.svg |
 | Vector illustration of a T-shirt. Blue short sleeved shirt icon. | freesvg_11689.svg |
 | Vector image of young woman wearing a red dress. Color drawing of female fashion dress. | freesvg_11690.svg |
+| School bus vector illustration. Image of on orange transport vehicle for children. Graphics of left and right side views of a school bus. | freesvg_11691.svg |
+| Vector image of a notepad and a pencil. Color drawing of A4 size paper page lined with green lines. | freesvg_11692.svg |
 | Vector illustration of a wooden ruler. Color drawing of a brown measuring ruler. | freesvg_11693.svg |
+| Vector illustration of a school bag. Color drawing of a green school rucksack. | freesvg_11694.svg |
 | Vector illustration of a black board with slogan "Welcome back to school". Color drawing of a school writing board with chalk. | freesvg_11695.svg |
+| Vector image of a school kid giving flowers to his teacher. Color drawing of a boy handing bouquet over to his teacher. | freesvg_11696.svg |
+| Vector image of a white board with "Welcome back to school" written on it. Color drawing of a writing board with penholder and pencils on the side. | freesvg_11697.svg |
+| Vector illustration of a black board with slogan "Welcome back to school". Color drawing of a school writing board with chalk. | freesvg_11699.svg |
+| Green vector image of marking pen. and a letter grade A. Felt tip writing pen illustration. | freesvg_11700.svg |
+| Vector illustration of a solar scientific calculator. Color drawing of an electronic calculator. | freesvg_11702.svg |
+| Vector drawing of a book. Color graphics of a textbook. | freesvg_11703.svg |
+| School blackboard with a stand vector graphics. Photoreaslistic image of a blackboard. | freesvg_11704.svg |
+| Vector image of an old school DJ. Black and white clip art of disco jockey with microphone. | freesvg_11706.svg |
+| Vector illustration of postman line man. Post man line drawing. | freesvg_11707.svg |
+| Vector illustration of university degree diploma. Color graphics of higher education certificate. | freesvg_11708.svg |
+| Vector illustration of a piece of paper and a red pencil with a half-used eraser and sharp point. Color photorealistic writing pencil drawing. | freesvg_11709.svg |
+| Color vector image of blackborad. Drawing of chalkboard used as teaching tool in school. | freesvg_11710.svg |
+| Vector image of a happy yellow star with smile. Color cartoon illustration of smiling five-pointed star. | freesvg_11713.svg |
+| Purple vector illustration of a set square. Color image of a triangular ruler used for technical drawing. | freesvg_11714.svg |
+| Black and gray vector clip art of a pair of compasses. Image of a technical drawing instrument. | freesvg_11715.svg |
+| Purple vector clip art of a set square. Color image of a triangular ruler used for technical drawing. | freesvg_11716.svg |
+| Vector illustration of wet paint sign. Warning for wet paint. | freesvg_11717.svg |
+| Vector image of a simple blackboard. Color illustration of a school writing board. | freesvg_11718.svg |
+| Cartoon vector illustration of a boy holding books. Clip art of child studying. | freesvg_11719.svg |
+| Cartoon vector image of young lady writing on blackboard slogan "Welcome back to school". | freesvg_11720.svg |
+| Cartoon vector graphics of a student sitting on a bunch of books and reading a book. Color image of a pupil studying. | freesvg_11721.svg |
+| Cartoon vector clip art of a student writing with a pen. Color image of a pupil studying. | freesvg_11722.svg |
+| Vector illustration of a young girl studying in front of a book and pen. Back to school color drawing. | freesvg_11723.svg |
+| Back to school vector illustration. Color image of a boy piling up study books. | freesvg_11724.svg |
+| Vector image of a boy and girl holding hands on their way to school. Color drawing of pupils going to school. | freesvg_11725.svg |
+| Vector illustration of female pupil studying from a book. Color drawing of a girl reading a textbook. next to a book, apple and school bag. | freesvg_11726.svg |
+| Vector illustration of a young girl writing letters on whiteboard with a marker. | freesvg_11727.svg |
+| Vector illustration of a book with greetings for teachers. Color drawing of textbook with Teachers day wishes. | freesvg_11728.svg |
+| Vector cartoon drawing of a student identity card. Color graphics of a student ID card. | freesvg_11729.svg |
+| Vector illustration of a young girl in dress and with a bag. Color drawing of a female kid. | freesvg_11730.svg |
+| Vector illustration of a young boy in trousers and blue shirt with flower. Color drawing of a male kid. | freesvg_11731.svg |
+| Vector illustration of a young boy in bermuda shorts. Color image of a male kid. | freesvg_11732.svg |
+| Vector image of a young boy in green shirt and grey trousers. Color image of a male kid ready for school. | freesvg_11733.svg |
+| Vector illustration of a sign for office stationery supplies. Red color drawing of a sign for pens and pencils. | freesvg_11734.svg |
+| Vector illustration of a backpack. Black and orange color drawing of a school bag. | freesvg_11735.svg |
+| Vector illustration of a simple hand bell. Brown drawing of a manual bell. | freesvg_11736.svg |
+| Vector image of four graduation hats. Color drawing of blue, orange, green and black graduation caps. | freesvg_11737.svg |
+| The ultimate guide to buying your first vape pen outlines essential steps including defining your needs, researching types of pens, setting a budget, prioritizing quality and brand reputation, considering battery life and charging options, checking coil compatibility, ensuring safety features, evaluating ease of mainte... | freesvg_11740.svg |
+| Vector image of a pen holder. Color drawing of a heart-shaped pen stand. | freesvg_11741.svg |
+| Vector illustration of a school bus. Simple black and white image of pupils transport vehicle. | freesvg_11742.svg |
+| Vector illustration of Oregon trail scenery. Black and white image of oxes pulling a wooden car. | freesvg_11744.svg |
+| Vector illustration of a school building. Color drawing of a small school. | freesvg_11750.svg |
+| Vector illustration of a maths homework paper. Color image of school mathematics homework sheet. | freesvg_11751.svg |
+| Vector illustration of a notepad with a string. Color image of a filing folder with a string. | freesvg_11752.svg |
+| Vector illustration of an exercise book. Color drawing of a red notes book. | freesvg_11754.svg |
+| Vector illustration of a note on lined paper. Color drawing of a handwritten love note on lined paper. | freesvg_11755.svg |
+| Vector illustration of a penguin with two textbooks. Color drawing of a tux pupil. | freesvg_11756.svg |
+| Vector image of a happy birthday sign. Color drawing of birthday party congratulations. | freesvg_11757.svg |
+| Vector illustration of a white dog sitting down with his ears up. Color drawing of a pet with a lace. | freesvg_11766.svg |
+| Vector image of a white dog sitting down with his ears down. Color drawing of a pet with a lace. | freesvg_11767.svg |
+| Vector illustration of an angry dog in different drawing filters. Color and black and white drawing of a dog. | freesvg_11768.svg |
+| Vector illustration of a sleepy cartoon puppy dog. Black and white drawing of a small dog sitting down. | freesvg_11769.svg |
+| Color illustration of comfortable dog bed. Yellow and red drawing of dog sleeping corner. | freesvg_11770.svg |
+| Line art vector image of doghouse. Color illustration of a small shed. | freesvg_11771.svg |
+| Black and white vector clip art of angry dog. Cartoon image of sitting dog. | freesvg_11772.svg |
+| Vector graphics of side view of sitting dog. Black and white cartoon image of puppy. | freesvg_11773.svg |
+| Vector drawing of a Basset Hound, a short-legged breed of dog. Color image of Basset Hound with long ears. | freesvg_11774.svg |
+| Vector clip art of a Dalmatian dog. Color image of a white spotty dog. | freesvg_11777.svg |
+| Vector illustration of dog with big ears. Brown image of big eared dog. | freesvg_11780.svg |
+| Vector image big eared dog. Color illustration of dog with big ears. | freesvg_11781.svg |
+| Vector illustration of designer glasses for dog. Color drawing of fashion eyeglasses frame with dog decoration. | freesvg_11782.svg |
+| Vector drawing of a sheep dog. Black and white illustration of a sheepdog. | freesvg_11783.svg |
+| Vector illustration of a barking dog. Black and white image of a dog sitting. | freesvg_11785.svg |
+| Vector cartoon drawing of a girl walking a dog from. Color drawing of a dog and girl running. | freesvg_11787.svg |
+| Vector illustration of a dog salmon fish. Black and white drawing of a Keta salmon. | freesvg_11788.svg |
+| Vector illustration of a white poodle face. Black and white drawing of a sad dog. | freesvg_11789.svg |
+| Vector image of kids chasing butterflies in the field. Black and white drawing of butterfly chasing scene with children. | freesvg_11791.svg |
+| Vector drawing of a man horse-shoeing a horse. Black and white image of farm scene with dog, horse and farmer. | freesvg_11795.svg |
+| Vector drawing of a dog sitting on a chair. Black and white illustration of a sitting pet. | freesvg_11797.svg |
+| Vector image of a waiting dog. Black and white drawing of a dog laying down at a farm. | freesvg_11799.svg |
+| Vector illustration of two dogs and a horse on a farm. Black and white image of a barn scene. | freesvg_11800.svg |
+| Vector illustration of a dog and horse looking at each other. Black and white image of dog barking at pony. | freesvg_11801.svg |
+| Vector drawing of puppy in door of doghouse. Color illustration of a dog in his house. | freesvg_11802.svg |
+| Vector illustration of a yellow dog. Color drawing of a happy dog. | freesvg_11803.svg |
+| Vector image of a dog and a cat walking in human clothes with an umbrella. Black and white color drawing of an animal couple. | freesvg_11805.svg |
+| Vector image of a dog and a cat walking in human clothes. Black and white color illustration of an animal couple. | freesvg_11806.svg |
+| Vector illustration of a cartoon dog sniffing ground. Color drawing of a purple dog. | freesvg_11807.svg |
+| Vector illustration of a beagle dog. Color cartoon drawing of a big eared dog. | freesvg_11809.svg |
+| Black and white portrait of Benito Pablo Juárez García, the 26th President of Mexico, in a suit and bow tie. | freesvg_11813.svg |
+| A black and white portrait of Cipriano Ricardo Flores Magón, Mexican anarchist and social reform activist and an important participant in the Mexican Revolution. | freesvg_11815.svg |
+| Vector illustration of cactus with a hat from Mexico. Color drawing of Mexican symbol. | freesvg_11816.svg |
+| Vector illustration of a Mexican chili with a hat from Mexico. Color drawing of Mexican symbol. | freesvg_11817.svg |
+| Vector graphics silhouette drawing of Mexico city skyline. Black and white panorama of town. | freesvg_11819.svg |
+| Vector image of a typical Mexico ornament. Black and white traditional drawing of a bird. | freesvg_11826.svg |
+| Vector image of a typical Mexico ornament. Black and white traditional drawing of a fish. | freesvg_11827.svg |
+| Vector image of a typical Mexico ornament. Black and white traditional drawing of a fish. | freesvg_11828.svg |
+| Vector image of a black typical Mexico ornament. Black and white traditional drawing of an animal. | freesvg_11829.svg |
+| Vector image of a typical Mexico ornament. Black and white traditional drawing of a Mexican mammal. | freesvg_11831.svg |
+| Vector illustration of a typical Mexico ornament. Black and white drawing of a Mexican dragon. | freesvg_11832.svg |
+| Vector image of a typical Mexico ornament. Black and white traditional drawing of an animal. | freesvg_11833.svg |
+| Vector illustration of a typical Mexico ornament. Black and white image of a Mexican mammal. | freesvg_11834.svg |
+| Vector illustration of a representation of human skull used in Mexican celebration of Day of the dead. Color drawing of a female skeleton in Mexican clothes. | freesvg_11835.svg |
+| Vector illustration of a blue and white tile from Mexico. Color drawing of Mexican decorative pattern. | freesvg_11836.svg |
+| Vector illustration of Mexico City skyline with binary pattern in background. Black and blue drawing of panorama of Mexico City. | freesvg_11839.svg |
+| Vector image of a Mexican egg with a sombrero. Color drawing of an egg-face from Mexico. | freesvg_11840.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
 | Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |

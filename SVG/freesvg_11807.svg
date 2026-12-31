@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2256" viewBox="0 0 480 330" version="1.0">
+  <defs id="defs2258">
+    <filter id="filter3326">
+      <feGaussianBlur id="feGaussianBlur3328" stdDeviation="2.1638874"/>
+    </filter>
+    <radialGradient id="radialGradient2285" gradientUnits="userSpaceOnUse" cy="523.86" cx="125.19" gradientTransform="matrix(1 0 0 .12201 0 459.95)" r="209">
+      <stop id="stop3419" stop-color="#676c53" offset="0"/>
+      <stop id="stop3421" stop-color="#8a916f" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient2268" gradientUnits="userSpaceOnUse" cy="534.01" cx="28.947" gradientTransform="matrix(-.61293 -.16459 .40928 -1.5241 -109.9 1076.6)" r="80.464">
+      <stop id="stop3363" stop-color="#e3dbdb" offset="0"/>
+      <stop id="stop3365" stop-color="#c8b7b7" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient2273" gradientUnits="userSpaceOnUse" cy="420.74" cx="137.99" gradientTransform="matrix(.78301 .21001 -.23093 .86099 196.27 -157.26)" r="109.83">
+      <stop id="stop3235" stop-color="#a28585" offset="0"/>
+      <stop id="stop3245" stop-color="#b8a2a2" offset=".5"/>
+      <stop id="stop3237" stop-color="#c8b7b7" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1">
+    <path id="path3387" opacity=".85124" d="m323 523.86a209 25.5 0 1 1 -418 0 209 25.5 0 1 1 418 0z" transform="matrix(1.0965 .015485 -1.2604 1.0585 775.27 -263.31)" stroke="#22280b" stroke-dasharray="1.21017583, 3.63052748" stroke-width="1.2102" fill="url(#radialGradient2285)"/>
+    <path id="path3366" d="m291.96 293.53c-4.33 20.55-39.16 23.27-50 7.12-12.29-26.12 43.76 4.1 31.15-68.6-1.58-9.09 24.03 22.42 18.85 61.48z" stroke="#333" fill="#916f6f"/>
+    <path id="path2249" d="m330.73 250.1c1.46 46.43-41.86 25.26-31.33 47.63 10.54 15.54 42.9 12.53 47.46-6.76 3.03-19.25-12.69-46.82-16.13-40.87z" stroke="#333" stroke-width=".94919" fill="#916f6f"/>
+    <path id="path2352" d="m346.3 83.53c4.5-63.84 11.69-79.126 22.93-72.382 11.24 6.743-22.48 71.483-22.93 72.382z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#6c5353"/>
+    <path id="path2341" d="m394.49 161.11c-3.13 157.02-145.01 114.31-205.15 37.34-22.4-84.69 199.13-203.26 205.15-37.34z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#radialGradient2273)"/>
+    <path id="path3251" opacity=".66116" d="m209.69 207.95c50.97 65.25 144.7 82.89 173.84 3.1-36.63 64.32-90.68 53.13-173.84-3.1z" fill-rule="evenodd" filter="url(#filter3326)" fill="#ac9393"/>
+    <path id="path3363" d="m305.67 299.55c-4.34 20.55-39.16 23.27-50 7.11-12.3-26.11 43.76 4.11 31.15-68.6-1.58-9.09 24.03 22.43 18.85 61.49z" stroke="#333" fill="#ac9393"/>
+    <path id="path2343" d="m190.83 165.4c83.49 27.62 61.32 76.23-5.87 115.54-179.92 66.31-78.55-117.03 5.87-115.54z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#radialGradient2268)"/>
+    <path id="path2350" d="m112.63 291.01c-4.67 10.68-40.192 8.73-46.084 3.38-5.515-21.95 15.132-34.31 24.549-29.15 9.415 5.16 25.535 19.6 21.535 25.77z" stroke="#241c1c" stroke-width="1.0345" fill="#333"/>
+    <path id="path3353" d="m217.58 202.11c28.71 16.11 27.5 80 23.46 91.37-5.57 15.64-42.39 21.02-41.89-1.92 0.4-18.52 23.1-46.91 18.43-89.45z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#6c5353"/>
+    <path id="path2243" d="m140.23 249.48c-1.94 9.49 13.09 12.52 18.69 0.53" stroke="#000" fill="none"/>
+    <path id="path2224" d="m342.44 255.67c1.46 46.43-41.86 25.26-31.32 47.64 10.53 15.54 42.89 12.52 47.46-6.77 3.02-19.25-12.7-46.82-16.14-40.87z" stroke="#333" stroke-width=".94919" fill="#ac9393"/>
+    <path id="path3247" d="m161.5 180.47c-4.52-9.87-21.83-19.83-37-16" stroke="#000" stroke-width="1px" fill="none"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>schn&#xFC;ffelhund</dc:title>
+        <dc:date>2007-05-03T06:26:24</dc:date>
+        <dc:description>schn&#xFC;ffelnder hund&#xD;\ncreate with 32 vektor nodes.</dc:description>
+        <dc:source>http://openclipart.org/detail/4323/schn&#xFC;ffelhund-by-bastiyxc</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>bastiyxc</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>animal</rdf:li>
+            <rdf:li>cartoon</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>dog</rdf:li>
+            <rdf:li>hund</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>schnueffeln</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

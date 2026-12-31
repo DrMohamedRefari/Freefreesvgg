@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 885.83 1250.8" version="1.1">
+  <defs id="defs4">
+    <linearGradient id="linearGradient4393">
+      <stop id="stop4395" stop-color="#0c00e0" offset="0"/>
+      <stop id="stop4397" stop-color="#0c00e0" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4399" x1="230.12" xlink:href="#linearGradient4393" gradientUnits="userSpaceOnUse" x2="1333.4" y1="648.87" y2="-722.37"/>
+    <linearGradient id="linearGradient4411" x1="230.12" xlink:href="#linearGradient4393" gradientUnits="userSpaceOnUse" y1="648.87" gradientTransform="matrix(.88554 0 0 .91688 -845.95 94.304)" x2="1106.4" y2="-318.88"/>
+    <filter id="filter4436">
+      <feGaussianBlur id="feGaussianBlur4438" stdDeviation="8.2932996"/>
+    </filter>
+    <linearGradient id="linearGradient4446" y2="432.93" gradientUnits="userSpaceOnUse" y1="-24.151" x2="275.29" x1="818.18">
+      <stop id="stop4442" stop-color="#a7cdff" offset="0"/>
+      <stop id="stop4444" stop-color="#a7cdff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient4482" gradientUnits="userSpaceOnUse" cy="102.9" cx="1302.4" gradientTransform="matrix(1.7164 -.039285 .068154 2.6014 -946.48 -87.007)" r="248.37">
+      <stop id="stop4478" stop-color="#ffe3be" offset="0"/>
+      <stop id="stop4480" stop-color="#ffaf45" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4511" x1="303.17" gradientUnits="userSpaceOnUse" x2="246.03" y1="609.31" y2="497.14">
+      <stop id="stop4507" stop-color="#ffddb1" offset="0"/>
+      <stop id="stop4509" stop-color="#ff9306" offset="1"/>
+    </linearGradient>
+    <filter id="filter4541" y="-.38214" width="1.1529" x="-.076473" height="1.7643">
+      <feGaussianBlur id="feGaussianBlur4543" stdDeviation="25.918554"/>
+    </filter>
+    <filter id="filter4549" y="-.40189" width="1.1383" x="-.069169" height="1.8038">
+      <feGaussianBlur id="feGaussianBlur4551" stdDeviation="26.592818"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(0 198.43)">
+    <rect id="rect4387" stroke-linejoin="round" style="color:#000000" ry="25.801" height="1099.8" width="743.56" stroke="#ff8418" y="-116.95" x="72.689" stroke-width="12.373" fill="url(#linearGradient4399)"/>
+    <path id="path4420" opacity=".94239" style="color:#000000" d="m718.79 626.73 59.874 0.34734-2.276-694.46-470.66-2.7669-0.3839 66.186 385.02 2.2336c2.2198 0.01288 4.377 0.25606 6.4649 0.69376 2.0879 0.43771 4.1064 1.0587 6.0204 1.8787 1.9141 0.81998 3.7222 1.8406 5.4202 3.0002 1.6981 1.1597 3.2873 2.4769 4.7272 3.9337 1.4401 1.4568 2.739 3.0299 3.8789 4.7413s2.108 3.5623 2.9057 5.4857 1.4267 3.9179 1.8402 6.0108c0.4135 2.0928 0.6313 4.284 0.6185 6.5037z" filter="url(#filter4436)" fill="url(#linearGradient4446)"/>
+    <path id="rect4389" style="color:#000000" fill="#0c00e0" d="m-1464.7 101.46v596.22c0 2.2197 0.2306 4.4096 0.6562 6.5s1.0662 4.0813 1.875 6c0.8089 1.9187 1.7877 3.764 2.9375 5.4688s2.4578 3.2703 3.9063 4.7188c1.4484 1.4484 3.0452 2.7564 4.75 3.9062 1.7047 1.1498 3.5187 2.1599 5.4375 2.9688 1.9187 0.80886 3.9408 1.4182 6.0312 1.8438 2.0904 0.42559 4.249 0.65625 6.4688 0.65625h385.03v-628.28h-417.09z"/>
+    <rect id="rect4409" style="color:#000000" ry="23.656" height="1008.4" width="658.45" y="-12.92" x="-781.58" fill="url(#linearGradient4411)"/>
+    <path id="path4513" stroke-linejoin="round" style="color:#000000" d="m326.09 567.25a41.617 42.757 0 1 1 -83.233 0 41.617 42.757 0 1 1 83.233 0z" transform="matrix(-1.1322 0 0 1.1438 935.11 -255.47)" stroke="#333" stroke-width="12" fill="#ffddb1"/>
+    <rect id="rect4422" style="color:#000000" ry="17.047" height="710.8" width="489.37" y="25.145" x="193.52" fill="#a7cdff"/>
+    <path id="path4448" stroke="#000" stroke-width=".94121px" fill="none" d="m1017.9 575.08c6.9755-29.117 28.324-54.42 55.85-66.198 15.265-6.5315 31.894-9.0042 48.199-12.138 16.306-3.1335 32.854-7.1399 46.747-16.233 10.697-7.0012 19.472-16.907 25.133-28.37l16.755 22.066"/>
+    <path id="path4452" stroke="#000" stroke-width=".91783px" fill="none" d="m1586.8 526.56c-5.7875-28.821-26.229-54.3-53.11-66.198-14.502-6.4188-30.352-8.9832-45.883-12.192-15.531-3.2086-31.282-7.2732-44.404-16.179-10.361-7.0315-18.73-16.966-23.9-28.37l-15.933 22.066"/>
+    <path id="path4456" stroke="#000" stroke-width="1.1052px" fill="none" d="m192.84 504.51 1.3593 220.02 9.5152 11.429 464.88-2.8574 8.1558-4.286 2.7186-7.1434 1.3593-217.16"/>
+    <path id="path4464" opacity=".94239" style="color:#000000" d="m652.06 799.75a185.82 167.24 0 1 1 -371.64 0" transform="matrix(1.0781 0 0 -1.1331 -59.666 1618)" stroke="#000" stroke-width="12" fill="#00f"/>
+    <path id="path4466" opacity=".94239" style="color:#000000" d="m652.06 799.75a185.82 167.24 0 1 1 -371.64 0" transform="matrix(.050719 .020382 .19991 -.54952 77.993 1119.4)" filter="url(#filter4541)" stroke="#000" stroke-width="12" fill="#fff"/>
+    <path id="path4468" opacity=".94239" style="color:#000000" d="m652.06 799.75a185.82 167.24 0 1 1 -371.64 0" transform="matrix(.031966 -.015537 -.15472 -.34111 728.54 936.94)" filter="url(#filter4549)" stroke="#000" stroke-width="12" fill="#fff"/>
+    <path id="path4470" opacity=".94239" stroke-linejoin="round" style="color:#000000" d="m-320.96 21.004-25.015-10.329-52.78-19.083 21.453-16.499 42.916-36.167 3.5619 26.828z" transform="matrix(.49235 .68707 -.64082 .47662 544.77 830.49)" stroke="#fff" stroke-width="12" fill="#fff"/>
+    <path id="path4472" opacity=".94239" stroke-linejoin="round" style="color:#000000" d="m-320.96 21.004-25.015-10.329-52.78-19.083 21.453-16.499 42.916-36.167 3.5619 26.828z" transform="matrix(.74948 .34545 -.33648 .74546 760.59 714.39)" stroke="#fff" stroke-width="12" fill="#fff"/>
+    <path id="path4493" stroke-linejoin="round" style="color:#000000" d="m326.09 567.25a41.617 42.757 0 1 1 -83.233 0 41.617 42.757 0 1 1 83.233 0z" transform="matrix(1.0781 0 0 1.1331 -20.648 -237.13)" stroke="#333" stroke-width="12" fill="#ffddb1"/>
+    <path id="path4495" stroke-linejoin="round" style="color:#000000" d="m326.09 567.25a41.617 42.757 0 1 1 -0.0553 -2.2029l-41.561 2.2029z" transform="matrix(.87122 0 0 .92148 38.2 -115.79)" stroke="#ffd9a7" stroke-width="12" fill="url(#linearGradient4511)"/>
+    <path id="path4519" stroke-linejoin="round" style="color:#000000" d="m326.09 567.25a41.617 42.757 0 1 1 -83.233 0 41.617 42.757 0 1 1 83.233 0z" transform="matrix(1.0781 0 0 1.1331 310.01 -250.04)" stroke="#333" stroke-width="12" fill="#ffddb1"/>
+    <path id="path4515" stroke-linejoin="round" style="color:#000000" d="m326.09 567.25a41.617 42.757 0 1 1 -0.0553 -2.2029l-41.561 2.2029z" transform="matrix(-.91499 0 0 .93018 874.6 -132.99)" stroke="#ffd9a7" stroke-width="12" fill="url(#linearGradient4511)"/>
+    <path id="path4474" stroke-linejoin="round" style="color:#000000" d="m1527.2 113.99a242.37 218.78 0 1 1 -484.75 0 242.37 218.78 0 1 1 484.75 0z" transform="matrix(.68571 0 0 .83342 -433.86 281.48)" stroke="#ffae24" stroke-width="12" fill="url(#radialGradient4482)"/>
+    <path id="path4486" stroke-linejoin="round" style="color:#000000" d="m614.6 352.94c25.04-39.892-8.5707-96.987-55.204-133.6-2.8392-2.2292 19.061-23.606 32.5-28.626 3.1464-1.1752-17.794-5.3473-26.711-4.0861-12.362 1.7486-27.547 19.163-34.298 15.754-29.922-15.113-55.77-23.382-85.742-23.382-93.587 0-173.37 66.897-173.37 162.96 0 0.81647 7.8282 13.985 7.838 14.802 0 0 113.84 16.559 165.53-3.8218 14.195-5.5977 23.288-20.436 34.932-30.654l40.142-35.225s16.892 27.644 29.162 37.227c18.92 14.776 52.231 49.344 65.219 28.652z" stroke="#000" stroke-width="8.9467" fill="#333"/>
+    <path id="path4521" stroke="#000" stroke-width=".60551px" d="m290.16 358.21c-4.7789 9.7625-7.0235 20.752-6.4556 31.607 0.56795 10.855 3.9472 21.55 9.7189 30.761 2.0484 3.2689 4.392 6.3527 6.9928 9.2018-2.7132-11.084-4.5851-22.373-5.5943-33.74-0.99568-11.214-1.1517-22.502-0.4662-33.74l-4.1957-4.0897"/>
+    <path id="path4525" stroke="#000" stroke-width=".60551px" d="m603.76 355.63c4.7789 9.7625 7.0235 20.752 6.4556 31.607-0.56796 10.855-3.9472 21.55-9.7189 30.761-2.0484 3.2689-4.392 6.3527-6.9928 9.2018 2.7132-11.084 4.5851-22.373 5.5943-33.74 0.99568-11.214 1.1517-22.502 0.4662-33.74l4.1957-4.0897"/>
+    <text id="text4553" style="word-spacing:0px;letter-spacing:0px;text-anchor:middle;text-align:center" line-height="125%" xml:space="preserve" font-size="40px" transform="translate(0 -198.43)" y="997.72974" x="190.53751" font-family="Serif" fill="#000000">
+      <tspan id="tspan4555" y="997.72974" x="190.53751"/>
+    </text>
+    <text id="text4557" style="word-spacing:0px;letter-spacing:0px;text-anchor:middle;text-align:center" line-height="125%" xml:space="preserve" font-size="64.919px" transform="scale(.96119 1.0404)" y="779.57581" x="462.93936" font-family="Serif" fill="#00ffff">
+      <tspan id="tspan4559" y="779.57581" x="462.93936">Student name</tspan>
+    </text>
+    <text id="text4561" style="word-spacing:0px;letter-spacing:0px;text-anchor:middle;text-align:center" font-family="Serif" xml:space="preserve" font-size="91.859px" transform="scale(.95639 1.0456)" line-height="125%" y="877.90106" x="470.49509" font-weight="bold" fill="#ffff00">
+      <tspan id="tspan4563" y="877.90106" x="470.49509">LPR577</tspan>
+    </text>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>User Identity</dc:title>
+        <dc:date>2012-09-04T07:41:50</dc:date>
+        <dc:description>card, child, clip art, clipart, college, human, identity, school, student, university, user, </dc:description>
+        <dc:source>http://openclipart.org/detail/172105/user-identity-by-lpr577-172105</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>lpr577</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>card</rdf:li>
+            <rdf:li>child</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>college</rdf:li>
+            <rdf:li>human</rdf:li>
+            <rdf:li>identity</rdf:li>
+            <rdf:li>school</rdf:li>
+            <rdf:li>student</rdf:li>
+            <rdf:li>university</rdf:li>
+            <rdf:li>user</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
