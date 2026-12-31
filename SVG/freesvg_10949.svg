@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 99.98 245.79" version="1.1">
+  <g id="layer1" transform="translate(-39.961 -52.701)">
+    <g id="g2988" fill="#333" transform="matrix(.35580 0 0 .35580 -26.952 -38.508)">
+      <rect id="rect2985" opacity=".4892" height="482.86" width="262.86" y="429.51" x="197.14"/>
+      <rect id="rect2992" opacity=".4892" height="134.29" width="17.143" y="455.22" x="220"/>
+      <path id="rect2994" opacity=".4892" d="m211.45 256.35c-7.9142 0-14.312 6.3982-14.312 14.312v151.41h262.88v-151.41c0-7.9143-6.367-14.312-14.281-14.312h-234.28z"/>
+      <rect id="rect2999" opacity=".4892" height="82.857" width="17.143" y="307.79" x="220"/>
+      <rect id="rect3001" opacity=".4892" height="34.286" width="280" stroke="#1a1a1a" y="912.36" x="188.57"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Fridge</dc:title>
+        <dc:date>2013-05-24T10:40:23</dc:date>
+        <dc:description>Fridge illustration</dc:description>
+        <dc:source>http://openclipart.org/detail/178561/fridge-by-gsagri04-178561</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>gsagri04</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Fridge</rdf:li>
+            <rdf:li>appliance</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cool</rdf:li>
+            <rdf:li>electricity</rdf:li>
+            <rdf:li>electronic</rdf:li>
+            <rdf:li>home</rdf:li>
+            <rdf:li>ice</rdf:li>
+            <rdf:li>summer</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

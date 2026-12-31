@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg4441" viewBox="0 0 339.2 556.7" version="1.1">
+  <defs id="defs4443">
+    <linearGradient id="linearGradient5254">
+      <stop id="stop5256" stop-color="#cccccf" offset="0"/>
+      <stop id="stop5258" stop-color="#ededed" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5246">
+      <stop id="stop5248" stop-color="#bababa" offset="0"/>
+      <stop id="stop5250" stop-color="#ededed" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5293" y2="329.97" gradientUnits="userSpaceOnUse" y1="664.15" x2="-25.637" x1="-6.2784">
+      <stop id="stop5207" stop-color="#43a7d9" offset="0"/>
+      <stop id="stop5209" stop-color="#abd5ed" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient5295" x1="-26.267" xlink:href="#linearGradient5246" gradientUnits="userSpaceOnUse" x2="-27.747" y1="721.62" y2="820.03"/>
+    <linearGradient id="linearGradient5297" x1="-28.269" xlink:href="#linearGradient5254" gradientUnits="userSpaceOnUse" x2="-27.747" y1="818.89" y2="721.62"/>
+    <linearGradient id="linearGradient5299" x1="-76.951" xlink:href="#linearGradient5246" gradientUnits="userSpaceOnUse" x2="21.457" y1="770.83" y2="770.83"/>
+    <linearGradient id="linearGradient5301" x1="-129.75" xlink:href="#linearGradient5246" gradientUnits="userSpaceOnUse" x2="-130.59" y1="748.39" y2="786.73"/>
+    <linearGradient id="linearGradient5309" x1="-42.906" xlink:href="#linearGradient5254" gradientUnits="userSpaceOnUse" x2="-7.0312" y1="295.03" y2="295.03"/>
+    <linearGradient id="linearGradient5311" y2="584.53" gradientUnits="userSpaceOnUse" y1="352.33" x2="-2.0928" x1="2.0928">
+      <stop id="stop5219" stop-color="#eee" offset="0"/>
+      <stop id="stop5221" stop-color="#eee" stop-opacity="0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(194.63 -284.27)">
+    <g id="g5274">
+      <rect id="rect5162" rx="2" ry="2" height="15.538" width="85.83" y="825.43" x="-68.072" fill="#aaa"/>
+      <path id="path5178" fill="#dcdbe0" d="m-193.86 297.65s176.84-31.076 338.14 1.4798l0.11948 426.76s11.88 112.95-164.5 112.33-173.48 23.697-174.53-130.12l0.77226-410.45z"/>
+      <path id="path5150" d="m-190.16 300.61s161.3-28.117 327.78-0.73991v434.33s-7.3991 88.049-159.82 87.31-168.7 20.718-167.22-128l-0.73991-392.89z" fill="#d1d0d6"/>
+      <path id="path5148" d="m-179.8 302.08s173.88-16.98 307.8 2.2148l1.4798 385.37s2.9596 110.74-153.16 101.88-143.54 14.027-156.12-96.712v-392.76z" fill="#dcdbe0"/>
+      <rect id="rect4632" height="359.96" width="271.02" y="324.07" x="-161.14" fill="#333"/>
+      <rect id="rect5144" height="348.16" width="257.74" y="329.97" x="-154.51" fill="url(#linearGradient5293)"/>
+      <path id="path5146" d="m-193.86 297.65s176.84-31.076 338.14 1.4798l0.11948 426.76s9.4175 114.06-164.28 109.87-173.7 26.16-174.75-127.66l0.77226-410.45z" fill="none"/>
+      <path id="path5164" d="m-152.25 737.92s114.58 43.948 254.8-1.0464l0.52319 25.637s-102.02 72.201-252.7 3.1392v0.5232l-2.616-28.253z" fill="#cccccf"/>
+      <path id="path5154" transform="translate(3.6996 -5.1794)" fill="url(#linearGradient5295)" d="m21.457 770.83c0 27.175-22.029 49.204-49.204 49.204s-49.204-22.029-49.204-49.204 22.029-49.204 49.204-49.204 49.204 22.029 49.204 49.204z"/>
+      <path id="path5160" transform="matrix(.70815 0 0 .70815 -4.3984 219.79)" fill="url(#linearGradient5297)" d="m21.457 770.83c0 27.175-22.029 49.204-49.204 49.204s-49.204-22.029-49.204-49.204 22.029-49.204 49.204-49.204 49.204 22.029 49.204 49.204z"/>
+      <path id="path5158" transform="matrix(.27351 0 0 .28513 -16.458 545.86)" fill="url(#linearGradient5299)" d="m21.457 770.83c0 27.175-22.029 49.204-49.204 49.204s-49.204-22.029-49.204-49.204 22.029-49.204 49.204-49.204 49.204 22.029 49.204 49.204z"/>
+      <path id="path5166" d="m-147.98 741.97 34.776 10.359v25.157l-34.776-14.428v-21.087z" fill="url(#linearGradient5301)"/>
+      <path id="path5168" d="m-110.62 753.44 0.36995 24.047 34.406 9.2489-2.2197-28.857-32.556-4.4395z" fill="url(#linearGradient5301)"/>
+      <path id="path5170" d="m28.117 756.4-0.36996 29.227 33.666-6.6592 0.73991-26.637-34.036 4.0695z" fill="url(#linearGradient5301)"/>
+      <path id="path5172" d="m64.742 751.59v25.897l35.516-17.018-0.36995-19.978-35.146 11.099z" fill="url(#linearGradient5301)"/>
+      <path id="path5192" d="m-19.75 284.28c-7.7951 0-15.415 0.094-22.906 0.25-0.15204 0.95932-0.25 1.9344-0.25 2.9375 0 10.114 8.0279 18.312 17.938 18.312 9.9096 0 17.938-8.1986 17.938-18.312 0-1.0571-0.11277-2.0857-0.28125-3.0938-4.1795-0.049-8.3306-0.0937-12.438-0.0937z" fill="url(#linearGradient5309)"/>
+      <path id="rect5215" opacity=".64854" fill="url(#linearGradient5311)" d="m-154.5 329.97v141.56l257.72 113v-254.56h-257.72z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>PDA</dc:title>
+        <dc:date>2010-08-05T17:14:59</dc:date>
+        <dc:description>Modern PDA</dc:description>
+        <dc:source>http://openclipart.org/detail/77701/pda-by-shokunin</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>shokunin</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>device</rdf:li>
+            <rdf:li>electronic</rdf:li>
+            <rdf:li>mobile phone</rdf:li>
+            <rdf:li>modern</rdf:li>
+            <rdf:li>pda</rdf:li>
+            <rdf:li>smart phone</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

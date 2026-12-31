@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg5472" viewBox="0 0 109.01 143.73" version="1.1">
+  <defs id="defs5474">
+    <linearGradient id="linearGradient4250" y2="-893.6" gradientUnits="userSpaceOnUse" y1="-893.6" x2="-3845.2" x1="-3988.2">
+      <stop id="stop4246" stop-color="#e48ac1" offset="0"/>
+      <stop id="stop4248" stop-color="#e48ac1" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4258" y2="-791.52" gradientUnits="userSpaceOnUse" y1="-791.52" x2="-3911.9" x1="-3925.1">
+      <stop id="stop4254" stop-color="#de9749" offset="0"/>
+      <stop id="stop4256" stop-color="#b57b3c" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-320.49 -460.5)">
+    <g id="g4561" opacity=".80531" transform="matrix(.76257 0 0 .76257 3361.8 1201.9)">
+      <path id="path4235" stroke="#000" stroke-width="2.6227" fill="none" d="m-3923.9-799.14-4.5-15.875"/>
+      <path id="path4237" stroke="#000" stroke-width="2.6227" fill="none" d="m-3909.4-799.14 4.5-15.875"/>
+      <path id="path3098" style="color:#000000" fill="#904e91" d="m-3916.7-972.29c-39.473 0-71.471 25.224-71.471 57.516 0 40.913 58.528 71.938 58.528 99.866h25.907c0-27.89 58.506-58.888 58.506-99.866 0-32.269-31.998-57.516-71.471-57.516z"/>
+      <path id="path3102" style="color:#000000" fill="url(#linearGradient4250)" d="m-3916.7-972.29c-4.8802 0-9.658 0.38578-14.263 1.1225l-6.7135 6.7135 18.688 18.688 18.688-18.688-7.3738-7.3738c-2.9601-0.2952-5.9632-0.4622-9.0247-0.4622zm16.398 7.836 18.688 18.688 12.26-12.26c-7.3825-5.2219-16.126-9.2049-25.753-11.622l-5.1947 5.1947zm18.688 18.688-18.688 18.688 18.71 18.71 18.688-18.688-18.71-18.71zm18.71 18.71 17.367 17.367c0.1959-1.678 0.3082-3.3723 0.3082-5.0846 0-8.5096-2.2284-16.53-6.2292-23.728l-11.446 11.446zm-18.688 18.688-18.688 18.688 18.688 18.688 18.688-18.688-18.688-18.688zm18.688 18.688 6.7355 6.7355c4.8775-7.5012 8.6036-15.353 10.147-23.618l-16.883 16.883zm-18.688 18.688-18.71 18.71 10.125 10.103c5.2464-6.3658 11.449-12.968 17.543-19.854l-8.9586-8.9586zm-18.71 18.71-18.688-18.688-18.688 18.688 18.688 18.688 18.688-18.688zm-18.688 18.688-11.776 11.776c0.7173 2.3263 1.1226 4.6303 1.1226 6.9116h25.907c0-1.0605 0.079-2.1218 0.2422-3.1917l-15.496-15.496zm-18.688-18.688-18.71-18.71-6.4933 6.4934c5.9861 6.8741 12.175 13.477 17.587 19.832l7.6159-7.616zm-18.71-18.71 18.71-18.688-18.71-18.688-18.688 18.688 18.688 18.688zm-18.688-18.688-10.764-10.764c1.6145 5.0422 3.9764 9.9333 6.8456 14.682l3.918-3.918zm18.688-18.688 18.71-18.71-18.688-18.688-18.71 18.71 18.688 18.688zm-18.688-18.688-8.4304-8.4304c-3.0185 6.3965-4.6664 13.373-4.6664 20.713 0 0.27184-0.01 0.54346 0 0.81442l13.097-13.097zm18.71-18.71 18.688-18.688-4.2041-4.2042c-9.3588 2.7936-17.791 7.0808-24.807 12.569l10.323 10.323zm18.688 18.688 18.688 18.688 18.688-18.688-18.688-18.688-18.688 18.688zm18.688 18.688-18.688 18.71 18.688 18.71 18.71-18.71-18.71-18.71z"/>
+      <rect id="rect3100" style="color:#000000" height="15.422" width="16.763" y="-799.23" x="-3925.1" fill="url(#linearGradient4258)"/>
+      <path id="rect4239" style="color:#000000" fill="#b57b3c" d="m-3912.1-799.22v13.75h-13v1.6562h16.781v-15.406h-3.7813z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Hot air balloon</dc:title>
+        <dc:date>2013-03-23T14:43:09</dc:date>
+        <dc:description>A very simple hot air balloon.</dc:description>
+        <dc:source>http://openclipart.org/detail/176489/hot-air-balloon-by-purzen-176489</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>purzen</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>air</rdf:li>
+            <rdf:li>balloon</rdf:li>
+            <rdf:li>cartoon</rdf:li>
+            <rdf:li>checker</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>flight</rdf:li>
+            <rdf:li>fly</rdf:li>
+            <rdf:li>hot</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>simple</rdf:li>
+            <rdf:li>sky</rdf:li>
+            <rdf:li>summer</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

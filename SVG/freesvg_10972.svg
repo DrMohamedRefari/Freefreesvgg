@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2966" viewBox="0 0 64 64" version="1.1">
+  <g id="layer1" transform="translate(0,-988.36)">
+    <g id="g3658">
+      <path id="rect2826" d="m21 990.36 24 0.00001v60h-24v-60z" fill="#3c50ef"/>
+      <path id="rect3602" d="m22 1027.4h22v22h-22v-22z"/>
+      <g id="g3630" fill="#f9d97b" transform="translate(1)">
+        <path id="rect3604" d="m23 1030.4h3v15h-3v-15z"/>
+        <path id="path3607" d="m28 1030.4h3v12h-3v-12z"/>
+        <path id="path3609" d="m33 1030.4h3v12h-3v-12z"/>
+        <path id="path3611" d="m38 1030.4h3v15h-3v-15z"/>
+      </g>
+      <path id="rect2828" d="m51 1033.4h-5v18h-24l-1-1h24v-17h-18l-6-6 24 0.022v-37.022l6 5.9998v37z" fill-opacity=".23529"/>
+      <path id="rect3613" d="m21 1022.4h24v5h-24v-5z" fill="#404040"/>
+      <path id="path3618" fill="#e0e0e0" d="m31 1023.4h4l-2 3-2-3z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>usb clip drive</dc:title>
+        <dc:date>2013-08-30T11:53:45</dc:date>
+        <dc:description>usb pen drive</dc:description>
+        <dc:source>http://openclipart.org/detail/182741/pen-drive-usb-by-crisg-182741</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>crisg</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>backup</rdf:li>
+            <rdf:li>clip drive</rdf:li>
+            <rdf:li>drive</rdf:li>
+            <rdf:li>flash drive</rdf:li>
+            <rdf:li>memory stick</rdf:li>
+            <rdf:li>object</rdf:li>
+            <rdf:li>office</rdf:li>
+            <rdf:li>pen drive</rdf:li>
+            <rdf:li>stick</rdf:li>
+            <rdf:li>usb</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" viewBox="0 0 576 492">
+  <defs>
+    <linearGradient id="imagebot_29" y2="1">
+      <stop stop-color="#fbe9ba" offset="0"/>
+      <stop stop-color="#fbcd4d" offset=".5"/>
+      <stop stop-color="#fbdf93" offset="1"/>
+    </linearGradient>
+    <linearGradient id="imagebot_25" y2="1">
+      <stop stop-color="#f6e6b3" offset="0"/>
+      <stop stop-color="#ed9016" offset="1"/>
+    </linearGradient>
+    <linearGradient id="imagebot_44" y2="1">
+      <stop stop-color="#cff6e4" offset="0"/>
+      <stop stop-color="#6dade5" offset=".23652"/>
+      <stop stop-color="#0ad477" offset=".50208"/>
+      <stop stop-color="#4899df" offset=".79253"/>
+      <stop stop-color="#87e9bc" offset="1"/>
+    </linearGradient>
+    <linearGradient id="imagebot_49" y2="1">
+      <stop stop-color="#b6eddd" offset="0"/>
+      <stop stop-color="#70efcd" offset=".5"/>
+      <stop stop-color="#21e2b3" offset=".5"/>
+      <stop stop-color="#b6eddd" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="imagebot_1">
+    <title/>
+    <path id="imagebot_48" stroke-linejoin="round" d="m371.36 142.86c102.05-26.67 200.63 188.86-78.77 83.68-121.87-272.54 99.23-187.16 78.77-83.68z" stroke-opacity="null" transform="rotate(1 364.27 219.96) matrix(1 0 0 1 -1.168 70.274)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_49)"/>
+    <path id="imagebot_47" stroke-linejoin="round" d="m327.61 111.35c51.64-55.049 121.77 50.16-34.56 83.88-87.21-134.05 36.68-159.33 34.56-83.88z" stroke-opacity="null" transform="rotate(1 324.55 201.89) matrix(1 0 0 1 -.85876 69.578)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_44)"/>
+    <path id="imagebot_45" stroke-linejoin="round" d="m387.35 165.75c101.42 4.49 129.79 230.16-96.47 54.39-33.32-284.56 145.11-143.5 96.47-54.39z" transform="rotate(1 373.54 239.48) matrix(1 0 0 1 -1.5069 70.438)" stroke="#000" stroke-linecap="round" stroke-width="3" fill="url(#imagebot_49)"/>
+    <path id="imagebot_43" stroke-linejoin="round" d="m260.69 89.875c105.63-160.1 519.51 0 0 205.84-519.5-205.84-105.63-365.94 0-205.84z" stroke-opacity="null" transform="rotate(61.49 350.78 256.43) matrix(.45002 8.9886e-8 -8.9886e-8 .45002 233.46 184.34)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_44)"/>
+    <path id="imagebot_42" stroke-linejoin="round" d="m141.12 130.57c0 5.22 36.34 9.45 81.2 9.45s81.2-4.23 81.2-9.45-36.34-9.45-81.2-9.45-81.2 4.23-81.2 9.45z" stroke-opacity="null" transform="rotate(37.37 314.35 307.42) matrix(.66667 -2.6632e-7 2.6632e-7 .66667 166.13 220.38)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3"/>
+    <path id="imagebot_41" stroke-linejoin="round" d="m276 211s-0.46-0.69-1-2c-0.38-0.92-0.29-1.29-1-2s0.71-2.29 0-3-0.62-1.08-1-2c-0.54-1.31-1-2-1-3s-1.46-1.69-2-3c-0.38-0.92-0.29-1.29-1-2s-0.46-1.69-1-3c-0.38-0.92-0.62-2.08-1-3-0.54-1.31-1.29-2.29-2-3-1.41-1.41-1.46-2.69-2-4-0.38-0.92-1.62-2.08-2-3-0.54-1.31-1.62-2.08-2-3-0.54-1.31-1.08-1.62-2-2-1.31-0.54-1.69-2.46-3-3-0.92-0.38-0.29-1.29-1-2s-2.29-0.29-3-1-1-1-2-1v-1" stroke-opacity="null" transform="rotate(1 260.19 256.47) matrix(1 0 0 1 -1.8213 68.463)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="none"/>
+    <path id="imagebot_40" stroke-linejoin="round" d="m276 209s0-1-1-1-1-1-3-1c-1 0-2-1-4-1s-2-1-3-1-1.69-0.46-3-1c-0.92-0.38-1.29-0.29-2-1s-2.29-0.29-3-1-1-1-2-1-1.69-0.46-3-1c-0.92-0.38-1.29-0.29-2-1s-2 0-3 0h-6" stroke-opacity="null" transform="rotate(1 256.42 272.25) matrix(1 0 0 1 -2.0967 68.399)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="none"/>
+    <circle id="imagebot_38" stroke-linejoin="round" r="4.5" stroke-opacity="null" cx="334.5" cy="95.5" transform="rotate(1 334.3 165.25) matrix(1 0 0 1 -.21777 69.742)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_36" stroke-linejoin="round" r="3.5" stroke-opacity="null" cx="318.5" cy="115.5" transform="rotate(1 317.95 184.97) matrix(1 0 0 1 -.56440 69.46)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_34" stroke-linejoin="round" r="4.5" stroke-opacity="null" cx="355.5" cy="116.5" transform="rotate(1 354.93 186.61) matrix(1 0 0 1 -.58794 70.105)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_32" stroke-linejoin="round" r="3" stroke-opacity="null" cx="334" cy="148" transform="rotate(1 332.88 217.73) matrix(1 0 0 1 -1.1335 69.726)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_30" stroke-linejoin="round" r="7" stroke-opacity="null" cx="368" cy="146" transform="rotate(1 366.91 216.33) matrix(1 0 0 1 -1.1039 70.319)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_28" stroke-linejoin="round" r="10.5" stroke-opacity="null" cx="310.5" cy="164.5" transform="rotate(1 309.1 233.82) matrix(1 0 0 1 -1.4181 69.312)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_26" stroke-linejoin="round" r="5" stroke-opacity="null" cx="357" cy="190" transform="rotate(1 355.15 260.13) matrix(1 0 0 1 -1.8702 70.121)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_24" stroke-linejoin="round" r="7.5" stroke-opacity="null" cx="324.5" cy="202.5" transform="rotate(1 322.43 272.06) matrix(1 0 0 1 -2.0831 69.551)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_25)"/>
+    <circle id="imagebot_22" stroke-linejoin="round" r="5.5" stroke-opacity="null" cx="362.5" cy="224.5" transform="rotate(1 360.04 294.72) matrix(1 0 0 1 -2.473 70.211)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_20" stroke-linejoin="round" r="5.5" stroke-opacity="null" cx="404.5" cy="212.5" transform="rotate(1 402.25 283.46) matrix(1 0 0 1 -2.2707 70.946)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_18" stroke-linejoin="round" r="4" stroke-opacity="null" cx="392" cy="243" transform="rotate(1 389.22 313.74) matrix(1 0 0 1 -2.8007 70.723)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_16" stroke-linejoin="round" r="6.5" stroke-opacity="null" cx="428.5" cy="251.5" transform="rotate(1 425.57 322.87) matrix(1 0 0 1 -2.9548 71.359)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_14" stroke-linejoin="round" r="6" stroke-opacity="null" cx="376" cy="259" transform="rotate(1 372.94 329.46) matrix(1 0 0 1 -3.0774 70.441)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_12" stroke-linejoin="round" r="5" stroke-opacity="null" cx="340" cy="238" transform="rotate(1 337.31 307.83) matrix(1 0 0 1 -2.7058 69.816)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_25)"/>
+    <ellipse id="imagebot_10" stroke-linejoin="round" stroke-opacity="null" cx="274.88" cy="92.003" rx="4.2612" ry="4.0545" transform="rotate(1 282.94 149.85) matrix(1 0 0 1 8.0434 57.844)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <ellipse id="imagebot_8" stroke-linejoin="round" stroke-opacity="null" cx="280.32" cy="104.18" rx="3.6364" transform="rotate(1 279.97 172.98) matrix(1 0 0 1 -.36066 68.795)" ry="5.3333" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="url(#imagebot_29)"/>
+    <circle id="imagebot_7" stroke-linejoin="round" stroke-opacity="null" fill-opacity="0" cx="275" cy="112" transform="rotate(1 1.5 63.921) matrix(1 0 0 1 1.5 63.919)" stroke="#000" stroke-linecap="round" stroke-dasharray="null" stroke-width="3" fill="#d4aaff"/>
+    <rect id="imagebot_6" opacity="0" stroke-linejoin="round" stroke-opacity="0" transform="rotate(1 363.52 239.28) matrix(1 0 0 1 -1.5053 70.264)" height="290.01" width="290.01" stroke="#000" stroke-linecap="round" stroke-dasharray="null" y="24" x="220" stroke-width="0" fill="url(#imagebot_44)"/>
+    <rect id="imagebot_5" opacity="0" stroke-linejoin="round" fill-opacity="null" transform="rotate(1 338.22 244.84) matrix(1 0 0 1 -4.3443 84.873)" height="273.92" width="291.1" stroke="#000" stroke-linecap="round" stroke-dasharray="null" y="23" x="197" stroke-width="0" fill="url(#imagebot_44)"/>
+    <rect id="imagebot_4" stroke-linejoin="round" fill-opacity="0" transform="rotate(116 356.6 235.68) matrix(1 0 0 1 -13.607 -57.694)" height="298.56" width="232.15" stroke="#000" stroke-linecap="round" stroke-dasharray="null" y="144.09" x="254.14" stroke-width="0" fill="url(#imagebot_44)"/>
+    <rect id="imagebot_2" opacity="0" stroke-linejoin="round" stroke-opacity="0" fill-opacity="null" transform="rotate(1 492.83 394.56) matrix(1 0 0 1 -4.1962 72.544)" height="24" width="24" stroke="#000" stroke-linecap="round" stroke-dasharray="null" y="310" x="485" stroke-width="0" fill="url(#imagebot_44)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>butterflygreen</dc:title>
+        <dc:date>2012-07-12T19:12:45</dc:date>
+        <dc:description>Cartoon butterfly with yellow spots</dc:description>
+        <dc:source>http://openclipart.org/detail/171156/butterflygreen-by-angelsonhigh-171156</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>angelsonhigh</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>butterfly</rdf:li>
+            <rdf:li>cartoon</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>cute</rdf:li>
+            <rdf:li>green</rdf:li>
+            <rdf:li>spots</rdf:li>
+            <rdf:li>spring</rdf:li>
+            <rdf:li>summer</rdf:li>
+            <rdf:li>wings</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
