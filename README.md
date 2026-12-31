@@ -15036,10 +15036,110 @@
 | Vector illustration of muffins and cup of coffee served for breakfast. Black and white image of a typical muffin pan, pot of coffee, two muffins in plate and cup of coffee. | freesvg_5573.svg |
 | Vector illustration of sliced bread and butter. Image of bread smeared with butter served as meal | freesvg_5574.svg |
 | Vector image of slice loaf of bread with wheat steams in the background.Black and white image of baked bread. | freesvg_5576.svg |
+| Vector drawing of sliced bread with butter. Drawing of fresh sliced bread and butter for breakfast serving. | freesvg_5578.svg |
 | Cinnamon bread vector drawing. Clip art of slice bread. Image of bread sprinkled with cinnamon. | freesvg_5579.svg |
 | Vector image of rolls and honey. Drawing of buns and honey for breakfast serving. Pot of honey and bread served as meal. | freesvg_5580.svg |
+| Vector clip art of muffins. Illustration of cake made of chocolate. | freesvg_5581.svg |
+| Vector illustration of French stick bread. Clip art of slice bread. | freesvg_5582.svg |
+| Vector illustration of French stick bread. Drawing of bread in cone bag. | freesvg_5583.svg |
 | Illustration of golden cross, Christian religious symbol. | freesvg_5597.svg |
+| Vector graphics of golden cross, Christian religious symbol. | freesvg_5598.svg |
+| Black and white illustration of gyan mudra, with tip of index finger touching thumb. | freesvg_5599.svg |
+| Vector illustration of Gyan mudra, tip of index finger touching the tip of thumb. | freesvg_5600.svg |
+| Dharma wheel or Wheel of Law, a symbol of path to the Nirvana in Buddhism. | freesvg_5601.svg |
 | Retro profile of skull. | freesvg_56016.svg |
+| Vector graphics of Buddhist structure containing Buddhist relics. | freesvg_5602.svg |
+| Black and white vector graphics of Buddhist structure where relics are stored. | freesvg_5603.svg |
+| Vector image of green and rose tulip flowers. | freesvg_5604.svg |
+| Simple vector graphics of burning candle. | freesvg_5606.svg |
+| Simple illustration of a burning candle. | freesvg_5607.svg |
+| Vector image of Dharma wheel, a symbol of Buddha's teaching of the path to Nirvana. | freesvg_5608.svg |
+| Vector graphics of a little girl dressed in buddhist clothes. | freesvg_5610.svg |
+| Illustration of simple cross, created with double lines. Image of Christian religious symbol. | freesvg_5611.svg |
+| Image of Christian religious symbol in vector format. | freesvg_5612.svg |
+| Simple vector illustration of Golgotha, a site where Jesus was crucified. | freesvg_5613.svg |
+| Minimalist vector illustration of calvary or Golgotha, a site near Jerusalem where Jesus was crucified. | freesvg_5615.svg |
+| Vector illustration of Lafadz Allah, a transcription of the Name of Allah in Islam. | freesvg_5616.svg |
+| Hands of God, symbol of the early ethnic religions of the Slavs and Germanic vandals. | freesvg_5617.svg |
+| Clip art graphics of African tribal mask. Illustration of a mask from tribes in Zaire. | freesvg_5620.svg |
+| Vector symbol of Atom of Atheism made by Zanaq as published on Wikipedia. | freesvg_5623.svg |
+| A cartoon vector image of a Middle east man drawn in CorelDraw. | freesvg_5624.svg |
+| Vector button with flag of South Georgia and South Sandwich Islands. | freesvg_5635.svg |
+| Vector web button with flag of the Republic of Guinea. | freesvg_5636.svg |
+| Vector web button with the flag of Guadeloupe, a country in the Caribbean. | freesvg_5637.svg |
+| country flag button for the Republic of Equatorial Guinea, a country in Africa. | freesvg_5638.svg |
+| Glossy web button with flag of the Republic of Gambia, country in Africa. | freesvg_5640.svg |
+| Vector button with flag of Greenland. | freesvg_5641.svg |
+| Vector glossy button with flag of the Bailiwick of Guernsey. | freesvg_5642.svg |
+| Vector button with flag of the Republic of Ghana. | freesvg_5643.svg |
+| Glossy vector button with flag of Grenada islands. | freesvg_5644.svg |
+| Vector button with flag of the Republic of Georgia, country in Asia. | freesvg_5645.svg |
+| Vector button with flag of French Guiana, a country in South America. | freesvg_5646.svg |
+| Glossy vector button with flag of the Republic of France. | freesvg_5647.svg |
+| Vector web button with flag of Gabonese Republic, a country in Africa. | freesvg_5648.svg |
+| Country flag button in vector format for United Kingdom. | freesvg_5649.svg |
+| Country web button with flag of the Kingdom of Spain. | freesvg_5650.svg |
+| Glossy vector button with the flag of Federal Democratic Republic of Ethiopia. | freesvg_5651.svg |
+| Glossy web button with flag of the Republic of Finland. | freesvg_5652.svg |
+| Glossy vector button with flag of the Republic of Fiji. | freesvg_5653.svg |
+| Vector glossy button with flag of the Faroe Islands, a country in Northern Europe. | freesvg_5654.svg |
+| Glossy vector button with flag of Ecuador. | freesvg_5655.svg |
+| Glossy web button with flag of the Republic of Estonia, country in Europe. | freesvg_5656.svg |
+| Glossy country web button with flag of Egypt, country in Africa. | freesvg_5657.svg |
+| Glossy vector button with flag of Western Sahara, country in Africa. | freesvg_5658.svg |
+| Glossy vector button with flag of Eritrea, country in Africa. | freesvg_5659.svg |
+| Glossy vector button with flag of the Democratic Republic of Algeria. | freesvg_5660.svg |
+| Glossy vector button with Danish flag. | freesvg_5661.svg |
+| Glossy vector label with flag of the Commonwealth of Dominica. | freesvg_5662.svg |
+| Glossy vector button with flag of the Republic of Cyprus. | freesvg_5663.svg |
+| Glossy vector button with flag of the Czech Republic inside it. | freesvg_5664.svg |
+| Vector image of disk made of vulcanized rubber used in ice hockey. Black drawing of standard hockey puck. | freesvg_5669.svg |
+| Vector clip art of a woman exercising crunches. | freesvg_5679.svg |
+| Vector illustration of darts table. Color drawing of target | freesvg_5680.svg |
+| Vector drawing of ice skaters. Color graphics of dancing pair and female ice skater in a gracious dancing move. | freesvg_5682.svg |
+| Vector illustration of female ice skater in a gracious dancing move. Color drawing of girl skating. | freesvg_5683.svg |
+| Vector image of an old man running with shadow. Drawing of a man in sport equipment ready for training. | freesvg_5684.svg |
+| Vector image of man and woman running. Illustration of boy and girl at training. | freesvg_5688.svg |
+| Girl kicking a ball vector illustration. Cartoon color image of female playing with a ball. | freesvg_5689.svg |
+| Vector image of football ball with green and white shadow. Black and white drawing of a ball used to play sports. | freesvg_5692.svg |
+| Silhouette vector illustration of a baton twirler. Drawing of girl doing gymnastic exercise. | freesvg_5694.svg |
+| Silhouette vector illustration of a baton twirler. Drawing of girl doing gymnastic exercise. Graphics of ballet dancer. | freesvg_5695.svg |
+| Baton twirling stick vector illustration. Black and white equipment of baton twirling. | freesvg_5696.svg |
+| Cartoon vector illustration of female golfer. Color drawing girl who plays golf. | freesvg_5697.svg |
+| Vector image of a basketball player doing a slamdunk. Drawing of a sports player scoring. | freesvg_5698.svg |
+| Vector illustration of a bodybuilder pictured on the match label. | freesvg_5699.svg |
+| Vector illustration of archery target and points. Color drawing of a darts table with points explained. | freesvg_5700.svg |
+| Vector illustration of a comic character playing soccer. Color drawing of European football player kicking a ball. | freesvg_5703.svg |
+| Comic vector illustration of a running man shadow. Blue silhouette of an athlete. | freesvg_5704.svg |
+| Vector illustration of a cheerleader in high heels and socks. Color drawing of a cheerful girl. | freesvg_5707.svg |
+| Vector illustration of a ball. Image of a ball used in the game of baseball. | freesvg_5708.svg |
+| Vector illustration of a comic drawing of dog playing soccer. Color graphics of hound playing ball sports. | freesvg_5709.svg |
+| Vector illustration of a skateboard. Yellow skater board graphics. | freesvg_5710.svg |
+| Vector illustration of a cricket bat and ball with word Cricket written underneath. Photorealistic color graphics of cricket player equipment. | freesvg_5711.svg |
+| Man playing cricket vector clip art. Blue image of cricket player with blue stars around him. | freesvg_5713.svg |
+| Vector comic illustration of a retro runner. Color image of a man running. | freesvg_5714.svg |
+| Vector pictograms for sports based on old Olympic images. Blue icons used as signs running, gymnastics, athletics, dance, weighlifting and boxing. | freesvg_5715.svg |
+| Vector image of netball players in different poses. Black silhouette illustrations of sport players. | freesvg_5716.svg |
+| Vector image of a hockey shin guard. Grayscale drawing of hockey protection gear. i have some trouble to bild a nose. maybe somebody can help!? | freesvg_5717.svg |
+| Vector image of a man on bicycle. Red and grey cycling icon graphics. | freesvg_5718.svg |
+| Vector icon illustrating cycling. Man on bicycle color image. | freesvg_5719.svg |
+| Vector illustration of a basketball ball with word "basketball" written above it. Netball playing equipment graphics. | freesvg_5720.svg |
+| Vector illustration of a hockey goalies stick. Grayscale sports player equipment graphics. | freesvg_5721.svg |
+| Vector drawing of syringe.Image of medicine equipment. | freesvg_5723.svg |
+| Vector drawing of injection. Image of medicine equipment. | freesvg_5725.svg |
+| Vector illustration of medicine symbol. Color drawing of bottle of drugs. | freesvg_5726.svg |
+| Vector clip art of Asklepios, god of medicine and healing in ancient Greek religion. Black and white sculpture of Greek mythology character. | freesvg_5729.svg |
+| Bandage vector illustration. Black and white drawing of bandage tied around the arm. Graphics of first aid equipment. | freesvg_5731.svg |
+| Finger compression to stop bleeding vector illustration. Black and white illustration of doctor helping patient. | freesvg_5732.svg |
+| Vector illustration of a clinical thermometer, used for measuring human body temperature. Graphics of medical equipment. | freesvg_5734.svg |
+| Vector illustration of adhesive strip of material for covering cuts and wounds. | freesvg_5735.svg |
+| Color vector illustration of Greek mythology sign. Drawing of medical caduceus. | freesvg_5737.svg |
+| Vector illustration of three pills and bottle of water. Color drawing of medicine tablets. | freesvg_5739.svg |
+| Vector illustration of three pills and bottle of water. Black and white drawing of medicine tablets. | freesvg_5740.svg |
+| Vector image of symbol for a heart attack. Color illustration of smoker's heart. Effects of smoking clip art. | freesvg_5742.svg |
+| Vector image of a woman lying in bed because she has a fever. Color graphics of a hospitalized patient with thermometer in mouth. | freesvg_5743.svg |
+| Vector illustration of a blind woman walking and using her white cane. Color graphics of a visually impaired person walking. | freesvg_5745.svg |
+| Vector illustration of penguin with a barrel around his neck. Cartoon color drawing of tux with first aid equipment. | freesvg_5751.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
 | Blue image of font symbol. | freesvg_59448.svg |

@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2827" viewBox="0 0 1024 768" version="1.1">
+  <defs id="defs2829">
+    <radialGradient id="radialGradient4643" gradientUnits="userSpaceOnUse" cy="521.57" cx="613.98" gradientTransform="matrix(-.25116 1.8518 -2.429 -.32944 2036.7 -658.15)" r="284.5">
+      <stop id="stop4639" stop-color="#fff" stop-opacity="0" offset="0"/>
+      <stop id="stop4641" offset="1"/>
+    </radialGradient>
+    <filter id="filter4787" y="-.10539" width="1.0241" height="1.2108" x="-.012033">
+      <feGaussianBlur id="feGaussianBlur4789" stdDeviation="2.547"/>
+    </filter>
+  </defs>
+  <g id="layer1">
+    <path id="path4618" style="color:#000000" d="m796 423a283 283 0 1 1 -566 0 283 283 0 1 1 566 0z" transform="translate(-26,-58)" stroke="#000" fill="url(#radialGradient4643)"/>
+    <path id="path3619" d="m237.41 233.84c22.513-32.318 60.587-53.246 99.937-54.933 39.35-1.6866 79.075 15.907 104.27 46.18 17.156 20.614 27.409 45.992 36.549 71.206 9.1402 25.213 17.567 50.998 31.836 73.706 26.632 42.383 73.72 71.234 123.57 75.715 49.855 4.4803 101.33-15.513 135.09-52.469" stroke="#000" stroke-width="1px" fill="none"/>
+    <path id="path4609" d="m247.76 213.95l7.07-0.2 2.91 27.47" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4614" d="m263 192.18l16.57 3.49-4.02 27.68" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4600" d="m280.83 170.52l26.971 13.224-10.086 25.953" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4598" d="m311.62 157.36l26.421 21.47-15.692 22.746" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4596" d="m348.01 154.17l20.556 27.315-21.229 18.161" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4594" d="m383.9 159.85l13.723 31.397-24.765 12.76" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4592" d="m417.91 173.95l5.7384 33.482s-26.862 6.8163-26.862 6.8163" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4590" d="m447.27 195.22s-2.1941 34.115-2.1941 34.115l-27.932-0.0458" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4588" d="m470.72 222.79l-9.5226 32.634s-27.52-6.2042-27.52-6.2042" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4586" d="m487.7 253.58l-14.236 29.985-26.675-10.072" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4584" d="m499.84 283.59l-15.82 28.808-26.346-11.713" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4582" d="m510.32 312.42l-15.176 28.587-26.97-11.443" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4580" d="m521.17 338.75s-12.109 29.584-12.109 29.584l-28.333-8.7365" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4578" d="m534.34 361.93l-6.8166 30.854-29.733-3.7571" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4576" d="m550.9 381.46l-0.61515 31.852-29.667 2.1061" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4574" d="m571.53 398.1l4.8771 31.248-29.044 7.3025" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4572" d="m594.24 410.42l10.762 29.939-27 12.564" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4570" d="m619.38 418.53l15.788 27.244-23.914 17.53" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4568" d="m644.65 421.55l21.148 23.66s-20.359 21.832-20.359 21.832" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4566" d="m670.92 419.55l24.869 19.342-15.615 25.199" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4564" d="m695.85 412.83l28.293 14.415-11.08 27.703" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4562" d="m719.79 401.42s30.077 9.1802 30.077 9.1802l-5.6066 29.156" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path9912" d="m738.28 389.76s31.588 3.2426 31.588 3.2426" stroke="#000" stroke-width=".64383px" fill="none"/>
+    <path id="path4645" style="color:#000000" d="m748 693a254 29 0 1 1 -508 0 254 29 0 1 1 508 0z" fill-opacity=".62791" transform="translate(-178.19 -14.142)" filter="url(#filter4787)" stroke-width="0"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Baseball Ball</dc:title>
+        <dc:date>2010-10-11T06:00:38</dc:date>
+        <dc:description>ball, baseball, clip art, clipart, game, sphere, sport, </dc:description>
+        <dc:source>http://openclipart.org/detail/89545/baseball-ball-by-tjoepoe</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Tjoepoe</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>ball</rdf:li>
+            <rdf:li>baseball</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>game</rdf:li>
+            <rdf:li>sphere</rdf:li>
+            <rdf:li>sport</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
