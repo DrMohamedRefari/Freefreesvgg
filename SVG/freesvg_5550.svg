@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg3260" viewBox="0 0 267.01 267.01" version="1.1">
+  <defs id="defs3262">
+    <clipPath id="clipPath4256" clipPathUnits="userSpaceOnUse">
+      <path id="path4258" fill="#2ad4ff" d="m-416.99-374.66c72.529 0.76181 131.09 59.794 131.09 132.5 0 73.184-59.327 132.51-132.51 132.51-72.699 0-131.72-58.544-132.5-131.06"/>
+    </clipPath>
+    <filter id="filter4088" height="1.1949" width="1.2088" y="-.097434" x="-.10441" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4090" stdDeviation="9.7065938"/>
+    </filter>
+    <clipPath id="clipPath4260" clipPathUnits="userSpaceOnUse">
+      <path id="path4262" fill="#2ad4ff" d="m-416.99-374.66c72.529 0.76181 131.09 59.794 131.09 132.5 0 73.184-59.327 132.51-132.51 132.51-72.699 0-131.72-58.544-132.5-131.06"/>
+    </clipPath>
+    <clipPath id="clipPath4264" clipPathUnits="userSpaceOnUse">
+      <path id="path4266" fill="#2ad4ff" d="m-416.99-374.66c72.529 0.76181 131.09 59.794 131.09 132.5 0 73.184-59.327 132.51-132.51 132.51-72.699 0-131.72-58.544-132.5-131.06"/>
+    </clipPath>
+    <filter id="filter4250" height="1.3965" width="1.3966" y="-.19824" x="-.19828" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur4252" stdDeviation="11.065192"/>
+    </filter>
+    <clipPath id="clipPath4268" clipPathUnits="userSpaceOnUse">
+      <path id="path4270" fill="#2ad4ff" d="m-416.99-374.66c72.529 0.76181 131.09 59.794 131.09 132.5 0 73.184-59.327 132.51-132.51 132.51-72.699 0-131.72-58.544-132.5-131.06"/>
+    </clipPath>
+  </defs>
+  <g id="layer1" transform="translate(-241.49 -398.86)">
+    <path id="path4226" clip-path="url(#clipPath4268)" fill="#2ad4ff" transform="translate(793.4 774.51)" d="m-416.99-374.66c72.529 0.76181 131.09 59.794 131.09 132.5 0 73.184-59.327 132.51-132.51 132.51-72.699 0-131.72-58.544-132.5-131.06"/>
+    <text id="text4314" style="word-spacing:0px;letter-spacing:0px" font-family="Arial Black" xml:space="preserve" font-size="64px" transform="rotate(39.977)" line-height="88.99999857%" y="151.45" x="637.78851" font-weight="900" fill="#ffffff">
+      <tspan id="tspan4316" y="151.45" x="637.78851" style="text-anchor:middle;text-align:center" line-height="88.99999857%">STI</tspan>
+      <tspan id="tspan4318" y="208.41" x="637.78851" style="text-anchor:middle;text-align:center" line-height="88.99999857%">CKY</tspan>
+    </text>
+    <path id="path4017" opacity=".57965" d="m-416.99-374.66c0.005 0.48339 0.008 0.96741 0.008 1.452 0 73.184-59.327 132.51-132.51 132.51-0.47411 0-0.94764-0.002-1.4206-0.007" clip-path="url(#clipPath4264)" transform="translate(793.4 774.51)" filter="url(#filter4250)"/>
+    <path id="path4228" clip-path="url(#clipPath4260)" fill="#2ad4ff" transform="translate(793.4 774.51)" d="m-416.99-374.66c0.005 0.48339 0.008 0.96741 0.008 1.452 0 73.184-59.327 132.51-132.51 132.51-0.47411 0-0.94764-0.002-1.4206-0.007"/>
+    <path id="path3988-1" opacity=".25664" d="m-339.69-348.74c25.725 24.171 41.781 58.509 41.781 96.594 0 73.184-59.316 132.5-132.5 132.5-29.434 0-56.632-9.5775-78.625-25.812 23.697 22.217 55.579 35.812 90.625 35.812 73.184 0 132.5-59.316 132.5-132.5 0-43.703-21.152-82.457-53.781-106.59z" clip-path="url(#clipPath4256)" transform="translate(793.4 774.51)" filter="url(#filter4088)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Sticker</dc:title>
+        <dc:date>2012-02-10T21:28:58</dc:date>
+        <dc:description>Thanks to&#xD;\nryanler.wordpress.com</dc:description>
+        <dc:source>http://openclipart.org/detail/168096/sticker-by-natanteam</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>natanteam</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Sticker</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>label</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
