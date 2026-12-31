@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    id="svg2"
+    sodipodi:docname="beaker.svg"
+    viewBox="0 0 197.97 199.92"
+    version="1.1"
+    inkscape:version="0.48.3.1 r9886"
+  >
+  <defs
+      id="defs4"
+    >
+    <filter
+        id="filter3772-9"
+        color-interpolation-filters="sRGB"
+        inkscape:collect="always"
+      >
+      <feGaussianBlur
+          id="feGaussianBlur3774-6"
+          stdDeviation="5.1530854"
+          inkscape:collect="always"
+      />
+    </filter
+    >
+  </defs
+  >
+  <sodipodi:namedview
+      id="base"
+      fit-margin-left="0"
+      inkscape:zoom="0.49497475"
+      borderopacity="1.0"
+      inkscape:current-layer="layer1"
+      inkscape:cx="-183.29848"
+      inkscape:cy="202.5579"
+      inkscape:window-maximized="0"
+      showgrid="false"
+      fit-margin-right="0"
+      showguides="true"
+      bordercolor="#666666"
+      inkscape:window-x="0"
+      inkscape:guide-bbox="true"
+      inkscape:window-y="19"
+      fit-margin-bottom="0"
+      inkscape:window-width="1022"
+      inkscape:pageopacity="0.0"
+      inkscape:pageshadow="2"
+      pagecolor="#ffffff"
+      inkscape:document-units="px"
+      inkscape:window-height="747"
+      fit-margin-top="0"
+  />
+  <g
+      id="layer1"
+      inkscape:label="Layer 1"
+      inkscape:groupmode="layer"
+      transform="translate(93.579 -54.668)"
+    >
+    <g
+        id="g4006"
+        transform="translate(127.29 47.629)"
+      >
+      <path
+          id="path3989"
+          style="filter:url(#filter3772-9);fill:#4d4d4d"
+          transform="matrix(.77140 0 0 1 -143.97 -43.437)"
+          inkscape:connector-curvature="0"
+          d="m28.612 62.843c-64.036 0-115.94 39.218-115.94 87.594s51.901 87.594 115.94 87.594c23.452 0 45.286-5.2381 63.531-14.281l33.156 8.875-7.125-26.562c16.482-15.128 26.406-34.503 26.406-55.625 0-48.376-51.932-87.594-115.97-87.594z"
+      />
+      <path
+          id="path3991"
+          style="fill:#6f917c"
+          inkscape:connector-curvature="0"
+          d="m-129.61 11.407c-49.398 0-89.435 39.218-89.435 87.594s40.037 87.594 89.435 87.594c18.091 0 34.934-5.2381 49.008-14.281l25.577 8.875-5.4963-26.562c12.714-15.128 20.37-34.503 20.37-55.625 0-48.376-40.061-87.594-89.459-87.594z"
+      />
+      <path
+          id="path3993"
+          sodipodi:rx="77.14286"
+          sodipodi:ry="50"
+          style="fill:#ffffff"
+          sodipodi:type="arc"
+          sodipodi:start="0"
+          transform="matrix(1.0096 0 0 1.5254 -435.36 -462.44)"
+          sodipodi:cy="368.07648"
+          sodipodi:cx="302.85715"
+          sodipodi:end="3.1415927"
+          d="m380 368.08c0 27.614-34.538 50-77.143 50s-77.143-22.386-77.143-50v-0.00001l77.143 0.00001z"
+      />
+      <text
+          id="text3995"
+          style="font-size:17.566px;font-family:Sans;letter-spacing:0px;line-height:125%;word-spacing:0px;fill:#ffffff"
+          sodipodi:linespacing="125%"
+          transform="scale(.87830 1.1386)"
+          y="86.567787"
+          x="-197.29346"
+          xml:space="preserve"
+        >
+        <tspan
+            id="tspan3997"
+            sodipodi:role="line"
+            style="font-size:57.089px;font-family:FreeSans;font-weight:bold;fill:#ffffff"
+            dx="0 0 0 -9.0913725"
+            dy="0 0 0 -2.8016288e-08"
+            y="86.567787"
+            x="-197.29346"
+          >50 <tspan
+              id="tspan4004"
+              style="font-size:32px"
+              dy="9.8169062e-07"
+            >%</tspan
+          ></tspan
+        >
+      </text
+      >
+    </g
+    >
+  </g
+  >
+  <metadata
+    >
+    <rdf:RDF
+      >
+      <cc:Work
+        >
+        <dc:format
+          >image/svg+xml</dc:format
+        >
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        />
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        />
+        <dc:publisher
+          >
+          <cc:Agent
+              rdf:about="http://openclipart.org/"
+            >
+            <dc:title
+              >Openclipart</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:publisher
+        >
+        <dc:title
+          >50 percent</dc:title
+        >
+        <dc:date
+          >2012-10-29T07:23:51</dc:date
+        >
+        <dc:description
+          >Fifty percent speech bubble</dc:description
+        >
+        <dc:source
+          >https://openclipart.org/detail/172921/50-percent-by-eternaltyro-172921</dc:source
+        >
+        <dc:creator
+          >
+          <cc:Agent
+            >
+            <dc:title
+              >eternaltyro</dc:title
+            >
+          </cc:Agent
+          >
+        </dc:creator
+        >
+        <dc:subject
+          >
+          <rdf:Bag
+            >
+            <rdf:li
+              >50 percent</rdf:li
+            >
+            <rdf:li
+              >50%</rdf:li
+            >
+            <rdf:li
+              >abstract</rdf:li
+            >
+          </rdf:Bag
+          >
+        </dc:subject
+        >
+      </cc:Work
+      >
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        >
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        />
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        />
+      </cc:License
+      >
+    </rdf:RDF
+    >
+  </metadata
+  >
+</svg
+>
