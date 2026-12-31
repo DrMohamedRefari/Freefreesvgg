@@ -1,0 +1,845 @@
+<?xml version="1.0"?>
+<svg
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:cc="http://web.resource.org/cc/"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:ns1="http://sozi.baierouge.fr"
+    xml:space="preserve"
+    viewBox="0 0 100 104"
+  >
+  <desc
+    >
+    Calculator - SVG-20K
+    From the book, Learn SVG Interactively, by Jay Nick.
+    Learn SVG Interactively is available as an eBook from cattocreations.com
+    Written by Jay Nick
+    Handcoding SVG since 2001
+    Author of eBook, Learn SVG Interactively, published by Catto Creations, LLC
+    http://www.jaynick.com
+    Learn SVG Interactively is published by Catto Creations, LLC
+    Catto Creations mission is Family, Literacy, and Enrichment
+    Visit http://www.cattocreations.com for award winning children's eBooks
+    Learn SVG Interactively and other free ePub3 eBooks at http://www.cattocreations.com/ePub3.html
+  </desc
+  >
+  <script
+      type="application/x-javascript"
+    >
+    var Calculator = new function()
+    {
+      var svgDoc;
+      var Answer;
+      var Function;
+      var Value;
+      var CalcNeeded;
+      window.addEventListener("load", function(e) { init(); }, false);
+      function init()
+      {
+        var node;
+        node = document.getElementById("Zero");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'0'); },false);
+        node = document.getElementById("One");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'1'); },false);
+        node = document.getElementById("Two");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'2'); },false);
+        node = document.getElementById("Three");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'3'); },false);
+        node = document.getElementById("Four");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'4'); },false);
+        node = document.getElementById("Five");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'5'); },false);
+        node = document.getElementById("Six");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'6'); },false);
+        node = document.getElementById("Seven");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'7'); },false);
+        node = document.getElementById("Eight");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'8'); },false);
+        node = document.getElementById("Nine");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'9'); },false);
+        node = document.getElementById("Add");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'+'); },false);
+        node = document.getElementById("Subtract");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'-'); },false);
+        node = document.getElementById("Multiply");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'*'); },false);
+        node = document.getElementById("Divide");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'/'); },false);
+        node = document.getElementById("Clear");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'C'); },false);
+        node = document.getElementById("Root");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'q'); },false);
+        node = document.getElementById("Reciprocal");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'x'); },false);
+        node = document.getElementById("Negate");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'_'); },false);
+        node = document.getElementById("Decimal");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'.'); },false);
+        node = document.getElementById("Equals");
+        node.addEventListener("click",function(e) { e.preventDefault(); KeyPressed(e,'='); },false);
+        svgDoc = window.document;
+        Answer = 0;
+        Function = 0;
+      }
+      function KeyPressed(evt,Key)
+      {
+        evt.preventDefault();
+        svgElement = svgDoc.getElementById("Screen");
+        Value = svgElement.firstChild.nodeValue;
+        switch(Key)
+        {
+          case '/':
+          {
+            if(Function != 0) Calc();
+            else
+            {
+              Answer = Value;
+              CalcNeeded = false;
+            }
+            svgElement.firstChild.nodeValue = CheckResult(Answer);
+            Function = 1;
+            break;
+          }
+          case '*':
+          {
+            if(Function != 0) Calc();
+            else
+            {
+              Answer = Value;
+              CalcNeeded = false;
+            }
+            svgElement.firstChild.nodeValue = CheckResult(Answer);
+            Function = 2;
+            break;
+          }
+          case '-':
+          {
+            if(Function != 0) Calc();
+            else
+            {
+              Answer = Value;
+              CalcNeeded = false;
+            }
+            svgElement.firstChild.nodeValue = CheckResult(Answer);
+            Function = 3;
+            break;
+          }
+          case '+':
+          {
+            if(Function != 0) Calc();
+            else
+            {
+              Answer = Value;
+              CalcNeeded = false;
+            }
+            svgElement.firstChild.nodeValue = CheckResult(Answer);
+            Function = 4;
+            break;
+          }
+          case '=':
+          {
+            if(Function != 0) Calc();
+            else
+            {
+              Answer = Value;
+              CalcNeeded = false;
+            }
+            Function = 0;
+            svgElement.firstChild.nodeValue = CheckResult(Answer);
+            break;
+          }
+          case 'C':  // Clear
+          {
+            Answer = 0;
+            Function = 0;
+            Value = "0."
+            CalcNeeded = false;
+            svgElement.firstChild.nodeValue = Value;
+            break;
+          }
+          case '_':  // Negate value
+          {
+            Value = parseFloat(Value) * -1
+            Value = CheckResult(Value);
+            if(Value != "Error")
+              svgElement.firstChild.nodeValue = CheckResult(Value);
+            break;
+          }
+          case 'x':  // Reciprocal of value
+          {
+            Value = 1 / parseFloat(Value)
+            if(Function == 0) Answer = Value;
+            svgElement.firstChild.nodeValue = CheckResult(Value);
+            break;
+          }
+          case 'q':  // Square root of value
+          {
+            Value = Math.sqrt(parseFloat(Value));
+            if(Function == 0) Answer = Value;
+            svgElement.firstChild.nodeValue = CheckResult(Value);
+            break;
+          }
+          case '.':
+          {
+            if(!CalcNeeded)
+            {
+              Value = Key;
+              svgElement.firstChild.nodeValue = Value;
+              CalcNeeded = true;
+              break;
+            }
+            if(Value.indexOf('.') &gt;= 0) break;
+          }
+          default:
+          {
+            if(Value.length &gt;= 10 &amp;&amp; CalcNeeded) break;
+            if(Value.length&lt;2 || Value=="0.")
+            {
+              if(Value==0 &amp;&amp; Key==0) break;
+              if(Answer==Value &amp;&amp; Key==0) break;
+            }
+            if(CalcNeeded) Value = Value+Key;
+            else Value = Key;
+            svgElement.firstChild.nodeValue = Value;
+            CalcNeeded = true;
+          }
+        }
+        evt.preventDefault();
+      }
+      function Calc()
+      {
+        switch(Function)
+        {
+          case 1:  // Divide
+          {
+            Answer = parseFloat(Answer) / parseFloat(Value);
+            break;
+          }
+          case 2:  // Multiply
+          {
+            Answer = parseFloat(Answer) * parseFloat(Value);
+            break;
+          }
+          case 3:  // Subtract
+          {
+            Answer = parseFloat(Answer) - parseFloat(Value);
+            break;
+          }
+          case 4:  // Add
+          {
+            Answer = parseFloat(Answer) + parseFloat(Value);
+            break;
+          }
+          case 6:  // Entering Value
+          {
+            Answer = parseFloat(Value);
+            break;
+          }
+        }
+        CalcNeeded = false;
+      }
+      function CheckResult(Value)
+      {
+        try
+        {
+          Value = Value.toString();
+          if(Value.indexOf("E") &gt; -1 || Value.indexOf("e") &gt; -1 ||
+             Value.indexOf("NaN") &gt; -1 || Value.indexOf("Infinity") &gt; -1)
+          {
+            Value = "Error";
+            CalcNeeded = false;
+          }
+          else
+          {
+            if(Value.length &gt;= 11)
+            {
+              if(Value.indexOf('.') &gt; -1 &amp;&amp; Value.indexOf('.') &lt; 10)
+              {
+                Value = Value.substr(0,11);
+              }
+              else
+              {
+                Value = "Error";
+                CalcNeeded = false;
+              }
+            }
+          }
+        }
+        catch(e) {}
+        return(Value);
+      }
+    }();
+  </script
+  >
+  <style
+      type="text/css"
+    >
+    rect.Case {fill:red;}
+    rect.Result {fill:navy;}
+    text.Result {font-family:Arial;fill:lightgrey;font-size:12px;text-anchor:end;}
+    rect.KeyPad {fill:lightgrey;}
+    text.KeyPad {font-family:Arial;fill:navy;font-size:16px;text-anchor:middle;}
+    text.SpecialKey {font-family:Arial;fill:navy;font-size:10px;text-anchor:middle;}
+    path.SpecialKey {stroke:navy;fill:none;}
+    text.Credits {font-family:Arial;fill:black;font-size:4px;text-anchor:middle;}
+    #Keys {cursor:pointer;}
+  </style
+  >
+  <defs
+    >
+    <symbol
+        id="Button"
+      >
+      <rect
+          ry="2"
+          height="14"
+          width="14"
+          y="1"
+          x="1"
+          class="KeyPad"
+      />
+    </symbol
+    >
+    <symbol
+        id="Display"
+      >
+      <rect
+          ry="3"
+          height="18"
+          width="78"
+          y="1"
+          x="1"
+          class="Result"
+      />
+    </symbol
+    >
+  </defs
+  >
+  <g
+      id="calc20k"
+      transform="translate(0) scale(1)"
+    >
+    <rect
+        rx="10"
+        ry="10"
+        height="104"
+        width="100"
+        y="0"
+        x="0"
+        class="Case"
+    />
+    <g
+        transform="translate(50,100)"
+      >
+      <text
+          class="Credits"
+        >SVG-20K Calculator by Jay Nick</text
+      >
+    </g
+    >
+    <g
+        transform="translate(10,10)"
+      >
+      <use
+          y="0"
+          x="0"
+          xlink:href="#Display"
+          width="80"
+          height="20"
+      />
+      <text
+          id="Screen"
+          y="14"
+          x="75"
+          class="Result"
+        >0.</text
+      >
+    </g
+    >
+    <g
+        id="Keys"
+      >
+      <g
+          id="Seven"
+          transform="translate(10,30)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >7</text
+        >
+      </g
+      >
+      <g
+          id="Eight"
+          transform="translate(26,30)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >8</text
+        >
+      </g
+      >
+      <g
+          id="Nine"
+          transform="translate(42,30)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >9</text
+        >
+      </g
+      >
+      <g
+          id="Divide"
+          transform="translate(58,30)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >&#xF7;</text
+        >
+      </g
+      >
+      <g
+          id="Clear"
+          transform="translate(74,30)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="12"
+            x="8"
+            class="KeyPad"
+          >c</text
+        >
+      </g
+      >
+      <g
+          id="Four"
+          transform="translate(10,46)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >4</text
+        >
+      </g
+      >
+      <g
+          id="Five"
+          transform="translate(26,46)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >5</text
+        >
+      </g
+      >
+      <g
+          id="Six"
+          transform="translate(42,46)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >6</text
+        >
+      </g
+      >
+      <g
+          id="Multiply"
+          transform="translate(58,46)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="12.5"
+            x="8"
+            class="KeyPad"
+          >x</text
+        >
+      </g
+      >
+      <g
+          id="Root"
+          transform="translate(74,46)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="12"
+            x="9.5"
+            class="SpecialKey"
+          >x</text
+        >
+        <path
+            d="m3 8l2 3 1-6h7"
+            class="SpecialKey"
+        />
+      </g
+      >
+      <g
+          id="One"
+          transform="translate(10,62)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >1</text
+        >
+      </g
+      >
+      <g
+          id="Two"
+          transform="translate(26,62)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >2</text
+        >
+      </g
+      >
+      <g
+          id="Three"
+          transform="translate(42,62)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >3</text
+        >
+      </g
+      >
+      <g
+          id="Subtract"
+          transform="translate(58,62)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="13"
+            x="8"
+            class="KeyPad"
+          >-</text
+        >
+      </g
+      >
+      <g
+          id="Reciprocal"
+          transform="translate(74,62)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="20"
+        />
+        <text
+            y="9"
+            x="4"
+            class="SpecialKey"
+          >1</text
+        >
+        <text
+            y="11"
+            x="8"
+            class="SpecialKey"
+          >/</text
+        >
+        <text
+            y="13"
+            x="12"
+            class="SpecialKey"
+          >x</text
+        >
+      </g
+      >
+      <g
+          id="Zero"
+          transform="translate(10,78)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >0</text
+        >
+      </g
+      >
+      <g
+          id="Negate"
+          transform="translate(26,78)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="11"
+            x="8"
+            class="SpecialKey"
+          >+/-</text
+        >
+      </g
+      >
+      <g
+          id="Decimal"
+          transform="translate(42,78)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="9"
+            x="8"
+            class="KeyPad"
+          >.</text
+        >
+      </g
+      >
+      <g
+          id="Add"
+          transform="translate(58,78)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >+</text
+        >
+      </g
+      >
+      <g
+          id="Equals"
+          transform="translate(74,78)"
+        >
+        <use
+            y="0"
+            x="0"
+            xlink:href="#Button"
+            width="16"
+            height="16"
+        />
+        <text
+            y="14"
+            x="8"
+            class="KeyPad"
+          >=</text
+        >
+      </g
+      >
+    </g
+    >
+  </g
+  >
+<metadata
+    ><rdf:RDF
+      ><cc:Work
+        ><dc:format
+          >image/svg+xml</dc:format
+        ><dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"
+        /><cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"
+        /><dc:publisher
+          ><cc:Agent
+              rdf:about="http://openclipart.org/"
+            ><dc:title
+              >Openclipart</dc:title
+            ></cc:Agent
+          ></dc:publisher
+        ><dc:title
+          >Scripted Calculator</dc:title
+        ><dc:date
+          >2013-10-08T14:31:06</dc:date
+        ><dc:description
+          >From the eBook, Learn SVG Interactively. Script provides a fully functional calculator. SVG code can be inserted into an SVG image then scaled and positioned where desired.</dc:description
+        ><dc:source
+          >https://openclipart.org/detail/184688/scripted-calculator-by-jaynick-184688</dc:source
+        ><dc:creator
+          ><cc:Agent
+            ><dc:title
+              >JayNick</dc:title
+            ></cc:Agent
+          ></dc:creator
+        ><dc:subject
+          ><rdf:Bag
+            ><rdf:li
+              >add</rdf:li
+            ><rdf:li
+              >calc</rdf:li
+            ><rdf:li
+              >calculator</rdf:li
+            ><rdf:li
+              >divide</rdf:li
+            ><rdf:li
+              >engineering</rdf:li
+            ><rdf:li
+              >handcoded</rdf:li
+            ><rdf:li
+              >icon</rdf:li
+            ><rdf:li
+              >javascript</rdf:li
+            ><rdf:li
+              >key</rdf:li
+            ><rdf:li
+              >keys</rdf:li
+            ><rdf:li
+              >math</rdf:li
+            ><rdf:li
+              >multiply</rdf:li
+            ><rdf:li
+              >science</rdf:li
+            ><rdf:li
+              >scripted</rdf:li
+            ><rdf:li
+              >square root</rdf:li
+            ><rdf:li
+              >subtract</rdf:li
+            ></rdf:Bag
+          ></dc:subject
+        ></cc:Work
+      ><cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/"
+        ><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"
+        /><cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"
+        /></cc:License
+      ></rdf:RDF
+    ></metadata
+  ></svg
+>

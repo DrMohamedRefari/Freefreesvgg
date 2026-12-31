@@ -1680,6 +1680,7 @@
 | Vector drawing of simple player icons. Black and white graphics of stop, play, pause, skip, rewind, fast forward and eject buttons for a media player. | freesvg_17424.svg |
 | Grayscale gear icon vector clip art. Color image of symbol of two gears turning in pair. | freesvg_17425.svg |
 | Vector clip art of winter snow crystal sign. Red and white image of snowflake symbol. | freesvg_17426.svg |
+| Vector image of rainbow button with wooden texture. Color illustration of rainbow colored circle. | freesvg_17427.svg |
 | Vector graphics of twitter bird. Color image of green birdie. | freesvg_17430.svg |
 | Mexican sombrero with red decoration vector clip art. Color image of Mexican hat. | freesvg_17431.svg |
 | Vector image of dove of peace with olive branch. Illustration of white dove on blue background and yellow border with an olive branch in its beak. | freesvg_17432.svg |
@@ -1698,10 +1699,109 @@
 | Vector graphics of pdf file type computer icon. Black and white clip art of operating system symbol for a portable document format. | freesvg_17451.svg |
 | Vector clip art of simple family members icons.Black and white image of father, mother, son and daughter pictogram. | freesvg_17452.svg |
 | Vector image of magnifying glass search icon. Black and white illustration of pictogram for a search enquiry. | freesvg_17453.svg |
+| Vector illustration of idea pictogram. Black and white drawing of eureka icon. | freesvg_17454.svg |
 | Vector drawing of eureka pictogram. Black and white graphics of good idea icon. | freesvg_17455.svg |
 | Vector graphics of closed lock in red button. Color clip art of lock sign on red background. | freesvg_17457.svg |
+| Vector clip art of opened lock in green button. Color image of lock sign on green background. | freesvg_17458.svg |
+| Vector image of open and close icons. Red and green illustration of signs for opened and closed. | freesvg_17459.svg |
+| Vector illustration of modern snowflake on pink background. Color drawing of freezer sign. | freesvg_17460.svg |
+| Vector drawing of open and close buttons. Red and green graphics of icons symbolizing opened and closed. | freesvg_17461.svg |
+| Vector graphics of put rubbish in the bin please sign. Black and white clip art of dispose of trash in rubbish bin icon. | freesvg_17462.svg |
+| Vector clip art o female rubbish bin sign. Black and white image of icon of woman throwing trash in can. | freesvg_17463.svg |
+| Vector image of male rubbish bin sign. Black and white illustration of icon of man throwing trash in can . | freesvg_17464.svg |
+| Vector illustration of memo sign. Black and white drawing of an icon of a memo. | freesvg_17467.svg |
+| Vector drawing of fit man icon. Black and white graphics of sign for a fitness or recreational centre. | freesvg_17468.svg |
+| Vector graphics of zoom away symbol. Color clip art of zoom out icon. | freesvg_17470.svg |
+| Vector clip art of zoom closer symbol. Color image of zoom in icon. | freesvg_17471.svg |
+| Vector image of traditional light bulb icon. Black and white illustration of simple lightbulb sign. | freesvg_17478.svg |
+| Vector illustration of traditional light bulb icon in black circle. Drawing of simple lightbulb sign on black background. | freesvg_17479.svg |
+| Vector illustration of fixed telephone symbol. Black and white drawing of a simple phone icon. | freesvg_17480.svg |
+| Vector drawing of classic camera icon. Black and white graphics of recording camera pictogram. | freesvg_17482.svg |
+| Bread icon vector graphics. Color image of reflective yellow symbol for bread. | freesvg_17484.svg |
+| Vector illustration of a cheeseburger icon. Color drawing of a cheese burger. | freesvg_17485.svg |
+| Vector illustration of a film icon. Black and white film reel pictogram. | freesvg_17486.svg |
+| Vector illustration of a camera icon. Black and white manual camera pictogram. | freesvg_17487.svg |
+| Vector illustration of a photo icon. Black and white photo image pictogram. | freesvg_17488.svg |
+| Vector illustration of a framed photo icon. Black and white photo image in frame pictogram. | freesvg_17489.svg |
+| From the eBook, A New Day. Script moves the pendulum and sets the time. SVG code can be inserted into an SVG image then scaled and positioned where desired. | freesvg_17491.svg |
+| From the eBook, Learn SVG Interactively. Script provides a fully functional calculator. SVG code can be inserted into an SVG image then scaled and positioned where desired. | freesvg_17495.svg |
+| Vector illustration of a learning icon. Black and white education pictogram. | freesvg_17497.svg |
+| Vector illustration of a lock icon. Black and white padlock pictogram. | freesvg_17498.svg |
+| Vector illustration of a microphone icon. Black and white mike pictogram. | freesvg_17499.svg |
+| Vector illustration of a text file icon. Black and white textual file pictogram. | freesvg_17500.svg |
+| Vector illustration of audio icon. Black and white sound pictogram | freesvg_17501.svg |
+| Vector illustration of a video icon. Black and white camera pictogram | freesvg_17502.svg |
+| Vector illustration of six hearts joined together. Red and pink hear decoration. | freesvg_17503.svg |
+| Vector image of two hearts. Pink double hearts drawing. | freesvg_17504.svg |
+| Vector image of an alarm symbol. Red and yellow color drawing of an alarm icon. | freesvg_17507.svg |
+| Vector illustration of a selection of computer network icons. Grey drawing of a set of symbols for computer, network, database, server, screen, computer, cloud and laptop. | freesvg_17511.svg |
+| Vector illustration of a profile of a lemon. Yellow color drawing of a fruit. | freesvg_17513.svg |
+| Vector illustration of a three point database. Grayscale drawing of a computer storage device symbol. | freesvg_17514.svg |
+| Vector illustration of a dump truck. Red and grey drawing of a heavy load transportation vehicle. | freesvg_17515.svg |
+| Vector image of colorful toy train. Color illustration of toy locomotive. | freesvg_17516.svg |
+| Vector illustration of lighted house. Color drawing of house with lights on inside. | freesvg_17518.svg |
+| Vector drawing of heart with square glasses. Color graphics of smiling red heart with glasses and freckles. | freesvg_17519.svg |
+| Vector graphics of smiley face with freckles. Black and white line art illustration of smiling face. | freesvg_17520.svg |
+| Vector clip art of close x button. Black and white image of sign used for a close link on websited. | freesvg_17523.svg |
+| Vector image of purple donkey. Color illustration of smiling animal with a saddle and a pink bridle. | freesvg_17524.svg |
+| Vector illustration of big mouth smiling blob. Color drawing of smiling little blob. | freesvg_17525.svg |
+| Vector graphics of long haired girl avatar. Face drawing of a girl smiling. | freesvg_17526.svg |
+| Vector clip art of smiling teen profile avatar. Color image of face of a two colored teen. | freesvg_17527.svg |
+| Vector image of brown haired boy avatar. Color illustration of face drawing of a boy smiling. | freesvg_17528.svg |
+| Vector drawing of smiling crocodile drawing. Color graphics of laughing alligator. | freesvg_17529.svg |
+| Vector graphics of colorful smileys selection. Color clip art of a group of smiley faces. | freesvg_17530.svg |
+| Vector clip art of frog having a rest on the back. Color image of laid-back frog with smile and big eyes. | freesvg_17531.svg |
+| Vector image of smiling girl with spiky hair. Color illustration of inverted image of a profile of a girl. | freesvg_17532.svg |
+| Vector illustration of comic male character profile avatar. Black and white drawing of head of a young male. | freesvg_17533.svg |
+| Vector graphics of comic man character profile avatar. Black and white clip art of head of an older male. | freesvg_17534.svg |
+| Vector clip art of comic old man character profile avatar. Black and white image of head of an older male guy. | freesvg_17535.svg |
+| Vector image of cartoon old man character. Color illustration of older male smiling. | freesvg_17536.svg |
+| Vector illustration of side profile lady avatar. Color drawing of head of a young lady pictured from the right side. | freesvg_17537.svg |
+| Vector illustration of huge smile cat face. Drawing of black smiling cat. | freesvg_17538.svg |
+| Vector drawing of swine influenza smiley. Color graphics of yellow emoticon with a strap-on respirator. | freesvg_17539.svg |
+| Vector illustration of a Yevgeny Vaganovich Petrosyan smile smiley. Color drawing of a round emoticon with a smile of a Russian comedian. | freesvg_17540.svg |
+| Vector illustration of a cheeky smile smiley. Color drawing of a round emoticon with a weird smile. | freesvg_17541.svg |
+| Vector illustration of a Baba Vanga smile smiley. Color drawing of a round emoticon with an old woman's smile. | freesvg_17542.svg |
+| Vector drawing of blank smiley. Color graphics of yellow emoticon circle without any face expression. | freesvg_17543.svg |
+| Vector illustration of two smiling youths on a painting. Grayscale drawing of smiling children. | freesvg_17544.svg |
+| Vector illustration of a friendly guy with glasses smiling. Color cartoon drawing of a friendly smiling happy guy with eyesight glasses. | freesvg_17546.svg |
+| Vector illustration of an Apish face. Black and white line drawing of an ape-like head. | freesvg_17547.svg |
+| Vector illustration of a pair of egg-shaped emoticons with different face expressions. Color drawing of drama masks smile and cry. | freesvg_17548.svg |
+| Vector image of five kids joining hands together. Color drawing of children forming a circle and putting hands in the center. | freesvg_17549.svg |
+| Vector illustration of a smiling mustache man portrait. Black and white pencil drawing image of a middle-aged man grinning. | freesvg_17552.svg |
+| Vector illustration of a simple flat smiley face. Color drawing of a round emoticon with a simple flat smile. | freesvg_17553.svg |
+| Vector illustration of a smiling boy's head. Color cartoon drawing of a male kid portrait. | freesvg_17554.svg |
+| Vector illustration of a smiling girl's head. Color cartoon drawing of a female kid portrait. | freesvg_17555.svg |
+| Vector illustration of a businessman icon avatar. Color drawing of a user profile picture for a business man. | freesvg_17559.svg |
+| Vector illustration of a mouth with teeth. Black and white drawing of a smiling mouth showing teeth. | freesvg_17562.svg |
+| Vector illustration of a smiling green worm. Color drawing of a cartoon caterpillar. | freesvg_17564.svg |
+| Vector illustration of a simple lady smiley face. Color drawing of a round emoticon with a ladyface. | freesvg_17565.svg |
+| Vector outline illustration of a bald man's head with a huge smile. Black and white outline drawing of a male person with large smile. | freesvg_17567.svg |
+| Vector outline illustration of a young boy's head with a smile. Black and white outline drawing of a young male person with large smile. | freesvg_17568.svg |
+| Vector outline illustration of a blushed man's head with a huge smile. Color drawing of a male person with large smile. | freesvg_17569.svg |
+| Vector outline illustration of a yellow haired man's head with a huge smile. Color drawing of a male person with yellow hair and a large smile. | freesvg_17570.svg |
+| Vector outline illustration of a man with yellow hair and smiling. Color drawing of a male person with large smile and yellow hair. | freesvg_17571.svg |
+| Vector outline illustration of a long haired woman's head with a huge smile. Color drawing of afe male person with brown hair and a large smile. | freesvg_17572.svg |
+| Vector illustration of a set of Manga eyes. Color drawing of four different eyes for Japanese comics characters. | freesvg_17574.svg |
+| Vector illustration of a part shaded human eye. Color drawing of a ladies green eye. | freesvg_17576.svg |
+| Vector image of a monster eye sticker. Color drawing of a green eye with long eyelashes. | freesvg_17582.svg |
+| Vector illustration of a simple two-color eye. Blue and black Hand-drawn human eye. | freesvg_17583.svg |
+| Vector illustration of a yellow eye iris and pupil. Color drawing of a human eye. | freesvg_17584.svg |
+| Vector illustration of a manga cartoon right eye. Color drawing of a Japanese cartoon style right eye. | freesvg_17585.svg |
+| Vector illustration of a manga cartoon left eye. Color drawing of a Japanese cartoon style left eye. | freesvg_17586.svg |
+| Vector illustration of a dark green human eye. Color drawing of a green eye. | freesvg_17587.svg |
 | A drawing of flower. | freesvg_175873.svg |
 | A drawing of flower. | freesvg_175874.svg |
+| Vector illustration of a brown human eye. Color drawing of a dark brown eye. | freesvg_17588.svg |
+| Vector illustration of three human eye pupils and irises. Color drawing of a set of glossy eyes, yellow and blue, one with a slit-shaped pupil. | freesvg_17590.svg |
+| Vector illustration of a square shaped emoticon. Red color drawing of a squarey smiley winking. | freesvg_17591.svg |
+| Vector illustration of a set of computer operating system basic icons. Purple and blue color drawing of a selection of IT pictograms. | freesvg_17598.svg |
+| Vector illustration of a blue cartoon snail. Color drawing of a small animal. | freesvg_17599.svg |
+| Vector illustration of a red heart with a thin black border. Color drawing of a heart shape. | freesvg_17600.svg |
+| Vector illustration of a pink heart with a slight shadow behind. Color drawing of a heart shape. | freesvg_17601.svg |
+| Vector illustration of a pastel colored camera. Color drawing of a retro camera with a flash. | freesvg_17602.svg |
+| Vector illustration of a square shaped hand pointing next. Black and white line drawing of a computerized hand showing right. | freesvg_17604.svg |
+| Vector illustration of a square shaped hand pointing up. Black and white line drawing of a computerized hand showing above. | freesvg_17605.svg |
 | Tree top view. | freesvg_177103.svg |
 | Tree top view. | freesvg_177106.svg |
 | Tree top view. | freesvg_177109.svg |
