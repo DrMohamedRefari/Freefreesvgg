@@ -64,13 +64,61 @@
 | V4 - Added ability to specify an image background by appending ibg=color in the query string of the url where color can be a color name, rgb(r,g,b), or hex. If hex, # must be passed as %23 Added default queries and ids based on the time of year. Added local storage to save query string as defaults - pass ?x to delete a... | freesvg_114682.svg |
 | Philodendron in vivid green color. | freesvg_128448.svg |
 | Vector drawing of a desktop PC with a keyboard, monitor. Gray and blue graphics of a fully equipped personal computer. | freesvg_12968.svg |
+| Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1343.svg |
+| Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1344.svg |
+| Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1345.svg |
+| Country vector flag buttons (with ISO-3166-1 naming convention). | freesvg_1346.svg |
+| Country flag buttons (with ISO-3166-1 naming convention). | freesvg_1347.svg |
+| Country flag vector buttons (with ISO-3166-1 naming convention). | freesvg_1348.svg |
 | A drawing of plant., Clips, Fav Contributors, plant, | freesvg_134873.svg |
+| Country flag buttons (with ISO-3166-1 naming convention). | freesvg_1349.svg |
+| Country flag vector button (with ISO-3166-1 naming convention) for Argentina. | freesvg_1350.svg |
+| Country flag button vector (with ISO-3166-1 naming convention) for American Samoa. | freesvg_1351.svg |
+| Country vector flag button (with ISO-3166-1 naming convention) Austria. | freesvg_1352.svg |
+| Country flag button for Australia (with ISO-3166-1 naming convention). | freesvg_1353.svg |
+| Country flag button vector for Arube (with ISO-3166-1 naming convention). | freesvg_1354.svg |
+| Country flag button for Azerbaijan (with ISO-3166-1 naming convention). | freesvg_1355.svg |
+| Country flag vector button for Bosnia and Herzegovina (with ISO-3166-1 naming convention) | freesvg_1356.svg |
 | Tree top view | freesvg_135690.svg |
 | Tree top view | freesvg_135692.svg |
 | Tree top view | freesvg_135693.svg |
 | Tree top view | freesvg_135696.svg |
 | Tree top view | freesvg_135699.svg |
+| Country flag button vector for Barbados (with ISO-3166-1 naming convention). | freesvg_1357.svg |
+| Country flag button vector for Barbados (with ISO-3166-1 naming convention). | freesvg_1358.svg |
+| Country flag button for Belgium (with ISO-3166-1 naming convention). | freesvg_1359.svg |
+| Country flag vector button for Burkina Faso (with ISO-3166-1 naming convention). | freesvg_1360.svg |
+| This is a traced image of liyuchun. | freesvg_1364.svg |
+| This is a vectorized version of my head that is used on various websites that use http://planetplanet.org. | freesvg_1365.svg |
+| Saint Paul in vector cartoon style. | freesvg_1366.svg |
+| Angry woman. Eye by lumen_design. | freesvg_1367.svg |
+| A vector cartoon head of an angry or mean looking guy. | freesvg_1374.svg |
 | A drawing of plant. | freesvg_137520.svg |
+| Uploaded by "World Label" for conversion to SVG and publication on OCAL. | freesvg_1376.svg |
+| Uploaded by "World Label" for conversion to SVG and publication on OCAL. Added a business man body to the mans face cartoon. | freesvg_1377.svg |
+| This is a vectorized clip art request fill from the worldlabel.com gift. | freesvg_1379.svg |
+| The vector version of the jpeg that was gifted by worldlabel. Face of a boy in svg vector format. | freesvg_1380.svg |
+| Worldlabel image that was converted from the source jpeg. Vector of a boy's face. | freesvg_1383.svg |
+| An adult and a child walking holding hands. Based on a public domain Swedish road sign. | freesvg_1384.svg |
+| Two children walking, holding hands. | freesvg_1385.svg |
+| Some shading on Ryans trace. The firefox rendering differs quite a lot Inkscape. | freesvg_1386.svg |
+| Boy with blonde hair clip art. | freesvg_1387.svg |
+| An image from the US government EPA "Sunwise" program. I converted it from PDF format. the source link is here - http://www.epa.gov/sunwise/doc/poster.pdf | freesvg_1390.svg |
+| A plate with cutlery vector graphics. | freesvg_1394.svg |
+| Cartoon vegetables (garlic or onion, potato, carrot) based on US government PD file. | freesvg_1395.svg |
+| The classic American Thanksgiving entree - roast turkey vector image. | freesvg_1397.svg |
+| A cartoon with a mans hands carving a roast. | freesvg_1398.svg |
+| A vector drawing of a mushrooms. | freesvg_1400.svg |
+| A stylized red lobster vector. | freesvg_1402.svg |
+| 3 potatoes vector graphics. Illustration of vegetables. | freesvg_1404.svg |
+| A set of vegetables in svg vector format. | freesvg_1405.svg |
+| Four red apples vector graphics. | freesvg_1406.svg |
+| a basket full of food vector clip art. | freesvg_1408.svg |
+| A slice of pie on a plate with a fork. | freesvg_1409.svg |
+| Two pies and a cake vector art. | freesvg_1410.svg |
+| A stack of pancakes with a syrup dispenser. | freesvg_1411.svg |
+| A very simple vector drawing of a carrot from a NASA activity book. | freesvg_1412.svg |
+| Vector graphics of an open microwave oven. Image of home appliance used for cooking. | freesvg_1413.svg |
 | Mastering Valorant requires dedication and a deep understanding of its mechanics. This guide offers effective tips and tricks to help players improve their skills and dominate the battlefield. From mastering aim and understanding Agent abilities to communicating effectively and learning map control, implementing these... | freesvg_14327.svg |
 | A clipart of a Arundina graminifolia. | freesvg_144766.svg |
 | A clipart of a Arundina graminifolia. | freesvg_144769.svg |
@@ -8837,8 +8885,60 @@
 | Caricature of a whale in vector format. | freesvg_49870.svg |
 | Cartoon vector image of a green turtle. | freesvg_49871.svg |
 | Silhouette of Arabian racehorse. | freesvg_49910.svg |
+| Vector image of speedboat. | freesvg_49911.svg |
+| Retro drawing of man cycling. | freesvg_49912.svg |
 | Vector image of computer screen. | freesvg_49913.svg |
+| Vector image of computer guy meme. | freesvg_49917.svg |
 | Simple computer illustration. | freesvg_49918.svg |
+| Vector image of important computer part. | freesvg_49919.svg |
+| Vector image of computer's first aid box. | freesvg_49920.svg |
+| Cartoon image of computer geek. | freesvg_49923.svg |
+| Retro image of colorful computer. | freesvg_49924.svg |
+| Vector image of PC case. | freesvg_49925.svg |
+| Computer in trash can. | freesvg_49926.svg |
+| Sign for computer and recycling. | freesvg_49927.svg |
+| Silhouette of a computer mouse. | freesvg_49929.svg |
+| Vector illustration of cloud computing. | freesvg_49930.svg |
+| Vector image of brain computer. | freesvg_49932.svg |
+| Silhouette of a lady working on personal computer. | freesvg_49933.svg |
+| Vector illustration of maze puzzle solution. | freesvg_49934.svg |
+| Computer maze as abstract poster or wallpaper. | freesvg_49935.svg |
+| Black and white image of computer, tablet and phone icons. | freesvg_49936.svg |
+| Simple drawing of PC. | freesvg_49939.svg |
+| Black and white image of outlined computer. | freesvg_49942.svg |
+| Retro image of TV. | freesvg_49943.svg |
+| Simple computer symbol. | freesvg_49945.svg |
+| Warning sign for computer user. | freesvg_49946.svg |
+| An image of a dictionary shown on a computer monitor. | freesvg_49948.svg |
+| Wireless router for a computer network. | freesvg_49950.svg |
+| Wireless router for computer networks. | freesvg_49951.svg |
+| Switch for computer networks. | freesvg_49952.svg |
+| Simple image of computer monitor. | freesvg_49955.svg |
+| Animated image of computer user. | freesvg_49959.svg |
+| Vector image of computer motherboard. | freesvg_49960.svg |
+| Boy working on a notebook. | freesvg_49962.svg |
+| Computer demonstration icon. | freesvg_49963.svg |
+| An icon of computer mouse. | freesvg_49964.svg |
+| Vector image of computer memory chip. | freesvg_49965.svg |
+| Silhouette of computer screen. | freesvg_49966.svg |
+| Vector image of desktop and monitor. | freesvg_49967.svg |
+| Vector image of monitor profile. | freesvg_49970.svg |
+| Vector image of low voltage connector. | freesvg_49973.svg |
+| Simplified icon of mapping software user. | freesvg_49975.svg |
+| Black and white image of gravestone. | freesvg_49980.svg |
+| Hand-shaped computer pointer. | freesvg_49984.svg |
+| Silhouette of old camera. | freesvg_49985.svg |
+| Vector image of computer brain. | freesvg_49987.svg |
+| Man, sitting down, working on a PC. | freesvg_49988.svg |
+| Glowing ''Black Friday'' text. | freesvg_49990.svg |
+| Vector image of purple octopus. | freesvg_49992.svg |
+| Green cartoon swimming turtle. | freesvg_49993.svg |
+| Comic image of sea anemone. | freesvg_49994.svg |
+| Cartoon image of blow fish. | freesvg_49996.svg |
+| Vector image of stripped orange fish. | freesvg_49997.svg |
+| Vector image of green and orange fish. | freesvg_49998.svg |
+| Cute image of sea star. | freesvg_49999.svg |
+| Encyclopedia image of a turtle. | freesvg_50000.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
