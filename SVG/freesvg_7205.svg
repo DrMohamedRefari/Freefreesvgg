@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 744.09 1052.4">
+  <defs id="defs4">
+    <linearGradient id="linearGradient3430">
+      <stop id="stop3432" stop-color="#7c6100" offset="0"/>
+      <stop id="stop3434" stop-color="#ffe871" offset=".45685"/>
+      <stop id="stop3436" stop-color="#a07d00" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3378">
+      <stop id="stop3380" stop-color="#f3f9ff" offset="0"/>
+      <stop id="stop3382" stop-color="#97cdf9" stop-opacity=".98431" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3362">
+      <stop id="stop3364" stop-color="#cda27b" offset="0"/>
+      <stop id="stop3366" stop-color="#c18d5f" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3596" x1="299.71" xlink:href="#linearGradient3430" gradientUnits="userSpaceOnUse" x2="321.93" y1="631.7" y2="619.4"/>
+    <linearGradient id="linearGradient3606" y2="439.73" gradientUnits="userSpaceOnUse" y1="449.73" x2="612.76" x1="519.97">
+      <stop id="stop3412" stop-color="#ffad00" offset="0"/>
+      <stop id="stop3418" stop-color="#fffffb" offset=".67686"/>
+      <stop id="stop3414" stop-color="#ffad00" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3609" y2="443.79" gradientUnits="userSpaceOnUse" y1="472.36" x2="608.93" x1="561.07">
+      <stop id="stop3340" stop-color="#1a1a1a" offset="0"/>
+      <stop id="stop3348" stop-color="#fff" offset=".45498"/>
+      <stop id="stop3342" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3613" x1="553.25" xlink:href="#linearGradient3362" gradientUnits="userSpaceOnUse" x2="581.84" y1="481.99" y2="533.06"/>
+    <linearGradient id="linearGradient3617" x1="532.38" xlink:href="#linearGradient3362" gradientUnits="userSpaceOnUse" x2="557.13" y1="471.41" y2="566.76"/>
+    <linearGradient id="linearGradient3620" x1="523.49" xlink:href="#linearGradient3378" gradientUnits="userSpaceOnUse" x2="555.09" y1="552.14" y2="583.92"/>
+    <linearGradient id="linearGradient3624" x1="578.83" xlink:href="#linearGradient3378" gradientUnits="userSpaceOnUse" x2="575.72" y1="558.93" y2="577.14"/>
+    <linearGradient id="linearGradient3628" y2="439.13" gradientUnits="userSpaceOnUse" y1="409.13" x2="588.96" x1="493.55">
+      <stop id="stop3448" stop-color="#000080" stop-opacity=".99608" offset="0"/>
+      <stop id="stop3454" stop-color="#3c3cff" stop-opacity=".99608" offset=".5"/>
+      <stop id="stop3450" stop-color="#000080" stop-opacity=".99608" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3632" y2="617.72" gradientUnits="userSpaceOnUse" y1="613.44" x2="465.64" x1="529.8">
+      <stop id="stop3406" stop-color="#f7fbff" offset="0"/>
+      <stop id="stop3408" stop-color="#97bef9" stop-opacity=".98431" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient3634" x1="419.74" xlink:href="#linearGradient3430" gradientUnits="userSpaceOnUse" x2="434.45" y1="612.42" y2="606.77"/>
+  </defs>
+  <g id="layer1">
+    <g id="g3636" transform="translate(-437.14 -391.43)">
+      <path id="path7363" stroke="#000" fill-rule="evenodd" fill="url(#linearGradient3632)" d="m531.77 537.87c-51.53 11.37-78.03 63.93-70.07 101.2 66.55 46.99 151.2-4.93 154.49-18.57 13.04-54.11-29.35-82.13-84.42-82.63z"/>
+      <path id="path3323" d="m605.97 564.84c-9.13-11.64-33.21-22.1-33.21-22.1l5.55 18.44s9.22-2.4 27.66 3.66z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#000080"/>
+      <path id="path3291" d="m510.32 463.34c36.26-45.96 92.5-19.69 93.57-13.93 0.17 0.89 49.2-43.21-33.57-45.89-50.91-1.65-95.35 55.54-60 59.82z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3628)"/>
+      <path id="path3317" d="m551.52 566.4l23.23 6.57-3.66 23.96 13.95 47.27s-0.47 10.36-21.09 8.04l-1.55-55.2-10.88-30.64z" fill-opacity=".99419" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#000080"/>
+      <path id="path3315" d="m577.3 590.22c8.16-5.77 1.01-62.63 1.01-62.63l-21.84 29.61s17.43 32.08 20.83 33.02z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3624)"/>
+      <path id="path3319" d="m518.46 544l7.07 15.41s-20.45 13.13-26.51 31.82-15.3-10.15-20.21-19.45c3.54-5.55 22.73-26.26 39.65-27.78z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#000080"/>
+      <path id="path3313" d="m511.14 542.24l16.41-9.6 35.61 36.62s-5.74 25.93-9.85 28.79c-13.11-7.07-28.79-42.43-42.17-55.81z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3620)"/>
+      <path id="path3278" d="m527.88 509.08c1.07 15.89-3.93 31.61-3.93 31.61 17.14 30.36 35.71 31.43 38.21 31.61 3.25 0.23 11.08-4.65 13.75-9.65-0.27-10.24-3.75-28.21-3.75-28.21l-44.28-25.36z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3617)"/>
+      <path id="path3285" stroke-width="1px" stroke="#000" fill-rule="evenodd" d="m539.8 460.78l-5.24-8.01c-10.18 1.07-17.64 8.3-24.77 12.83-2.5 6.79 2.05 22.48 5.37 29.73 3.32 7.26 16.78 16.7 16.78 16.7s-17.47-22.49-7.85-30.53c5.78-4.85 14.82 2.85 14.82 2.85l0.89-23.57z"/>
+      <path id="path3283" d="m539.35 459.45s5.72 9.71 30.53 14.47c14.42 2.76 35.64-6.81 35.64-6.81 2.78 37.92-7.24 72.7-26.17 79.31-22.37 7.81-46.43-34.47-46.43-34.47s-19.1-17.17-10.54-30.18c3.48-5.28 15.36 0.54 15.36 0.54l1.61-22.86z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3613)"/>
+      <path id="path3346" fill-rule="evenodd" fill-opacity=".77907" fill="#e8d0ae" d="m565 473.08s17.86 14.64 36.07 17.14l3.57-23.57-39.64 6.43z"/>
+      <path id="path3287" d="m533.82 453.86s22.14-7.59 69.64-4.73 23.18 22.53-4.11 24.91c-56.6 4.98-65.53-20.18-65.53-20.18z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3609)"/>
+      <path id="path3289" d="m510.11 458.99l-0.35 6.43c33.21-23.93 94.64-15.71 94.64-15.71v-7.5c-50.18-25.54-92.32 16.96-94.29 16.78z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="url(#linearGradient3606)"/>
+      <path id="path3321" d="m491.44 558.27l16.41 17.3 5.43-5.93-12.5-18.57-9.34 7.2z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#fddf03"/>
+      <path id="path3325" d="m609.63 588.7c1.76 33.34-7.6 34.72-10.89 40.53-3.43-4.59-11.69-1.23-20.18-32.45 0 0 9.37 3.07 15.41-4.92 9.74 4.86 15.66-3.16 15.66-3.16z" fill-rule="evenodd" stroke="#000" stroke-width="1px" fill="#333"/>
+      <path id="path3330" fill-opacity=".9593" fill="#000080" transform="translate(174.25 1.5152)" d="m318.96 627.09a10.859 16.668 0 1 1 0 -0.14"/>
+      <path id="path3332" fill-opacity=".9593" fill="#ff0" transform="matrix(.76744 0 0 .81818 245.9 115.53)" d="m318.96 627.09a10.859 16.668 0 1 1 0 -0.14"/>
+      <path id="path3334" d="m431.59 608.65a7.8287 11.112 0 1 1 0 -0.09" transform="matrix(1.1774 0 0 1.1364 97.71 -82.746)" stroke="#000" stroke-width=".86452" fill="url(#linearGradient3634)"/>
+      <path id="path3336" d="m318.96 627.09a10.859 16.668 0 1 1 0 -0.14" transform="matrix(.72093 0 0 .69697 363.27 -16.044)" stroke="#000" stroke-width="1.4107" fill="url(#linearGradient3596)"/>
+      <path id="path3352" fill-rule="evenodd" fill-opacity=".2093" fill="#e8d0ae" d="m539.64 496.65s0.07 21.1 5.54 30.58c6.16 10.67 19.64 14.78 25.27 16.65-18.42-11.49-23.81-28.01-30.81-47.23z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>policeman</dc:title>
+        <dc:date>2008-09-25T14:33:28</dc:date>
+        <dc:description>blue, blue, clip art, clipart, icon, icon, image, man, man, media, officer, officer, people, people, png, police, police, policeman, policeman, public domain, smiley, smiley, svg, </dc:description>
+        <dc:source>http://openclipart.org/detail/19384/policeman-by-radacina</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>radacina</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>blue</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>man</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>officer</rdf:li>
+            <rdf:li>people</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>police</rdf:li>
+            <rdf:li>policeman</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>smiley</rdf:li>
+            <rdf:li>svg</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

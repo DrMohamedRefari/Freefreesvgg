@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2160" viewBox="0 0 658 600">
+  <defs id="defs2177">
+    <clipPath id="clipPath2785" clipPathUnits="userSpaceOnUse">
+      <path id="path2787" stroke-width="1px" stroke="#000" fill-rule="evenodd" d="m310.41 473.59l-83.22-110.4 104-75.19 104 76.81-124.78 108.78zm4.78-332.78l-96-67.216 112-64 113.62 44.812-129.62 86.404z"/>
+    </clipPath>
+  </defs>
+  <title id="title2162">Diane de Poitiers (Diana of Poitiers) interlaced three crescents emblem (partial Borromean rings)</title>
+  <rect id="rect2164" height="600" width="658" y="0" x="0" fill="#fff"/>
+  <g id="g2166" fill="#fff" transform="scale(1,-1) translate(0,-600)">
+    <path id="path2168" stroke="#000" stroke-width="3.5" fill="#fff" d="m123.58 43.659c67.7-39.086 151.11-39.086 218.81 0 104.66 60.421 140.51 194.25 80.09 298.9-60.42 104.66-194.25 140.52-298.9 80.09-67.703-39.08-109.41-111.32-109.41-189.49 7.294 55.39 39.936 104.24 88.32 132.18 85.96 49.63 195.88 20.18 245.51-65.78 49.62-85.96 20.17-195.88-65.79-245.5-48.38-27.939-107.01-31.782-158.63-10.401z"/>
+    <path id="path2170" stroke="#000" stroke-width="3.5" fill="#fff" d="m218.33 586.76c-67.7-39.08-109.41-111.32-109.41-189.49 0-120.85 97.97-218.82 218.81-218.82 120.85 0 218.81 97.97 218.81 218.82 0 78.17-41.7 150.41-109.4 189.49 44.33-34.01 70.31-86.7 70.31-142.58 0-99.25-80.46-179.72-179.72-179.72-99.25 0-179.72 80.47-179.72 179.72 0 55.88 25.99 108.57 70.32 142.58z"/>
+    <path id="path2172" stroke="#000" stroke-width="3.5" fill="#fff" d="m641.29 233.16c0 78.17-41.7 150.41-109.4 189.49-104.66 60.43-238.48 24.57-298.91-80.09-60.42-104.65-24.56-238.48 80.1-298.9 67.7-39.087 151.11-39.087 218.81-0.001-51.62-21.381-110.25-17.538-158.64 10.398-85.96 49.623-115.41 159.54-65.78 245.5s159.54 115.41 245.5 65.78c48.39-27.94 81.03-76.79 88.32-132.18z"/>
+    <use id="use2181" y="0" x="0" xlink:href="#path2168" clip-path="url(#clipPath2785)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Three crescents</dc:title>
+        <dc:date>2006-12-26T00:00:00</dc:date>
+        <dc:description>Biohazard.</dc:description>
+        <dc:source>http://openclipart.org/detail/3468/-by--3468</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>liftarn</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>b_w</rdf:li>
+            <rdf:li>biohazard</rdf:li>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>sign</rdf:li>
+            <rdf:li>symbol</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

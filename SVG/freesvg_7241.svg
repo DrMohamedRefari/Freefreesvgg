@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 744.09 1052.4" version="1.1">
+  <defs id="defs4">
+    <filter id="filter5329">
+      <feGaussianBlur id="feGaussianBlur5331" stdDeviation="1.6493015"/>
+    </filter>
+    <filter id="filter5371" y="-1.0755" width="3.1509" height="3.1509" x="-1.0755">
+      <feGaussianBlur id="feGaussianBlur5373" stdDeviation="19.681861"/>
+    </filter>
+    <filter id="filter5371-4" width="3.1509" y="-1.0755" x="-1.0755" height="3.1509" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="feGaussianBlur5373-8" stdDeviation="19.681861"/>
+    </filter>
+  </defs>
+  <g id="layer1">
+    <path id="path2816" stroke-linejoin="round" d="m420.85 559.53c-122.52-168.87-263.11-21.82-269.85 184.47 30.426 22.479 61.762 30.002 82.034-14.203 47.661 37.78 224.08 28.374 281.35-4.0891 10.558 14.623 20.058 62.774 85.186 15.435-5.06-203.42-124.44-386.98-178.72-181.61z" stroke="#000" stroke-linecap="round" stroke-width="9" fill="#001370"/>
+    <path id="path5341" filter="url(#filter5371)" d="m317.99 607a21.961 21.961 0 1 1 -43.922 0 21.961 21.961 0 1 1 43.922 0z" fill="#fff" transform="matrix(2.4218 0 0 2.2949 -429.68 -803.54)"/>
+    <path id="path3602" stroke-linejoin="round" d="m307.45 462.06-112.44 45.678 45.678 43.922 103.66-75.545-36.894-14.055z" stroke="#000" stroke-linecap="round" stroke-width="5"/>
+    <path id="path3602-1" stroke-linejoin="round" d="m431.57 467.05 105.38 30.668 9.7016-28.077-124.43-13.565 9.3481 10.974z" stroke="#000" stroke-linecap="round" stroke-width="5"/>
+    <path id="path2818" d="m625.71 286.65a185.71 185.71 0 1 1 -371.43 0 185.71 185.71 0 1 1 371.43 0z" fill-rule="evenodd" transform="matrix(.99993 0 0 1.052 -59.97 9.0539)" stroke="#000" stroke-width="8.7752" fill="#ffc6b1"/>
+    <path id="path3594-4" opacity=".4375" d="m323.66 203.21c194.66 30.06 201.38 3.3013 198.53-26.353 157.11 160.3-114.76 202.02-198.53 26.353z" filter="url(#filter5329)" stroke="#000" stroke-width="5"/>
+    <path id="path3592" stroke-linejoin="round" d="m177.44 121.22c-34.764 11.537 16.901 38.928 40.408 101.9 92.88-70.742 149.37 3.5856 314.48-29.867-8.0056-42.174 15.075-59.085 8.7843-126.49-124.9 21.531-205.18-30.051-363.67 54.457z" stroke="#000" stroke-linecap="round" stroke-width="9" fill="#001370"/>
+    <path id="path3594" stroke-linejoin="round" d="m319.75 184.47c194.66 30.06 197.66 16.967 209.71-10.203 237.92 142.73-125.94 185.87-209.71 10.203z" stroke="#000" stroke-linecap="round" stroke-width="5"/>
+    <path id="rect3598" stroke-linejoin="round" d="m404.16-246.5h70.275v70.275h-70.275v-70.275z" transform="rotate(42.236)" stroke="#000" stroke-linecap="round" stroke-width="5" fill="#ffd018"/>
+    <path id="path5132" d="m202.04 214.34c68.323-26.16 120.8-23.991 182.71-7.0274" stroke="#000" stroke-width="32" fill="none"/>
+    <path id="path5341-8" filter="url(#filter5371-4)" d="m317.99 607a21.961 21.961 0 1 1 -43.922 0 21.961 21.961 0 1 1 43.922 0z" fill="#fff" transform="matrix(1.2519 0 0 1.1863 -100.75 -586.77)"/>
+    <path id="path5403" stroke-linejoin="round" d="m228.2 502.78 26.335 26.956" stroke="#ffd018" stroke-linecap="round" stroke-width="12" fill="none"/>
+    <path id="path5403-2" stroke-linejoin="round" d="m530.44 474.74-3.9217 10.611" stroke="#ffd018" stroke-linecap="round" stroke-width="12" fill="none"/>
+    <path id="path3045" d="m332.93 327.22a22.4 27.671 0 1 1 -44.8 0 22.4 27.671 0 1 1 44.8 0z" fill="#fff" transform="translate(18.447 18.447)"/>
+    <path id="path3060" d="m332.93 327.22a22.4 27.671 0 1 1 -44.8 0 22.4 27.671 0 1 1 44.8 0z" fill="#fff" transform="translate(147.58 18.447)"/>
+    <path id="path3062" d="m400.57 390.02a4.3922 5.2706 0 1 1 -8.7843 0 4.3922 5.2706 0 1 1 8.7843 0z" fill="#fff"/>
+    <path id="path3064" fill="#fff" d="m326.89 433.94c1.4953 15.224 18.363 27.25 38.969 27.25s37.505-12.026 39-27.25h-77.969z"/>
+    <path id="path3069" d="m339.95 356.2a7.4667 7.4667 0 1 1 -14.933 0 7.4667 7.4667 0 1 1 14.933 0z"/>
+    <path id="path3071" d="m339.95 356.2a7.4667 7.4667 0 1 1 -14.933 0 7.4667 7.4667 0 1 1 14.933 0z" transform="translate(130.01 1.7569)"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Police</dc:title>
+        <dc:date>2011-08-28T21:53:33</dc:date>
+        <dc:description>Just a quick remix where I added a quick face for the policeman.</dc:description>
+        <dc:source>http://openclipart.org/detail/158449/police-by-lil_mermaid_girl</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Lil_Mermaid_Girl</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>community worker</rdf:li>
+            <rdf:li>cop</rdf:li>
+            <rdf:li>jobs</rdf:li>
+            <rdf:li>police</rdf:li>
+            <rdf:li>professions</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
