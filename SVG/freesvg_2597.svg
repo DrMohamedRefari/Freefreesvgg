@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg1418" viewBox="0 0 132.67 125" version="1.0" y="0" x="0">
+  <defs id="defs3">
+    <radialGradient id="radialGradient1412" gradientUnits="userSpaceOnUse" cy="644.29" cx="-84.072" gradientTransform="scale(1.4422 .69338)" r="22.535">
+      <stop id="stop9220" stop-color="#fff000" stop-opacity=".71373" offset="0"/>
+      <stop id="stop9221" stop-color="#fff000" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient1411" fy="1467.6" gradientUnits="userSpaceOnUse" cy="1467.2" cx="74.521" gradientTransform="matrix(2.2331 0 0 .44781 216.9 -130.33)" r="21.466">
+      <stop id="stop1724" stop-color="#fffa9a" offset="0"/>
+      <stop id="stop1725" stop-color="#c70000" offset="1"/>
+    </radialGradient>
+    <radialGradient id="radialGradient1410" gradientUnits="userSpaceOnUse" cy="1100.1" cx="20.944" gradientTransform="matrix(1.4432 0 0 .69292 307.97 -235.68)" r="15.372">
+      <stop id="stop7968" stop-color="#5b8d55" offset="0"/>
+      <stop id="stop7969" stop-color="#0b6500" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-315.24 -467.55)">
+    <g id="g1447">
+      <path id="path1403" d="m-88.75 446.74c0 8.11-12.9 14.87-29.7 15.56-16.8 0.7-31.92-4.89-34.82-12.88-2.89-7.99 7.4-15.71 23.71-17.79 16.3-2.07 33.196 2.19 38.897 9.83" fill="url(#radialGradient1412)" transform="matrix(1.9584 0 0 1.9584 621.72 -346.18)"/>
+      <path id="path1404" d="m346.51 525.14v11.64h37.66c7.14 0 12.75-3.06 16.61-4.47 3.86-1.42 4.55-0.53 5.02-1.35-0.47-0.81-1.16 0.08-5.02-1.34s-9.47-4.48-16.61-4.48h-37.66z" fill="url(#radialGradient1411)" fill-rule="evenodd"/>
+      <path id="path1405" d="m-350 416.11l-61.18-17.43-21.32 59.93 17.43-61.17-59.93-21.33 61.18 17.43 21.32-59.93-17.43 61.18 59.93 21.32z" fill="#fff000" transform="translate(796.76 133.94)" fill-opacity=".39216"/>
+      <path id="path1406" d="m322.94 538.74c-4.19 0-7.7-3.75-7.7-7.67 0-3.87 2.98-7.88 7.7-7.88h23.67v15.55h-23.67z" fill="url(#radialGradient1410)" fill-rule="evenodd"/>
+      <path id="use1407" d="m-350 416.11l-61.18-17.43-21.32 59.93 17.43-61.17-59.93-21.33 61.18 17.43 21.32-59.93-17.43 61.18 59.93 21.32z" fill="#fff000" transform="matrix(.23097 .095671 -.095671 .23097 517.43 478.02)" fill-opacity=".39216"/>
+      <path id="use1408" d="m-350 416.11l-61.18-17.43-21.32 59.93 17.43-61.17-59.93-21.33 61.18 17.43 21.32-59.93-17.43 61.18 59.93 21.32z" fill="#fff000" transform="matrix(.23097 -.095671 .095671 .23097 441.64 399.1)" fill-opacity=".39216"/>
+      <path id="use1409" d="m-350 416.11l-61.18-17.43-21.32 59.93 17.43-61.17-59.93-21.33 61.18 17.43 21.32-59.93-17.43 61.18 59.93 21.32z" fill="#fff000" transform="matrix(.35355 -.35355 .35355 .35355 390.05 244.16)" fill-opacity=".39216"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

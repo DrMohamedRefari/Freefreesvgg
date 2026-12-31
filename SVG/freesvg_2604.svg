@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://web.resource.org/cc/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg1" height="80pt" width="120pt">
+ <defs id="defs3">
+  <linearGradient id="linearGradient6593">
+   <stop id="stop6594" stop-color="#f60" offset="0"/>
+   <stop id="stop6595" stop-color="#960000" offset="1"/>
+  </linearGradient>
+  <linearGradient id="linearGradient5960">
+   <stop id="stop5961" stop-color="#006100" offset="0"/>
+   <stop id="stop5962" stop-color="#00ab00" offset="1"/>
+  </linearGradient>
+  <linearGradient id="linearGradient5959" y2="4.0549e-16" xlink:href="#linearGradient5960" y1="1.0234" x2=".076087" x1=".82609"/>
+  <linearGradient id="linearGradient7236" y2=".03125" xlink:href="#linearGradient5960" y1=".91406" x2=".65217" x1=".17391"/>
+  <linearGradient id="linearGradient7237" x2=".70513" y1=".88281" x1=".20513" y2=".0625">
+   <stop id="stop5967" stop-color="#009300" offset="0"/>
+   <stop id="stop5968" stop-color="#00bb4c" offset="1"/>
+  </linearGradient>
+  <radialGradient id="radialGradient7238" cx=".6194" cy=".23438" xlink:href="#linearGradient6593" r=".73675"/>
+  <radialGradient id="radialGradient7239" cx=".92188" cy=".17969" xlink:href="#linearGradient6593" r=".85955"/>
+ </defs>
+ <g id="g7240" transform="matrix(.55211 .75445 -.72813 .48014 -40.242 -79.579)" fill-rule="evenodd">
+  <path id="path6605" transform="matrix(-1 0 0 1 106.29 -137.74)" fill="url(#linearGradient5959)" d="m-109.22 46.339c6.78 18.078 29.377 33.896 58 26.363-15.818 14.312-3.767 47.458 18.077 45.198-15.818 16.57 0.754 58.75 0.754 58.75s-43.688-30.88-67.039-19.58c3.013-15.82 0-48.21-25.612-47.46 17.33-10.544 22.6-32.388 15.82-63.271z"/>
+  <path id="path6606" transform="matrix(-1 0 0 1 106.29 -137.74)" fill="url(#linearGradient7236)" d="m-109.22 46.339c6.78 18.078 29.377 33.896 58 26.363-15.818 14.312-3.767 47.458 18.077 45.198-15.818 16.57 0.754 58.75 0.754 58.75s-43.688-30.88-67.039-19.58c3.013-15.82 0-48.21-25.612-47.46 17.33-10.544 22.6-32.388 15.82-63.271z"/>
+  <path id="path6607" transform="matrix(-1 0 0 1 106.29 -137.74)" fill="url(#linearGradient7237)" d="m-101.25 67.5c7.5 20 27.5 71.25 53.75 90-16.25-36.25-38.75-72.5-53.75-90z"/>
+  <path id="path6608" transform="matrix(-1 0 0 1 106.29 -137.74)" fill="url(#radialGradient7238)" d="m-55.183 82.935c0 7.747-6.502 14.035-14.514 14.035-8.011 0-14.514-6.288-14.514-14.035 0-7.748 6.503-14.035 14.514-14.035 8.012 0 14.514 6.287 14.514 14.035z"/>
+  <path id="path6609" transform="matrix(-1 0 0 1 106.29 -137.74)" fill="url(#radialGradient7239)" d="m-58.852 146.57c0 6.43-5.216 11.64-11.642 11.64-6.427 0-11.643-5.21-11.643-11.64s5.216-11.64 11.643-11.64c6.426 0 11.642 5.21 11.642 11.64z"/>
+ </g>
+ <metadata>
+  <rdf:RDF>
+   <cc:Work>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+    <dc:publisher>
+     <cc:Agent rdf:about="http://openclipart.org/">
+      <dc:title>Openclipart</dc:title>
+     </cc:Agent>
+    </dc:publisher>
+   </cc:Work>
+   <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+   </cc:License>
+  </rdf:RDF>
+ </metadata>
+</svg>
