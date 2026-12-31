@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg" id="svg20478" viewBox="0 0 410.74 315.29" version="1.0">
+  <title id="title20634">Red Kettle</title>
+  <defs id="defs20480">
+    <linearGradient id="linearGradient2248" x1="183.97" xlink:href="#linearGradient2216" gradientUnits="userSpaceOnUse" x2="198.24" y1="225.93" y2="195.22"/>
+    <linearGradient id="linearGradient2216">
+      <stop id="stop2218" offset="0"/>
+      <stop id="stop2220" stop-color="#b27070" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient2230" xlink:href="#linearGradient2216" gradientUnits="userSpaceOnUse" cy="255.35" cx="446.18" gradientTransform="matrix(1.6929 .10457 -.23437 3.7943 -257.65 -742.81)" r="50"/>
+    <radialGradient id="radialGradient2222" xlink:href="#linearGradient2216" gradientUnits="userSpaceOnUse" cy="351.12" cx="362.8" gradientTransform="matrix(1.6743 .51674 -.58123 1.8833 -39.71 -496.91)" r="129.28"/>
+    <linearGradient id="linearGradient2313" y2="238.18" gradientUnits="userSpaceOnUse" y1="238.18" x2="405.07" x1="82.833">
+      <stop id="stop2272" stop-color="#fff" stop-opacity=".46392" offset="0"/>
+      <stop id="stop2280" stop-color="#fff" stop-opacity=".23137" offset=".375"/>
+      <stop id="stop2274" stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2329" y2="140.93" gradientUnits="userSpaceOnUse" y1="147.72" x2="263.57" x1="323.57">
+      <stop id="stop2333" stop-color="#2f1d1d" offset="0"/>
+      <stop id="stop2335" stop-color="#d4bfbf" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient2311" x1="349.29" gradientUnits="userSpaceOnUse" y1="167.81" gradientTransform="matrix(.99746 0 0 .88889 .94270 18.993)" x2="232.86" y2="165.31">
+      <stop id="stop2307" stop-color="#150d0d" offset="0"/>
+      <stop id="stop2309" stop-color="#dfc9c9" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient20545" gradientUnits="userSpaceOnUse" cy="175.1" cx="344.07" gradientTransform="matrix(1.8099 -.037922 .013302 .63484 -273.36 68.368)" r="67.031">
+      <stop id="stop2341" stop-color="#150d0d" offset="0"/>
+      <stop id="stop2343" stop-color="#d5bfbf" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="layer1" transform="translate(-168.92 -171.86)">
+    <g id="g20467" transform="translate(86.084 88.369)">
+      <path id="path2180" style="color:#000000" fill="url(#linearGradient2248)" d="m200.71 235.22-25.71-14.29 14.29-25.71 20.71 12.14"/>
+      <path id="path2178" style="color:#000000" fill="url(#radialGradient2230)" d="m393.57 206.65c23.913-14.896 49.775-27.844 85-31.429l15 22.143c-20.755 9.1811-39.635 30.368-52.857 103.57-7.1983-5.3304-10.814 7.3372-14.286 12.143"/>
+      <path id="path2170" style="color:#000000" fill="url(#radialGradient2222)" d="m237.34 169.5c-39.721 23.35-66.625 68.201-66.625 119.66 0 44.848 20.422 84.676 51.969 109.62h154.62c31.547-24.949 51.969-64.777 51.969-109.62 0-51.455-26.904-96.306-66.625-119.66h-125.31z"/>
+      <path id="path2268" style="color:#000000" fill="url(#linearGradient2313)" d="m405.07 238.18c0 74.758-72.136 135.36-161.12 135.36s-161.12-60.603-161.12-135.36c0-74.758 72.136-135.36 161.12-135.36s161.12 60.603 161.12 135.36z"/>
+      <path id="path2182" style="color:#000000" fill="#babdb6" d="m156.82 173c-4.538-1.3769-7.9286 0.12017-10.281 2.7188-46.782 51.672-52.774 118.1-50.281 168.56l0.1875 4 8-0.40625-0.1875-4c-2.4138-48.876 2.2978-114.7 46.812-161.09 3.1952-3.3302 1.8817-7.4294 30.25 12.469l-10.938 18.188-2.0625 3.4375 6.875 4.125 2.0625-3.4375 12.844-21.438c1.0748-1.7854 0.59892-4.0969-1.0938-5.3125-18.855-13.491-27.979-16.536-32.188-17.812z"/>
+      <path id="path2188" stroke-linejoin="round" style="color:#000000" d="m286.67 138.79c-32.339-10.378-20.273-20.995-8.5163-37.145 12.183-16.736 28.882-20.368 44.197-1.3995 15.315 18.969 25.165 30.142-9.9661 39.258" stroke="#babdb6" stroke-linecap="square" stroke-width="8" fill="none"/>
+      <rect id="rect2190" style="color:#000000" height="13.571" width="35.714" y="140.93" x="283.21" fill="url(#linearGradient2329)"/>
+      <path id="rect2196" style="color:#000000" fill="url(#linearGradient2311)" d="m234.91 160.94c-0.33156 0-0.62342 0.2323-0.62342 0.52778v4.3889h-2.6183c-0.33156 0-0.59225 0.2323-0.59225 0.52777v4.0278c0 0.29547 0.26068 0.52779 0.59225 0.52778h139.18c0.33155 0 0.59224-0.23231 0.59224-0.52778v-4.0278c0-0.29546-0.26068-0.52777-0.59224-0.52777h-2.6495v-4.3889c0-0.29547-0.26068-0.52778-0.59224-0.52778h-132.69z"/>
+      <path id="path2200" style="color:#000000" fill="url(#radialGradient20545)" d="m301.98 151.31c-27.393 0.00001-50.996 3.7066-67.938 9.5938v0.75h134.06v-1.3438c-16.862-5.5319-39.692-9-66.125-9z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Kettle or tea pot</dc:title>
+        <dc:date>2009-03-25T13:18:39</dc:date>
+        <dc:description>A kettle, outline traced and colored &#xD;\nfrom &#xD;\nUS patent no: 411405 (fig 4)</dc:description>
+        <dc:source>http://openclipart.org/detail/23296/kettle-or-tea-pot-by-tom-23296</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>tom</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>clip art</rdf:li>
+            <rdf:li>clipart</rdf:li>
+            <rdf:li>colour</rdf:li>
+            <rdf:li>drink</rdf:li>
+            <rdf:li>externalsource</rdf:li>
+            <rdf:li>hot</rdf:li>
+            <rdf:li>image</rdf:li>
+            <rdf:li>kettle</rdf:li>
+            <rdf:li>kitchen</rdf:li>
+            <rdf:li>media</rdf:li>
+            <rdf:li>png</rdf:li>
+            <rdf:li>public domain</rdf:li>
+            <rdf:li>red</rdf:li>
+            <rdf:li>style</rdf:li>
+            <rdf:li>svg</rdf:li>
+            <rdf:li>tea</rdf:li>
+            <rdf:li>tea pot</rdf:li>
+            <rdf:li>trace</rdf:li>
+            <rdf:li>uspo</rdf:li>
+            <rdf:li>water</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
