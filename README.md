@@ -5838,7 +5838,107 @@
 | Thumbs up sign for Scotland. | freesvg_44815.svg |
 | Thumbs Up for Scotland. | freesvg_44816.svg |
 | Thumbs up symbol for Britain. | freesvg_44817.svg |
+| Black silhouette of a hearth made of thumbs up sign, peace sign and peace dove. | freesvg_44825.svg |
 | Vector image of a cursor on screen. | freesvg_44826.svg |
+| Hand cursor on screen. | freesvg_44827.svg |
+| Mouse icon on screen. | freesvg_44828.svg |
+| Vector image of mouse pinching. | freesvg_44829.svg |
+| Mouse holding hand. | freesvg_44830.svg |
+| Set of multi touch functions icon in cartoon style. | freesvg_44831.svg |
+| Checker board pattern with bird and snake theme. | freesvg_44833.svg |
+| Checker board pattern with secretary bird and snake theme. | freesvg_44834.svg |
+| Bird on top of a bird house. | freesvg_44835.svg |
+| Vector image of note with paperclip. | freesvg_44836.svg |
+| Yellow piece of paper. | freesvg_44837.svg |
+| Sticky note in purple color with folded corner. | freesvg_44838.svg |
+| Sticky note in orange color. | freesvg_44839.svg |
+| Sticky note in pink color with folded corner. | freesvg_44840.svg |
+| Thumbtack note with message "E-mail". | freesvg_44841.svg |
+| Yellow circle with musical note in the middle. | freesvg_44842.svg |
+| Little notes spelling out "Welcome Home",pinned with red pins to notice board. | freesvg_44844.svg |
+| Yellow piece of paper with a paperclip. | freesvg_44845.svg |
+| Simple piece of paper. | freesvg_44846.svg |
+| Dot drawing of a musical note. | freesvg_44848.svg |
+| Music notes on a partition. | freesvg_44849.svg |
+| Simple message on post-it. | freesvg_44850.svg |
+| Stylized music note in gray color. | freesvg_44852.svg |
+| Music notes on a stylized flowing. | freesvg_44853.svg |
+| Gray gradient ring shaped like a flat washer or donut, named "Esquibeth" and tagged as a quest item from the Glitch game. | freesvg_44854.svg |
+| Vector image of metallic pole. | freesvg_44858.svg |
+| Simple message on post-it paper. | freesvg_44860.svg |
+| Red music note icon. | freesvg_44861.svg |
+| Small note paper with purple pin. | freesvg_44862.svg |
+| Orange note paper with clips. | freesvg_44863.svg |
+| Vector image of piece of paper. | freesvg_44864.svg |
+| Vector image of a musical script. | freesvg_44865.svg |
+| Canvas post-it with a pencil. | freesvg_44867.svg |
+| Vector image of pen and paper. | freesvg_44868.svg |
+| Simple image of brown post-it. | freesvg_44869.svg |
+| Paper note in brown color. | freesvg_44870.svg |
+| Sermon notes written in black font and underlined. | freesvg_44873.svg |
+| Simple post-it in yellow color. | freesvg_44874.svg |
+| Round image with exclamation symbol in the middle. | freesvg_44878.svg |
+| A yellow emoticon singing, with dark red musical note. | freesvg_44880.svg |
+| Musical notation in black color. | freesvg_44881.svg |
+| Vector image of post-it papers. | freesvg_44883.svg |
+| Yellow post-it with red pin. | freesvg_44885.svg |
+| Grey profile image of a man and a woman. | freesvg_44894.svg |
+| Silhouette version of squirrel's profile. | freesvg_44895.svg |
+| Image of an icon of profile. | freesvg_44896.svg |
+| Vector image of a profile icon. | freesvg_44897.svg |
+| Man's head in profile from the back side. | freesvg_44898.svg |
+| Facebook profile of a ninja. | freesvg_44899.svg |
+| Simple image of personal notebook. | freesvg_44900.svg |
+| Black silhouette of dog's head. | freesvg_44901.svg |
+| Silhouette of a head profile. | freesvg_44902.svg |
+| Silhouette of Martin Luther King. | freesvg_44903.svg |
+| Girl with read hair. | freesvg_44904.svg |
+| Vector image of default profile picture. | freesvg_44905.svg |
+| A facial profile. | freesvg_44906.svg |
+| Floral silhouette of a squirell. | freesvg_44908.svg |
+| Che Guevara smoking a cigar. | freesvg_44909.svg |
+| Sherlock Holmes on pulp paper instead of black. | freesvg_44910.svg |
+| Drawing of a monkey's profile. | freesvg_44911.svg |
+| Black and blue silhouette of a woman's head. | freesvg_44912.svg |
+| Liberian woman's head. | freesvg_44915.svg |
+| Man's head in profile. | freesvg_44916.svg |
+| Cartoon monster head in profile. | freesvg_44917.svg |
+| Simple image of a teacher. | freesvg_44919.svg |
+| Profile picture of a man wearing monocle. | freesvg_44921.svg |
+| Vector illustration of generic profile of a person. | freesvg_44923.svg |
+| Face or head in profile with tonal color shading. | freesvg_44925.svg |
+| Icon for a user profile. | freesvg_44926.svg |
+| Abstract icon for a user profile. | freesvg_44927.svg |
+| An abstract icon for a user profile. | freesvg_44928.svg |
+| Vector image of human skull. | freesvg_44930.svg |
+| Simple image of a squirrel. | freesvg_44931.svg |
+| Silhouette of wolf's head. | freesvg_44932.svg |
+| Female face with curly hair, in profile. | freesvg_44933.svg |
+| Vector image of a girl with blue eyes. | freesvg_44934.svg |
+| Vector image of a dog sitting. | freesvg_44935.svg |
+| Simple illustration of multicultural faces. | freesvg_44936.svg |
+| Vector image of a cute dog. | freesvg_44938.svg |
+| Red head woman on yellow background. | freesvg_44939.svg |
+| Cartoon image of a frog. | freesvg_44940.svg |
+| Silhouette of navigation icons. | freesvg_44942.svg |
+| A set of four racing jackets of various colour combinations. | freesvg_44944.svg |
+| Coin with a man on it. | freesvg_44945.svg |
+| A back of a penguin. | freesvg_44946.svg |
+| Color drawing of a giraffe. | freesvg_44947.svg |
+| Penguin faced away. | freesvg_44948.svg |
+| Cartoon profile of an angry face. | freesvg_44950.svg |
+| Two people talking on the telephone to each other. | freesvg_44952.svg |
+| Illustration of an old gentleman. | freesvg_44953.svg |
+| Piece of equipment in the bathroom. | freesvg_44954.svg |
+| Simple image of chemistry bottles. | freesvg_44955.svg |
+| Silhouette of a gun. | freesvg_44956.svg |
+| Simple illustration of a Titanic. | freesvg_44957.svg |
+| Black silhouette of a Viking. | freesvg_44958.svg |
+| Comic image of fat penguin. | freesvg_44959.svg |
+| Penguin talking or just being happy. | freesvg_44960.svg |
+| Very mad penguin. | freesvg_44961.svg |
+| Penguin in a funny mood. | freesvg_44962.svg |
+| Simple doodle of cartoon head. | freesvg_44965.svg |
 | Retro profile of skull. | freesvg_56016.svg |
 | Vector image of US flag and slogans. | freesvg_57599.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
