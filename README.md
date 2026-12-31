@@ -8,10 +8,14 @@
 | Vector image of Halloween vampire. Green illustration of scary Halloween face. | freesvg_15253.svg |
 | Happy Eid vector image. Color illustration of Happy Ramadan. | freesvg_15417.svg |
 | Yellow crescenr moon in the dark night. | freesvg_167427.svg |
+| Black and white image o af candle. | freesvg_168057.svg |
 | Black and white illustration of boogie man. | freesvg_168629.svg |
 | Japanese plant for home decor. | freesvg_170160.svg |
 | Japanese tree for home decor. | freesvg_170162.svg |
+| Vector image of bonsai. | freesvg_170226.svg |
 | Japanese house plant in vector style. | freesvg_170230.svg |
+| Vector image of a house plant. | freesvg_170232.svg |
+| Tree top view | freesvg_179510.svg |
 | https://freesvg.org | freesvg_190153.svg |
 | https://freesvg.org | freesvg_190154.svg |
 | https://freesvg.org | freesvg_190155.svg |
@@ -41,6 +45,7 @@
 | Retro profile of skull. | freesvg_56016.svg |
 | Europe is blessed with an abundance of stunning beaches, each offering its own unique charm, beauty, and allure. From the rugged coastline of Portugal to the pristine shores of Greece, there's no shortage of options for beach enthusiasts looking to soak up the sun and surf. Let's take a closer look at some of Europe's... | freesvg_57735.svg |
 | Blue image of font symbol. | freesvg_59448.svg |
+| Gold fish with big mouth. | freesvg_64779.svg |
 | Vector image of red train. | freesvg_68873.svg |
 | No one ever plans for a car accident, yet they happen unexpectedly and can leave a trail of confusion, stress, and sometimes injury in their wake. Being involved in a car accident can be a frightening experience, but knowing what to do in the aftermath can help you stay calm and handle the situation effectively. | freesvg_70148.svg |
 | Numeral three in yellow and blue. | freesvg_74760.svg |
